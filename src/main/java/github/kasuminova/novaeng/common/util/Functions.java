@@ -109,4 +109,10 @@ public class Functions {
     public static String getText(String key, Object... objs) {
         return I18n.translateToLocalFormatted(key, objs);
     }
+
+    /** Use for MMCE status messages produced by server callbacks, including integrated servers. */
+    @ZenMethod
+    public static String getMessage(String key, Object... objs) {
+        return MachineMessage.encode(key, objs);
+    }
 }

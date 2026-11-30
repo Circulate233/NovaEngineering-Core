@@ -96,6 +96,9 @@ public final class MixinDecisions {
             case "theoneprobe.MixinConfigTextStyleCache" -> {
                 return isPresent("theoneprobe") && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;
             }
+            case "theoneprobe.MixinMachineStatusMessages" -> {
+                return isPresent("theoneprobe");
+            }
             case "itemborders.MixinTextColorCache" -> {
                 return isPresent("itemborders") && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;
             }

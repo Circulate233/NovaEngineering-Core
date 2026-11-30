@@ -55,6 +55,7 @@ import java.util.Objects;
 import java.util.WeakHashMap;
 
 import static github.kasuminova.novaeng.common.util.Functions.asList;
+import static github.kasuminova.novaeng.common.util.Functions.getMessage;
 import static github.kasuminova.novaeng.common.util.Functions.getText;
 
 @ZenRegister
@@ -177,7 +178,7 @@ public final class MMAltar implements MachineSpecial {
                          if (blood > required) {
                              if (progress < totalProgress) {
                                  recipe.setTick(ticks / 2);
-                                 event.preventProgressing(getText("novaeng.mm_altar.progress.0", totalProgress - progress));
+                                 event.preventProgressing(getMessage("novaeng.mm_altar.progress.0", totalProgress - progress));
                              }
                              if (blood <= (consumption + 1.0F) * required) {
                                  if (progress + blood <= totalProgress) {
@@ -199,7 +200,7 @@ public final class MMAltar implements MachineSpecial {
                                  }
                              }
                          } else {
-                             event.preventProgressing(getText("novaeng.mm_altar.progress.1", required));
+                             event.preventProgressing(getMessage("novaeng.mm_altar.progress.1", required));
                          }
                      }).addOutput(output).setThreadName("novaeng.mm_altar.thread.0")
                      .addRecipeTooltip(getText("novaeng.mm_altar.recipe.0", need), getText("novaeng.mm_altar.recipe.1", total),
@@ -403,7 +404,7 @@ public final class MMAltar implements MachineSpecial {
                          final var thread = event.getFactoryRecipeThread();
                          final int ticks = thread.getActiveRecipe().getTotalTick();
                          if (progress < 214748364700L) {
-                             event.preventProgressing(getText("novaeng.mm_altar.progress.0", 214748364700L - progress));
+                             event.preventProgressing(getMessage("novaeng.mm_altar.progress.0", 214748364700L - progress));
                          }
                          if (blood == Integer.MAX_VALUE) {
                              if (progress + Integer.MAX_VALUE <= 214748364700L) {

@@ -1626,6 +1626,7 @@
     "minecraft.forge.MixinVanillaModelTextureLocations",
     "mmce.MixinBufferBuilderPoolMemory",
     "mmce.MixinControllerModelTaskRetirement",
+    "mmce.MixinControllerStatusMessages",
     "mmce.MixinIngredientItemStackRenderer",
     "mmce.MixinReusableVBOUploaderGrowth",
     "modularrouters.MixinClientProxy",
@@ -1666,6 +1667,7 @@
     "tconstruct.MixinMaterialMeltingInputs",
     "techguns.MixinFxListScanner",
     "theoneprobe.MixinConfigTextStyleCache",
+    "theoneprobe.MixinMachineStatusMessages",
     "thermaldynamics.MixinModelHelperFaceFilter",
     "vintagefix.MixinDefaultPackJarUri",
     "zenutils.MixinItemTooltipMatching"
