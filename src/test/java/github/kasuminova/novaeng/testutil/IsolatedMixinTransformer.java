@@ -1,7 +1,10 @@
 package github.kasuminova.novaeng.testutil;
 
 import com.llamalad7.mixinextras.MixinExtrasBootstrap;
+import it.unimi.dsi.fastutil.objects.Object2ObjectLinkedOpenHashMap;
+import it.unimi.dsi.fastutil.objects.Object2ObjectMaps;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectLinkedOpenHashSet;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.tree.ClassNode;
@@ -27,7 +30,6 @@ import java.lang.reflect.Proxy;
 import java.net.URL;
 import java.net.URLClassLoader;
 import java.nio.charset.StandardCharsets;
-import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 
@@ -48,6 +50,11 @@ public final class IsolatedMixinTransformer {
     public static byte[][] transformInPackage(final String mixinPackage, final String[] targets,
                                               final Map<String, byte[]> bytecodeOverrides,
                                               final String... mixins) throws Exception {
+        return transformInPackages(Object2ObjectMaps.singleton(mixinPackage, ObjectArrayList.wrap(mixins)), targets, bytecodeOverrides);
+    }
+
+    public static byte[][] transformInPackages(final Map<String, List<String>> packages, final String[] targets,
+                                               final Map<String, byte[]> bytecodeOverrides) throws Exception {
         final var urls = new ObjectLinkedOpenHashSet<URL>();
         for (ClassLoader loader = IsolatedMixinTransformer.class.getClassLoader(); loader != null; loader = loader.getParent()) {
             if (loader instanceof URLClassLoader urlLoader) urls.addAll(List.of(urlLoader.getURLs()));
@@ -59,8 +66,8 @@ public final class IsolatedMixinTransformer {
         try (final URLClassLoader isolated = new URLClassLoader(urls.toArray(URL[]::new), ClassLoader.getPlatformClassLoader())) {
             final Class<?> runner = Class.forName(IsolatedMixinTransformer.class.getName(), true, isolated);
             try {
-                return (byte[][]) runner.getMethod("run", String.class, String[].class, Map.class, String[].class)
-                                        .invoke(null, mixinPackage, targets, bytecodeOverrides, mixins);
+                return (byte[][]) runner.getMethod("runConfigurations", Map.class, String[].class, Map.class)
+                                        .invoke(null, packages, targets, bytecodeOverrides);
             } catch (final java.lang.reflect.InvocationTargetException e) {
                 if (e.getCause() instanceof Exception exception) throw exception;
                 throw (Error) e.getCause();
@@ -78,6 +85,11 @@ public final class IsolatedMixinTransformer {
 
     public static byte[][] run(final String mixinPackage, final String[] targets,
                               final Map<String, byte[]> bytecodeOverrides, final String[] mixins) throws Exception {
+        return runConfigurations(Object2ObjectMaps.singleton(mixinPackage, ObjectArrayList.wrap(mixins)), targets, bytecodeOverrides);
+    }
+
+    public static byte[][] runConfigurations(final Map<String, List<String>> packages, final String[] targets,
+                                             final Map<String, byte[]> bytecodeOverrides) throws Exception {
         final ClassLoader loader = IsolatedMixinTransformer.class.getClassLoader();
         final var getInstance = MixinService.class.getDeclaredMethod("getInstance");
         getInstance.setAccessible(true);
@@ -91,10 +103,18 @@ public final class IsolatedMixinTransformer {
                 case "getProperty", "getPropertyString" -> properties.getOrDefault(args[0], args.length == 2 ? args[1] : null);
                 default -> throw new AssertionError(method);
             });
-        final String config = "{\"required\":true,\"minVersion\":\"0.8.7\",\"compatibilityLevel\":\"JAVA_25\","
-            + "\"package\":\"" + mixinPackage + "\",\"mixins\":["
-            + String.join(",", Arrays.stream(mixins).map(s -> "\"" + s + "\"").toList())
-            + "],\"injectors\":{\"defaultRequire\":1}}";
+        final Map<String, String> configs = new Object2ObjectLinkedOpenHashMap<>();
+        for (final var entry : packages.entrySet()) {
+            final StringBuilder config = new StringBuilder("{\"required\":true,\"minVersion\":\"0.8.7\",\"compatibilityLevel\":\"JAVA_25\",")
+                .append("\"package\":\"").append(entry.getKey()).append("\",\"mixins\":[");
+            final List<String> mixins = entry.getValue();
+            for (int i = 0; i < mixins.size(); i++) {
+                if (i > 0) config.append(',');
+                config.append('"').append(mixins.get(i)).append('"');
+            }
+            configs.put("nova-isolated-test-" + configs.size() + ".json",
+                config.append("],\"injectors\":{\"defaultRequire\":1}}").toString());
+        }
         final IClassBytecodeProvider bytecode = (IClassBytecodeProvider) Proxy.newProxyInstance(loader,
             new Class<?>[]{IClassBytecodeProvider.class}, (proxy, method, args) -> {
                 try (final InputStream stream = classStream(loader, bytecodeOverrides, (String) args[0])) {
@@ -124,8 +144,8 @@ public final class IsolatedMixinTransformer {
                 case "getSideName" -> "SERVER";
                 case "getFeatureValidator" -> IFeatureValidator.ALLOW_ALL;
                 case "getAdviceProvider" -> IAdviceProvider.GENERIC;
-                case "getResourceAsStream" -> args[0].equals("nova-lazy-recipe-test.json")
-                    ? new ByteArrayInputStream(config.getBytes(StandardCharsets.UTF_8)) : loader.getResourceAsStream((String) args[0]);
+                case "getResourceAsStream" -> configs.containsKey(args[0])
+                    ? new ByteArrayInputStream(configs.get(args[0]).getBytes(StandardCharsets.UTF_8)) : loader.getResourceAsStream((String) args[0]);
                 case "getResource" -> loader.getResource((String) args[0]);
                 default -> null;
             });
@@ -140,7 +160,7 @@ public final class IsolatedMixinTransformer {
         constructor.setAccessible(true);
         final Object transformer = constructor.newInstance();
         MixinExtrasBootstrap.init();
-        Mixins.addConfiguration("nova-lazy-recipe-test.json");
+        for (final String config : configs.keySet()) Mixins.addConfiguration(config);
         final var transform = transformerClass.getMethod("transformClassBytes", String.class, String.class, byte[].class);
         final byte[][] result = new byte[targets.length][];
         for (int i = 0; i < targets.length; i++) {

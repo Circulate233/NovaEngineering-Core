@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.client.memory;
 
+import github.kasuminova.novaeng.common.performance.SpriteAnimationReadTransform;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.client.resources.data.AnimationFrame;
 import net.minecraft.client.resources.data.AnimationMetadataSection;
@@ -61,6 +62,7 @@ public class VanillaAnimationPathTest {
     private static final String LIST = "Ljava/util/List;";
     private static final String UPLOAD = "([[IIIIIZZ)V";
     private static final ThreadLocal<List<Upload>> UPLOADS = new ThreadLocal<>();
+    private static final ThreadLocal<Object> READ_LOCK = new ThreadLocal<>();
 
     private static void replay(final boolean interpolate) throws Exception {
         final Class<?> fixture = fixture();
@@ -175,6 +177,7 @@ public class VanillaAnimationPathTest {
             invoke(sprite, "updateAnimation", new Class<?>[0]);
         } finally {
             UPLOADS.remove();
+            READ_LOCK.remove();
         }
         return uploads;
     }
@@ -194,6 +197,14 @@ public class VanillaAnimationPathTest {
         return frames instanceof OwnedAnimationFrames owned ? owned.internalView() : frames;
     }
 
+    // The CPU fixture replaces the real sprite type, but uses the production monitor bytecode.
+    public static Object animationReadLock(final Object sprite) throws Exception {
+        final Object frames = sprite.getClass().getField("framesTextureData").get(sprite);
+        final Object lock = frames instanceof OwnedAnimationFrames owned && !owned.isEmpty() ? owned.readLock() : null;
+        READ_LOCK.set(lock);
+        return lock;
+    }
+
     // Called by the transplanted Sprite bytecode.
     @SuppressWarnings("unused")
     public static void prepareFrames(final List<int[][]> frames) {
@@ -210,6 +221,8 @@ public class VanillaAnimationPathTest {
     @SuppressWarnings("unused")
     public static void captureUpload(final int[][] levels, final int width, final int height,
                                      final int x, final int y, final boolean blur, final boolean clamp) {
+        final Object lock = READ_LOCK.get();
+        if (lock != null) assertTrue(Thread.holdsLock(lock), "Borrowed pixels must remain locked through the upload");
         final int[][] captured = new int[levels.length][];
         for (int level = 0; level < levels.length; level++) {
             // TextureUtil's actual upload fails here for a null source; never conceal missing mips.
@@ -222,6 +235,7 @@ public class VanillaAnimationPathTest {
 
     private static Class<?> fixture() throws Exception {
         final ClassNode sourceSprite = read(SPRITE), sourceUtil = read(UTIL);
+        assertTrue(SpriteAnimationReadTransform.apply(sourceSprite));
         final ClassNode sprite = empty(FIXTURE), util = empty(CPU_UTIL);
         for (final FieldNode field : sourceSprite.fields) {
             sprite.fields.add(new FieldNode(ACC_PUBLIC, field.name, field.desc, null, null));
@@ -337,7 +351,14 @@ public class VanillaAnimationPathTest {
     private static void remap(final MethodNode method) {
         for (final AbstractInsnNode instruction : method.instructions) {
             if (instruction instanceof FieldInsnNode field) field.owner = remapOwner(field.owner);
-            else if (instruction instanceof MethodInsnNode call) call.owner = remapOwner(call.owner);
+            else if (instruction instanceof MethodInsnNode call) {
+                if (call.owner.equals("github/kasuminova/novaeng/client/memory/SpriteFrameReads") && call.name.equals("animationReadLock")) {
+                    call.owner = CALLBACK;
+                    call.desc = "(Ljava/lang/Object;)Ljava/lang/Object;";
+                } else {
+                    call.owner = remapOwner(call.owner);
+                }
+            }
         }
     }
 

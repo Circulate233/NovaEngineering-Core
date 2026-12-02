@@ -4,6 +4,7 @@ import github.kasuminova.novaeng.common.performance.ZenTokenerDfaTransform;
 import github.kasuminova.novaeng.common.performance.EnderIoProfilerLabelTransform;
 import github.kasuminova.novaeng.common.performance.FusionInjectorScanTransform;
 import github.kasuminova.novaeng.common.performance.RuntimeEventAllocationTransform;
+import github.kasuminova.novaeng.common.performance.SpriteAnimationReadTransform;
 import github.kasuminova.novaeng.common.util.MixinDecisions;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import net.minecraftforge.common.config.Config;
@@ -79,5 +80,11 @@ public class NovaEngCoreMixinConfigPlugin implements IMixinConfigPlugin {
 
     @Override
     public void postApply(final String targetClassName, final ClassNode targetClass, final String mixinClassName, final IMixinInfo mixinInfo) {
+        // Run after injectors have added their cancellation returns, so every exit releases the monitor.
+        if (mixinClassName.equals(MIXIN_ROOT + "minecraft.MixinAnimationFrameStorage")) {
+            if (!SpriteAnimationReadTransform.apply(targetClass)) {
+                throw new IllegalStateException("Missing sprite animation method for the frame read lock: " + targetClassName);
+            }
+        }
     }
 }

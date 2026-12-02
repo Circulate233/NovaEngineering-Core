@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.util.Map;
@@ -44,18 +43,6 @@ public abstract class MixinTextureMapStaticFrames {
             return owned.internalView().get(frame);
         }
         return original.call(sprite, frame);
-    }
-
-    @Redirect(method = "updateAnimations", at = @At(value = "INVOKE",
-        target = "Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;updateAnimation()V"), require = 1)
-    private void nova$consumePrivateAnimationFrames(final TextureAtlasSprite sprite) {
-        if (sprite.framesTextureData instanceof OwnedAnimationFrames owned && !owned.isEmpty()) {
-            synchronized (owned.readLock()) {
-                sprite.updateAnimation();
-            }
-        } else {
-            sprite.updateAnimation();
-        }
     }
 
     @Inject(method = "loadTextureAtlas", at = @At("RETURN"), require = 1)
