@@ -4,7 +4,6 @@ import com.google.common.collect.ImmutableList;
 import com.google.common.collect.ImmutableMap;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
-import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.block.model.IBakedModel;
 import net.minecraft.client.renderer.block.model.ItemCameraTransforms;
 import net.minecraft.client.renderer.block.model.ItemOverrideList;
@@ -75,7 +74,7 @@ public class RawOreOverrideList extends ItemOverrideList {
             return out;
         }
         out = new BakedItemModel(
-            (ImmutableList<BakedQuad>) base.getQuads(null, null, 0),
+            ImmutableList.copyOf(base.getQuads(null, null, 0)),
             base.getParticleTexture(),
             itemTransforms(),
             ItemOverrideList.NONE,
