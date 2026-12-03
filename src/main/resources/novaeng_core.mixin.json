@@ -1600,6 +1600,7 @@
     "minecraft.MixinMipmapTraversal",
     "minecraft.MixinModelBlockJsonStrings",
     "minecraft.MixinModelBlockTextureStrings",
+    "minecraft.MixinModelManager",
     "minecraft.MixinModelManagerResourceGeneration",
     "minecraft.MixinModelResourceLocationStrings",
     "minecraft.MixinMultipartModelBuilder",
