@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.common.hypernet.old.ComputationCenter;
 import github.kasuminova.novaeng.common.hypernet.old.Database;
 import github.kasuminova.novaeng.common.hypernet.old.HyperNetTerminal;
@@ -18,21 +19,15 @@ import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
 import net.minecraft.nbt.NBTTagString;
 import net.minecraftforge.common.util.Constants;
-import net.minecraftforge.fml.common.FMLCommonHandler;
 import net.minecraftforge.fml.common.network.ByteBufUtils;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.Collection;
 import java.util.List;
-import java.util.Objects;
 import java.util.Set;
-import java.util.stream.IntStream;
 
-public class PktTerminalGuiData implements IMessage, IMessageHandler<PktTerminalGuiData, IMessage> {
+public class PktTerminalGuiData extends ClientboundPacket {
     // Client Only Cache Data
     private static final List<ResearchCognitionData> UNLOCKED_DATA = new ObjectArrayList<>();
     private static final Object2DoubleOpenHashMap<ResearchCognitionData> RESEARCHING_DATA = new Object2DoubleOpenHashMap<>();
@@ -65,51 +60,52 @@ public class PktTerminalGuiData implements IMessage, IMessageHandler<PktTerminal
         return DATABASES;
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    private static void processPacket(final PktTerminalGuiData message) {
+    public void handleClient(Minecraft minecraft) {
+        if (this.tag == null) return;
         UNLOCKED_DATA.clear();
         RESEARCHING_DATA.clear();
         DATABASES.clear();
 
-        NBTTagCompound tag = message.tag;
+        NBTTagCompound tag = this.tag;
 
         NBTTagList unlocked = tag.getTagList("unlockedData", Constants.NBT.TAG_STRING);
-        IntStream.range(0, unlocked.tagCount())
-                 .mapToObj(unlocked::getStringTagAt)
-                 .map(RegistryHyperNet::getResearchCognitionData)
-                 .filter(Objects::nonNull)
-                 .forEach(UNLOCKED_DATA::add);
+        for (int i = 0; i < unlocked.tagCount(); i++) {
+            var research = RegistryHyperNet.getResearchCognitionData(unlocked.getStringTagAt(i));
+            if (research != null) UNLOCKED_DATA.add(research);
+        }
 
         NBTTagList researching = tag.getTagList("researchingData", Constants.NBT.TAG_COMPOUND);
-        IntStream.range(0, researching.tagCount()).mapToObj(researching::getCompoundTagAt).forEach(tagAt -> {
+        for (int i = 0; i < researching.tagCount(); i++) {
+            var tagAt = researching.getCompoundTagAt(i);
             String researchName = tagAt.getString("researchName");
             ResearchCognitionData data = RegistryHyperNet.getResearchCognitionData(researchName);
             if (data == null) {
-                return;
+                continue;
             }
             double p = tagAt.getDouble("progress");
             if (p > 0.1D && p < data.getRequiredPoints()) {
                 RESEARCHING_DATA.put(data, p);
             }
-        });
+        }
 
         NBTTagList databases = tag.getTagList("databases", Constants.NBT.TAG_COMPOUND);
-        IntStream.range(0, databases.tagCount())
-                 .mapToObj(databases::getCompoundTagAt)
-                 .map(Database.Status::readFromNBT)
-                 .filter(Objects::nonNull)
-                 .forEach(DATABASES::add);
+        for (int i = 0; i < databases.tagCount(); i++) {
+            var status = Database.Status.readFromNBT(databases.getCompoundTagAt(i));
+            if (status != null) DATABASES.add(status);
+        }
 
         researchStationType = RegistryHyperNet.getResearchStationType(tag.getString("researchStationType"));
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         tag = ByteBufUtils.readTag(buf);
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         NBTTagCompound tag = new NBTTagCompound();
 
         HyperNetTerminal node = terminal.getNodeProxy();
@@ -164,17 +160,6 @@ public class PktTerminalGuiData implements IMessage, IMessageHandler<PktTerminal
         }
 
         ByteBufUtils.writeTag(buf, tag);
-    }
-
-    @Override
-    public IMessage onMessage(final PktTerminalGuiData message, final MessageContext ctx) {
-        if (message.tag == null) {
-            return null;
-        }
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            Minecraft.getMinecraft().addScheduledTask(() -> processPacket(message));
-        }
-        return null;
     }
 
 }

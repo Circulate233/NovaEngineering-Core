@@ -50,19 +50,19 @@ public class CPacketProfilerData implements Comparable<CPacketProfilerData> {
     public void writeToBuffer(final ByteBuf buf) {
         buf.writeFloat(networkBandwidthPerSecond);
         buf.writeInt(packets.size());
-        for (Map.Entry<String, PacketData> entry : packets.entrySet()) {
-            buf.writeShort(entry.getKey().length());
-            buf.writeCharSequence(entry.getKey(), StandardCharsets.UTF_8);
-            buf.writeInt(entry.getValue().count());
-            buf.writeLong(entry.getValue().totalSize());
-        }
+        packets.forEach((name, data) -> {
+            buf.writeShort(name.length());
+            buf.writeCharSequence(name, StandardCharsets.UTF_8);
+            buf.writeInt(data.count());
+            buf.writeLong(data.totalSize());
+        });
         buf.writeInt(tileEntityPackets.size());
-        for (Map.Entry<String, PacketData> entry : tileEntityPackets.entrySet()) {
-            buf.writeShort(entry.getKey().length());
-            buf.writeCharSequence(entry.getKey(), StandardCharsets.UTF_8);
-            buf.writeInt(entry.getValue().count());
-            buf.writeLong(entry.getValue().totalSize());
-        }
+        tileEntityPackets.forEach((name, data) -> {
+            buf.writeShort(name.length());
+            buf.writeCharSequence(name, StandardCharsets.UTF_8);
+            buf.writeInt(data.count());
+            buf.writeLong(data.totalSize());
+        });
     }
 
     @Override

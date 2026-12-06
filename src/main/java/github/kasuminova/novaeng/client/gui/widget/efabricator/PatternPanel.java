@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.client.gui.widget.efabricator;
 
-import appeng.api.networking.crafting.ICraftingPatternDetails;
-import appeng.api.storage.data.IAEItemStack;
+import ae2.api.crafting.IPatternDetails;
+import ae2.api.stacks.GenericStack;
 import github.kasuminova.mmce.client.gui.util.MousePos;
 import github.kasuminova.mmce.client.gui.util.RenderFunction;
 import github.kasuminova.mmce.client.gui.util.RenderPos;
@@ -12,17 +12,16 @@ import github.kasuminova.mmce.client.gui.widget.base.WidgetGui;
 import github.kasuminova.mmce.client.gui.widget.container.Row;
 import github.kasuminova.mmce.client.gui.widget.container.ScrollingColumn;
 import github.kasuminova.mmce.client.gui.widget.event.GuiEvent;
-import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorPatternSearch;
 import github.kasuminova.novaeng.client.gui.widget.SizedColumn;
 import github.kasuminova.novaeng.client.gui.widget.efabricator.event.EFPatternSearchContentUpdateEvent;
 import github.kasuminova.novaeng.client.gui.widget.efabricator.event.EFPatternSearchGUIUpdateEvent;
 import github.kasuminova.novaeng.common.container.data.EFabricatorPatternData;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktEFabricatorPatternSearchGUIAction;
 import github.kasuminova.novaeng.common.util.BlockPos2ValueMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
-import it.unimi.dsi.fastutil.ints.Int2ObjectMaps;
 import it.unimi.dsi.fastutil.objects.ObjectLinkedOpenHashSet;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import mezz.jei.api.search.ISearchIndex;
@@ -34,9 +33,9 @@ import net.minecraft.util.math.BlockPos;
 
 import java.util.Collection;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
-import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.regex.Pattern;
 
 public class PatternPanel extends SizedColumn {
@@ -69,8 +68,8 @@ public class PatternPanel extends SizedColumn {
         addWidget(internal);
     }
 
-    private static String getClearColorName(final IAEItemStack input) {
-        return COLOR_CODE_PATTERN.matcher(input.getDefinition().getDisplayName()).replaceAll("");
+    private static String getClearColorName(final GenericStack input) {
+        return COLOR_CODE_PATTERN.matcher(input.what().getDisplayName().getFormattedText()).replaceAll("");
     }
 
     @Override
@@ -94,8 +93,8 @@ public class PatternPanel extends SizedColumn {
                 patterns.clear();
             }
 
-            final AtomicBoolean somethingRemoved = new AtomicBoolean(fullUpdate);
-            final AtomicBoolean rebuildWidget = new AtomicBoolean(fullUpdate);
+            boolean rebuildIndex = fullUpdate;
+            boolean rebuildWidget = fullUpdate;
             for (final Set<EFabricatorPatternData.PatternData> patternSet : data.patterns().values()) {
                 if (patternSet.isEmpty()) {
                     continue;
@@ -105,10 +104,10 @@ public class PatternPanel extends SizedColumn {
                     final ItemStack patternStack = pattern.pattern();
                     final int slotID = pattern.slot();
                     if (patternStack.isEmpty()) {
-                        PatternSlot removed = patterns.getOrDefault(pos, Int2ObjectMaps.emptyMap()).remove(slotID);
-                        if (removed != null) {
-                            somethingRemoved.set(true);
-                            rebuildWidget.set(true);
+                        var slots = patterns.get(pos);
+                        if (slots != null && slots.remove(slotID) != null) {
+                            rebuildIndex = true;
+                            rebuildWidget = true;
                         }
                         continue;
                     }
@@ -118,34 +117,36 @@ public class PatternPanel extends SizedColumn {
                     if (slot == null) {
                         slot = new PatternSlot(pos, slotID);
                         slotMap.put(slotID, slot);
-                        rebuildWidget.set(true);
+                    } else {
+                        rebuildIndex = true;
                     }
-
+                    rebuildWidget = true;
                     slot.setStackInSlot(patternStack);
                 }
             }
 
-            if (fullUpdate || somethingRemoved.get()) {
+            if (rebuildIndex) {
                 inputSearchStorage = new GeneralizedSuffixTree<>();
                 outputSearchStorage = new GeneralizedSuffixTree<>();
 
                 for (Int2ObjectMap<PatternSlot> slotPattern : patterns.values()) {
                     for (final PatternSlot slot : slotPattern.values()) {
-                        ICraftingPatternDetails details = slot.getDetails();
+                        IPatternDetails details = slot.getDetails();
                         if (details == null) {
                             continue;
                         }
 
-                        IAEItemStack[] inputs = details.getCondensedInputs();
-                        IAEItemStack primaryOutput = details.getPrimaryOutput();
+                        var inputs = details.getInputs();
+                        GenericStack primaryOutput = details.getPrimaryOutput();
 
-                        for (final IAEItemStack input : inputs) {
-                            String displayName = getClearColorName(input);
-                            inputSearchStorage.put(displayName.toLowerCase(), slot);
+                        for (var input : inputs) {
+                            for (var option : input.possibleInputs()) {
+                                inputSearchStorage.put(getClearColorName(option).toLowerCase(Locale.ROOT), slot);
+                            }
                         }
                         if (primaryOutput != null) {
                             String displayName = getClearColorName(primaryOutput);
-                            outputSearchStorage.put(displayName.toLowerCase(), slot);
+                            outputSearchStorage.put(displayName.toLowerCase(Locale.ROOT), slot);
                         }
                     }
                 }
@@ -163,27 +164,28 @@ public class PatternPanel extends SizedColumn {
                         if (changed == null) {
                             continue;
                         }
-                        ICraftingPatternDetails details = changed.getDetails();
+                        IPatternDetails details = changed.getDetails();
                         if (details == null) {
                             continue;
                         }
 
-                        IAEItemStack[] inputs = details.getCondensedInputs();
-                        IAEItemStack primaryOutput = details.getPrimaryOutput();
+                        var inputs = details.getInputs();
+                        GenericStack primaryOutput = details.getPrimaryOutput();
 
-                        for (final IAEItemStack input : inputs) {
-                            String displayName = getClearColorName(input);
-                            inputSearchStorage.put(displayName.toLowerCase(), changed);
+                        for (var input : inputs) {
+                            for (var option : input.possibleInputs()) {
+                                inputSearchStorage.put(getClearColorName(option).toLowerCase(Locale.ROOT), changed);
+                            }
                         }
                         if (primaryOutput != null) {
                             String displayName = getClearColorName(primaryOutput);
-                            outputSearchStorage.put(displayName.toLowerCase(), changed);
+                            outputSearchStorage.put(displayName.toLowerCase(Locale.ROOT), changed);
                         }
                     }
                 }
             }
 
-            if (rebuildWidget.get()) {
+            if (rebuildWidget) {
                 if (inputSearchContent.trim().isEmpty() && outputSearchContent.trim().isEmpty()) {
                     rebuildSlots();
                 } else {
@@ -328,7 +330,7 @@ public class PatternPanel extends SizedColumn {
         @Override
         public boolean onMouseClick(final MousePos mousePos, final RenderPos renderPos, final int mouseButton) {
             if (!Minecraft.getMinecraft().player.inventory.getItemStack().isEmpty()) {
-                NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktEFabricatorPatternSearchGUIAction(
+                NovaNetwork.sendToServer(new PktEFabricatorPatternSearchGUIAction(
                     PktEFabricatorPatternSearchGUIAction.Action.PUT_PATTERN
                 ));
                 return true;

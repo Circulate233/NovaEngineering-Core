@@ -1,14 +1,12 @@
 package github.kasuminova.novaeng.common.integration.theoneprobe;
 
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
 import github.kasuminova.novaeng.common.container.data.EStorageCellData;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageEnergyCell;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.base.Mods;
 import mcjty.theoneprobe.api.ElementAlignment;
 import mcjty.theoneprobe.api.IProbeHitData;
 import mcjty.theoneprobe.api.IProbeInfo;
@@ -52,13 +50,7 @@ public class EStorageInfoProvider implements IProbeInfoProvider {
                 newBox(probeInfo).text("{*top.estorage.drive.cell.unsupported*}");
             }
         }
-        DriveStorageType type = data.type();
-        String typeName = "gui.estorage_controller.cell_info." + switch (type) {
-            case EMPTY -> "empty";
-            case ITEM -> "item";
-            case FLUID -> "fluid";
-            case GAS -> Mods.MEKENG.isPresent() ? "gas" : "empty";
-        };
+        String typeName = "gui.estorage_controller.cell_info.universal";
         String levelName = switch (level) {
             case EMPTY -> "empty";
             case A -> "L4";
@@ -69,13 +61,13 @@ public class EStorageInfoProvider implements IProbeInfoProvider {
         rightInfo.text(String.format("{*%s*} (%s)", typeName, levelName));
 
         long usedBytes = data.usedBytes();
-        long maxBytes = EStorageCellDrive.getMaxBytes(data);
+        long maxBytes = data.totalBytes();
 
         leftInfo.text("{*top.estorage.drive.cell.bytes*}");
         rightInfo.text(TextFormatting.YELLOW + String.valueOf(usedBytes) + TextFormatting.BLUE + " / " + TextFormatting.GOLD + maxBytes);
 
-        int usedTypes = data.usedTypes();
-        int maxTypes = EStorageCellDrive.getMaxTypes(data);
+        long usedTypes = data.usedTypes();
+        long maxTypes = data.totalTypes();
 
         leftInfo.text("{*top.estorage.drive.cell.types*}");
         rightInfo.text(TextFormatting.YELLOW + String.valueOf(usedTypes) + TextFormatting.BLUE + " / " + TextFormatting.GOLD + maxTypes);

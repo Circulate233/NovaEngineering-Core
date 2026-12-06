@@ -17,11 +17,8 @@ import stanhebben.zenscript.annotations.ZenGetter;
 import stanhebben.zenscript.annotations.ZenMethod;
 import stanhebben.zenscript.annotations.ZenSetter;
 
-import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
-import java.util.Objects;
-import java.util.stream.Collectors;
 
 @ZenRegister
 @ZenClass("novaeng.hypernet.research.ResearchCognitionData")
@@ -112,10 +109,11 @@ public class ResearchCognitionData {
                                                final String[] descriptions,
                                                final String[] unlockedDescriptions,
                                                final String[] dependenciesArr) {
-        List<ResearchCognitionData> dependencies = Arrays.stream(dependenciesArr)
-                                                         .map(RegistryHyperNet::getResearchCognitionData)
-                                                         .filter(Objects::nonNull)
-                                                         .collect(Collectors.toList());
+        List<ResearchCognitionData> dependencies = new ObjectArrayList<>();
+        for (var dependencyName : dependenciesArr) {
+            var dependency = RegistryHyperNet.getResearchCognitionData(dependencyName);
+            if (dependency != null) dependencies.add(dependency);
+        }
 
         return new ResearchCognitionData(
             researchName,
@@ -140,10 +138,11 @@ public class ResearchCognitionData {
                                                     final String[] unlockedDescriptions,
                                                     final String[] dependenciesArr,
                                                     final int maxCycle) {
-        List<ResearchCognitionData> dependencies = Arrays.stream(dependenciesArr)
-                                                         .map(RegistryHyperNet::getResearchCognitionData)
-                                                         .filter(Objects::nonNull)
-                                                         .collect(Collectors.toList());
+        List<ResearchCognitionData> dependencies = new ObjectArrayList<>();
+        for (var dependencyName : dependenciesArr) {
+            var dependency = RegistryHyperNet.getResearchCognitionData(dependencyName);
+            if (dependency != null) dependencies.add(dependency);
+        }
 
         return new ResearchCognitionData(
             researchName,

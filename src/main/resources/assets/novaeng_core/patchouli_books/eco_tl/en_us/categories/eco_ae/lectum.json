@@ -1,7 +1,0 @@
-{
-	"name": "§bECO-L Storage Array",
-	"description": "Upgraded ME Drive",
-	"icon": "novaeng_core:extendable_digital_storage_subsystem_l4",
-	"sortnum": 0,
-	"parent": "novaeng_core:eco_ae"
-}

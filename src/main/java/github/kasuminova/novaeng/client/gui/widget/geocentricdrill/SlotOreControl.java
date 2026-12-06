@@ -5,9 +5,9 @@ import github.kasuminova.mmce.client.gui.util.RenderPos;
 import github.kasuminova.mmce.client.gui.util.RenderSize;
 import github.kasuminova.mmce.client.gui.widget.base.WidgetGui;
 import github.kasuminova.mmce.client.gui.widget.slot.SlotItemVirtualJEI;
-import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
 import github.kasuminova.novaeng.common.machine.GeocentricDrill;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktGeocentricDrillControl;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.FontRenderer;
@@ -103,9 +103,9 @@ public class SlotOreControl extends SlotItemVirtualJEI {
     @Override
     public boolean onMouseClick(final MousePos mousePos, final RenderPos renderPos, final int mouseButton) {
         if (accelerated) {
-            NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.REMOVE_ACCELERATE_ORE, oreName));
+            NovaNetwork.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.REMOVE_ACCELERATE_ORE, oreName));
         } else {
-            NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.ADD_ACCELERATE_ORE, oreName));
+            NovaNetwork.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.ADD_ACCELERATE_ORE, oreName));
         }
         return true;
     }

@@ -24,7 +24,6 @@ import javax.annotation.Nullable;
 import java.util.Collections;
 import java.util.Objects;
 import java.util.Set;
-import java.util.stream.IntStream;
 
 @ZenRegister
 @ZenClass("novaeng.hypernet.Database")
@@ -85,23 +84,23 @@ public class Database extends NetNode {
         if (customData.hasKey("storedResearchCognition")) {
             NBTTagList tagList = customData.getTagList("storedResearchCognition", Constants.NBT.TAG_STRING);
             int bound = tagList.tagCount();
-            IntStream.range(0, bound)
-                     .mapToObj(tagList::getStringTagAt)
-                     .map(RegistryHyperNet::getResearchCognitionData)
-                     .filter(Objects::nonNull)
-                     .forEach(storedResearchCognition::add);
+            for (int i = 0; i < bound; i++) {
+                var research = RegistryHyperNet.getResearchCognitionData(tagList.getStringTagAt(i));
+                if (research != null) storedResearchCognition.add(research);
+            }
         }
 
         researchingCognition.clear();
         if (customData.hasKey("researchingCognition")) {
             NBTTagList researching = customData.getTagList("researchingCognition", Constants.NBT.TAG_COMPOUND);
             int bound = researching.tagCount();
-            IntStream.range(0, bound).mapToObj(researching::getCompoundTagAt).forEach(compound -> {
+            for (int i = 0; i < bound; i++) {
+                var compound = researching.getCompoundTagAt(i);
                 ResearchCognitionData data = RegistryHyperNet.getResearchCognitionData(compound.getString("researchName"));
                 if (data != null) {
                     researchingCognition.put(data, compound.getDouble("progress"));
                 }
-            });
+            }
         }
     }
 

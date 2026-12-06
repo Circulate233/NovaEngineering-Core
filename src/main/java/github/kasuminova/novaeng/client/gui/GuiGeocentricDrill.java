@@ -5,11 +5,11 @@ import github.kasuminova.mmce.client.gui.util.TextureProperties;
 import github.kasuminova.mmce.client.gui.widget.Button4State;
 import github.kasuminova.mmce.client.gui.widget.base.WidgetController;
 import github.kasuminova.mmce.client.gui.widget.base.WidgetGui;
-import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.client.gui.widget.geocentricdrill.DrillMonitor;
 import github.kasuminova.novaeng.client.gui.widget.geocentricdrill.OreControlList;
 import github.kasuminova.novaeng.common.container.ContainerGeocentricDrill;
 import github.kasuminova.novaeng.common.machine.GeocentricDrill;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktGeocentricDrillControl;
 import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
 import github.kasuminova.novaeng.novaeng_core.Tags;
@@ -63,7 +63,7 @@ public class GuiGeocentricDrill extends GuiContainerDynamic<ContainerGeocentricD
         this.dive.setOnClickedListener((button) -> {
             boolean isControlDown = Keyboard.isKeyDown(Keyboard.KEY_LCONTROL) || Keyboard.isKeyDown(Keyboard.KEY_RCONTROL);
             int newDepth = Math.min(owner.getTargetDepth() + (isControlDown ? 1000 : 100), GeocentricDrill.MAX_DEPTH);
-            NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.SET_TARGET_DEPTH, newDepth));
+            NovaNetwork.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.SET_TARGET_DEPTH, newDepth));
             this.dive.setAvailable(newDepth < GeocentricDrill.MAX_DEPTH);
         });
         this.ascend.setWidthHeight(12, 12);
@@ -82,7 +82,7 @@ public class GuiGeocentricDrill extends GuiContainerDynamic<ContainerGeocentricD
         this.ascend.setOnClickedListener((button) -> {
             boolean isControlDown = Keyboard.isKeyDown(Keyboard.KEY_LCONTROL) || Keyboard.isKeyDown(Keyboard.KEY_RCONTROL);
             int newDepth = Math.max(owner.getTargetDepth() - (isControlDown ? 1000 : 100), GeocentricDrill.MIN_DEPTH);
-            NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.SET_TARGET_DEPTH, newDepth));
+            NovaNetwork.sendToServer(new PktGeocentricDrillControl(PktGeocentricDrillControl.Type.SET_TARGET_DEPTH, newDepth));
             this.ascend.setAvailable(newDepth > GeocentricDrill.MIN_DEPTH);
         });
 

@@ -1,8 +1,8 @@
 package github.kasuminova.novaeng.mixin.jei;
 
 import com.circulation.random_complement.client.handler.ItemTooltipHandler;
-import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.client.ClientProxy;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktItemDisplay;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import lombok.val;
@@ -22,6 +22,7 @@ import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.client.gui.inventory.GuiContainer;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.client.event.GuiScreenEvent;
+import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import org.lwjgl.input.Keyboard;
@@ -43,6 +44,7 @@ public abstract class MixinInputHandler {
 
     @Inject(method = "<init>", at = @At("TAIL"))
     public void onInit(JeiRuntime runtime, IngredientRegistry ingredientRegistry, IngredientListOverlay ingredientListOverlay, GuiScreenHelper guiScreenHelper, LeftAreaDispatcher leftAreaDispatcher, BookmarkList bookmarkList, GhostIngredientDragManager ghostIngredientDragManager, CallbackInfo ci) {
+        if (!Loader.isModLoaded("random_complement")) return;
         ItemTooltipHandler.regItemTooltip(GuiScreen.class, () -> {
             val ing = this.getIngredientUnderMouseForKey(MouseHelper.getX(), MouseHelper.getY());
             if (ing == null) {
@@ -80,7 +82,7 @@ public abstract class MixinInputHandler {
                 }
             }
             if (!stack.isEmpty())
-                NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktItemDisplay(stack, Minecraft.getMinecraft().player));
+                NovaNetwork.sendToServer(new PktItemDisplay(stack));
         }
     }
 

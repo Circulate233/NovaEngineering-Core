@@ -1,14 +1,16 @@
 package github.kasuminova.novaeng.common.network.packetprofiler;
 
+import ae2.core.network.ClientboundPacket;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.profiler.CPacketProfiler;
 import io.netty.buffer.ByteBuf;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
+import net.minecraft.client.Minecraft;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.UUID;
 
-public class PktCProfilerRequest implements IMessage, IMessageHandler<PktCProfilerRequest, PktCProfilerReply> {
+public class PktCProfilerRequest extends ClientboundPacket {
 
     private UUID eventId = null;
     private int limit = 0;
@@ -22,23 +24,22 @@ public class PktCProfilerRequest implements IMessage, IMessageHandler<PktCProfil
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         limit = buf.readInt();
         eventId = new UUID(buf.readLong(), buf.readLong());
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeInt(limit);
         buf.writeLong(eventId.getMostSignificantBits());
         buf.writeLong(eventId.getLeastSignificantBits());
     }
 
     @Override
-    public PktCProfilerReply onMessage(final PktCProfilerRequest message, final MessageContext ctx) {
-        UUID eventId = message.eventId;
-        int limit = message.limit;
-        return new PktCProfilerReply(eventId, CPacketProfiler.getProfilerData(limit));
+    @SideOnly(Side.CLIENT)
+    public void handleClient(Minecraft minecraft) {
+        NovaNetwork.sendToServer(new PktCProfilerReply(eventId, CPacketProfiler.getProfilerData(limit)));
     }
 
 }

@@ -185,8 +185,6 @@ public final class ItemRawOre extends Item {
         rawOreGemRegister("Tanzanite");
         rawOreGemRegister("Topaz");
         rawOreGemRegister("Fluorite");
-        rawOreGemRegister("CertusQuartz");
-        rawOreGemRegister("ChargedCertusQuartz");
         rawOreGemRegister("DimensionalShard");
         rawOreGemRegister("QuartzBlack", 0x312c2c);
 

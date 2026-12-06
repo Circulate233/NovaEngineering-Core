@@ -5,11 +5,9 @@ import github.kasuminova.novaeng.NovaEngCoreConfig;
 
 public final class MixinDecisions {
 
-    public static final boolean ae2Loaded = isPresent("appliedenergistics2");
     public static final boolean actiniumLoaded = isPresent("actinium");
     public static final boolean arLoaded = isPresent("advancedrocketry");
     public static final boolean enderioLoaded = isPresent("enderio");
-    public static final boolean threngLoaded = isPresent("threng");
     public static final boolean avaritiaLoaded = isPresent("avaritia");
     public static final boolean astralSorceryLoaded = isPresent("astralsorcery");
     public static final boolean bibliocraftLoaded = isPresent("bibliocraft");
@@ -46,9 +44,6 @@ public final class MixinDecisions {
         return mmceLoaded && NovaEngCoreConfig.PERFORMANCE.boundedRecipeContexts;
     }
 
-    public static boolean aeOutputPreparationEnabled() {
-        return mmceLoaded && ae2Loaded && NovaEngCoreConfig.PERFORMANCE.batchAe2Outputs;
-    }
 
     public static boolean shouldApply(final String mixinName) {
         switch (mixinName) {
@@ -81,10 +76,6 @@ public final class MixinDecisions {
             }
             case "nuclearcraft.MixinProcessorAutoPushDirections" -> {
                 return isPresent("nuclearcraft") && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;
-            }
-            case "ae2.MixinAEPartLocationLookup", "ae2.MixinCableBusLightValues", "ae2.MixinFacingToRotationLookup" -> {
-                return ae2Loaded && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations
-                    && NovaEngCoreConfig.PERFORMANCE.cacheEnumValuesArrays;
             }
             case "mmce.MixinRequirementItemOwnedCopy", "mmce.MixinRecipeModifierAppliers",
                  "mmce.AccessorBlockPos2ValueMap", "mmce.MixinBlockArrayRuntimeQueries" -> {
@@ -180,8 +171,6 @@ public final class MixinDecisions {
         }
         if (mixinName.startsWith("moreoverlays."))
             return isPresent("moreoverlays") && NovaEngCoreConfig.CLIENT.optimizeLightOverlay;
-        if (mixinName.equals("mekanism.MixinFrequencyManagerTick") || mixinName.equals("mekanism.MixinMekanismFrequencyManagerLifecycle"))
-            return isPresent("mekanism") && NovaEngCoreConfig.SERVER.optimizeFrequencyManagers;
         if (mixinName.equals("minecraft.MixinLazyAttributeModifierMaps") || mixinName.equals("minecraft.MixinLazyPathHeap")
             || mixinName.equals("minecraft.MixinLazyPathFinder") || mixinName.equals("minecraft.MixinAttributeNameIndex")
             || mixinName.equals("minecraft.MixinAttributeNameIndexStorage"))
@@ -203,9 +192,6 @@ public final class MixinDecisions {
                  "mmce.MixinControllerModelTaskRetirement" -> {
                 return isPresent("geckolib3");
             }
-            case "ae2.MixinMeteorWriteBatch" -> {
-                return NovaEngCoreConfig.SERVER.optimizeMeteorSpawnDataIo && NovaEngCoreConfig.SERVER.batchMeteorSpawnWrites;
-            }
             case "artemislib.MixinAttachAttributes", "astralsorcery.MixinAttributeOwner",
                  "mekanism.MixinWorldgenFactories", "actuallyadditions.MixinLushCaveAllocation",
                  "cofh.MixinFlatBedrock", "wizardry.MixinStructurePlacementChoices",
@@ -217,9 +203,6 @@ public final class MixinDecisions {
                  "minecraft.MixinWorldEmptyLightListener", "minecraft.MixinLazyAttributeOperations",
                  "minecraft.MixinBiomeCacheLastEntry", "minecraft.MixinLowerStringMapNames" -> {
                 return NovaEngCoreConfig.SERVER.optimizeWorldgenAuxiliaries;
-            }
-            case "bettermeteor.MixinCompassTargetScan" -> {
-                return NovaEngCoreConfig.SERVER.optimizeMeteorCompassTargetScan && isPresent("better_meteorite");
             }
             case "kirino.InvokerArrayRange", "architecturecraft.InvokerMessageSide",
                  "minecraft.forge.AccessorFluidRegistryIds", "minecraft.forge.InvokerFluidRegistryDelegate" -> {
@@ -245,6 +228,8 @@ public final class MixinDecisions {
                  "enderio.MixinShapedRecipeOutput" -> enderioLoaded && isPresent("endercore");
             case "chisel.MixinChiselFuelHandler" -> isPresent("chisel");
             case "contenttweaker.MixinBaseLanguageMigration" -> isPresent("base");
+            case "resourceloader.MixinResourceLoaderOrder", "minecraft.MixinLocaleResourceLoaderOrder",
+                 "minecraft.InvokerLocale" -> isPresent("resourceloader");
             case "cookingforblockheads.MixinCookingRecipeOutput" -> isPresent("cookingforblockheads");
             case "jeresources.MixinLootTableManagerLookup", "jeresources.MixinPreviewTreasureMapTrade" ->
                 isPresent("jeresources");
@@ -313,8 +298,6 @@ public final class MixinDecisions {
                  "actinium.MixinBuildOutputBudgetRelease", "actinium.MixinSortOutputBudgetRelease",
                  "actinium.MixinRenderSectionMemoryBudget" ->
                 NovaEngCoreConfig.PERFORMANCE.chunkBuildMemoryBudget;
-            case "mmce.InvokerItemOutputBus", "mmce.MixinItemOutputPreparation",
-                 "ae2.MixinNetworkInventoryOutputPreparation" -> aeOutputPreparationEnabled();
             case "mmce.MixinTileNotificationGeneration", "mmce.MixinTaskExecutorNotifications" ->
                 NovaEngCoreConfig.PERFORMANCE.coalesceMmceNotifications;
             case "minecraft.MixinClassInheritanceMultiMapLazy" -> NovaEngCoreConfig.PERFORMANCE.lazyEntityClassIndexes;
@@ -350,7 +333,6 @@ public final class MixinDecisions {
             case "bibliocraft.MixinModelManagerPaintingGeneration" -> bibliocraftLoaded;
             case "ar.MixinTileForgePowerInput", "ar.MixinTileForgePowerOutput" -> arLoaded;
             case "enderio.MixinNNList" -> enderioLoaded;
-            case "threng.MixinL9AspectInventory", "threng.MixinL9AspectSlot" -> threngLoaded;
             case "immersiveengineering.MixinTileEntityPumpjack" -> immersiveEngineeringLoaded;
             case "immersiveengineering.MixinMetalComponentLookup" ->
                 immersiveEngineeringLoaded && NovaEngCoreConfig.PERFORMANCE.optimizeStartupWork;
@@ -451,7 +433,7 @@ public final class MixinDecisions {
             case "minecraft.MixinTextureMapUploadBinding" ->
                 actiniumLoaded && NovaEngCoreConfig.CLIENT.optimizeAtlasUploadBinding;
             case "actinium.MixinGLSMTexturesUploadBinding" -> NovaEngCoreConfig.CLIENT.optimizeAtlasUploadBinding;
-            case "minecraft.MixinFallbackResourceManager", "ae2.MixinUVLModelLoader" ->
+            case "minecraft.MixinFallbackResourceManager" ->
                 NovaEngCoreConfig.CLIENT.optimizeModelJsonMetadata;
             case "minecraft.MixinModelManagerResourceGeneration" -> NovaEngCoreConfig.CLIENT.optimizeModelJsonMetadata
                 || NovaEngCoreConfig.CLIENT.optimizeModelBakeInputs
@@ -505,9 +487,6 @@ public final class MixinDecisions {
                 NovaEngCoreConfig.SERVER.optimizeSpawnListResolution;
             case "minecraft.forge.MixinFMLOutboundHandlerReply" ->
                 NovaEngCoreConfig.SERVER.guardForgeNetworkReplyTarget;
-            case "mekanism.MixinEnergyNetworkTargetPool",
-                 "mekanism.MixinGasNetworkTargetPool",
-                 "mekanism.MixinTargetReset" -> NovaEngCoreConfig.SERVER.optimizeMekanismNetworkTargets;
             case "mekanism.MixinTransmitterModelQuadsCache" ->
                 NovaEngCoreConfig.CLIENT.optimizeMekanismObjQuads;
             case "mekanism.MixinModuleHelperModuleCache" ->
@@ -520,13 +499,11 @@ public final class MixinDecisions {
                  "reid.MixinAnvilSectionCodec" -> NovaEngCoreConfig.SERVER.optimizeChunkPaletteGrowth;
             case "ar.MixinAtmosphereTemperature", "ar.MixinAtmosphereHandler", "ar.MixinAtmosphereTypes",
                  "ar.MixinAtmosphereTemps" -> NovaEngCoreConfig.SERVER.optimizeWorldgenAtmosphere;
-            case "ae2.MixinCompassReaderRegions", "ar.MixinAtmosphereDimensionMap" ->
+            case "ar.MixinAtmosphereDimensionMap" ->
                 NovaEngCoreConfig.SERVER.optimizeWorldgenIdMaps;
             case "cofh.MixinWeightedBlockPredicate", "cofh.MixinWorldGenPredicate" ->
                 cofhLoaded && (NovaEngCoreConfig.SERVER.optimizeWorldgenOrePredicates
                     || NovaEngCoreConfig.SERVER.unifiedOreGeneration);
-            case "ae2.MixinMeteorDataNameEncoder", "ae2.MixinSpawnDataInput" ->
-                NovaEngCoreConfig.SERVER.optimizeMeteorSpawnDataIo;
             case "cofh.MixinWorldGenMinableClusterGeometry" ->
                 cofhLoaded && (NovaEngCoreConfig.SERVER.optimizeOreVeinGeometry
                     || NovaEngCoreConfig.SERVER.unifiedOreGeneration);

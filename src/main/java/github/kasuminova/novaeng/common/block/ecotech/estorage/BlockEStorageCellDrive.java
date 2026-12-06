@@ -1,17 +1,11 @@
 package github.kasuminova.novaeng.common.block.ecotech.estorage;
 
-import appeng.api.AEApi;
-import appeng.api.storage.ICellInventoryHandler;
-import appeng.api.storage.IStorageChannel;
-import appeng.api.storage.data.IAEStack;
-import appeng.tile.inventory.AppEngCellInventory;
+import ae2.util.inv.AppEngCellInventory;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStatus;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageCapacity;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
 import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
-import github.kasuminova.novaeng.common.estorage.EStorageCellHandler;
 import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import github.kasuminova.novaeng.novaeng_core.Tags;
@@ -35,7 +29,6 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
-import java.util.Collection;
 import java.util.List;
 
 @SuppressWarnings("deprecation")
@@ -52,7 +45,6 @@ public class BlockEStorageCellDrive extends BlockEStoragePart {
         this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
         this.setDefaultState(this.blockState.getBaseState()
                                             .withProperty(FacingProp.HORIZONTALS, EnumFacing.NORTH)
-                                            .withProperty(DriveStorageType.STORAGE_TYPE, DriveStorageType.EMPTY)
                                             .withProperty(DriveStorageLevel.STORAGE_LEVEL, DriveStorageLevel.EMPTY)
                                             .withProperty(DriveStorageCapacity.STORAGE_CAPACITY, DriveStorageCapacity.EMPTY)
                                             .withProperty(DriveStatus.STATUS, DriveStatus.IDLE)
@@ -78,11 +70,11 @@ public class BlockEStorageCellDrive extends BlockEStoragePart {
         TileEntity te = worldIn.getTileEntity(pos);
         if (te instanceof EStorageCellDrive drive) {
             AppEngCellInventory inv = drive.getDriveInv();
-            for (int i = 0; i < inv.getSlots(); i++) {
+            for (int i = 0; i < inv.size(); i++) {
                 ItemStack stack = inv.getStackInSlot(i);
                 if (!stack.isEmpty()) {
                     spawnAsEntity(worldIn, pos, stack);
-                    inv.setStackInSlot(i, ItemStack.EMPTY);
+                    inv.setItemDirect(i, ItemStack.EMPTY);
                 }
             }
         }
@@ -92,52 +84,23 @@ public class BlockEStorageCellDrive extends BlockEStoragePart {
 
     @Override
     public int getLightValue(@Nonnull final IBlockState state) {
-        return state.getValue(DriveStorageType.STORAGE_TYPE) == DriveStorageType.EMPTY ? 2 : 6;
+        return state.getValue(DriveStorageLevel.STORAGE_LEVEL) == DriveStorageLevel.EMPTY ? 2 : 6;
     }
 
     @Nonnull
     @Override
-    @SuppressWarnings("rawtypes")
     public IBlockState getActualState(@Nonnull final IBlockState state, @Nonnull final IBlockAccess world, @Nonnull final BlockPos pos) {
         TileEntity te = world.getTileEntity(pos);
         if (!(te instanceof EStorageCellDrive drive)) {
             return state;
         }
-        AppEngCellInventory driveInv = drive.getDriveInv();
-        ItemStack stack = driveInv.getStackInSlot(0);
-        if (stack.isEmpty()) {
-            return state;
+        if (!(drive.getDriveInv().peekStackInSlot(0).getItem() instanceof EStorageCell cell)) {
+            return getDefaultState().withProperty(FacingProp.HORIZONTALS, state.getValue(FacingProp.HORIZONTALS));
         }
 
-        EStorageCellHandler handler = EStorageCellHandler.getHandler(stack);
-        if (handler == null) {
-            return state;
-        }
-
-        EStorageCell<?> cell = (EStorageCell<?>) stack.getItem();
-        DriveStorageLevel level = cell.getLevel();
-        DriveStorageType type = EStorageCellDrive.getCellType(cell);
-        if (type == null) {
-            return state;
-        }
-
-        final Collection<IStorageChannel<? extends IAEStack<?>>> storageChannels = AEApi.instance().storage().storageChannels();
-        ICellInventoryHandler cellInventory = null;
-        for (final IStorageChannel<? extends IAEStack<?>> channel : storageChannels) {
-            cellInventory = handler.getCellInventory(stack, drive, channel);
-            if (cellInventory != null) {
-                break;
-            }
-        }
-
-        if (cellInventory == null) {
-            return state;
-        }
-
-        return state.withProperty(DriveStorageLevel.STORAGE_LEVEL, level)
-                    .withProperty(DriveStorageType.STORAGE_TYPE, type)
+        return state.withProperty(DriveStorageLevel.STORAGE_LEVEL, cell.getLevel())
                     .withProperty(DriveStatus.STATUS, drive.isWriting() ? DriveStatus.RUN : DriveStatus.IDLE)
-                    .withProperty(DriveStorageCapacity.STORAGE_CAPACITY, EStorageCellDrive.getCapacity(cellInventory));
+                    .withProperty(DriveStorageCapacity.STORAGE_CAPACITY, drive.getCapacity());
     }
 
     @Nonnull
@@ -179,7 +142,6 @@ public class BlockEStorageCellDrive extends BlockEStoragePart {
     protected BlockStateContainer createBlockState() {
         return new BlockStateContainer(this,
             FacingProp.HORIZONTALS,
-            DriveStorageType.STORAGE_TYPE,
             DriveStorageLevel.STORAGE_LEVEL,
             DriveStorageCapacity.STORAGE_CAPACITY,
             DriveStatus.STATUS

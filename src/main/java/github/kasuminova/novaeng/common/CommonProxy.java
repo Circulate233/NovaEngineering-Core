@@ -1,12 +1,9 @@
 package github.kasuminova.novaeng.common;
 
-import appeng.api.AEApi;
-import baubles.api.BaublesApi;
-import com.circulation.random_complement.common.util.MEHandler;
-import github.kasuminova.mmce.common.integration.ModIntegrationAE2;
+import ae2.api.util.DimensionalBlockPos;
+import ae2.util.Platform;
 import github.kasuminova.novaeng.NovaEngCoreConfig;
 import github.kasuminova.novaeng.common.adapter.RecipeAdapterExtended;
-import github.kasuminova.novaeng.common.assembly.effect.ConstructionEffectPayload;
 import github.kasuminova.novaeng.common.container.ContainerECalculatorController;
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorController;
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorPatternBus;
@@ -15,10 +12,8 @@ import github.kasuminova.novaeng.common.container.ContainerEStorageController;
 import github.kasuminova.novaeng.common.container.ContainerGeocentricDrill;
 import github.kasuminova.novaeng.common.container.ContainerHyperNetTerminal;
 import github.kasuminova.novaeng.common.container.ContainerModularServerAssembler;
-import github.kasuminova.novaeng.common.container.ContainerNEWCraftConfirm;
 import github.kasuminova.novaeng.common.container.ContainerSingularityCore;
 import github.kasuminova.novaeng.common.enchantment.MagicBreaking;
-import github.kasuminova.novaeng.common.estorage.EStorageCellHandler;
 import github.kasuminova.novaeng.common.handler.ECalculatorEventHandler;
 import github.kasuminova.novaeng.common.handler.EFabricatorEventHandler;
 import github.kasuminova.novaeng.common.handler.EStorageEventHandler;
@@ -37,6 +32,7 @@ import github.kasuminova.novaeng.common.hypernet.old.HyperNetTerminal;
 import github.kasuminova.novaeng.common.hypernet.old.machine.AssemblyLine;
 import github.kasuminova.novaeng.common.hypernet.old.recipe.HyperNetRecipeManager;
 import github.kasuminova.novaeng.common.integration.IntegrationCRT;
+import github.kasuminova.novaeng.common.integration.ae2.NonUniversalStorageCells;
 import github.kasuminova.novaeng.common.integration.ic2.IntegrationIC2;
 import github.kasuminova.novaeng.common.integration.theoneprobe.IntegrationTOP;
 import github.kasuminova.novaeng.common.machine.BiogenicSimulationComputer;
@@ -69,12 +65,10 @@ import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
 import github.kasuminova.novaeng.common.trait.Register;
 import github.kasuminova.novaeng.common.util.MachineCoolants;
 import github.kasuminova.novaeng.common.util.MixinDecisions;
-import github.kasuminova.novaeng.mixin.ae2.AccessorCellRegistry;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import hellfirepvp.modularmachinery.ModularMachinery;
 import hellfirepvp.modularmachinery.common.base.Mods;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.network.INetHandler;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
@@ -95,7 +89,7 @@ public class CommonProxy implements IGuiHandler {
     }
 
     private static boolean hasDeniedAccess(final EFabricatorController controller, final EntityPlayer player) {
-        return controller != null && controller.getChannel() != null && ModIntegrationAE2.securityCheck(player, controller.getChannel().getProxy());
+        return controller != null && controller.getChannel() != null && !Platform.hasPermissions(new DimensionalBlockPos(controller), player);
     }
 
     public void setColor(final String ore, final int color) {
@@ -103,9 +97,6 @@ public class CommonProxy implements IGuiHandler {
 
     public boolean isClient() {
         return false;
-    }
-
-    public void receiveConstructionEffect(final ConstructionEffectPayload payload, final INetHandler connection) {
     }
 
     public void construction() {
@@ -176,9 +167,6 @@ public class CommonProxy implements IGuiHandler {
                 RegistryMachineSpecial.registrySpecialMachine(SmallOreDrill.INSTANCE);
             }
         }
-        if (Mods.AE2.isPresent()) {
-            ((AccessorCellRegistry) AEApi.instance().registries().cell()).getHandlers().addFirst(EStorageCellHandler.INSTANCE);
-        }
         Register.INSTANCE.registerModifiers();
     }
 
@@ -187,9 +175,12 @@ public class CommonProxy implements IGuiHandler {
         MachineCoolants.INSTANCE.init();
         HyperNetMachineEventHandler.registerHandler();
         OreHandler.registry();
+        // Remove native recipes before JEI collects crafting recipes during loadComplete.
+        NonUniversalStorageCells.removeRecipes();
     }
 
     public void loadComplete() {
+        NonUniversalStorageCells.removeRecipes();
     }
 
     @Override
@@ -220,19 +211,14 @@ public class CommonProxy implements IGuiHandler {
             }
             case EFABRICATOR_PATTERN_BUS -> {
                 final var bus = (EFabricatorPatternBus) present;
-                yield hasDeniedAccess(bus == null ? null : bus.getController(), player) ? null : new ContainerEFabricatorPatternBus(bus, player);
+                yield bus == null || hasDeniedAccess(bus.getController(), player) ? null : new ContainerEFabricatorPatternBus(bus, player);
             }
             case GEOCENTRIC_DRILL_CONTROLLER ->
                 new ContainerGeocentricDrill((GeocentricDrillController) present, player);
             case ECALCULATOR_CONTROLLER -> {
                 final var controller = (ECalculatorController) present;
-                yield controller != null && controller.getChannel() != null && ModIntegrationAE2.securityCheck(player, controller.getChannel().getProxy())
+                yield controller != null && controller.getChannel() != null && !Platform.hasPermissions(new DimensionalBlockPos(controller), player)
                     ? null : new ContainerECalculatorController(controller, player);
-            }
-            case AUTO_CRAFTGUI -> {
-                final var stack = y == 1 ? BaublesApi.getBaublesHandler(player).getStackInSlot(x) : player.inventory.getStackInSlot(x);
-                final var terminal = MEHandler.getTerminalGuiObject(stack, player, x, y);
-                yield terminal == null ? null : new ContainerNEWCraftConfirm(player.inventory, terminal);
             }
             case MACHINE_ASSEMBLY_TOOL -> null;
         };
@@ -248,7 +234,7 @@ public class CommonProxy implements IGuiHandler {
         ESTORAGE_CONTROLLER(EStorageController.class), SINGULARITY_CORE(github.kasuminova.novaeng.common.tile.machine.SingularityCore.class),
         EFABRICATOR_CONTROLLER(EFabricatorController.class), EFABRICATOR_PATTERN_SEARCH(EFabricatorController.class),
         EFABRICATOR_PATTERN_BUS(EFabricatorPatternBus.class), GEOCENTRIC_DRILL_CONTROLLER(GeocentricDrillController.class),
-        ECALCULATOR_CONTROLLER(ECalculatorController.class), AUTO_CRAFTGUI(null), MACHINE_ASSEMBLY_TOOL(null);
+        ECALCULATOR_CONTROLLER(ECalculatorController.class), MACHINE_ASSEMBLY_TOOL(null);
         public static final GuiType[] VALUES = values();
         public final Class<? extends TileEntity> requiredTileEntity;
 

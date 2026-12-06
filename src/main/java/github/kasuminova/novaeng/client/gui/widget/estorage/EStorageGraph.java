@@ -7,12 +7,9 @@ import github.kasuminova.mmce.client.gui.widget.container.Row;
 import github.kasuminova.mmce.client.gui.widget.event.GuiEvent;
 import github.kasuminova.novaeng.client.gui.GuiEStorageController;
 import github.kasuminova.novaeng.client.gui.widget.estorage.event.ESGUIDataUpdateEvent;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
 import github.kasuminova.novaeng.common.container.data.EStorageCellData;
 import github.kasuminova.novaeng.common.container.data.EStorageEnergyData;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
-import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
-import hellfirepvp.modularmachinery.common.base.Mods;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import lombok.Getter;
 import net.minecraft.client.gui.GuiScreen;
@@ -28,167 +25,17 @@ public class EStorageGraph extends Row {
         this.controllerGUI = controllerGUI;
         addWidget(graphBar = new EStorageGraphBar(controllerGUI));
         WidgetController widgetController = controllerGUI.getWidgetController();
-        widgetController.addWidget(new FluidGraph(this));
-        widgetController.addWidget(new ItemGraph(this));
-        if (getMekEngLoad()) {
-            widgetController.addWidget(new GasGraph(this));
-        }
         widgetController.addWidget(new TotalGraph(this));
-        widgetController.addWidget(new FluidTypeGraph(this));
-        widgetController.addWidget(new ItemTypeGraph(this));
-        if (getMekEngLoad()) {
-            widgetController.addWidget(new GasTypeGraph(this));
-        }
+        widgetController.addWidget(new TypeGraph(this));
         widgetController.addWidget(new EnergyCapacityGraph(this));
         widgetController.addWidget(new EnergyUsageGraph(this));
-    }
-
-    @Override
-    public void initWidget(final WidgetGui gui) {
-        super.initWidget(gui);
-    }
-
-    public boolean getMekEngLoad() {
-        return Mods.MEKENG.isPresent();
-    }
-
-    public class FluidGraph extends Graph {
-
-        public FluidGraph(final EStorageGraph graphParent) {
-            super(graphParent,
-                10, 32,
-                60, 16,
-                2,
-                6, 225,
-                60, 6,
-                true, false);
-        }
-
-        @Override
-        public void update(final WidgetGui gui) {
-            super.update(gui);
-            if (!value.isAnimFinished()) {
-                label.setContents(ObjectLists.singleton(
-                    I18n.format("gui.estorage_controller.graph.fluid.percent",
-                        NovaEngUtils.formatDouble(value.get() * 100, 1)))
-                );
-            }
-        }
-
-        @Override
-        public boolean onGuiEvent(final GuiEvent event) {
-            if (event instanceof ESGUIDataUpdateEvent) {
-                double totalUsedBytes = 0;
-                double totalMaxBytes = 0;
-                final var cellDataList = controllerGUI.getCellDataList();
-                for (int index = 0; index < cellDataList.size(); index++) {
-                    final EStorageCellData data = cellDataList.get(index);
-                    long maxBytes = EStorageCellDrive.getMaxBytes(data);
-                    totalMaxBytes += maxBytes;
-                    if (data.type() == DriveStorageType.FLUID) {
-                        long usedBytes = data.usedBytes();
-                        totalUsedBytes += usedBytes;
-                    }
-                }
-                value.set(totalMaxBytes <= 0 ? 0 : totalUsedBytes / totalMaxBytes);
-            }
-            return super.onGuiEvent(event);
-        }
-    }
-
-    public class ItemGraph extends Graph {
-
-        public ItemGraph(final EStorageGraph graphParent) {
-            super(graphParent,
-                9, 51,
-                65, 16,
-                2,
-                1, 232,
-                65, 6,
-                true, false);
-        }
-
-        @Override
-        public void update(final WidgetGui gui) {
-            super.update(gui);
-            if (!value.isAnimFinished()) {
-                label.setContents(ObjectLists.singleton(
-                    I18n.format("gui.estorage_controller.graph.item.percent",
-                        NovaEngUtils.formatDouble(value.get() * 100, 1)))
-                );
-            }
-        }
-
-        @Override
-        public boolean onGuiEvent(final GuiEvent event) {
-            if (event instanceof ESGUIDataUpdateEvent) {
-                double totalUsedBytes = 0;
-                double totalMaxBytes = 0;
-                final var cellDataList = controllerGUI.getCellDataList();
-                for (int index = 0; index < cellDataList.size(); index++) {
-                    final EStorageCellData data = cellDataList.get(index);
-                    long maxBytes = EStorageCellDrive.getMaxBytes(data);
-                    totalMaxBytes += maxBytes;
-                    if (data.type() == DriveStorageType.ITEM) {
-                        long usedBytes = data.usedBytes();
-                        totalUsedBytes += usedBytes;
-                    }
-                }
-                value.set(totalMaxBytes <= 0 ? 0 : totalUsedBytes / totalMaxBytes);
-            }
-            return super.onGuiEvent(event);
-        }
-    }
-
-    public class GasGraph extends Graph {
-
-        public GasGraph(final EStorageGraph graphParent) {
-            super(graphParent,
-                10, 70,
-                60, 16,
-                2,
-                1, 232,
-                65, 6,
-                true, false);
-        }
-
-        @Override
-        public void update(final WidgetGui gui) {
-            super.update(gui);
-            if (!value.isAnimFinished()) {
-                label.setContents(ObjectLists.singleton(
-                    I18n.format("gui.estorage_controller.graph.gas.percent",
-                        NovaEngUtils.formatDouble(value.get() * 100, 1)))
-                );
-            }
-        }
-
-        @Override
-        public boolean onGuiEvent(final GuiEvent event) {
-            if (event instanceof ESGUIDataUpdateEvent) {
-                double totalUsedBytes = 0;
-                double totalMaxBytes = 0;
-                final var cellDataList = controllerGUI.getCellDataList();
-                for (int index = 0; index < cellDataList.size(); index++) {
-                    final EStorageCellData data = cellDataList.get(index);
-                    long maxBytes = EStorageCellDrive.getMaxBytes(data);
-                    totalMaxBytes += maxBytes;
-                    if (data.type() == DriveStorageType.GAS) {
-                        long usedBytes = data.usedBytes();
-                        totalUsedBytes += usedBytes;
-                    }
-                }
-                value.set(totalMaxBytes <= 0 ? 0 : totalUsedBytes / totalMaxBytes);
-            }
-            return super.onGuiEvent(event);
-        }
     }
 
     public class TotalGraph extends Graph {
 
         public TotalGraph(final EStorageGraph graphParent) {
             super(graphParent,
-                8, getMekEngLoad() ? 70 + 19 : 70,
+                8, 89,
                 64, 16,
                 2,
                 2, 239,
@@ -217,7 +64,7 @@ public class EStorageGraph extends Row {
                 final var cellDataList = controllerGUI.getCellDataList();
                 for (int index = 0; index < cellDataList.size(); index++) {
                     final EStorageCellData data = cellDataList.get(index);
-                    long maxBytes = EStorageCellDrive.getMaxBytes(data);
+                    long maxBytes = data.totalBytes();
                     long usedBytes = data.usedBytes();
                     totalMaxBytes += maxBytes;
                     totalUsedBytes += usedBytes;
@@ -228,61 +75,12 @@ public class EStorageGraph extends Row {
         }
     }
 
-    public class FluidTypeGraph extends Graph {
+    public class TypeGraph extends Graph {
 
-        protected final AnimationValue totalUsedFluidTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
-        protected final AnimationValue totalMaxFluidTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
+        protected final AnimationValue totalUsedTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
+        protected final AnimationValue totalMaxTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
 
-        public FluidTypeGraph(final EStorageGraph graphParent) {
-            super(graphParent,
-                85, 46,
-                60, 16,
-                1,
-                1, 197,
-                60, 6,
-                false, false);
-        }
-
-        @Override
-        public void update(final WidgetGui gui) {
-            super.update(gui);
-            if (!value.isAnimFinished()) {
-                label.setContents(ObjectLists.singleton(
-                    I18n.format("gui.estorage_controller.graph.fluid_type",
-                        NovaEngUtils.formatNumber((long) totalUsedFluidTypes.get(), 1),
-                        NovaEngUtils.formatNumber((long) totalMaxFluidTypes.get(), 1)
-                    ))
-                );
-            }
-        }
-
-        @Override
-        public boolean onGuiEvent(final GuiEvent event) {
-            if (event instanceof ESGUIDataUpdateEvent) {
-                int totalUsedFluidTypes = 0;
-                int totalMaxFluidTypes = 0;
-                final var cellDataList = controllerGUI.getCellDataList();
-                for (int index = 0; index < cellDataList.size(); index++) {
-                    final EStorageCellData data = cellDataList.get(index);
-                    if (data.type() == DriveStorageType.FLUID) {
-                        totalUsedFluidTypes += data.usedTypes();
-                        totalMaxFluidTypes += 25;
-                    }
-                }
-                this.totalUsedFluidTypes.set(totalUsedFluidTypes);
-                this.totalMaxFluidTypes.set(totalMaxFluidTypes);
-                value.set(totalUsedFluidTypes <= 0 ? 0 : (double) totalUsedFluidTypes / totalMaxFluidTypes);
-            }
-            return super.onGuiEvent(event);
-        }
-    }
-
-    public class ItemTypeGraph extends Graph {
-
-        protected final AnimationValue totalUsedItemTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
-        protected final AnimationValue totalMaxItemTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
-
-        public ItemTypeGraph(final EStorageGraph graphParent) {
+        public TypeGraph(final EStorageGraph graphParent) {
             super(graphParent,
                 82, 29,
                 59, 16,
@@ -295,11 +93,11 @@ public class EStorageGraph extends Row {
         @Override
         public void update(final WidgetGui gui) {
             super.update(gui);
-            if (!value.isAnimFinished()) {
+            if (!totalUsedTypes.isAnimFinished() || !totalMaxTypes.isAnimFinished() || !value.isAnimFinished()) {
                 label.setContents(ObjectLists.singleton(
-                    I18n.format("gui.estorage_controller.graph.item_type",
-                        NovaEngUtils.formatNumber((long) totalUsedItemTypes.get(), 1),
-                        NovaEngUtils.formatNumber((long) totalMaxItemTypes.get(), 1)
+                    I18n.format("gui.estorage_controller.graph.types",
+                        NovaEngUtils.formatNumber((long) totalUsedTypes.get(), 1),
+                        NovaEngUtils.formatNumber((long) totalMaxTypes.get(), 1)
                     ))
                 );
             }
@@ -308,68 +106,17 @@ public class EStorageGraph extends Row {
         @Override
         public boolean onGuiEvent(final GuiEvent event) {
             if (event instanceof ESGUIDataUpdateEvent) {
-                int totalUsedItemTypes = 0;
-                int totalMaxItemTypes = 0;
+                long totalUsedTypes = 0;
+                long totalMaxTypes = 0;
                 final var cellDataList = controllerGUI.getCellDataList();
                 for (int index = 0; index < cellDataList.size(); index++) {
                     final EStorageCellData data = cellDataList.get(index);
-                    if (data.type() == DriveStorageType.ITEM) {
-                        totalUsedItemTypes += data.usedTypes();
-                        totalMaxItemTypes += 315;
-                    }
+                    totalUsedTypes += data.usedTypes();
+                    totalMaxTypes += data.totalTypes();
                 }
-                this.totalUsedItemTypes.set(totalUsedItemTypes);
-                this.totalMaxItemTypes.set(totalMaxItemTypes);
-                value.set(totalUsedItemTypes <= 0 ? 0 : (double) totalUsedItemTypes / totalMaxItemTypes);
-            }
-            return super.onGuiEvent(event);
-        }
-    }
-
-    public class GasTypeGraph extends Graph {
-
-        protected final AnimationValue totalUsedGasTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
-        protected final AnimationValue totalMaxGasTypes = AnimationValue.ofFinished(0, 500, .25, .1, .25, 1);
-
-        public GasTypeGraph(final EStorageGraph graphParent) {
-            super(graphParent,
-                82, 63,
-                59, 16,
-                1,
-                1, 197,
-                59, 6,
-                false, false);
-        }
-
-        @Override
-        public void update(final WidgetGui gui) {
-            super.update(gui);
-            if (!value.isAnimFinished()) {
-                label.setContents(ObjectLists.singleton(
-                    I18n.format("gui.estorage_controller.graph.gas_type",
-                        NovaEngUtils.formatNumber((long) totalUsedGasTypes.get(), 1),
-                        NovaEngUtils.formatNumber((long) totalMaxGasTypes.get(), 1)
-                    ))
-                );
-            }
-        }
-
-        @Override
-        public boolean onGuiEvent(final GuiEvent event) {
-            if (event instanceof ESGUIDataUpdateEvent) {
-                int totalUsedGasTypes = 0;
-                int totalMaxGasTypes = 0;
-                final var cellDataList = controllerGUI.getCellDataList();
-                for (int index = 0; index < cellDataList.size(); index++) {
-                    final EStorageCellData data = cellDataList.get(index);
-                    if (data.type() == DriveStorageType.GAS) {
-                        totalUsedGasTypes += data.usedTypes();
-                        totalMaxGasTypes += 25;
-                    }
-                }
-                this.totalUsedGasTypes.set(totalUsedGasTypes);
-                this.totalMaxGasTypes.set(totalMaxGasTypes);
-                value.set(totalUsedGasTypes <= 0 ? 0 : (double) totalUsedGasTypes / totalMaxGasTypes);
+                this.totalUsedTypes.set(totalUsedTypes);
+                this.totalMaxTypes.set(totalMaxTypes);
+                value.set(totalMaxTypes <= 0 ? 0 : (double) totalUsedTypes / totalMaxTypes);
             }
             return super.onGuiEvent(event);
         }
@@ -381,7 +128,7 @@ public class EStorageGraph extends Row {
 
         public EnergyUsageGraph(final EStorageGraph graphParent) {
             super(graphParent,
-                83, getMekEngLoad() ? 80 : 63,
+                83, 80,
                 61, 16,
                 1,
                 1, 211,
@@ -424,7 +171,7 @@ public class EStorageGraph extends Row {
 
         public EnergyCapacityGraph(final EStorageGraph graphParent) {
             super(graphParent,
-                83, getMekEngLoad() ? 97 : 80,
+                83, 97,
                 60, 16,
                 1,
                 1, 218,
@@ -459,8 +206,8 @@ public class EStorageGraph extends Row {
         public boolean onGuiEvent(final GuiEvent event) {
             if (event instanceof ESGUIDataUpdateEvent) {
                 EStorageEnergyData energyData = controllerGUI.getEnergyData();
-                if (energyData != null && energyData.maxEnergyStore() > 0) {
-                    value.set(energyData.energyStored() / energyData.maxEnergyStore());
+                if (energyData != null) {
+                    value.set(energyData.maxEnergyStore() > 0 ? energyData.energyStored() / energyData.maxEnergyStore() : 0);
                     energyStored.set(energyData.energyStored());
                     maxEnergyStore.set(energyData.maxEnergyStore());
                 }

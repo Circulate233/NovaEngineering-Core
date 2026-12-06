@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.mixin.enumcache.mekanism;
 
-import mekanism.client.gui.element.GuiSlot.SlotType;
+import mekanism.client.gui.element.slot.SlotType;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;

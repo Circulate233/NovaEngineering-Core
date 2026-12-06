@@ -14,8 +14,8 @@ import github.kasuminova.novaeng.novaeng_core.Tags;
 import it.unimi.dsi.fastutil.longs.Long2ObjectLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.longs.LongArrayList;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectArrayFIFOQueue;
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import it.unimi.dsi.fastutil.shorts.Short2ByteOpenHashMap;
@@ -95,7 +95,7 @@ public final class ServerConstructionEffects {
         var active = current;
         if (active == null) return;
         var chunk = event.getChunkInstance();
-        var world = chunk != null ? chunk.getWorld() : event.getPlayer().world;
+        WorldServer world = event.getPlayer().getServerWorld();
         var index = active.worlds.get(world);
         if (index == null) return;
         var pos = event.getChunk();
@@ -411,8 +411,7 @@ public final class ServerConstructionEffects {
             hudQueued = true;
             session.work.enqueue(() -> {
                 var end = ending;
-                if (live() && (end == null || !end.cancelled()) && connected(owner, ownerConnection)
-                    && PktConstructionEffect.supportedBy(ownerConnection.netManager)) {
+                if (live() && (end == null || !end.cancelled()) && connected(owner, ownerConnection)) {
                     var recipient = recipient(owner);
                     if (!status.equals(recipient.lastStatus)) {
                         var message = new Hud(dimension, id, recipient.known ? null : info, status);
@@ -551,7 +550,7 @@ public final class ServerConstructionEffects {
         private @Nullable BitSet pendingExclude;
         private @Nullable BitSet visibleCells;
         private @Nullable BitSet visibleFluids;
-        private @Nullable byte[] visibleGroups;
+        private byte @Nullable [] visibleGroups;
         private @Nullable Geometry snapshotWithLayout;
         private @Nullable Geometry snapshotWithoutLayout;
         private long snapshotSettled;
@@ -592,8 +591,7 @@ public final class ServerConstructionEffects {
         }
 
         void watch(EntityPlayerMP player) {
-            if (effect.retiring || effect.cancelled() || effect.replayExpired()
-                || !PktConstructionEffect.supportedBy(player.connection.netManager)) return;
+            if (effect.retiring || effect.cancelled() || effect.replayExpired()) return;
             var viewers = this.viewers;
             if (viewers != null) {
                 var previous = viewers.get(player);

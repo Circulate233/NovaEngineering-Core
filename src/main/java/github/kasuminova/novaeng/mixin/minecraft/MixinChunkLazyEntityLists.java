@@ -16,11 +16,14 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
-import java.util.Objects;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+import java.util.Spliterator;
+import java.util.Spliterators;
 import java.util.stream.Stream;
+import java.util.stream.StreamSupport;
 
 /**
  * Vanilla fills {@code entityLists} with 16 eagerly created ClassInheritanceMultiMap
@@ -104,7 +107,23 @@ public abstract class MixinChunkLazyEntityLists {
         final Object[] sections) {
         final ClassInheritanceMultiMap<Entity>[] typedSections =
             (ClassInheritanceMultiMap<Entity>[]) sections;
-        return Arrays.stream(typedSections).filter(Objects::nonNull);
+        var present = new Iterator<ClassInheritanceMultiMap<Entity>>() {
+            private int index;
+
+            @Override
+            public boolean hasNext() {
+                while (index < typedSections.length && typedSections[index] == null) index++;
+                return index < typedSections.length;
+            }
+
+            @Override
+            public ClassInheritanceMultiMap<Entity> next() {
+                if (!hasNext()) throw new NoSuchElementException();
+                return typedSections[index++];
+            }
+        };
+        return StreamSupport.stream(
+            Spliterators.spliteratorUnknownSize(present, Spliterator.ORDERED), false);
     }
 
     /**

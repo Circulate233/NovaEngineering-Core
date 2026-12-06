@@ -1,7 +1,0 @@
-{
-	"name": "§bECO-F Crafting Subsystem",
-	"description": "Upgraded Molecular Assembler",
-	"icon": "novaeng_core:extendable_fabricator_subsystem_l4",
-	"sortnum": 1,
-	"parent": "novaeng_core:eco_ae"
-}

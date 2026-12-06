@@ -1,7 +1,6 @@
 package github.kasuminova.novaeng.common.tile.ecotech.ecalculator;
 
-import appeng.api.util.WorldCoord;
-import appeng.me.cluster.implementations.CraftingCPUCluster;
+import ae2.me.cluster.implementations.CraftingCPUCluster;
 import github.kasuminova.mmce.common.helper.IDynamicPatternInfo;
 import github.kasuminova.mmce.common.util.DynamicPattern;
 import github.kasuminova.novaeng.NovaEngineeringCore;
@@ -65,7 +64,7 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
     protected BlockECalculatorController parentController = null;
 
     protected ECalculatorMEChannel channel = null;
-    protected CraftingCPUCluster virtualCPU = null;
+    protected ECPUCluster virtualCPU = null;
 
     protected int parallelism = 0;
     protected long totalBytes = 0;
@@ -85,6 +84,12 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
 
     @Override
     protected boolean onSyncTick() {
+        boolean released = false;
+        for (var core : getThreadCores()) released |= core.releaseFinishedJobs();
+        if (released) {
+            createVirtualCPU();
+            onClusterChanged();
+        }
         if (this.ticksExisted % 5 == 0) {
             updateGUIDataPacket();
         }
@@ -102,6 +107,7 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
 
     @Override
     protected void disassemble() {
+        if (virtualCPU != null) virtualCPU.destroy();
         super.disassemble();
         this.virtualCPU = null;
         this.parallelism = 0;
@@ -130,9 +136,10 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
         // Update accelerators
         final List<ECalculatorThreadCore> cores = getThreadCores();
         for (int coreIndex = 0; coreIndex < cores.size(); coreIndex++) {
-            final List<CraftingCPUCluster> cpus = cores.get(coreIndex).getCpus();
+            final var cpus = cores.get(coreIndex).getCpus();
             for (int cpuIndex = 0; cpuIndex < cpus.size(); cpuIndex++) {
-                ECPUCluster.from(cpus.get(cpuIndex)).novaeng_ec$setAccelerators(this.parallelism);
+                var cpu = cpus.get(cpuIndex);
+                cpu.setCapacity(cpu.getAvailableStorage(), parallelism);
             }
         }
     }
@@ -171,78 +178,40 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
         return parts.getParts(ECalculatorParallelProc.class);
     }
 
-    public void onVirtualCPUSubmitJob(final long usedBytes) {
-        List<ECalculatorThreadCore> threadCores = getThreadCores();
+    public ECalculatorThreadCore selectThread() {
+        ECalculatorThreadCore hyperThread = null;
+        for (var core : getThreadCores()) {
+            if (core.hasNormalThread()) return core;
+            if (hyperThread == null && core.canAddCPU()) hyperThread = core;
+        }
+        return hyperThread;
+    }
+
+    public void assignJob(ECPUCluster cpu, ECalculatorThreadCore thread, long bytes, long overhead) {
+        if (cpu != virtualCPU) throw new IllegalStateException("ECalculator submitted a stale CPU");
+        cpu.attach(thread, bytes, overhead);
+        thread.addCPU(cpu);
+        virtualCPU = null;
         createVirtualCPU();
-        if (virtualCPU == null) return;
-        for (int index = 0; index < threadCores.size(); index++) {
-            final ECalculatorThreadCore threadCore = threadCores.get(index);
-            if (threadCore.addCPU(virtualCPU, false)) {
-                ECPUCluster ecpuCluster = ECPUCluster.from(this.virtualCPU);
-                ecpuCluster.novaeng_ec$setAvailableStorage(usedBytes);
-                ecpuCluster.novaeng_ec$setVirtualCPUOwner(null);
-                this.virtualCPU = null;
-                createVirtualCPU();
-                return;
-            }
-        }
-        for (int index = 0; index < threadCores.size(); index++) {
-            final ECalculatorThreadCore threadCore = threadCores.get(index);
-            if (threadCore.addCPU(virtualCPU, true)) {
-                ECPUCluster ecpuCluster = ECPUCluster.from(this.virtualCPU);
-                final long usedExtraBytes = (long) (usedBytes * 0.1F);
-                ecpuCluster.novaeng_ec$setAvailableStorage(usedBytes + usedExtraBytes);
-                ecpuCluster.novaeng_ec$setUsedExtraStorage(usedExtraBytes);
-                ecpuCluster.novaeng_ec$setVirtualCPUOwner(null);
-                this.virtualCPU = null;
-                createVirtualCPU();
-                return;
-            }
-        }
-        NovaEngineeringCore.log.warn("Failed to submit virtual cluster to thread core, it may be invalid!");
+        onClusterChanged();
     }
 
     public void createVirtualCPU() {
-        final long availableBytes = getAvailableBytes();
-        if (availableBytes < totalBytes * 0.1F) {
-            if (this.virtualCPU != null) {
-                this.virtualCPU.destroy();
-                this.virtualCPU = null;
+        long available = getAvailableBytes();
+        var thread = selectThread();
+        if (available <= 0 || available < totalBytes / 10 || thread == null) {
+            if (virtualCPU != null) {
+                virtualCPU.destroy();
+                virtualCPU = null;
+                onClusterChanged();
             }
             return;
         }
-
-        if (this.virtualCPU != null) {
-            ECPUCluster eCluster = ECPUCluster.from(this.virtualCPU);
-            eCluster.novaeng_ec$setAvailableStorage(availableBytes);
-            eCluster.novaeng_ec$setAccelerators(parallelism);
-            return;
-        }
-
-        boolean canAddCluster = false;
-        final List<ECalculatorThreadCore> cores = getThreadCores();
-        for (int index = 0; index < cores.size(); index++) {
-            final ECalculatorThreadCore part = cores.get(index);
-            if (part.canAddCPU()) {
-                canAddCluster = true;
-                break;
-            }
-        }
-
-        if (!canAddCluster) {
-            return;
-        }
-
-        WorldCoord pos = new WorldCoord(getPos());
-        this.virtualCPU = new CraftingCPUCluster(pos, pos);
-        ECPUCluster eCluster = ECPUCluster.from(this.virtualCPU);
-        eCluster.novaeng_ec$setVirtualCPUOwner(this);
-        eCluster.novaeng_ec$setAvailableStorage(availableBytes);
-        eCluster.novaeng_ec$setAccelerators(parallelism);
-
-        if (channel != null) {
-            channel.postCPUClusterChangeEvent();
-        }
+        boolean created = virtualCPU == null;
+        if (created) virtualCPU = new ECPUCluster(this);
+        long capacity = thread.hasNormalThread() ? available : available - (available + 1) / 11;
+        virtualCPU.setCapacity(capacity, parallelism);
+        if (created) onClusterChanged();
     }
 
     public List<CraftingCPUCluster> getClusterList() {
@@ -250,12 +219,9 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
         final List<ECalculatorThreadCore> threadCores = getThreadCores();
         for (int index = 0; index < threadCores.size(); index++) {
             final ECalculatorThreadCore threadCore = threadCores.get(index);
-            threadCore.refreshCPUSource();
             clusters.addAll(threadCore.getCpus());
         }
         if (this.virtualCPU != null) {
-            // Refresh machine source.
-            ECPUCluster.from(this.virtualCPU).novaeng_ec$setVirtualCPUOwner(this);
             clusters.add(this.virtualCPU);
         }
         return clusters;

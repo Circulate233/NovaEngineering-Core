@@ -17,7 +17,7 @@ import net.minecraft.tileentity.TileEntity;
 import net.minecraft.world.World;
 
 import java.awt.Color;
-import java.util.Deque;
+import java.util.Collection;
 
 public class EFabricatorInfoProvider implements IProbeInfoProvider {
 
@@ -54,7 +54,7 @@ public class EFabricatorInfoProvider implements IProbeInfoProvider {
         }, 0xCC, percent).getRGB();
 
         // Energy bar
-        int energyCache = worker.getEnergyCache();
+        int energyCache = (int) worker.getEnergyCache();
         int maxEnergyCache = worker.getMaxEnergyCache();
 
         String progressStr = String.format("%sAE / %sAE",
@@ -82,14 +82,14 @@ public class EFabricatorInfoProvider implements IProbeInfoProvider {
                     .progress(Math.round(percent * queueDepth), queueDepth, box.defaultProgressStyle()
                                                                                .prefix(progressStr)
                                                                                .filledColor(color)
-                                                                               .alternateFilledColor(darkenColor(color, .8))
-                                                                               .borderColor(lightenColor(color, .8))
+                                                                               .alternateFilledColor(darkenColor(color))
+                                                                               .borderColor(lightenColor(color))
                                                                                .backgroundColor(0xFF000000)
                                                                                .numberFormat(NumberFormat.NONE)
                                                                                .width(queueDepthToBarLength(queueDepth))
                     );
 
-        Deque<EFabricatorWorker.CraftWork> workDeque = queue.getQueue();
+        Collection<EFabricatorWorker.CraftWork> workDeque = queue.getQueue();
         if (workDeque.isEmpty()) {
             return;
         }
@@ -98,7 +98,7 @@ public class EFabricatorInfoProvider implements IProbeInfoProvider {
         box = newBox(probeInfo);
         IProbeInfo currentCrafting = box.horizontal(box.defaultLayoutStyle().alignment(ElementAlignment.ALIGN_CENTER));
         currentCrafting.text("{*top.efabricator.worker.current_crafting*}");
-        EFabricatorWorker.CraftWork peek = workDeque.peek();
+        EFabricatorWorker.CraftWork peek = queue.peek();
         if (peek == null) {
             return;
         }
@@ -161,19 +161,19 @@ public class EFabricatorInfoProvider implements IProbeInfoProvider {
         return len;
     }
 
-    private static int darkenColor(int color, double factor) {
+    private static int darkenColor(int color) {
         int a = (color >> 24) & 0xFF;
-        int r = (int) (((color >> 16) & 0xFF) * factor);
-        int g = (int) (((color >> 8) & 0xFF) * factor);
-        int b = (int) ((color & 0xFF) * factor);
+        int r = (int) (((color >> 16) & 0xFF) * 0.8);
+        int g = (int) (((color >> 8) & 0xFF) * 0.8);
+        int b = (int) ((color & 0xFF) * 0.8);
         return (a << 24) | (r << 16) | (g << 8) | b;
     }
 
-    private static int lightenColor(int color, double factor) {
+    private static int lightenColor(int color) {
         int a = (color >> 24) & 0xFF;
-        int r = Math.min(255, (int) (((color >> 16) & 0xFF) / factor));
-        int g = Math.min(255, (int) (((color >> 8) & 0xFF) / factor));
-        int b = Math.min(255, (int) ((color & 0xFF) / factor));
+        int r = Math.min(255, (int) (((color >> 16) & 0xFF) / 0.8));
+        int g = Math.min(255, (int) (((color >> 8) & 0xFF) / 0.8));
+        int b = Math.min(255, (int) ((color & 0xFF) / 0.8));
         return (a << 24) | (r << 16) | (g << 8) | b;
     }
 

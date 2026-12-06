@@ -146,7 +146,6 @@ public final class SpaceGenerator implements MachineSpecial {
         final int power = switch (name) {
             case "OreLapis" -> 5;
             case "OreRedstone" -> 6;
-            case "OreCertusQuartz", "OreChargedCertusQuartz" -> 2;
             default -> 1;
         };
         final double amount = data.getDouble(name);

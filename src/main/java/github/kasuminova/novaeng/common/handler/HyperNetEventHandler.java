@@ -9,6 +9,7 @@ import github.kasuminova.novaeng.common.hypernet.old.NetNode;
 import github.kasuminova.novaeng.common.hypernet.old.NetNodeCache;
 import github.kasuminova.novaeng.common.hypernet.old.misc.ConnectResult;
 import github.kasuminova.novaeng.common.hypernet.old.misc.HyperNetConnectCardInfo;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktHyperNetStatus;
 import github.kasuminova.novaeng.common.network.PktTerminalGuiData;
 import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
@@ -17,7 +18,6 @@ import hellfirepvp.modularmachinery.common.container.ContainerBase;
 import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
 import hellfirepvp.modularmachinery.common.tiles.TileFactoryController;
 import hellfirepvp.modularmachinery.common.tiles.base.TileMultiblockMachineController;
-import io.netty.util.internal.ThrowableUtil;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemStack;
@@ -148,7 +148,7 @@ public class HyperNetEventHandler {
             try {
                 action.doAction();
             } catch (Exception e) {
-                NovaEngineeringCore.log.warn(ThrowableUtil.stackTraceToString(e));
+                NovaEngineeringCore.log.warn("HyperNet operation failed", e);
             }
         }
     }
@@ -165,7 +165,7 @@ public class HyperNetEventHandler {
             try {
                 action.doAction();
             } catch (Exception e) {
-                NovaEngineeringCore.log.warn(ThrowableUtil.stackTraceToString(e));
+                NovaEngineeringCore.log.warn("HyperNet operation failed", e);
             }
         }
     }
@@ -189,7 +189,7 @@ public class HyperNetEventHandler {
         }
 
         if (te instanceof final TileHyperNetTerminal terminal && player instanceof EntityPlayerMP) {
-            NovaEngineeringCore.NET_CHANNEL.sendTo(new PktTerminalGuiData(terminal), (EntityPlayerMP) player);
+            NovaNetwork.sendToClient((EntityPlayerMP) player, new PktTerminalGuiData(terminal));
             return;
         }
 
@@ -257,7 +257,7 @@ public class HyperNetEventHandler {
         }
 
         if (ctrl instanceof final TileHyperNetTerminal terminal) {
-            NovaEngineeringCore.NET_CHANNEL.sendTo(new PktTerminalGuiData(terminal), player);
+            NovaNetwork.sendToClient(player, new PktTerminalGuiData(terminal));
         }
 
         ComputationCenter center = HyperNetHelper.isComputationCenter(ctrl)
@@ -265,7 +265,7 @@ public class HyperNetEventHandler {
             : getCenterFromNode(ctrl);
 
         if (center != null) {
-            NovaEngineeringCore.NET_CHANNEL.sendTo(new PktHyperNetStatus(center), player);
+            NovaNetwork.sendToClient(player, new PktHyperNetStatus(center));
         }
     }
 

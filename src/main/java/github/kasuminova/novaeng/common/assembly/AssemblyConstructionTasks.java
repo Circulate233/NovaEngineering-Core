@@ -1,10 +1,10 @@
 package github.kasuminova.novaeng.common.assembly;
 
+import ae2.container.implementations.ContainerCraftConfirm;
 import github.kasuminova.novaeng.NovaEngCoreConfig;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.assembly.effect.ConstructionEffectPayload;
 import github.kasuminova.novaeng.common.assembly.effect.ServerConstructionEffects;
-import github.kasuminova.novaeng.common.container.ContainerNEWCraftConfirm;
 import github.kasuminova.novaeng.common.item.ItemMachineAssemblyTool;
 import github.kasuminova.novaeng.common.util.NEWMachineAssemblyManager;
 import hellfirepvp.modularmachinery.common.block.BlockController;
@@ -13,9 +13,9 @@ import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
 import hellfirepvp.modularmachinery.common.tiles.base.TileMultiblockMachineController;
 import it.unimi.dsi.fastutil.ints.IntArrayList;
 import it.unimi.dsi.fastutil.longs.LongArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectLinkedOpenHashSet;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ReferenceArrayList;
-import it.unimi.dsi.fastutil.objects.ObjectLinkedOpenHashSet;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemStack;
@@ -248,7 +248,7 @@ public final class AssemblyConstructionTasks {
                 }
                 materials.refresh();
             }
-            if (waitingTick == tick || player.openContainer instanceof ContainerNEWCraftConfirm || !AssemblyPlacement.accepts(world) || building() && !effect.ready())
+            if (waitingTick == tick || player.openContainer instanceof ContainerCraftConfirm || !AssemblyPlacement.accepts(world) || building() && !effect.ready())
                 return false;
             if (AssemblyRecovery.pending(player.getUniqueID())) {
                 if (world.getTotalWorldTime() < retryRecoveryTick) return false;
@@ -300,7 +300,7 @@ public final class AssemblyConstructionTasks {
                             else if (!buildFluids()) return progressed;
                         }
                     }
-                    if (finished || complete || player.openContainer instanceof ContainerNEWCraftConfirm) break;
+                    if (finished || complete || player.openContainer instanceof ContainerCraftConfirm) break;
                     if (AssemblyRecovery.pending(player.getUniqueID())) {
                         waitingTick = tick;
                         break;
@@ -553,14 +553,13 @@ public final class AssemblyConstructionTasks {
                 || phase == Phase.VERIFY_SOLIDS || phase == Phase.BUILD_FLUIDS;
         }
 
-        private boolean waitFor(final String reason) {
+        private void waitFor(final String reason) {
             waitingTick = lastTick;
             if (!reason.equals(waitingReason)) {
                 player.sendStatusMessage(new TextComponentTranslation("message.assembly.tip."
                     + (reason.equals("waiting_material") ? reason : "blocked_wait")), true);
                 waitingReason = reason;
             }
-            return false;
         }
 
         private void clearWorldFluids() {

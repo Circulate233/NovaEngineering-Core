@@ -79,9 +79,11 @@ public final class EarlySideTransformer implements IExplicitTransformer {
         final ClassNode node = new ClassNode();
         reader.accept(node, 0);
         if (!node.name.equals(TARGET.replace('.', '/'))) return bytes;
-        final List<MethodNode> targets = node.methods.stream()
-                                                     .filter(method -> method.name.equals("transform") && method.desc.equals("(Ljava/lang/String;Ljava/lang/String;[B)[B"))
-                                                     .toList();
+        final List<MethodNode> targets = new ObjectArrayList<>();
+        for (var method : node.methods) {
+            if (method.name.equals("transform") && method.desc.equals("(Ljava/lang/String;Ljava/lang/String;[B)[B"))
+                targets.add(method);
+        }
         if (targets.size() != 1 || !replacePredicate(targets.getFirst())) {
             LogManager.getLogger("NOVAENG_CORE_PRE").warn("Early side patch shape changed; keeping original transformer");
             return bytes;

@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.client.gui.widget.ecalculator;
 
-import appeng.api.storage.data.IAEItemStack;
+import ae2.api.stacks.GenericStack;
 import github.kasuminova.mmce.client.gui.util.MousePos;
 import github.kasuminova.mmce.client.gui.util.RenderPos;
 import github.kasuminova.mmce.client.gui.util.RenderSize;
@@ -16,6 +16,7 @@ import github.kasuminova.novaeng.client.gui.widget.SizedRow;
 import github.kasuminova.novaeng.client.gui.widget.ecalculator.event.ECGUIDataUpdateEvent;
 import github.kasuminova.novaeng.common.container.data.ECalculatorData;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
+import github.kasuminova.novaeng.common.util.AEStackDisplay;
 import net.minecraft.client.gui.FontRenderer;
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.util.text.TextFormatting;
@@ -26,9 +27,6 @@ public class MonitorPanel extends SizedRow {
 
     private static final int WIDTH = 241;
     private static final int HEIGHT = 77;
-
-    private static final int OFFSET_X = 1;
-    private static final int OFFSET_Y = 1;
 
     private static final TextureProperties BACKGROUND = new TextureProperties(
         GuiECalculatorController.ELEMENT_1,
@@ -62,8 +60,7 @@ public class MonitorPanel extends SizedRow {
         private int hyperThreads;
         private int maxThreads;
         private int maxHyperThreads;
-        private int cpuUsage;
-        private int energyUsage;
+        private long energyUsage;
         private int totalParallelism;
 
         public DataPanel() {
@@ -137,7 +134,7 @@ public class MonitorPanel extends SizedRow {
                 GlStateManager.pushMatrix();
                 GlStateManager.translate(13, 43, 0);
                 {
-                    final String cpuUsage = String.format("%d µs/t", this.cpuUsage);
+                    final String cpuUsage = "— µs/t";
                     fr.drawStringWithShadow(cpuUsage, 0, 0, 0xFFFFFF);
                 }
                 GlStateManager.popMatrix();
@@ -175,33 +172,22 @@ public class MonitorPanel extends SizedRow {
             if (event instanceof ECGUIDataUpdateEvent ecGUIEvent) {
                 GuiECalculatorController ecGui = ecGUIEvent.getECGui();
                 ECalculatorData data = ecGui.getData();
-                long totalStorage = data.totalStorage();
-                long usedExtraStorage = data.usedExtraStorage();
-                long usedTotalMemory = 0;
-                final List<ECalculatorData.ECPUData> ecpuList = data.ecpuList();
-                for (int index = 0; index < ecpuList.size(); index++) {
-                    final ECalculatorData.ECPUData ecpuData = ecpuList.get(index);
-                    usedTotalMemory += ecpuData.usedMemory() - ecpuData.usedExtraMemory();
-                }
-                this.totalStorage = totalStorage;
-                this.usedMemory = usedTotalMemory;
-                this.usedExtraStorage = usedExtraStorage;
+                this.totalStorage = data.totalStorage();
+                this.usedMemory = data.usedMemory();
+                this.usedExtraStorage = data.usedExtraStorage();
                 this.hyperThreads = 0;
-                for (int index = 0; index < ecpuList.size(); index++) {
-                    final ECalculatorData.ECPUData ecpuData = ecpuList.get(index);
-                    if (ecpuData.usedExtraMemory() > 0) this.hyperThreads++;
-                }
-                this.threads = ecpuList.size() - hyperThreads;
+                this.threads = 0;
                 this.maxThreads = 0;
                 this.maxHyperThreads = 0;
                 final List<ECalculatorData.ThreadCoreData> threadCores = data.threadCores();
                 for (int index = 0; index < threadCores.size(); index++) {
                     final ECalculatorData.ThreadCoreData core = threadCores.get(index);
+                    this.threads += core.threads();
+                    this.hyperThreads += core.hyperThreads();
                     this.maxThreads += core.maxThreads();
                     this.maxHyperThreads += core.maxHyperThreads();
                 }
-                this.cpuUsage = data.cpuUsagePerSecond();
-                this.energyUsage = 0;
+                this.energyUsage = Math.round(data.idlePower());
                 this.totalParallelism = data.accelerators();
             }
             return super.onGuiEvent(event);
@@ -251,9 +237,7 @@ public class MonitorPanel extends SizedRow {
                 widgets.clear();
                 int element = 0;
                 Row row = new Row();
-                final List<ECalculatorData.ECPUData> ecpuList = data.ecpuList();
-                for (int index = 0; index < ecpuList.size(); index++) {
-                    final ECalculatorData.ECPUData ecpuData = ecpuList.get(index);
+                for (final ECalculatorData.ECPUData ecpuData : data.ecpuList()) {
                     row.addWidget(new Task(ecpuData));
                     element++;
                     if (element >= maxElementPerRow) {
@@ -287,18 +271,14 @@ public class MonitorPanel extends SizedRow {
             );
 
             private final long usedMemory;
-            private final int parallelismPreSecond;
-            private final int cpuUsage;
 
             public Task(final ECalculatorData.ECPUData ecpuData) {
                 setWidthHeight(WIDTH, HEIGHT);
                 setUseScissor(false);
                 setMargin(2, 0, 2, 0);
-                final IAEItemStack crafting = ecpuData.crafting();
+                final GenericStack crafting = ecpuData.crafting();
                 this.usedMemory = ecpuData.usedMemory();
-                this.parallelismPreSecond = ecpuData.parallelismPreSecond();
-                this.cpuUsage = ecpuData.cpuUsagePerSecond();
-                addWidget(new SlotItemVirtualJEI(crafting.createItemStack()).setAbsXY(ITEM_OFFSET_X, ITEM_OFFSET_Y));
+                addWidget(new SlotItemVirtualJEI(AEStackDisplay.toItemStack(crafting)).setAbsXY(ITEM_OFFSET_X, ITEM_OFFSET_Y));
             }
 
             @Override
@@ -306,8 +286,8 @@ public class MonitorPanel extends SizedRow {
                 BACKGROUND.render(renderPos, gui);
                 super.renderInternal(gui, renderSize, renderPos, mousePos);
                 final String memory = NovaEngUtils.formatNumber(usedMemory) + "B";
-                final String parallelism = parallelismPreSecond + "/t";
-                final String cpuUsage = this.cpuUsage + "µs/t";
+                final String parallelism = "—/t";
+                final String cpuUsage = "—µs/t";
 
                 final FontRenderer fr = gui.getGui().mc.fontRenderer;
                 final float width = 38 / .8F;

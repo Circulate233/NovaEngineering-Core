@@ -3,6 +3,7 @@ package github.kasuminova.novaeng.mixin.minecraft.forge;
 import com.google.common.collect.BiMap;
 
 import github.kasuminova.novaeng.common.util.collection.Object2IntHashBiMap;
+import github.kasuminova.novaeng.common.util.collection.Object2IntBiMap;
 import github.kasuminova.novaeng.common.util.collection.PrimitiveBiMaps;
 
 import io.netty.buffer.ByteBuf;
@@ -20,7 +21,6 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-import java.util.Map;
 import java.util.Set;
 
 @Mixin(value = FluidIdMapMessage.class, remap = false)
@@ -73,10 +73,10 @@ public abstract class MixinFluidIdMapMessagePrimitiveBiMap {
     void toBytes(final ByteBuf bytes) {
         final BiMap<Fluid, Integer> ids = AccessorFluidRegistryIds.nova$getFluidIds();
         bytes.writeInt(ids.size());
-        for (final Map.Entry<Fluid, Integer> entry : ids.entrySet()) {
-            ByteBufUtils.writeUTF8String(bytes, entry.getKey().getName());
-            bytes.writeInt(PrimitiveBiMaps.entryIntValue(entry));
-        }
+        ((Object2IntBiMap<Fluid>) ids).forEachObjectInt((fluid, id) -> {
+            ByteBufUtils.writeUTF8String(bytes, fluid.getName());
+            bytes.writeInt(id);
+        });
         for (final Fluid fluid : ids.keySet())
             ByteBufUtils.writeUTF8String(bytes, FluidRegistry.getDefaultFluidName(fluid));
     }

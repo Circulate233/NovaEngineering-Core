@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.mixin.enumcache.mekanism;
 
-import mekanism.common.util.FluidContainerUtils.ContainerEditMode;
+import mekanism.common.base.IFluidContainerManager.ContainerEditMode;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;

@@ -1,7 +1,5 @@
 package github.kasuminova.novaeng.common.tile.ecotech.ecalculator;
 
-import appeng.api.util.WorldCoord;
-import appeng.me.cluster.implementations.CraftingCPUCluster;
 import github.kasuminova.mmce.common.util.Sides;
 import github.kasuminova.novaeng.common.ecalculator.ECPUCluster;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
@@ -11,13 +9,16 @@ import net.minecraft.network.play.server.SPacketUpdateTileEntity;
 import net.minecraftforge.common.util.Constants;
 
 import javax.annotation.Nonnull;
+import java.util.Collections;
 import java.util.List;
 
 public class ECalculatorThreadCore extends ECalculatorPart {
 
     private static final ThreadLocal<Boolean> WRITE_CPU_NBT = ThreadLocal.withInitial(() -> true);
 
-    protected final ObjectArrayList<CraftingCPUCluster> cpus = new ObjectArrayList<>();
+    protected final ObjectArrayList<ECPUCluster> cpus = new ObjectArrayList<>();
+
+    private NBTTagList pendingClusters;
 
     protected int threads = 0;
     protected int maxThreads = 0;
@@ -31,26 +32,27 @@ public class ECalculatorThreadCore extends ECalculatorPart {
         this.maxHyperThreads = maxHyperThreads;
     }
 
-    public List<CraftingCPUCluster> getCpus() {
-        return cpus;
+    public List<ECPUCluster> getCpus() {
+        return Collections.unmodifiableList(cpus);
     }
 
-    public boolean addCPU(final CraftingCPUCluster cluster, final boolean hyperThread) {
-        if (cpus.size() >= maxThreads) {
-            if (!hyperThread || cpus.size() >= maxThreads + maxHyperThreads) {
-                return false;
-            }
-        }
+    public boolean hasNormalThread() {
+        return cpus.size() < maxThreads;
+    }
 
-        final boolean prevEmpty = cpus.isEmpty();
+    public void addCPU(ECPUCluster cpu) {
+        cpus.add(cpu);
+        markForUpdateSync();
+    }
 
-        ECPUCluster.from(cluster).novaeng_ec$setThreadCore(this);
-        cpus.add(cluster);
-
-        if (prevEmpty) {
-            markForUpdateSync();
-        }
-        return true;
+    public boolean releaseFinishedJobs() {
+        boolean released = cpus.removeIf(cpu -> {
+            if (cpu.isBusy() || !cpu.craftingLogic.getInventory().list.isEmpty()) return false;
+            cpu.destroy();
+            return true;
+        });
+        if (released) markForUpdateSync();
+        return released;
     }
 
     public boolean canAddCPU() {
@@ -72,33 +74,10 @@ public class ECalculatorThreadCore extends ECalculatorPart {
         return maxHyperThreads;
     }
 
-    public void refreshCPUSource() {
-        for (int index = 0; index < cpus.size(); index++) {
-            final CraftingCPUCluster cluster = cpus.get(index);
-            ECPUCluster eCluster = ECPUCluster.from(cluster);
-            // Refresh machine source.
-            eCluster.novaeng_ec$setThreadCore(this);
-        }
-    }
-
     public void onBlockDestroyed() {
-        cpus.forEach(cluster -> ECPUCluster.from(cluster).novaeng_ec$markDestroyed());
+        cpus.forEach(ECPUCluster::destroy);
         cpus.clear();
-        ECalculatorController controller = getController();
-        if (controller != null && controller.getChannel() != null) {
-            controller.onClusterChanged();
-        }
-    }
-
-    public void onCPUDestroyed(final CraftingCPUCluster cluster) {
-        cpus.remove(cluster);
-        ECalculatorController controller = getController();
-        if (controller != null) {
-            controller.onClusterChanged();
-        }
-        if (cpus.isEmpty()) {
-            markForUpdateSync();
-        }
+        if (partController != null) partController.onClusterChanged();
     }
 
     public long getUsedStorage() {
@@ -106,7 +85,10 @@ public class ECalculatorThreadCore extends ECalculatorPart {
             return 0L;
         }
         long total = 0;
-        for (int index = 0; index < cpus.size(); index++) total += cpus.get(index).getAvailableStorage();
+        final Object[] cpuArray = cpus.elements();
+        for (int index = 0, size = cpus.size(); index < size; index++) {
+            total += ((ECPUCluster) cpuArray[index]).getAvailableStorage();
+        }
         return total;
     }
 
@@ -144,25 +126,35 @@ public class ECalculatorThreadCore extends ECalculatorPart {
         }
         this.threads = compound.getByte("threads");
 
-        readCPUNBT(compound);
+        if (compound.hasKey("clusters")) readCPUNBT(compound);
         updateContainingBlockInfo();
     }
 
     public void readCPUNBT(final NBTTagCompound compound) {
-        cpus.clone().forEach(CraftingCPUCluster::destroy);
-        cpus.clear();
+        var clusters = compound.getTagList("clusters", Constants.NBT.TAG_COMPOUND);
+        if (world == null) {
+            pendingClusters = clusters;
+        } else if (!world.isRemote) {
+            restoreClusters(clusters);
+        }
+    }
 
-        final NBTTagList clustersTag = compound.getTagList("clusters", Constants.NBT.TAG_COMPOUND);
+    @Override
+    public void onLoad() {
+        super.onLoad();
+        if (!world.isRemote && pendingClusters != null) restoreClusters(pendingClusters);
+        pendingClusters = null;
+    }
+
+    private void restoreClusters(NBTTagList clustersTag) {
+        cpus.forEach(ECPUCluster::destroy);
+        cpus.clear();
         for (int i = 0; i < clustersTag.tagCount(); i++) {
             NBTTagCompound clusterTag = clustersTag.getCompoundTagAt(i);
 
-            WorldCoord coord = new WorldCoord(getPos());
-            CraftingCPUCluster cluster = new CraftingCPUCluster(coord, coord);
-            ECPUCluster eCluster = ECPUCluster.from(cluster);
-
-            eCluster.novaeng_ec$setThreadCore(this);
-            eCluster.novaeng_ec$setAvailableStorage(clusterTag.getLong("availableStorage"));
-            eCluster.novaeng_ec$setUsedExtraStorage(clusterTag.getLong("usedExtraStorage"));
+            ECPUCluster cluster = new ECPUCluster(this);
+            long overhead = clusterTag.getLong("usedExtraStorage");
+            cluster.attach(this, clusterTag.getLong("availableStorage") - overhead, overhead);
             cluster.readFromNBT(clusterTag);
             cpus.add(cluster);
         }
@@ -182,13 +174,16 @@ public class ECalculatorThreadCore extends ECalculatorPart {
     }
 
     public void writeCPUNBT(final NBTTagCompound compound) {
+        if (pendingClusters != null) {
+            compound.setTag("clusters", pendingClusters.copy());
+            return;
+        }
         final NBTTagList clustersTag = new NBTTagList();
         cpus.forEach(cluster -> {
-            ECPUCluster eCluster = ECPUCluster.from(cluster);
             NBTTagCompound clusterTag = new NBTTagCompound();
             cluster.writeToNBT(clusterTag);
             clusterTag.setLong("availableStorage", cluster.getAvailableStorage());
-            clusterTag.setLong("usedExtraStorage", eCluster.novaeng_ec$getUsedExtraStorage());
+            clusterTag.setLong("usedExtraStorage", cluster.getExtraBytes());
             clustersTag.appendTag(clusterTag);
         });
         compound.setTag("clusters", clustersTag);

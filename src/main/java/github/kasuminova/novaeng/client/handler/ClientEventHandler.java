@@ -23,8 +23,6 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
 import net.minecraftforge.fml.common.network.FMLNetworkEvent;
 
-import java.util.ArrayDeque;
-import java.util.Arrays;
 import java.util.List;
 
 public class ClientEventHandler {
@@ -59,9 +57,11 @@ public class ClientEventHandler {
     }
 
     private static long getTotalParticles(final AccessorParticleManager accessor) {
-        return Arrays.stream(accessor.getFxLayers())
-                     .flatMapToLong(layers -> Arrays.stream(layers).mapToLong(ArrayDeque::size))
-                     .sum();
+        long total = 0;
+        for (var layers : accessor.getFxLayers()) {
+            for (var layer : layers) total += layer.size();
+        }
+        return total;
     }
 
     @SubscribeEvent

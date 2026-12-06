@@ -3,7 +3,6 @@ package github.kasuminova.novaeng.client.gui;
 import github.kasuminova.mmce.client.gui.GuiContainerDynamic;
 import github.kasuminova.mmce.client.gui.widget.base.WidgetController;
 import github.kasuminova.mmce.client.gui.widget.base.WidgetGui;
-import github.kasuminova.mmce.client.gui.widget.container.WidgetContainer;
 import github.kasuminova.novaeng.client.gui.widget.estorage.CellInfoColumn;
 import github.kasuminova.novaeng.client.gui.widget.estorage.EStorageGraph;
 import github.kasuminova.novaeng.client.gui.widget.estorage.Graph;
@@ -38,8 +37,8 @@ public class GuiEStorageController extends GuiContainerDynamic<ContainerEStorage
         this.xSize = 256;
         this.ySize = 207;
         this.widgetController = new WidgetController(WidgetGui.of(this));
-        this.widgetController.addWidgetContainer((WidgetContainer) new CellInfoColumn(this).setAbsXY(178, 22));
-        this.widgetController.addWidgetContainer((WidgetContainer) new EStorageGraph(this).setAbsXY(63, 22));
+        this.widgetController.addWidget(new CellInfoColumn(this).setAbsXY(178, 22));
+        this.widgetController.addWidget(new EStorageGraph(this).setAbsXY(63, 22));
     }
 
     @Override

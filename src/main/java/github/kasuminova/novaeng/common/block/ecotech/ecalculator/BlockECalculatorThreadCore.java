@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.block.ecotech.ecalculator;
 
-import appeng.me.cluster.implementations.CraftingCPUCluster;
 import github.kasuminova.mmce.common.util.Sides;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.Levels;
@@ -31,7 +30,6 @@ import javax.annotation.Nonnull;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
-import java.util.List;
 
 @Getter
 @SuppressWarnings("deprecation")
@@ -105,7 +103,7 @@ public class BlockECalculatorThreadCore extends BlockECalculatorPart {
             worldIn.removeTileEntity(pos);
             return;
         }
-        final List<CraftingCPUCluster> cpus = threadCore.getCpus();
+        final var cpus = threadCore.getCpus();
         if (cpus.isEmpty()) {
             spawnAsEntity(worldIn, pos, dropped);
             worldIn.removeTileEntity(pos);

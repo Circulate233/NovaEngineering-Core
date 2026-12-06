@@ -149,14 +149,13 @@ public abstract class MixinWorldCachePrimitiveBiMap {
     protected void saveData(final File file) throws IOException {
         final NBTTagCompound data = new NBTTagCompound();
         final NBTTagList dataList = new NBTTagList();
-        for (Object2IntMap.Entry<String> entry :
-            ((Object2IntBiMap<String>) nameToID).object2IntEntrySet()) {
-            if (entry.getKey() == null) continue;
+        ((Object2IntBiMap<String>) nameToID).forEachObjectInt((name, id) -> {
+            if (name == null) return;
             final NBTTagCompound tag = new NBTTagCompound();
-            tag.setString("K", entry.getKey());
-            tag.setInteger("V", entry.getIntValue());
+            tag.setString("K", name);
+            tag.setInteger("V", id);
             dataList.appendTag(tag);
-        }
+        });
         data.setTag("ItemData", dataList);
         data.setIntArray("BlockedItemIds", ((IntSet) blockedIDs).toIntArray());
         CompressedStreamTools.safeWrite(data, file);

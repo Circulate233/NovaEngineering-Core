@@ -94,9 +94,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Avoid replaying MMCE comparator notifications for an already committed mutation.")
         public boolean coalesceMmceNotifications = true;
         @Config.RequiresMcRestart
-        @Config.Comment("Reuse supported AE interface insertion preparation within an MMCE output operation.")
-        public boolean batchAe2Outputs = true;
-        @Config.RequiresMcRestart
         @Config.Comment("Release oversized idle VintageFix scratch after two low-use 64-task windows. Actinium mesh scratch is controlled in actinium-options.json.")
         public boolean trimChunkBuildScratch = true;
         @Config.RequiresMcRestart
@@ -646,15 +643,6 @@ public class NovaEngCoreConfig {
         public boolean optimizeEntityConstruction = true;
 
         @Config.RequiresMcRestart
-        @Config.Name("OptimizeFrequencyManagers")
-        @Config.Comment("Tick Mekanism frequencies directly and retire discarded private managers at server stop.")
-        public boolean optimizeFrequencyManagers = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("BatchMeteorSpawnWrites")
-        @Config.Comment("Enabled by default. Coalesce changed meteor region writes until an AE2 queue drain exits (including exceptions). Flushes at save/unload/server stop and retries failed writes at server tick end. Disable to use synchronous writes.")
-        public boolean batchMeteorSpawnWrites = true;
-        @Config.RequiresMcRestart
         @Config.Name("OptimizeWorldgenAuxiliaries")
         @Config.Comment("Reuse generation helpers and stable attribute/biome metadata. Keeps world-dependent callbacks live.")
         public boolean optimizeWorldgenAuxiliaries = true;
@@ -698,9 +686,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Propagate leaf support through four queue layers, retaining block probes, Forge callbacks and decay decisions.")
         public boolean optimizeLeafDecayPropagation = true;
 
-        @Config.Name("OptimizeMeteorCompassTargetScan")
-        @Config.Comment("Filter BetterMeteorite compass targets before decoding block metadata and cache immutable state matches per thread. Keeps the configured target identities and submitted compass updates.")
-        public boolean optimizeMeteorCompassTargetScan = true;
 
         @Config.RequiresMcRestart
         @Config.Name("OptimizeRtgBiomeWeights")
@@ -772,9 +757,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Reuse CoFH World's immutable per-material replacement predicates and read each candidate state once; replacement checks, RNG calls and block notifications remain unchanged.")
         public boolean optimizeWorldgenOrePredicates = true;
 
-        @Config.RequiresMcRestart
-        @Config.Comment("Build AE2 meteor filenames without Formatter on ASCII-digit locales and buffer compressed file input with bounded per-thread reusable storage. Reads still access disk every time; no NBT or missing-file caching.")
-        public boolean optimizeMeteorSpawnDataIo = true;
 
         @Config.RequiresMcRestart
         @Config.Comment("Precompute CoFH cluster ellipsoid Z distances and use their exact float minimum to skip impossible X/Y branches. Float arithmetic, repeated placements, callbacks and random draws remain unchanged.")
@@ -805,11 +787,6 @@ public class NovaEngCoreConfig {
         @Config.Name("OptimizeHorologiumAccelerationBlacklist")
         @Config.Comment("Astral Sorcery's Horologium effect asks whether a tile may be accelerated for every candidate it probes and every element it accelerates, and each ask lower-cases the tile class name and walks the blacklist. Answer per tile class instead, dropping the memo whenever a blacklist list grows. Applies on both sides.")
         public boolean optimizeHorologiumAccelerationBlacklist = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeMekanismNetworkTargets")
-        @Config.Comment("Hand the per-acceptor targets of a Mekanism energy network out again instead of allocating one per acceptor on every tick, which also removes the two enum maps each target builds. Applies on both sides.")
-        public boolean optimizeMekanismNetworkTargets = true;
 
         @Config.RequiresMcRestart
         @Config.Name("OptimizeBlockStateProperties")

@@ -8,12 +8,9 @@ import github.kasuminova.mmce.client.gui.widget.MultiLineLabel;
 import github.kasuminova.mmce.client.gui.widget.base.WidgetGui;
 import github.kasuminova.novaeng.client.gui.widget.SizedColumn;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
 import github.kasuminova.novaeng.common.container.data.EStorageCellData;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
-import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.base.Mods;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.util.ResourceLocation;
@@ -25,9 +22,6 @@ public class EStorageCellInfo extends SizedColumn {
 
     public static final int CELL_BACKGROUND_TEXTURE_WIDTH = 67;
     public static final int CELL_BACKGROUND_TEXTURE_HEIGHT = 26;
-
-    public static final int CELL_TYPE_BACKGROUND_WIDTH = 8;
-    public static final int CELL_TYPE_BACKGROUND_HEIGHT = 26;
 
     public static final TextureProperties CELL_BACKGROUND_L4 = new TextureProperties(BG_TEX_RES,
         1, 1,
@@ -44,29 +38,10 @@ public class EStorageCellInfo extends SizedColumn {
         CELL_BACKGROUND_TEXTURE_WIDTH, CELL_BACKGROUND_TEXTURE_HEIGHT
     );
 
-    public static final TextureProperties CELL_TYPE_BACKGROUND_ITEM = new TextureProperties(BG_TEX_RES,
-        19, 82,
-        CELL_TYPE_BACKGROUND_WIDTH,
-        CELL_TYPE_BACKGROUND_HEIGHT
-    );
+    private static final TextureProperties CELL_FRAME = new TextureProperties(BG_TEX_RES, 1, 82, 8, 26);
 
-    public static final TextureProperties CELL_TYPE_BACKGROUND_FLUID = new TextureProperties(BG_TEX_RES,
-        10, 82,
-        CELL_TYPE_BACKGROUND_WIDTH, CELL_TYPE_BACKGROUND_HEIGHT
-    );
-
-    public static final TextureProperties CELL_TYPE_BACKGROUND_GAS = new TextureProperties(BG_TEX_RES,
-        28, 82,
-        CELL_TYPE_BACKGROUND_WIDTH, CELL_TYPE_BACKGROUND_HEIGHT
-    );
-
-    public static final TextureProperties CELL_TYPE_BACKGROUND_EMPTY = new TextureProperties(BG_TEX_RES,
-        1, 82,
-        CELL_TYPE_BACKGROUND_WIDTH, CELL_TYPE_BACKGROUND_HEIGHT
-    );
     protected final EStorageCellData data;
     protected TextureProperties cellBackground = TextureProperties.EMPTY;
-    protected TextureProperties cellTypeBackground = TextureProperties.EMPTY;
 
     public EStorageCellInfo(final EStorageCellData data) {
         this.data = data;
@@ -80,7 +55,7 @@ public class EStorageCellInfo extends SizedColumn {
     @Override
     protected void preRenderInternal(final WidgetGui widgetGui, final RenderSize renderSize, final RenderPos renderPos, final MousePos mousePos) {
         cellBackground.renderIfPresent(renderPos, widgetGui);
-        cellTypeBackground.renderIfPresent(renderPos, widgetGui);
+        CELL_FRAME.render(renderPos, widgetGui);
         super.preRenderInternal(widgetGui, renderSize, renderPos, mousePos);
     }
 
@@ -90,29 +65,16 @@ public class EStorageCellInfo extends SizedColumn {
             case B -> cellBackground = CELL_BACKGROUND_L6;
             case C -> cellBackground = CELL_BACKGROUND_L9;
         }
-        switch (data.type()) {
-            case EMPTY -> cellTypeBackground = CELL_TYPE_BACKGROUND_EMPTY;
-            case ITEM -> cellTypeBackground = CELL_TYPE_BACKGROUND_ITEM;
-            case FLUID -> cellTypeBackground = CELL_TYPE_BACKGROUND_FLUID;
-            case GAS ->
-                cellTypeBackground = Mods.MEKENG.isPresent() ? CELL_TYPE_BACKGROUND_GAS : CELL_TYPE_BACKGROUND_EMPTY;
-        }
     }
 
     protected void initInfo() {
-        DriveStorageType type = data.type();
         DriveStorageLevel level = data.level();
-        int usedTypes = data.usedTypes();
+        long usedTypes = data.usedTypes();
         long usedBytes = data.usedBytes();
-        int maxTypes = EStorageCellDrive.getMaxTypes(data);
-        long maxBytes = EStorageCellDrive.getMaxBytes(data);
+        long maxTypes = data.totalTypes();
+        long maxBytes = data.totalBytes();
 
-        String typeName = I18n.format("gui.estorage_controller.cell_info." + switch (type) {
-            case EMPTY -> "empty";
-            case ITEM -> "item";
-            case FLUID -> "fluid";
-            case GAS -> Mods.MEKENG.isPresent() ? "gas" : "empty";
-        });
+        String typeName = I18n.format("gui.estorage_controller.cell_info.universal");
         String levelName = switch (level) {
             case EMPTY -> "empty";
             case A -> "L4";

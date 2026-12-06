@@ -1,36 +1,32 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ServerboundPacket;
 import github.kasuminova.novaeng.common.container.ContainerHyperNetTerminal;
 import github.kasuminova.novaeng.common.hypernet.old.research.ResearchStation;
-import hellfirepvp.modularmachinery.ModularMachinery;
 import io.netty.buffer.ByteBuf;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
+import net.minecraft.entity.player.EntityPlayerMP;
 
-public final class PktResearchTaskReset implements IMessage, IMessageHandler<PktResearchTaskReset, IMessage> {
+public final class PktResearchTaskReset extends ServerboundPacket {
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
     }
 
     @Override
-    public IMessage onMessage(final PktResearchTaskReset message, final MessageContext ctx) {
-        final var player = ctx.getServerHandler().player;
+    public void handleServer(EntityPlayerMP player) {
         if (!(player.openContainer instanceof ContainerHyperNetTerminal container)) {
-            return null;
+            return;
         }
         final var center = container.getOwner().getNodeProxy().getCenter();
         if (center == null) {
-            return null;
+            return;
         }
         for (final ResearchStation station : center.getNode(ResearchStation.class)) {
-            ModularMachinery.EXECUTE_MANAGER.addSyncTask(() -> station.provideTask(null, null));
+            station.provideTask(null, null);
         }
-        return null;
     }
 }

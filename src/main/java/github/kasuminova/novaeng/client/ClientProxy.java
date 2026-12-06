@@ -1,8 +1,5 @@
 package github.kasuminova.novaeng.client;
 
-import appeng.api.features.IWirelessTermHandler;
-import appeng.helpers.WirelessTerminalGuiObject;
-import baubles.api.BaublesApi;
 import github.kasuminova.mmce.client.renderer.MachineControllerRenderer;
 import github.kasuminova.novaeng.client.book.BookTransformerAppendModifiers;
 import github.kasuminova.novaeng.client.gui.GuiECalculatorController;
@@ -14,7 +11,6 @@ import github.kasuminova.novaeng.client.gui.GuiGeocentricDrill;
 import github.kasuminova.novaeng.client.gui.GuiHyperNetTerminal;
 import github.kasuminova.novaeng.client.gui.GuiMachineAssemblyTool;
 import github.kasuminova.novaeng.client.gui.GuiModularServerAssembler;
-import github.kasuminova.novaeng.client.gui.GuiNEWCraftConfirm;
 import github.kasuminova.novaeng.client.gui.GuiSingularityCore;
 import github.kasuminova.novaeng.client.handler.BlockAngelRendererHandler;
 import github.kasuminova.novaeng.client.handler.ClientEventHandler;
@@ -25,7 +21,6 @@ import github.kasuminova.novaeng.client.render.construction.ClientConstructionEf
 import github.kasuminova.novaeng.client.util.ExJEI;
 import github.kasuminova.novaeng.client.util.TitleUtils;
 import github.kasuminova.novaeng.common.CommonProxy;
-import github.kasuminova.novaeng.common.assembly.effect.ConstructionEffectPayload;
 import github.kasuminova.novaeng.common.command.CommandPacketProfiler;
 import github.kasuminova.novaeng.common.command.ExportResearchDataToJson;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
@@ -62,9 +57,9 @@ import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemBlock;
 import net.minecraft.item.ItemStack;
-import net.minecraft.network.INetHandler;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
+import net.minecraft.util.EnumHand;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.world.IBlockAccess;
@@ -129,7 +124,7 @@ public class ClientProxy extends CommonProxy {
             if (stack.getItem() instanceof ItemBlock) {
                 Minecraft mc = Minecraft.getMinecraft();
                 IBlockState state = ((ItemBlock) stack.getItem()).getBlock().getStateForPlacement(mc.world,
-                    new BlockPos(0, 0, 0), EnumFacing.UP, 0, 0, 0, stack.getMetadata(), mc.player);
+                    new BlockPos(0, 0, 0), EnumFacing.UP, 0, 0, 0, stack.getMetadata(), mc.player, EnumHand.MAIN_HAND);
                 List<BakedQuad> quads = mc.getBlockRendererDispatcher().getModelForState(state).getQuads(state, EnumFacing.NORTH, 0);
                 if (quads.isEmpty()) return Color.WHITE;
                 sprite = quads.getFirst().getSprite();
@@ -180,14 +175,6 @@ public class ClientProxy extends CommonProxy {
     @Override
     public boolean isClient() {
         return true;
-    }
-
-    @Override
-    public void receiveConstructionEffect(final ConstructionEffectPayload payload, final INetHandler connection) {
-        final Minecraft mc = Minecraft.getMinecraft();
-        mc.addScheduledTask(() -> {
-            if (mc.getConnection() == connection) ClientConstructionEffects.accept(payload);
-        });
     }
 
     @Override
@@ -320,14 +307,6 @@ public class ClientProxy extends CommonProxy {
             case EFABRICATOR_PATTERN_BUS -> new GuiEFabricatorPatternBus((EFabricatorPatternBus) present, player);
             case GEOCENTRIC_DRILL_CONTROLLER -> new GuiGeocentricDrill((GeocentricDrillController) present, player);
             case ECALCULATOR_CONTROLLER -> new GuiECalculatorController((ECalculatorController) present, player);
-            case AUTO_CRAFTGUI -> {
-                var stack = y == 1 ? BaublesApi.getBaublesHandler(player).getStackInSlot(x)
-                    : player.inventory.getStackInSlot(x);
-                if (stack.getItem() instanceof IWirelessTermHandler wt) {
-                    yield new GuiNEWCraftConfirm(player.inventory,
-                        new WirelessTerminalGuiObject(wt, stack, player, player.world, x, y, Integer.MIN_VALUE));
-                } else yield null;
-            }
             case MACHINE_ASSEMBLY_TOOL -> new GuiMachineAssemblyTool(player);
         };
     }

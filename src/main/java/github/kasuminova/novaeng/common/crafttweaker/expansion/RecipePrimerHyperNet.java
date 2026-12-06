@@ -15,9 +15,8 @@ import stanhebben.zenscript.annotations.Optional;
 import stanhebben.zenscript.annotations.ZenExpansion;
 import stanhebben.zenscript.annotations.ZenMethod;
 
-import java.util.Arrays;
 import java.util.List;
-import java.util.stream.Collectors;
+import java.util.StringJoiner;
 
 @ZenRegister
 @ZenExpansion("mods.modularmachinery.RecipePrimer")
@@ -90,8 +89,8 @@ public final class RecipePrimerHyperNet {
     @ZenMethod
     public static RecipePrimer requireResearch(final RecipePrimer recipe, final ResearchCognitionData... required) {
         if (FMLCommonHandler.instance().getSide().isClient()) {
-            final String tip = Arrays.stream(required).map(ResearchCognitionData::getTranslatedName)
-                                     .collect(Collectors.joining(TextFormatting.RESET + ", "));
+            var tip = new StringJoiner(TextFormatting.RESET + ", ");
+            for (var research : required) tip.add(research.getTranslatedName());
             recipe.addRecipeTooltip(I18n.format("novaeng.hypernet.research_required.tip", tip).intern());
         }
         return recipe.addPostCheckHandler(event -> {

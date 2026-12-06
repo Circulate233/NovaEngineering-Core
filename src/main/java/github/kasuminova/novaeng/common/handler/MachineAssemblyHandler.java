@@ -3,7 +3,6 @@ package github.kasuminova.novaeng.common.handler;
 import github.kasuminova.novaeng.client.util.NEWBlockArrayPreviewRenderHelper;
 import github.kasuminova.novaeng.common.assembly.AssemblyConstructionTasks;
 import github.kasuminova.novaeng.common.item.ItemMachineAssemblyTool;
-import github.kasuminova.novaeng.common.util.AutoCraftingQueue;
 import github.kasuminova.novaeng.common.util.NEWMachineAssemblyManager;
 import hellfirepvp.modularmachinery.client.ClientScheduler;
 import hellfirepvp.modularmachinery.client.util.DynamicMachineRenderContext;
@@ -114,7 +113,6 @@ public final class MachineAssemblyHandler {
     public void onPlayerLogOut(final PlayerEvent.PlayerLoggedOutEvent event) {
         if (event.player instanceof EntityPlayerMP player) {
             AssemblyConstructionTasks.cancel(player);
-            AutoCraftingQueue.removeQueue(player);
         }
     }
 
@@ -122,7 +120,6 @@ public final class MachineAssemblyHandler {
     public void onPlayerChangeDim(final PlayerEvent.PlayerChangedDimensionEvent event) {
         if (event.player instanceof EntityPlayerMP player) {
             AssemblyConstructionTasks.cancel(player);
-            AutoCraftingQueue.removeQueue(player);
         }
     }
 

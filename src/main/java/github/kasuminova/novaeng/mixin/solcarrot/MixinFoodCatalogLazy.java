@@ -76,7 +76,11 @@ public abstract class MixinFoodCatalogLazy {
             for (int i = 0, size = pendingItems.size(); i < size; i++) {
                 final Item item = pendingItems.get(i);
                 try (Stream<ItemStack> items = getSubItems(item)) {
-                    items.filter(AppleCoreAPI.accessor::isFood).forEachOrdered(result::add);
+                    final var iterator = items.iterator();
+                    while (iterator.hasNext()) {
+                        final ItemStack stack = iterator.next();
+                        if (AppleCoreAPI.accessor.isFood(stack)) result.add(stack);
+                    }
                 }
             }
             final Map<ItemStack, String> names = new Reference2ObjectOpenHashMap<>();

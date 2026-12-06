@@ -1,15 +1,9 @@
 package github.kasuminova.novaeng.common.handler;
 
-import appeng.api.config.SecurityPermissions;
-import appeng.api.networking.IGrid;
-import appeng.api.networking.IGridNode;
-import appeng.api.networking.energy.IEnergyGrid;
-import appeng.api.networking.security.ISecurityGrid;
-import appeng.me.helpers.IGridProxyable;
-import appeng.tile.inventory.AppEngInternalInventory;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.util.inv.AppEngInternalInventory;
 import github.kasuminova.novaeng.common.container.ContainerECalculatorController;
 import github.kasuminova.novaeng.common.item.ecalculator.ECalculatorCell;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorMEChannel;
@@ -27,27 +21,14 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
 import net.minecraftforge.fml.relauncher.Side;
 
+import java.util.Objects;
+
 @SuppressWarnings("MethodMayBeStatic")
 public class ECalculatorEventHandler {
 
     public static final ECalculatorEventHandler INSTANCE = new ECalculatorEventHandler();
 
     public static final int UPDATE_INTERVAL = 10;
-
-    private static boolean canInteract(final EntityPlayer player, final IGridProxyable proxyable) {
-        final IGridNode gn = proxyable.getProxy().getNode();
-        if (gn != null) {
-            final IGrid g = gn.getGrid();
-            final IEnergyGrid eg = g.getCache(IEnergyGrid.class);
-            if (!eg.isNetworkPowered()) {
-                return true;
-            }
-
-            final ISecurityGrid sg = g.getCache(ISecurityGrid.class);
-            return sg.hasPermission(player, SecurityPermissions.BUILD);
-        }
-        return true;
-    }
 
     @SubscribeEvent
     public void onPlayerTick(TickEvent.PlayerTickEvent event) {
@@ -67,7 +48,7 @@ public class ECalculatorEventHandler {
             return;
         }
         ECalculatorController controller = containerECController.getOwner();
-        NovaEngineeringCore.NET_CHANNEL.sendTo(controller.getGuiDataPacket(), player);
+        NovaNetwork.sendToClient(player, controller.getGuiDataPacket());
     }
 
     @SubscribeEvent(priority = EventPriority.LOW)
@@ -95,7 +76,7 @@ public class ECalculatorEventHandler {
         ECalculatorController controller = drive.getController();
         if (controller != null) {
             ECalculatorMEChannel channel = controller.getChannel();
-            if (channel != null && !canInteract(player, channel)) {
+            if (channel != null && !player.canPlayerEdit(event.getPos(), Objects.requireNonNull(event.getFace()), player.getHeldItem(hand))) {
                 player.sendMessage(new TextComponentTranslation("novaeng.ecalculator_cell_drive.player.no_permission"));
                 event.setCanceled(true);
                 return;

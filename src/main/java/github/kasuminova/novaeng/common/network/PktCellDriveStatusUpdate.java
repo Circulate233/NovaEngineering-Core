@@ -1,41 +1,41 @@
 package github.kasuminova.novaeng.common.network;
 
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.core.network.ClientboundPacket;
+import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageCapacity;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.WorldClient;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.math.BlockPos;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
-public class PktCellDriveStatusUpdate implements IMessage, IMessageHandler<PktCellDriveStatusUpdate, IMessage> {
+public class PktCellDriveStatusUpdate extends ClientboundPacket {
 
     private BlockPos pos = null;
-    private boolean writing = false;
+    private boolean writing;
+    private DriveStorageCapacity capacity;
 
     public PktCellDriveStatusUpdate() {
     }
 
-    public PktCellDriveStatusUpdate(final BlockPos pos, final boolean writing) {
+    public PktCellDriveStatusUpdate(final BlockPos pos, final boolean writing, final DriveStorageCapacity capacity) {
         this.pos = pos;
         this.writing = writing;
+        this.capacity = capacity;
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    protected static void processPacket(final PktCellDriveStatusUpdate message) {
-        BlockPos pos = message.pos;
-        boolean writing = message.writing;
+    public void handleClient(Minecraft minecraft) {
+        BlockPos pos = this.pos;
+        boolean writing = this.writing;
         if (pos == null) {
             return;
         }
 
-        WorldClient world = Minecraft.getMinecraft().world;
+        WorldClient world = minecraft.world;
         if (world == null) {
             return;
         }
@@ -43,32 +43,21 @@ public class PktCellDriveStatusUpdate implements IMessage, IMessageHandler<PktCe
         if (!(te instanceof EStorageCellDrive drive)) {
             return;
         }
-        drive.setWriting(writing);
-        drive.markForUpdate();
+        drive.applyDisplayState(writing, this.capacity);
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
-        try {
-            pos = BlockPos.fromLong(buf.readLong());
-            writing = buf.readBoolean();
-        } catch (Exception e) {
-            NovaEngineeringCore.log.error("PktCellDriveStatusUpdate read failed.", e);
-        }
+    protected void read(final ByteBuf buf) {
+        pos = BlockPos.fromLong(buf.readLong());
+        writing = buf.readBoolean();
+        capacity = DriveStorageCapacity.values()[buf.readUnsignedByte()];
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeLong(pos.toLong());
         buf.writeBoolean(writing);
-    }
-
-    @Override
-    public IMessage onMessage(final PktCellDriveStatusUpdate message, final MessageContext ctx) {
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            processPacket(message);
-        }
-        return null;
+        buf.writeByte(capacity.ordinal());
     }
 
 }

@@ -1,16 +1,10 @@
 package github.kasuminova.novaeng.common.tile.ecotech.efabricator;
 
-import appeng.api.AEApi;
-import appeng.api.config.Actionable;
-import appeng.api.config.PowerMultiplier;
-import appeng.api.networking.energy.IEnergyGrid;
-import appeng.api.storage.channels.IItemStorageChannel;
-import appeng.api.storage.data.IAEItemStack;
-import appeng.api.storage.data.IItemList;
-import appeng.me.GridAccessException;
-import appeng.util.Platform;
-import appeng.util.item.ItemList;
-import github.kasuminova.mmce.client.util.ItemStackUtils;
+import ae2.api.config.Actionable;
+import ae2.api.config.PowerMultiplier;
+import ae2.api.stacks.GenericStack;
+import ae2.api.stacks.KeyCounter;
+import ae2.api.storage.StorageHelper;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.client.util.BlockModelHider;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.BlockEFabricatorController;
@@ -23,10 +17,8 @@ import github.kasuminova.novaeng.common.util.MachineCoolants;
 import hellfirepvp.modularmachinery.client.ClientProxy;
 import hellfirepvp.modularmachinery.common.machine.IOType;
 import hellfirepvp.modularmachinery.common.machine.MachineRegistry;
-import hellfirepvp.modularmachinery.common.util.ItemUtils;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.block.Block;
-import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
 import net.minecraft.util.ResourceLocation;
@@ -38,6 +30,7 @@ import net.minecraftforge.fml.common.FMLCommonHandler;
 
 import javax.annotation.Nullable;
 import java.util.List;
+import java.util.Objects;
 
 public final class EFabricatorController extends EPartController<EFabricatorPart> {
     public static final int MAX_COOLANT_CACHE = 100000;
@@ -48,8 +41,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         new BlockPos(-1, 1, 0), new BlockPos(-1, 0, 0), new BlockPos(-1, -1, 0), new BlockPos(-1, 1, 1), new BlockPos(-1, 0, 1), new BlockPos(-1, -1, 1));
     private final ObjectArrayList<IFluidHandler> coolantInputHandlers = new ObjectArrayList<>();
     private final ObjectArrayList<IFluidHandler> coolantOutputHandlers = new ObjectArrayList<>();
-    private final IItemStorageChannel itemChannel = AEApi.instance().storage().getStorageChannel(IItemStorageChannel.class);
-    private IItemList<IAEItemStack> outputBuffer = new ItemList();
+    private final KeyCounter outputBuffer = new KeyCounter();
     private double energyConsumePerTick = 64.0;
     private EFabricatorMEChannel channel;
     private int length;
@@ -66,7 +58,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     private volatile boolean guiDataDirty;
 
     public EFabricatorController() {
-        this.workMode = WorkMode.SEMI_SYNC;
+        this.workMode = WorkMode.SYNC;
     }
 
     public EFabricatorController(final ResourceLocation machine) {
@@ -109,16 +101,8 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         return this.coolantOutputHandlers;
     }
 
-    public IItemStorageChannel getItemChannel() {
-        return this.itemChannel;
-    }
-
-    public IItemList<IAEItemStack> getOutputBuffer() {
-        return this.outputBuffer;
-    }
-
-    public void setOutputBuffer(final IItemList<IAEItemStack> buffer) {
-        this.outputBuffer = buffer;
+    public KeyCounter getOutputBuffer() {
+        return outputBuffer;
     }
 
     @Nullable
@@ -250,7 +234,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
 
     @Override
     public boolean onSyncTick() {
-        if (this.channel == null || !this.channel.getProxy().isActive()) {
+        if (this.channel == null || !this.channel.getMainNode().isActive()) {
             this.tickExecutor = null;
             return false;
         }
@@ -263,11 +247,11 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         this.clearOutputBuffer();
         this.supplyWorkerPower();
         this.supplyCoolantCache();
-        return true;
+        runWorkers();
+        return false;
     }
 
-    @Override
-    public void onAsyncTick() {
+    private void runWorkers() {
         this.updateGUIDataPacket();
         final long previous = this.totalCrafted;
         final var workers = this.getWorkers();
@@ -334,33 +318,38 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         }
     }
 
+    double drawPower(double amount) {
+        var grid = channel.getMainNode().getGrid();
+        return grid == null ? 0 : grid.getEnergyService().extractAEPower(amount, Actionable.MODULATE, PowerMultiplier.CONFIG);
+    }
+
     public void supplyWorkerPower() {
-        final IEnergyGrid energy;
-        try {
-            energy = this.channel.getProxy().getEnergy();
-        } catch (final GridAccessException ignored) {
-            return;
-        }
+        var grid = channel.getMainNode().getGrid();
+        if (grid == null) return;
+        var energy = grid.getEnergyService();
         final List<EFabricatorWorker> workers = this.getWorkers();
         for (int index = 0; index < workers.size(); index++) {
             final var worker = workers.get(index);
             if (worker.getEnergyCache() < worker.getMaxEnergyCache()) {
-                worker.supplyEnergy((int) energy.extractAEPower(worker.getMaxEnergyCache() - worker.getEnergyCache(),
+                worker.supplyEnergy(energy.extractAEPower(worker.getMaxEnergyCache() - worker.getEnergyCache(),
                     Actionable.MODULATE, PowerMultiplier.CONFIG));
             }
         }
     }
 
     public void clearOutputBuffer() {
-        try {
-            final var proxy = this.channel.getProxy();
-            final var inventory = proxy.getStorage().getInventory(this.itemChannel);
-            for (final var stack : this.outputBuffer) {
-                final var remainder = Platform.poweredInsert(proxy.getEnergy(), inventory, stack.copy(), this.channel.getSource());
-                stack.setStackSize(remainder == null ? 0 : remainder.getStackSize());
+        var grid = channel.getMainNode().getGrid();
+        if (grid == null) return;
+        for (var entry : outputBuffer) {
+            long amount = entry.getLongValue();
+            long inserted = StorageHelper.poweredInsert(grid.getEnergyService(), grid.getStorageService().getInventory(),
+                entry.getKey(), amount, channel.getSource());
+            if (inserted != 0) {
+                outputBuffer.set(entry.getKey(), amount - inserted);
+                markChunkDirty();
             }
-        } catch (final GridAccessException ignored) {
         }
+        outputBuffer.removeZeros();
     }
 
     @Override
@@ -386,8 +375,8 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
 
     @Override
     public void onAddPart(final EFabricatorPart part) {
-        if (part instanceof EFabricatorMEChannel channel) {
-            this.channel = channel;
+        if (part instanceof EFabricatorMEChannel meChannel) {
+            this.channel = meChannel;
         }
     }
 
@@ -464,43 +453,26 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         if (this.energyConsumePerTick != drain) {
             this.energyConsumePerTick = drain;
             if (this.channel != null) {
-                this.channel.getProxy().setIdlePowerUsage(drain);
+                this.channel.getMainNode().setIdlePowerUsage(drain);
             }
         }
     }
 
-    public boolean insertPattern(final ItemStack stack) {
-        final List<EFabricatorPatternBus> buses = this.getPatternBuses();
-        for (int index = 0; index < buses.size(); index++) {
-            final var bus = buses.get(index);
-            final var inventory = bus.getPatterns();
-            for (int i = 0; i < inventory.getSlots(); i++) {
-                if (inventory.getStackInSlot(i).isEmpty()) {
-                    inventory.setStackInSlot(i, ItemUtils.copyStackWithSize(stack, 1));
-                    return true;
-                }
-            }
-        }
-        return false;
+    public long queueSpace() {
+        long free = 0;
+        for (var worker : getWorkers()) free += Math.max(0, worker.getRemainingSpace());
+        return free;
     }
 
-    public boolean offerWork(final CraftWork work) {
-        boolean success = false;
-        final List<EFabricatorWorker> workers = this.getWorkers();
-        for (int index = 0; index < workers.size(); index++) {
-            final var worker = workers.get(index);
-            if (!worker.isFull()) {
-                worker.offerWork(work.split(worker.getRemainingSpace()));
-                success = true;
-                if (work.getSize() < 1) {
-                    break;
-                }
-            }
+    public boolean offerWork(List<CraftWork> jobs) {
+        if (queueSpace() < jobs.size()) return false;
+        int index = 0;
+        for (var worker : getWorkers()) {
+            while (worker.getRemainingSpace() > 0 && index < jobs.size()) worker.offerWork(jobs.get(index++));
+            if (index == jobs.size()) break;
         }
-        if (success && this.activeCooling && !this.speedupApplied) {
-            this.convertOverflowParallelismToWorkDelay(this.parallelism);
-        }
-        return success;
+        if (activeCooling && !speedupApplied) convertOverflowParallelismToWorkDelay(parallelism);
+        return true;
     }
 
     public boolean isQueueFull() {
@@ -563,7 +535,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     public int getEnergyStored() {
         int total = 0;
         final List<EFabricatorWorker> workers = this.getWorkers();
-        for (int index = 0; index < workers.size(); index++) total += workers.get(index).getEnergyCache();
+        for (int index = 0; index < workers.size(); index++) total += (int) workers.get(index).getEnergyCache();
         return total;
     }
 
@@ -659,10 +631,10 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         this.setOverclocked(tag.getBoolean("overclock"));
         this.setActiveCooling(tag.getBoolean("activeCooling"));
         this.coolantCache = tag.getInteger("coolantCache");
-        this.outputBuffer = new ItemList();
-        final NBTTagList items = tag.getTagList("outputBuffer", Constants.NBT.TAG_COMPOUND);
-        for (int i = 0; i < items.tagCount(); i++) {
-            this.outputBuffer.add(this.itemChannel.createStack(ItemStackUtils.readNBTOversize(items.getCompoundTagAt(i))));
+        outputBuffer.clear();
+        for (var stack : GenericStack.readList(tag.getTagList("outputBuffer", Constants.NBT.TAG_COMPOUND))) {
+            Objects.requireNonNull(stack, "Invalid EFabricator output in saved data");
+            outputBuffer.add(stack.what(), stack.amount());
         }
         this.loaded = previouslyLoaded;
         if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
@@ -678,11 +650,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         tag.setBoolean("activeCooling", this.activeCooling);
         tag.setInteger("coolantCache", this.coolantCache);
         final NBTTagList items = new NBTTagList();
-        synchronized (this.outputBuffer) {
-            for (final var stack : this.outputBuffer) {
-                items.appendTag(ItemStackUtils.writeNBTOversize(stack.getCachedItemStack(stack.getStackSize())));
-            }
-        }
+        outputBuffer.forEach((key, amount) -> items.appendTag(GenericStack.writeTag(new GenericStack(key, amount))));
         tag.setTag("outputBuffer", items);
     }
 }

@@ -1,24 +1,19 @@
 package github.kasuminova.novaeng.common.assembly;
 
-import appeng.api.AEApi;
-import appeng.api.config.Actionable;
-import appeng.api.networking.IGrid;
-import appeng.api.networking.crafting.ICraftingGrid;
-import appeng.api.networking.storage.IStorageGrid;
-import appeng.api.storage.IMEMonitor;
-import appeng.api.storage.channels.IFluidStorageChannel;
-import appeng.api.storage.channels.IItemStorageChannel;
-import appeng.api.storage.data.IAEFluidStack;
-import appeng.api.storage.data.IAEItemStack;
-import appeng.api.storage.data.IAEStack;
-import appeng.fluids.util.AEFluidStack;
-import appeng.me.helpers.PlayerSource;
-import appeng.util.item.AEItemStack;
-import com.circulation.random_complement.common.util.MEHandler;
-import com.glodblock.github.common.item.fake.FakeFluids;
-import com.glodblock.github.common.item.fake.FakeItemRegister;
-import com.glodblock.github.common.item.ItemFluidPacket;
-import github.kasuminova.novaeng.common.util.AutoCraftingQueue;
+import ae2.api.config.Actionable;
+import ae2.api.implementations.items.WirelessTerminalApi;
+import ae2.api.networking.IGrid;
+import ae2.api.networking.crafting.ICraftingService;
+import ae2.api.stacks.AEFluidKey;
+import ae2.api.stacks.AEItemKey;
+import ae2.api.stacks.AEKey;
+import ae2.api.stacks.GenericStack;
+import ae2.api.storage.MEStorage;
+import ae2.container.implementations.ContainerCraftConfirm;
+import ae2.crafting.TemporaryPseudoCraftingProvider;
+import ae2.items.misc.GenericResourcePackageItem;
+import ae2.me.helpers.PlayerSource;
+import github.kasuminova.novaeng.common.item.ItemMachineAssemblyTool;
 import hellfirepvp.modularmachinery.common.util.BlockArray.BlockInformation;
 import hellfirepvp.modularmachinery.common.util.ItemUtils;
 import ink.ikx.mmce.common.utils.FluidUtils;
@@ -29,7 +24,6 @@ import it.unimi.dsi.fastutil.objects.Object2IntLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
-import it.unimi.dsi.fastutil.objects.ObjectArrayFIFOQueue;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectIterator;
 import it.unimi.dsi.fastutil.objects.Reference2IntLinkedOpenHashMap;
@@ -51,18 +45,19 @@ import net.minecraft.util.text.TextComponentTranslation;
 import net.minecraft.world.WorldServer;
 import net.minecraftforge.fluids.FluidStack;
 import net.minecraftforge.fluids.FluidUtil;
+import net.minecraftforge.fluids.IFluidBlock;
+import net.minecraftforge.fluids.capability.CapabilityFluidHandler;
+import net.minecraftforge.fluids.capability.IFluidHandlerItem;
 import net.minecraftforge.items.CapabilityItemHandler;
 import net.minecraftforge.items.IItemHandlerModifiable;
 import net.minecraftforge.items.ItemHandlerHelper;
 import net.minecraftforge.items.wrapper.PlayerInvWrapper;
 import net.minecraftforge.items.wrapper.PlayerMainInvWrapper;
-import net.minecraftforge.fluids.IFluidBlock;
-import net.minecraftforge.fluids.capability.CapabilityFluidHandler;
-import net.minecraftforge.fluids.capability.IFluidHandlerItem;
 
 import javax.annotation.Nullable;
 import java.util.Arrays;
 import java.util.List;
+import java.util.Objects;
 
 /**
  * A construction's material plan and one reusable placement transaction.
@@ -77,21 +72,20 @@ final class AssemblyMaterials {
     private final Reference2ObjectOpenHashMap<BlockInformation, Recipe> recipes = new Reference2ObjectOpenHashMap<>();
     private final Reference2ObjectOpenHashMap<IBlockState, Option> options = new Reference2ObjectOpenHashMap<>();
     private final Reference2ObjectOpenHashMap<Item, ItemKey> indexedItems = new Reference2ObjectOpenHashMap<>();
-    private final Object2ObjectOpenHashMap<IAEFluidStack, FluidMaterial> fluidKeys = new Object2ObjectOpenHashMap<>();
+    private final Object2ObjectOpenHashMap<AEFluidKey, FluidMaterial> fluidKeys = new Object2ObjectOpenHashMap<>();
     private final FluidPlan fluids = new FluidPlan();
     private int scan;
     private boolean meResolved;
     private IGrid grid;
     private PlayerSource source;
-    private IMEMonitor<IAEItemStack> meItems;
-    private IMEMonitor<IAEFluidStack> meFluids;
+    private MEStorage storage;
+    private WirelessTerminalApi.TerminalContext terminal;
     private Preflight preflight;
     private MissingReport report;
     private IBlockState reservedState;
     private int itemSlot = -1;
     private ItemStack itemDebited = ItemStack.EMPTY;
-    private IAEItemStack meItemDebited;
-    private IAEFluidStack meFluidDebited;
+    private GenericStack meDebited;
     private boolean fluidPlanReady;
     private int fluidSlotsWritten;
     private AssemblyDrops drops;
@@ -163,26 +157,8 @@ final class AssemblyMaterials {
         return cached;
     }
 
-    private Option option(final IBlockState state) {
-        final var liquid = state.getBlock() instanceof IFluidBlock block ? block.getFluid() : null;
-        final FluidStack fluid = liquid == null ? FluidUtils.getFluidStackFromBlockState(state) : new FluidStack(liquid, 1000);
-        if (fluid != null) {
-            // The same fluid may occur under several states or descriptors.
-            final var key = AEFluidStack.fromFluidStack(fluid);
-            var material = fluidKeys.computeIfAbsent(key, ignored -> new FluidMaterial(fluid, key));
-            return new Option(state, null, material);
-        }
-        if (state.getBlock() == Blocks.AIR) return new Option(state, null, null);
-        final var stack = StackUtils.getStackFromBlockState(state);
-        if (stack.isEmpty()) return new Option(state, null, null);
-        var material = indexedItems.get(stack.getItem());
-        while (material != null && !ItemUtils.matchStacks(stack, material.stack)) material = material.next;
-        if (material == null) {
-            material = new ItemKey(stack);
-            material.ae = usingAE ? AEItemStack.fromItemStack(stack) : null;
-            material.next = indexedItems.put(stack.getItem(), material);
-        }
-        return new Option(state, material, null);
+    private static ItemStack recoveryStack(AEKey key, long amount) {
+        return key instanceof AEItemKey item ? item.toStack(Math.toIntExact(amount)) : GenericResourcePackageItem.wrap(key, amount);
     }
 
     private static long stateKey(final IBlockState state) {
@@ -243,14 +219,36 @@ final class AssemblyMaterials {
         return true;
     }
 
+    private Option option(final IBlockState state) {
+        final var liquid = state.getBlock() instanceof IFluidBlock block ? block.getFluid() : null;
+        final FluidStack fluid = liquid == null ? FluidUtils.getFluidStackFromBlockState(state) : new FluidStack(liquid, 1000);
+        if (fluid != null) {
+            // The same fluid may occur under several states or descriptors.
+            final var key = AEFluidKey.of(fluid);
+            var material = fluidKeys.computeIfAbsent(key, ignored -> new FluidMaterial(fluid, key));
+            return new Option(state, null, material);
+        }
+        if (state.getBlock() == Blocks.AIR) return new Option(state, null, null);
+        final var stack = StackUtils.getStackFromBlockState(state);
+        if (stack.isEmpty()) return new Option(state, null, null);
+        var material = indexedItems.get(stack.getItem());
+        while (material != null && !ItemUtils.matchStacks(stack, material.stack)) material = material.next;
+        if (material == null) {
+            material = new ItemKey(stack);
+            material.ae = usingAE ? AEItemKey.of(stack) : null;
+            material.next = indexedItems.put(stack.getItem(), material);
+        }
+        return new Option(state, material, null);
+    }
+
     void refresh() {
         scan++;
         hotbarAndStorage.refresh();
         meResolved = false;
         grid = null;
         source = null;
-        meItems = null;
-        meFluids = null;
+        storage = null;
+        terminal = null;
         if (preflight != null) preflight.availableME.clear();
         if (report != null) {
             report.preview.availableME.clear();
@@ -262,26 +260,11 @@ final class AssemblyMaterials {
         if (meResolved) return;
         meResolved = true;
         if (!usingAE) return;
-        final var terminal = MEHandler.getTerminalGuiObject(player);
-        final var node = terminal == null ? null : terminal.getActionableNode();
-        grid = node == null ? null : node.getGrid();
-        if (grid == null) return;
-        final IStorageGrid storage = grid.getCache(IStorageGrid.class);
-        final var channels = AEApi.instance().storage();
-        meItems = storage.getInventory(channels.getStorageChannel(IItemStorageChannel.class));
-        meFluids = storage.getInventory(channels.getStorageChannel(IFluidStorageChannel.class));
-        source = new PlayerSource(player, terminal);
-    }
-
-    private long simulate(final IAEStack<?> key, final long amount) {
-        resolveME();
-        return key instanceof IAEItemStack item ? available(meItems, item, amount) : available(meFluids, (IAEFluidStack) key, amount);
-    }
-
-    private <T extends IAEStack<T>> long available(@Nullable final IMEMonitor<T> monitor, final T key, final long amount) {
-        if (monitor == null) return 0;
-        final var accessible = monitor.extractItems(key.copy().setStackSize(amount), Actionable.SIMULATE, source);
-        return accessible == null || !key.equals(accessible) ? 0 : Math.clamp(accessible.getStackSize(), 0L, amount);
+        terminal = WirelessTerminalApi.findUsableWirelessTermOfPlayer(player, context -> context.node().isActive());
+        if (terminal == null) return;
+        grid = terminal.node().grid();
+        storage = grid.getStorageService().getInventory();
+        source = new PlayerSource(player, terminal.actionHost());
     }
 
     @Nullable
@@ -332,45 +315,14 @@ final class AssemblyMaterials {
             inventory.markDirty();
             return true;
         }
-        if (collectFluid(hotbarAndStorage, option.fluid.stack) != 0) return false;
+        if (collectFluid(hotbarAndStorage, Objects.requireNonNull(option.fluid).stack) != 0) return false;
         writeFluidSlots();
         return true;
     }
 
-    private boolean takeME(final Option option) {
+    private long simulate(AEKey key, long amount) {
         resolveME();
-        if (option.item != null) {
-            if (meItems == null) return false;
-            clearFluidPlan();
-            meItemDebited = meItems.extractItems(option.item.ae, Actionable.MODULATE, source);
-            if (meItemDebited != null && meItemDebited.getStackSize() == 1 && option.item.ae.equals(meItemDebited))
-                return true;
-            refund();
-            return false;
-        }
-        if (meFluids == null) return false;
-        final var fluid = option.fluid;
-        final int remaining = collectFluid(hotbarAndStorage, fluid.stack);
-        if (remaining != 0) {
-            final var request = remaining == fluid.stack.amount ? fluid.ae : fluid.ae.copy().setStackSize(remaining);
-            var found = meFluids.extractItems(request, Actionable.SIMULATE, source);
-            if (found == null || found.getStackSize() < remaining) {
-                return false;
-            }
-            meFluidDebited = meFluids.extractItems(request, Actionable.MODULATE, source);
-            if (meFluidDebited == null || meFluidDebited.getStackSize() != remaining || !fluid.ae.equals(meFluidDebited)) {
-                refund();
-                return false;
-            }
-        }
-        for (int i = 0; i < fluids.edits; i++) {
-            if (hotbarAndStorage.get(fluids.slots[i]) != fluids.before[i]) {
-                refund();
-                return false;
-            }
-        }
-        writeFluidSlots();
-        return true;
+        return storage == null ? 0 : storage.extract(key, amount, Actionable.SIMULATE, source);
     }
 
     private void writeFluidSlots() {
@@ -403,6 +355,37 @@ final class AssemblyMaterials {
         }
     }
 
+    private boolean takeME(final Option option) {
+        resolveME();
+        if (option.item != null) {
+            if (storage == null) return false;
+            clearFluidPlan();
+            if (storage.extract(option.item.ae, 1, Actionable.MODULATE, source) == 0) return false;
+            meDebited = new GenericStack(option.item.ae, 1);
+            return true;
+        }
+        if (storage == null) return false;
+        var fluid = Objects.requireNonNull(option.fluid);
+        int remaining = collectFluid(hotbarAndStorage, fluid.stack);
+        if (remaining != 0) {
+            if (storage.extract(fluid.ae, remaining, Actionable.SIMULATE, source) < remaining) return false;
+            long extracted = storage.extract(fluid.ae, remaining, Actionable.MODULATE, source);
+            if (extracted > 0) meDebited = new GenericStack(fluid.ae, extracted);
+            if (extracted != remaining) {
+                refund();
+                return false;
+            }
+        }
+        for (int i = 0; i < fluids.edits; i++) {
+            if (hotbarAndStorage.get(fluids.slots[i]) != fluids.before[i]) {
+                refund();
+                return false;
+            }
+        }
+        writeFluidSlots();
+        return true;
+    }
+
     private void refundLocal() {
         if (!itemDebited.isEmpty()) {
             give(hotbarAndStorage.insert(itemSlot, itemDebited));
@@ -415,7 +398,7 @@ final class AssemblyMaterials {
                 hotbarAndStorage.set(slot, fluids.before[i]);
             } else {
                 // An event changed the slot after payment. Return the liquid without replacing its new contents.
-                give(FakeFluids.packFluid2Packet(new FluidStack(fluids.drained, fluids.amounts[i])));
+                give(GenericResourcePackageItem.wrap(Objects.requireNonNull(AEFluidKey.of(fluids.drained)), fluids.amounts[i]));
                 for (int j = fluids.returnStarts[i], end = fluids.returnStarts[i + 1]; j < end; j++)
                     give(fluids.returned.get(j));
             }
@@ -424,17 +407,9 @@ final class AssemblyMaterials {
     }
 
     private void refundME() {
-        try {
-            if (meItemDebited != null && meItemDebited.getStackSize() > 0) {
-                final var left = meItems.injectItems(meItemDebited, Actionable.MODULATE, source);
-                if (left != null) give(left.createItemStack());
-            }
-        } finally {
-            if (meFluidDebited != null && meFluidDebited.getStackSize() > 0) {
-                final var left = meFluids.injectItems(meFluidDebited, Actionable.MODULATE, source);
-                if (left != null) give(FakeFluids.packFluid2Packet(left.getFluidStack()));
-            }
-        }
+        if (meDebited == null) return;
+        long left = meDebited.amount() - storage.insert(meDebited.what(), meDebited.amount(), Actionable.MODULATE, source);
+        if (left > 0) give(recoveryStack(meDebited.what(), left));
     }
 
     private void give(final ItemStack stack) {
@@ -457,16 +432,11 @@ final class AssemblyMaterials {
     ItemStack recover(final ItemStack stack) {
         if (stack.isEmpty()) return stack;
         resolveME();
-        if (ItemFluidPacket.isFluidPacket(stack)) {
-            final FluidStack fluid = FakeItemRegister.getStack(stack);
-            if (fluid != null && meFluids != null) {
-                final var left = meFluids.injectItems(AEFluidStack.fromFluidStack(fluid), Actionable.MODULATE, source);
-                if (left == null) return ItemStack.EMPTY;
-                return recoverInventory(player, FakeFluids.packFluid2Packet(left.getFluidStack()));
-            }
-        } else if (meItems != null) {
-            final var left = meItems.injectItems(AEItemStack.fromItemStack(stack), Actionable.MODULATE, source);
-            return left == null ? ItemStack.EMPTY : recoverInventory(player, left.createItemStack());
+        if (storage != null) {
+            var resource = Objects.requireNonNull(GenericStack.fromItemStack(stack));
+            long accepted = storage.insert(resource.what(), resource.amount(), Actionable.MODULATE, source);
+            if (accepted == resource.amount()) return ItemStack.EMPTY;
+            return recoverInventory(player, recoveryStack(resource.what(), resource.amount() - accepted));
         }
         return recoverInventory(player, stack);
     }
@@ -474,9 +444,8 @@ final class AssemblyMaterials {
     void recoverFluid(final FluidStack fluid) {
         resolveME();
         int remaining = fluid.amount;
-        if (meFluids != null) {
-            final var left = meFluids.injectItems(AEFluidStack.fromFluidStack(fluid), Actionable.MODULATE, source);
-            remaining = left == null ? 0 : (int) left.getStackSize();
+        if (storage != null) {
+            remaining -= Math.toIntExact(storage.insert(Objects.requireNonNull(AEFluidKey.of(fluid)), remaining, Actionable.MODULATE, source));
         }
         final var inventory = new PlayerInvWrapper(player.inventory);
         for (int slot = 0; slot < inventory.getSlots() && remaining > 0; slot++) {
@@ -488,7 +457,7 @@ final class AssemblyMaterials {
                     remaining = fillRecovered(writable, inner, fluid, remaining);
         }
         if (remaining > 0)
-            retain(recoverInventory(player, FakeFluids.packFluid2Packet(new FluidStack(fluid, remaining))));
+            retain(recoverInventory(player, GenericResourcePackageItem.wrap(Objects.requireNonNull(AEFluidKey.of(fluid)), remaining)));
         player.inventory.markDirty();
     }
 
@@ -515,8 +484,7 @@ final class AssemblyMaterials {
     private void resetPayment() {
         itemSlot = -1;
         itemDebited = ItemStack.EMPTY;
-        meItemDebited = null;
-        meFluidDebited = null;
+        meDebited = null;
         fluidSlotsWritten = 0;
         clearFluidPlan();
     }
@@ -589,25 +557,13 @@ final class AssemblyMaterials {
     private record Option(IBlockState state, @Nullable ItemKey item, @Nullable FluidMaterial fluid) {
     }
 
-    private static final class FluidMaterial {
-        final FluidStack stack;
-        final IAEFluidStack ae;
-        private IAEItemStack dropKey;
+    private record FluidMaterial(FluidStack stack, AEFluidKey ae) {
 
-        FluidMaterial(final FluidStack stack, final IAEFluidStack ae) {
-            this.stack = stack;
-            this.ae = ae;
-        }
-
-        IAEItemStack dropKey() {
-            if (dropKey == null) dropKey = FakeFluids.packFluid2AEDrops(ae);
-            return dropKey;
-        }
     }
 
     private static final class ItemKey {
         private final ItemStack stack;
-        private IAEItemStack ae;
+        private AEItemKey ae;
         private ItemKey next;
         private int slot = -1;
         private int checkedScan = -1;
@@ -643,10 +599,10 @@ final class AssemblyMaterials {
         private ObjectIterator<Reference2IntMap.Entry<FluidMaterial>> liquidEntries;
         private ObjectIterator<Reference2IntMap.Entry<Recipe>> alternativeEntries;
         private IGrid craftGrid;
-        private ICraftingGrid crafting;
-        private Object2IntLinkedOpenHashMap<IAEItemStack> quantities;
-        private ObjectIterator<Object2IntMap.Entry<IAEItemStack>> craftEntries;
-        private ObjectArrayFIFOQueue<ItemStack> queue;
+        private ICraftingService crafting;
+        private Object2IntLinkedOpenHashMap<AEKey> quantities;
+        private ObjectIterator<Object2IntMap.Entry<AEKey>> craftEntries;
+        private List<GenericStack> queue;
         private Recipe choice;
         private ITextComponent line;
         private int choiceIndex, choiceCount, unavailable;
@@ -680,7 +636,7 @@ final class AssemblyMaterials {
                 if (autoCraft) {
                     resolveME();
                     craftGrid = grid;
-                    if (craftGrid != null) crafting = craftGrid.getCache(ICraftingGrid.class);
+                    if (craftGrid != null) crafting = craftGrid.getCraftingService();
                 }
                 player.sendMessage(new TextComponentTranslation("message.assembly.tip.required"));
                 return false;
@@ -699,7 +655,7 @@ final class AssemblyMaterials {
                 final int blocks = entry.getIntValue();
                 final int amount = liquidShortage(key, blocks, true);
                 player.sendMessage(liquidLine(key, amount));
-                if (crafting != null) offer(key.dropKey(), amount);
+                if (crafting != null) offer(key.ae, amount);
                 return false;
             }
             if (choice != null) {
@@ -722,17 +678,18 @@ final class AssemblyMaterials {
             if (quantities == null) return true;
             if (craftEntries == null) {
                 craftEntries = quantities.object2IntEntrySet().fastIterator();
-                queue = new ObjectArrayFIFOQueue<>();
+                queue = new ObjectArrayList<>();
             }
             if (craftEntries.hasNext()) {
                 final var entry = craftEntries.next();
-                final var stack = entry.getKey().createItemStack();
-                stack.setCount(entry.getIntValue());
-                queue.enqueue(stack);
+                queue.add(new GenericStack(entry.getKey(), entry.getIntValue()));
                 return false;
             }
             resolveME();
-            if (grid == craftGrid) AutoCraftingQueue.setQueueAndStrat(queue, player);
+            if (grid == craftGrid && terminal != null) {
+                var order = new TemporaryPseudoCraftingProvider(queue, List.of(new GenericStack(AEItemKey.of(ItemMachineAssemblyTool.INSTANCE), 1)));
+                ContainerCraftConfirm.openWithBatchCrafting(terminal.actionHost(), player, terminal.locator(), queue, order);
+            }
             return true;
         }
 
@@ -754,15 +711,14 @@ final class AssemblyMaterials {
                 if (display) append(itemLine(option.item, choiceCount));
                 if (auto) chosen = offer(option.item.ae, choiceCount);
             } else {
-                final var key = option.fluid;
+                final var key = Objects.requireNonNull(option.fluid);
                 final int amount = liquidShortage(key, choiceCount, false);
                 if (display) append(liquidLine(key, amount));
-                if (auto && offer(key.dropKey(), amount)) {
+                if (auto && offer(key.ae, amount)) {
                     liquidShortage(key, choiceCount, true);
                     chosen = true;
                 }
             }
-            return;
         }
 
         private int liquidShortage(final FluidMaterial key, final int blocks, final boolean consumeCredit) {
@@ -780,8 +736,8 @@ final class AssemblyMaterials {
             return (int) (required - used);
         }
 
-        private boolean offer(@Nullable final IAEItemStack key, final int amount) {
-            if (crafting == null || key == null || crafting.getCraftingFor(key, null, 0, player.world).isEmpty())
+        private boolean offer(@Nullable final AEKey key, final int amount) {
+            if (crafting == null || key == null || !crafting.isCraftable(key))
                 return false;
             if (quantities == null) quantities = new Object2IntLinkedOpenHashMap<>(4);
             quantities.addTo(key, amount);
@@ -808,9 +764,9 @@ final class AssemblyMaterials {
 
     private final class Preflight {
         private static final long NOT_QUOTED = Long.MIN_VALUE;
-        private final Object2LongOpenHashMap<IAEStack<?>> debitedME = new Object2LongOpenHashMap<>();
-        private final Object2LongOpenHashMap<IAEStack<?>> availableME = new Object2LongOpenHashMap<>();
-        private final Object2LongOpenHashMap<IAEStack<?>> requestedME = new Object2LongOpenHashMap<>();
+        private final Object2LongOpenHashMap<AEKey> debitedME = new Object2LongOpenHashMap<>();
+        private final Object2LongOpenHashMap<AEKey> availableME = new Object2LongOpenHashMap<>();
+        private final Object2LongOpenHashMap<AEKey> requestedME = new Object2LongOpenHashMap<>();
         private final Reference2IntOpenHashMap<ItemKey> itemStock = new Reference2IntOpenHashMap<>();
         private MissingReport missing;
         private final ItemStack[] originals = hotbarAndStorage.toArray(ItemStack[]::new);
@@ -899,14 +855,14 @@ final class AssemblyMaterials {
             }
         }
 
-        boolean takeFromME(@Nullable final IAEStack<?> key, final int amount) {
+        boolean takeFromME(@Nullable final AEKey key, final int amount) {
             if (key == null) return false;
             final long total = debitedME.getLong(key) + amount;
             final long known = availableME.getOrDefault(key, NOT_QUOTED);
             long limit = known == NOT_QUOTED ? 0L : Math.abs(known);
             // A negative entry is a fully supplied quote. The confirmed quantity can grow on demand.
             if (known == NOT_QUOTED || known < 0 && total > limit) {
-                final long quote = Math.max(total * 2, key.isItem() ? 64 : 64_000);
+                final long quote = Math.max(total * 2, key instanceof AEItemKey ? 64 : 64_000);
                 requestedME.put(key, Math.max(requestedME.getLong(key), quote));
                 limit = simulate(key, quote);
                 availableME.put(key, limit == quote ? -quote : limit);

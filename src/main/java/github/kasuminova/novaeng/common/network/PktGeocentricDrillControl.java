@@ -1,15 +1,14 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ServerboundPacket;
 import github.kasuminova.novaeng.common.container.ContainerGeocentricDrill;
 import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
 import io.netty.buffer.ByteBuf;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
+import net.minecraft.entity.player.EntityPlayerMP;
+import net.minecraft.network.PacketBuffer;
 
-import java.nio.charset.StandardCharsets;
 
-public class PktGeocentricDrillControl implements IMessage, IMessageHandler<PktGeocentricDrillControl, IMessage> {
+public class PktGeocentricDrillControl extends ServerboundPacket {
 
     private Type type;
     private int depth;
@@ -29,38 +28,35 @@ public class PktGeocentricDrillControl implements IMessage, IMessageHandler<PktG
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         type = Type.VALUES[buf.readByte()];
         if (type == Type.SET_TARGET_DEPTH) {
             depth = buf.readShort();
         } else if (type == Type.ADD_ACCELERATE_ORE || type == Type.REMOVE_ACCELERATE_ORE) {
-            byte len = buf.readByte();
-            accelerateOre = buf.readCharSequence(len, StandardCharsets.UTF_8).toString();
+            accelerateOre = new PacketBuffer(buf).readString(Short.MAX_VALUE);
         }
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeByte(type.ordinal());
         if (type == Type.SET_TARGET_DEPTH) {
             buf.writeShort(depth);
         } else if (type == Type.ADD_ACCELERATE_ORE || type == Type.REMOVE_ACCELERATE_ORE) {
-            buf.writeByte(accelerateOre.length());
-            buf.writeCharSequence(accelerateOre, StandardCharsets.UTF_8);
+            new PacketBuffer(buf).writeString(accelerateOre);
         }
     }
 
     @Override
-    public IMessage onMessage(final PktGeocentricDrillControl message, final MessageContext ctx) {
-        if (ctx.getServerHandler().player.openContainer instanceof ContainerGeocentricDrill containerGeocentricDrill) {
+    public void handleServer(EntityPlayerMP player) {
+        if (player.openContainer instanceof ContainerGeocentricDrill containerGeocentricDrill) {
             GeocentricDrillController drill = containerGeocentricDrill.getOwner();
-            switch (message.type) {
-                case SET_TARGET_DEPTH -> drill.setTargetDepth(message.depth);
-                case ADD_ACCELERATE_ORE -> drill.addAccelerateOre(message.accelerateOre);
-                case REMOVE_ACCELERATE_ORE -> drill.removeAccelerateOre(message.accelerateOre);
+            switch (this.type) {
+                case SET_TARGET_DEPTH -> drill.setTargetDepth(this.depth);
+                case ADD_ACCELERATE_ORE -> drill.addAccelerateOre(this.accelerateOre);
+                case REMOVE_ACCELERATE_ORE -> drill.removeAccelerateOre(this.accelerateOre);
             }
         }
-        return null;
     }
 
     public enum Type {

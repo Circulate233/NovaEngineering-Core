@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.network;
 
-import appeng.core.sync.network.NetworkHandler;
 import github.kasuminova.mmce.common.util.concurrent.Action;
 import github.kasuminova.mmce.common.util.concurrent.ActionExecutor;
 import github.kasuminova.novaeng.NovaEngineeringCore;
@@ -27,9 +26,6 @@ public class ParallelNetworkManager {
         if (Mods.IC2.loaded()) {
             initializeIC2Blacklist();
         }
-        if (Mods.AE2.loaded()) {
-            initializeAE2Blacklist();
-        }
         if (Mods.MEKCEU.loaded()) {
             initializeMekanismCEuBlacklist();
         }
@@ -47,17 +43,6 @@ public class ParallelNetworkManager {
         }
     }
 
-    @Optional.Method(modid = "appliedenergistics2")
-    private void initializeAE2Blacklist() {
-        try {
-            FMLEventChannel ec = ObfuscationReflectionHelper.getPrivateValue(NetworkHandler.class, NetworkHandler.instance(), "ec");
-            if (ec != null) {
-                addBlacklistChannel(ec);
-            }
-        } catch (Throwable e) {
-            NovaEngineeringCore.log.warn(e);
-        }
-    }
 
     /**
      * MekCEu is async, so we dont need proxy that.

@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.common.assembly;
 
-import appeng.api.implementations.items.IAEWrench;
+import ae2.api.util.IAEWrench;
 import github.kasuminova.novaeng.common.item.ItemMachineAssemblyTool;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.player.EntityPlayer;
@@ -26,8 +26,12 @@ public final class AssemblyMiningTool {
         result.setCount(1);
         final var profile = tool.copy();
         profile.setCount(1);
-        if (!result.hasTagCompound()) result.setTagCompound(new NBTTagCompound());
-        result.getTagCompound().setTag(KEY, profile.serializeNBT());
+        var tag = result.getTagCompound();
+        if (tag == null) {
+            tag = new NBTTagCompound();
+            result.setTagCompound(tag);
+        }
+        tag.setTag(KEY, profile.serializeNBT());
         return result;
     }
 

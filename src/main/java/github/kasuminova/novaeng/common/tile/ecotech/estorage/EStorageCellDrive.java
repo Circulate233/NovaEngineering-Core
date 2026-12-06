@@ -1,229 +1,91 @@
 package github.kasuminova.novaeng.common.tile.ecotech.estorage;
 
-import appeng.api.AEApi;
-import appeng.api.networking.events.MENetworkCellArrayUpdate;
-import appeng.api.networking.security.IActionSource;
-import appeng.api.networking.storage.IStorageGrid;
-import appeng.api.storage.ICellInventory;
-import appeng.api.storage.ICellInventoryHandler;
-import appeng.api.storage.IMEInventory;
-import appeng.api.storage.IMEInventoryHandler;
-import appeng.api.storage.ISaveProvider;
-import appeng.api.storage.IStorageChannel;
-import appeng.api.storage.data.IAEItemStack;
-import appeng.api.storage.data.IAEStack;
-import appeng.api.storage.data.IItemList;
-import appeng.me.GridAccessException;
-import appeng.me.helpers.AENetworkProxy;
-import appeng.tile.inventory.AppEngCellInventory;
-import appeng.util.helpers.ItemHandlerUtil;
-import appeng.util.inv.IAEAppEngInventory;
-import appeng.util.inv.InvOperation;
-import appeng.util.inv.filter.IAEItemFilter;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.api.inventories.InternalInventory;
+import ae2.api.storage.IStorageProvider;
+import ae2.util.inv.AppEngCellInventory;
+import ae2.util.inv.AppEngInternalInventory;
+import ae2.util.inv.InternalInventoryHost;
+import ae2.util.inv.filter.IAEItemFilter;
+import com.circulation.universa_cell.cells.UniversalCellInventory;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageController;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageCapacity;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
-import github.kasuminova.novaeng.common.container.data.EStorageCellData;
-import github.kasuminova.novaeng.common.estorage.ECellDriveWatcher;
-import github.kasuminova.novaeng.common.estorage.EStorageCellHandler;
 import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
-import github.kasuminova.novaeng.common.item.estorage.EStorageCellFluid;
-import github.kasuminova.novaeng.common.item.estorage.EStorageCellGas;
-import github.kasuminova.novaeng.common.item.estorage.EStorageCellItem;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktCellDriveStatusUpdate;
-import hellfirepvp.modularmachinery.common.base.Mods;
-import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import lombok.Getter;
-import lombok.Setter;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.math.BlockPos;
 import net.minecraftforge.common.capabilities.Capability;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.NetworkRegistry;
 import net.minecraftforge.items.CapabilityItemHandler;
-import net.minecraftforge.items.IItemHandler;
 
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
-import java.util.Collection;
-import java.util.Map;
 
-import static appeng.helpers.ItemStackHelper.stackFromNBT;
-import static appeng.helpers.ItemStackHelper.stackWriteToNBT;
-
-@SuppressWarnings("rawtypes")
-public class EStorageCellDrive extends EStoragePart implements ISaveProvider, IAEAppEngInventory {
-
+public class EStorageCellDrive extends EStoragePart implements InternalInventoryHost {
     @Getter
-    protected final AppEngCellInventory driveInv = new AppEngCellInventory(this, 1);
-    protected final Map<IStorageChannel<? extends IAEStack<?>>, IMEInventoryHandler<?>> inventoryHandlers = new Reference2ObjectOpenHashMap<>();
-
-    protected EStorageCellHandler cellHandler = null;
+    private final AppEngCellInventory driveInv = new AppEngCellInventory(this, 1);
+    private UniversalCellInventory cellInventory;
+    private long lastWriteTick = -40;
     @Getter
-    protected ECellDriveWatcher<IAEItemStack> watcher = null;
-
-    protected boolean isCached = false;
-
-    protected long lastWriteTick = 0;
-    @Setter
-    @Getter
-    protected boolean writing = false;
+    private boolean writing;
+    private DriveStorageCapacity displayedCapacity = DriveStorageCapacity.EMPTY;
 
     public EStorageCellDrive() {
-        this.driveInv.setFilter(CellInvFilter.INSTANCE);
+        driveInv.setFilter(new IAEItemFilter() {
+            @Override
+            public boolean allowInsert(InternalInventory inventory, int slot, ItemStack stack) {
+                return stack.getItem() instanceof EStorageCell;
+            }
+        });
     }
 
-    public static int getMaxTypes(final EStorageCellData data) {
-        return switch (data.type()) {
-            case EMPTY -> 0;
-            case ITEM -> 315;
-            case FLUID -> 25;
-            case GAS -> Mods.MEKENG.isPresent() ? 25 : 0;
-        };
+    @Nullable
+    public UniversalCellInventory getCellInventory() {
+        ItemStack stack = driveInv.peekStackInSlot(0);
+        if (cellInventory == null && stack.getItem() instanceof EStorageCell cell) {
+            cellInventory = cell.open(stack, this::onCellChanged);
+            driveInv.replaceHandlerWithoutPersisting(0, cellInventory);
+        }
+        return cellInventory;
     }
 
-    public static long getMaxBytes(final EStorageCellData data) {
-        DriveStorageType type = data.type();
-        DriveStorageLevel level = data.level();
-        return switch (type) {
-            case EMPTY -> 0;
-            case ITEM -> switch (level) {
-                case EMPTY -> 0;
-                case A -> EStorageCellItem.LEVEL_A.getBytes(ItemStack.EMPTY);
-                case B -> EStorageCellItem.LEVEL_B.getBytes(ItemStack.EMPTY);
-                case C -> EStorageCellItem.LEVEL_C.getBytes(ItemStack.EMPTY);
-            };
-            case FLUID -> switch (level) {
-                case EMPTY -> 0;
-                case A -> EStorageCellFluid.LEVEL_A.getBytes(ItemStack.EMPTY);
-                case B -> EStorageCellFluid.LEVEL_B.getBytes(ItemStack.EMPTY);
-                case C -> EStorageCellFluid.LEVEL_C.getBytes(ItemStack.EMPTY);
-            };
-            case GAS -> Mods.MEKENG.isPresent() ? switch (level) {
-                case EMPTY -> 0;
-                case A -> EStorageCellGas.LEVEL_A.getBytes(ItemStack.EMPTY);
-                case B -> EStorageCellGas.LEVEL_B.getBytes(ItemStack.EMPTY);
-                case C -> EStorageCellGas.LEVEL_C.getBytes(ItemStack.EMPTY);
-            } : 0;
-        };
+    private void onCellChanged() {
+        markChunkDirty();
+        lastWriteTick = world.getTotalWorldTime();
     }
 
-    public static DriveStorageType getCellType(final EStorageCell<?> cell) {
-        DriveStorageType type;
-        if (cell instanceof EStorageCellItem) {
-            type = DriveStorageType.ITEM;
-        } else if (cell instanceof EStorageCellFluid) {
-            type = DriveStorageType.FLUID;
-        } else if (Mods.MEKENG.isPresent() && cell instanceof EStorageCellGas) {
-            type = DriveStorageType.GAS;
-        } else {
-            return null;
-        }
-        return type;
-    }
-
-    public static DriveStorageCapacity getCapacity(final ICellInventoryHandler cellInvHandler) {
-        if (cellInvHandler == null) {
-            return DriveStorageCapacity.EMPTY;
-        }
-        ICellInventory cellInv = cellInvHandler.getCellInv();
-        if (cellInv == null) {
-            return DriveStorageCapacity.EMPTY;
-        }
-        long totalTypes = cellInv.getTotalItemTypes();
-        long storedTypes = cellInv.getStoredItemTypes();
-        if (storedTypes == 0) {
-            return DriveStorageCapacity.EMPTY;
-        }
-        if (cellInv.getFreeBytes() <= 0) {
+    public DriveStorageCapacity getCapacity() {
+        if (world != null && world.isRemote) return displayedCapacity;
+        var inventory = getCellInventory();
+        if (inventory == null || inventory.getStoredTypes() == 0) return DriveStorageCapacity.EMPTY;
+        EStorageCell cell = (EStorageCell) driveInv.peekStackInSlot(0).getItem();
+        if (cell.getUsedBytes(inventory) >= cell.getBytes(driveInv.peekStackInSlot(0))) {
             return DriveStorageCapacity.FULL;
         }
-        if (storedTypes >= totalTypes) {
+        if (inventory.getStoredTypes() >= inventory.getTotalTypes()) {
             return DriveStorageCapacity.TYPE_MAX;
         }
         return DriveStorageCapacity.EMPTY;
     }
 
     public void updateWriteState() {
-        long totalWorldTime = world.getTotalWorldTime();
-        boolean changed = false;
-        if (totalWorldTime - lastWriteTick >= 40) {
-            if (writing) {
-                writing = false;
-                changed = true;
-            }
-        } else if (!writing) {
-            writing = true;
-            changed = true;
-        }
-        if (cellHandler == null) {
-            return;
-        }
-        // Static update or changed update.
-        if (world.getTotalWorldTime() % 200 == 0) {
-            BlockPos pos = getPos();
-            NovaEngineeringCore.NET_CHANNEL.sendToAllTracking(
-                new PktCellDriveStatusUpdate(getPos(), writing),
-                new NetworkRegistry.TargetPoint(
-                    world.provider.getDimension(),
-                    pos.getX(), pos.getY(), pos.getZ(),
-                    -1)
-            );
-        } else if (changed) {
-            BlockPos pos = getPos();
-            NovaEngineeringCore.NET_CHANNEL.sendToAllAround(
-                new PktCellDriveStatusUpdate(getPos(), writing),
-                new NetworkRegistry.TargetPoint(
-                    world.provider.getDimension(),
-                    pos.getX(), pos.getY(), pos.getZ(),
-                    16)
-            );
-        }
+        long tick = world.getTotalWorldTime();
+        boolean active = cellInventory != null && tick - lastWriteTick < 40;
+        var capacity = getCapacity();
+        if (writing == active && displayedCapacity == capacity) return;
+        writing = active;
+        displayedCapacity = capacity;
+        BlockPos pos = getPos();
+        NovaNetwork.sendToTracking(this, new PktCellDriveStatusUpdate(pos, writing, capacity));
     }
 
-    protected void updateHandler(final boolean refreshState) {
-        if (isCached) {
-            return;
-        }
-        watcher = null;
-        cellHandler = null;
-        inventoryHandlers.clear();
-        isCached = true;
-        ItemStack stack = driveInv.getStackInSlot(0);
-        if (stack.isEmpty()) {
-            updateDriveBlockState();
-            return;
-        }
-        if ((cellHandler = EStorageCellHandler.getHandler(stack)) == null) {
-            return;
-        }
-        ICellInventoryHandler cellInventory = null;
-        final Collection<IStorageChannel<? extends IAEStack<?>>> storageChannels = AEApi.instance().storage().storageChannels();
-        for (final IStorageChannel<? extends IAEStack<?>> channel : storageChannels) {
-            cellInventory = cellHandler.getCellInventory(stack, this, channel);
-            if (cellInventory == null) {
-                continue;
-            }
-            driveInv.setHandler(0, cellInventory);
-            watcher = new ECellDriveWatcher<>(cellInventory, channel, this);
-            if (partController != null) {
-                watcher.setPriority(partController.getChannel().getPriority());
-            }
-            inventoryHandlers.put(channel, watcher);
-            break;
-        }
-        if (partController != null) {
-            partController.recalculateEnergyUsage();
-        }
-
-        if (cellInventory == null || !refreshState) {
-            return;
-        }
-        updateDriveBlockState();
+    public void applyDisplayState(boolean writing, DriveStorageCapacity capacity) {
+        this.writing = writing;
+        this.displayedCapacity = capacity;
+        markForUpdate();
     }
 
     public boolean isCellSupported(final DriveStorageLevel level) {
@@ -245,109 +107,26 @@ public class EStorageCellDrive extends EStoragePart implements ISaveProvider, IA
         return false;
     }
 
-    public void updateDriveBlockState() {
-        if (world == null) {
-            return;
+    @Override
+    public void onChangeInventory(AppEngInternalInventory inventory, int slot) {
+        cellInventory = null;
+        driveInv.replaceHandlerWithoutPersisting(slot, null);
+        if (partController != null) {
+            partController.recalculateEnergyUsage();
+            var channel = partController.getChannel();
+            if (channel != null) IStorageProvider.requestUpdate(channel.getMainNode());
         }
-        markForUpdate();
-    }
-
-    public <T extends IAEStack<T>> IMEInventoryHandler<T> getHandler(final IStorageChannel<T> channel) {
-        updateHandler(false);
-        if (driveInv.getStackInSlot(0).getItem() instanceof EStorageCell<?> cell && isCellSupported(cell.getLevel())) {
-            IMEInventoryHandler<?> handler = inventoryHandlers.get(channel);
-            return handler == null ? null : (IMEInventoryHandler<T>) handler;
-        }
-        return null;
+        if (world != null) markForUpdateSync();
     }
 
     @Override
-    public void onChangeInventory(final IItemHandler inv, final int slot, final InvOperation mc, final ItemStack removed, final ItemStack added) {
-        this.isCached = false; // recalculate the storage cell.
-        this.updateHandler(true);
-        this.markForUpdateSync();
-
-        EStorageController controller = getController();
-        if (controller == null) {
-            return;
-        }
-
-        EStorageMEChannel channel = controller.getChannel();
-        AENetworkProxy proxy = channel.getProxy();
-        IActionSource source = channel.getSource();
-
-        try {
-            if (proxy.isActive()) {
-                final IStorageGrid gs = proxy.getStorage();
-                postChanges(gs, removed, added, source);
-            }
-            proxy.getGrid().postEvent(new MENetworkCellArrayUpdate());
-        } catch (final GridAccessException ignored) {
-        }
-
+    public void saveChangedInventory(AppEngInternalInventory inventory) {
+        markChunkDirty();
     }
 
     @Override
-    public void onAssembled() {
-        super.onAssembled();
-        if (watcher != null) {
-            watcher.setPriority(partController.getChannel().getPriority());
-        }
-    }
-
-    @Override
-    public void onDisassembled() {
-        super.onDisassembled();
-        EStorageController controller = getController();
-        if (controller == null) {
-            return;
-        }
-        EStorageMEChannel channel = controller.getChannel();
-        if (channel == null) {
-            return;
-        }
-        AENetworkProxy proxy = channel.getProxy();
-        IActionSource source = channel.getSource();
-
-        try {
-            if (proxy.isActive()) {
-                ItemStack removed = driveInv.getStackInSlot(0);
-                final IStorageGrid gs = proxy.getStorage();
-                postChanges(gs, removed, ItemStack.EMPTY, source);
-            }
-            proxy.getGrid().postEvent(new MENetworkCellArrayUpdate());
-        } catch (final GridAccessException ignored) {
-        }
-    }
-
-    public void postChanges(final IStorageGrid gs, final ItemStack removed, final ItemStack added, final IActionSource src) {
-        if (cellHandler == null) {
-            return;
-        }
-        for (final IStorageChannel<?> chan : AEApi.instance().storage().storageChannels()) {
-            final IItemList<?> myChanges = chan.createList();
-
-            if (!removed.isEmpty()) {
-                final IMEInventory myInv = cellHandler.getCellInventory(removed, null, chan);
-                if (myInv != null) {
-                    myInv.getAvailableItems(myChanges);
-                    for (final IAEStack is : myChanges) {
-                        is.setStackSize(-is.getStackSize());
-                    }
-                }
-            }
-            if (!added.isEmpty()) {
-                final IMEInventory myInv = cellHandler.getCellInventory(added, null, chan);
-                if (myInv != null) {
-                    myInv.getAvailableItems(myChanges);
-                }
-            }
-            gs.postAlterationOfStoredItems(chan, myChanges, src);
-        }
-    }
-
-    public void onWriting() {
-        this.lastWriteTick = world.getTotalWorldTime();
+    public boolean isClientSide() {
+        return world == null || world.isRemote;
     }
 
     @Override
@@ -362,70 +141,32 @@ public class EStorageCellDrive extends EStoragePart implements ISaveProvider, IA
     @Override
     public <T> T getCapability(@Nonnull final Capability<T> capability, @Nullable final EnumFacing facing) {
         if (capability == CapabilityItemHandler.ITEM_HANDLER_CAPABILITY) {
-            return CapabilityItemHandler.ITEM_HANDLER_CAPABILITY.cast(driveInv);
+            return CapabilityItemHandler.ITEM_HANDLER_CAPABILITY.cast(driveInv.toItemHandler());
         }
         return super.getCapability(capability, facing);
     }
 
     @Override
-    public void readCustomNBT(final NBTTagCompound tag) {
+    public void readCustomNBT(NBTTagCompound tag) {
         super.readCustomNBT(tag);
-
-        final NBTTagCompound opt = tag.getCompoundTag("driveInv");
-        for (int x = 0; x < driveInv.getSlots(); x++) {
-            final NBTTagCompound item = opt.getCompoundTag("item" + x);
-            ItemHandlerUtil.setStackInSlot(driveInv, x, stackFromNBT(item));
-        }
-
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            notifyUpdate();
-        }
+        cellInventory = null;
+        driveInv.replaceHandlerWithoutPersisting(0, null);
+        driveInv.setItemDirect(0, new ItemStack(tag.getCompoundTag("matrix")));
+        writing = tag.getBoolean("writing");
+        displayedCapacity = DriveStorageCapacity.values()[tag.getByte("displayCapacity")];
     }
 
     @Override
-    public void writeCustomNBT(final NBTTagCompound tag) {
+    public void readNetNBT(NBTTagCompound tag) {
+        super.readNetNBT(tag);
+        updateContainingBlockInfo();
+    }
+
+    @Override
+    public void writeCustomNBT(NBTTagCompound tag) {
         super.writeCustomNBT(tag);
-
-        final NBTTagCompound opt = new NBTTagCompound();
-        for (int x = 0; x < driveInv.getSlots(); x++) {
-            final NBTTagCompound itemNBT = new NBTTagCompound();
-            final ItemStack is = driveInv.getStackInSlot(x);
-            if (!is.isEmpty()) {
-                stackWriteToNBT(is, itemNBT);
-            }
-            opt.setTag("item" + x, itemNBT);
-        }
-        tag.setTag("driveInv", opt);
-    }
-
-    @Override
-    public void saveChanges(@Nullable final ICellInventory<?> cellInventory) {
-        saveChanges();
-    }
-
-    @Override
-    public void saveChanges() {
-        markDirty();
-    }
-
-    @Override
-    public void markDirty() {
-        markChunkDirty();
-    }
-
-    private static class CellInvFilter implements IAEItemFilter {
-
-        private static final CellInvFilter INSTANCE = new CellInvFilter();
-
-        @Override
-        public boolean allowExtract(IItemHandler inv, int slot, int amount) {
-            return true;
-        }
-
-        @Override
-        public boolean allowInsert(IItemHandler inv, int slot, ItemStack stack) {
-            return !stack.isEmpty() && EStorageCellHandler.getHandler(stack) != null;
-        }
-
+        tag.setTag("matrix", driveInv.getStackInSlot(0).writeToNBT(new NBTTagCompound()));
+        tag.setBoolean("writing", writing);
+        tag.setByte("displayCapacity", (byte) getCapacity().ordinal());
     }
 }

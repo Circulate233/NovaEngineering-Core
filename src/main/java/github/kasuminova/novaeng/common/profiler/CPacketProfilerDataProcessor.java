@@ -3,6 +3,7 @@ package github.kasuminova.novaeng.common.profiler;
 import com.mojang.authlib.GameProfile;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.handler.HyperNetEventHandler;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.packetprofiler.PktCProfilerRequest;
 import hellfirepvp.modularmachinery.common.util.MiscUtils;
 import it.unimi.dsi.fastutil.objects.Object2ObjectLinkedOpenHashMap;
@@ -51,15 +52,13 @@ public class CPacketProfilerDataProcessor {
     }
 
     private static void generatePktMessage(final List<ITextComponent> messages, final Map<String, CPacketProfilerData.PacketData> mergedTileEntityPackets) {
-        for (Map.Entry<String, CPacketProfilerData.PacketData> entry : mergedTileEntityPackets.entrySet()) {
-            messages.add(new TextComponentString(
-                "PktClass: " +
-                    TextFormatting.GOLD + entry.getKey() + TextFormatting.RESET + ": " +
-                    TextFormatting.RED + MiscUtils.formatNumber(entry.getValue().totalSize()) + 'B' +
-                    TextFormatting.WHITE + ", PktCnt: " + TextFormatting.AQUA + entry.getValue().count() +
-                    TextFormatting.WHITE + ", SizeAvg: " + TextFormatting.YELLOW + MiscUtils.formatNumber(entry.getValue().totalSize() / entry.getValue().count()) + 'B'
-            ));
-        }
+        mergedTileEntityPackets.forEach((name, data) -> messages.add(new TextComponentString(
+            "PktClass: " +
+                TextFormatting.GOLD + name + TextFormatting.RESET + ": " +
+                TextFormatting.RED + MiscUtils.formatNumber(data.totalSize()) + 'B' +
+                TextFormatting.WHITE + ", PktCnt: " + TextFormatting.AQUA + data.count() +
+                TextFormatting.WHITE + ", SizeAvg: " + TextFormatting.YELLOW + MiscUtils.formatNumber(data.totalSize() / data.count()) + 'B'
+        )));
     }
 
     private static void generateTargetMessage(final List<ITextComponent> messages, final GameProfile target, final Map<String, CPacketProfilerData.PacketData> mergedPackets, final Map<String, CPacketProfilerData.PacketData> mergedTileEntityPackets) {
@@ -95,7 +94,7 @@ public class CPacketProfilerDataProcessor {
     private void requestPlayers(List<EntityPlayerMP> players, final int limit) {
         this.players = players.size();
         this.receivedPlayers = 0;
-        players.forEach(player -> NovaEngineeringCore.NET_CHANNEL.sendTo(new PktCProfilerRequest(currentEvent, limit), player));
+        players.forEach(player -> NovaNetwork.sendToClient(player, new PktCProfilerRequest(currentEvent, limit)));
     }
 
     private void createTask() {

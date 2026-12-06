@@ -1,22 +1,18 @@
 package github.kasuminova.novaeng.common.network;
 
-import appeng.tile.inventory.AppEngInternalInventory;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.core.network.ServerboundPacket;
+import ae2.util.inv.AppEngInternalInventory;
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorPatternSearch;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorPatternBus;
-import hellfirepvp.modularmachinery.ModularMachinery;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.math.BlockPos;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 
 import java.util.List;
 
-public class PktEFabricatorPatternSearchGUIAction implements IMessage, IMessageHandler<PktEFabricatorPatternSearchGUIAction, IMessage> {
+public class PktEFabricatorPatternSearchGUIAction extends ServerboundPacket {
 
     private Action action = null;
     private BlockPos pos = null;
@@ -36,7 +32,7 @@ public class PktEFabricatorPatternSearchGUIAction implements IMessage, IMessageH
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         this.action = Action.VALUES[buf.readByte()];
         if (this.action == Action.PICKUP_PATTERN) {
             this.pos = BlockPos.fromLong(buf.readLong());
@@ -45,7 +41,7 @@ public class PktEFabricatorPatternSearchGUIAction implements IMessage, IMessageH
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeByte(this.action.ordinal());
         if (this.action == Action.PICKUP_PATTERN) {
             buf.writeLong(this.pos.toLong());
@@ -54,55 +50,55 @@ public class PktEFabricatorPatternSearchGUIAction implements IMessage, IMessageH
     }
 
     @Override
-    public IMessage onMessage(final PktEFabricatorPatternSearchGUIAction message, final MessageContext ctx) {
-        final EntityPlayerMP player = ctx.getServerHandler().player;
+    public void handleServer(EntityPlayerMP player) {
         if (!(player.openContainer instanceof ContainerEFabricatorPatternSearch efGUIContainer)) {
-            return null;
+            return;
         }
 
         final EFabricatorController owner = efGUIContainer.getOwner();
-        ModularMachinery.EXECUTE_MANAGER.addSyncTask(() -> {
-            if (message.action == Action.PUT_PATTERN) {
-                final ItemStack stackInMouse = player.inventory.getItemStack();
-                if (stackInMouse.isEmpty()) {
-                    return;
-                }
-
-                if (owner.insertPattern(stackInMouse)) {
-                    stackInMouse.shrink(1);
-                    if (stackInMouse.isEmpty()) {
-                        player.inventory.setItemStack(ItemStack.EMPTY);
-                        NovaEngineeringCore.NET_CHANNEL.sendTo(new PktMouseItemUpdate(ItemStack.EMPTY), player);
-                    } else {
-                        NovaEngineeringCore.NET_CHANNEL.sendTo(new PktMouseItemUpdate(stackInMouse), player);
-                    }
-                }
-
+        if (this.action == Action.PUT_PATTERN) {
+            final ItemStack stackInMouse = player.inventory.getItemStack();
+            if (stackInMouse.isEmpty()) {
                 return;
             }
 
-            final List<EFabricatorPatternBus> patternBuses = owner.getPatternBuses();
-            for (final EFabricatorPatternBus patternBus : patternBuses) {
-                final BlockPos pos = message.pos;
-                if (!patternBus.getPos().equals(pos)) {
-                    continue;
+            var channel = owner.getChannel();
+            ItemStack single = stackInMouse.copy();
+            single.setCount(1);
+            if (channel != null && channel.getTerminalPatternInventory().addItems(single).isEmpty()) {
+                stackInMouse.shrink(1);
+                if (stackInMouse.isEmpty()) {
+                    player.inventory.setItemStack(ItemStack.EMPTY);
+                    NovaNetwork.sendToClient(player, new PktMouseItemUpdate(ItemStack.EMPTY));
+                } else {
+                    NovaNetwork.sendToClient(player, new PktMouseItemUpdate(stackInMouse));
                 }
-
-                final AppEngInternalInventory patterns = patternBus.getPatterns();
-                final int slot = message.slot;
-                final ItemStack stackInSlot = patterns.getStackInSlot(slot);
-
-                if (!stackInSlot.isEmpty() && player.inventory.getItemStack().isEmpty()) {
-                    ItemStack newItemStack = patterns.extractItem(slot, stackInSlot.getCount(), false);
-                    player.inventory.setItemStack(newItemStack);
-                    NovaEngineeringCore.NET_CHANNEL.sendTo(new PktMouseItemUpdate(newItemStack), player);
-                }
-
-                break;
             }
-        });
 
-        return null;
+            return;
+        }
+
+        final List<EFabricatorPatternBus> patternBuses = owner.getPatternBuses();
+        for (final EFabricatorPatternBus patternBus : patternBuses) {
+            final BlockPos pos = this.pos;
+            if (!patternBus.getPos().equals(pos)) {
+                continue;
+            }
+
+            final AppEngInternalInventory patterns = patternBus.getPatterns();
+            final int slot = this.slot;
+            if (slot < 0 || slot >= patterns.size()) return;
+            final ItemStack stackInSlot = patterns.getStackInSlot(slot);
+
+            if (!stackInSlot.isEmpty() && player.inventory.getItemStack().isEmpty()) {
+                ItemStack newItemStack = patterns.extractItem(slot, stackInSlot.getCount(), false);
+                player.inventory.setItemStack(newItemStack);
+                NovaNetwork.sendToClient(player, new PktMouseItemUpdate(newItemStack));
+            }
+
+            break;
+        }
+
     }
 
     public enum Action {

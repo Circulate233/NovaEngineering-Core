@@ -13,6 +13,7 @@ import github.kasuminova.novaeng.client.gui.widget.SizedColumn;
 import github.kasuminova.novaeng.client.gui.widget.efabricator.event.EFGUIDataUpdateEvent;
 import github.kasuminova.novaeng.common.container.data.EFabricatorData;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorWorker;
+import github.kasuminova.novaeng.common.util.AEStackDisplay;
 
 import java.util.List;
 
@@ -86,7 +87,7 @@ public class CraftingStatusPanel extends SizedColumn {
             if (widget instanceof CraftingStatus status) {
                 EFabricatorData.WorkerStatus workerStatus = workers.get(i);
                 int queueDepth = EFabricatorWorker.MAX_QUEUE_DEPTH;
-                status.update(workerStatus.queueLength(), data.overclocked() ? data.level().applyOverclockQueueDepth(queueDepth) : queueDepth, workerStatus.crafting());
+                status.update(workerStatus.queueLength(), data.overclocked() ? data.level().applyOverclockQueueDepth(queueDepth) : queueDepth, AEStackDisplay.toItemStack(workerStatus.crafting()));
             }
 
             row = (Row) widgets.get(PROC_ROW_WIDGET_IDX_0);

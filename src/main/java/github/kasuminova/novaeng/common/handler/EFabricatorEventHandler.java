@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.common.handler;
 
-import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorController;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.world.World;
@@ -33,7 +33,7 @@ public class EFabricatorEventHandler {
             return;
         }
         EFabricatorController controller = containerEFController.getOwner();
-        NovaEngineeringCore.NET_CHANNEL.sendTo(controller.getGuiDataPacket(), player);
+        NovaNetwork.sendToClient(player, controller.getGuiDataPacket());
     }
 
 }

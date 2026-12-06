@@ -1,18 +1,15 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorPatternSearch;
 import github.kasuminova.novaeng.common.container.data.EFabricatorPatternData;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiScreen;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
-public class PktEFabricatorPatternSearchGUIUpdate implements IMessage, IMessageHandler<PktEFabricatorPatternSearchGUIUpdate, IMessage> {
+public class PktEFabricatorPatternSearchGUIUpdate extends ClientboundPacket {
 
     private UpdateType type = null;
     private EFabricatorPatternData data = null;
@@ -25,38 +22,31 @@ public class PktEFabricatorPatternSearchGUIUpdate implements IMessage, IMessageH
         this.data = data;
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    protected static void processPacket(final PktEFabricatorPatternSearchGUIUpdate message) {
-        EFabricatorPatternData data = message.data;
-        GuiScreen cur = Minecraft.getMinecraft().currentScreen;
+    public void handleClient(Minecraft minecraft) {
+        GuiScreen cur = minecraft.currentScreen;
         if (!(cur instanceof GuiEFabricatorPatternSearch efGUI)) {
             return;
         }
         if (data == null) {
             return;
         }
-        efGUI.onDataUpdate(data, message.type == UpdateType.FULL);
+        efGUI.onDataUpdate(data, this.type == UpdateType.FULL);
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         this.type = (buf.readByte() & 1) == 0 ? UpdateType.SINGLE : UpdateType.FULL;
         this.data = EFabricatorPatternData.readFrom(buf);
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeByte(this.type.ordinal());
         this.data.writeTo(buf);
     }
 
-    @Override
-    public IMessage onMessage(final PktEFabricatorPatternSearchGUIUpdate message, final MessageContext ctx) {
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            Minecraft.getMinecraft().addScheduledTask(() -> processPacket(message));
-        }
-        return null;
-    }
 
     public enum UpdateType {
         SINGLE,

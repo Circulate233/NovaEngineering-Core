@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.common.network;
 
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.prop.WorkerStatus;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorWorker;
 import io.netty.buffer.ByteBuf;
@@ -8,14 +8,10 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.WorldClient;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.math.BlockPos;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
-public class PktEFabricatorWorkerStatusUpdate implements IMessage, IMessageHandler<PktEFabricatorWorkerStatusUpdate, IMessage> {
+public class PktEFabricatorWorkerStatusUpdate extends ClientboundPacket {
 
     private BlockPos pos = null;
     private WorkerStatus status = null;
@@ -28,15 +24,16 @@ public class PktEFabricatorWorkerStatusUpdate implements IMessage, IMessageHandl
         this.status = status;
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    protected static void processPacket(final PktEFabricatorWorkerStatusUpdate message) {
-        BlockPos pos = message.pos;
-        WorkerStatus status = message.status;
+    public void handleClient(Minecraft minecraft) {
+        BlockPos pos = this.pos;
+        WorkerStatus status = this.status;
         if (pos == null) {
             return;
         }
 
-        WorldClient world = Minecraft.getMinecraft().world;
+        WorldClient world = minecraft.world;
         if (world == null) {
             return;
         }
@@ -49,27 +46,15 @@ public class PktEFabricatorWorkerStatusUpdate implements IMessage, IMessageHandl
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
-        try {
-            pos = BlockPos.fromLong(buf.readLong());
-            status = WorkerStatus.values()[buf.readByte()];
-        } catch (Exception e) {
-            NovaEngineeringCore.log.error("PktEFabricatorStatusUpdate read failed.", e);
-        }
+    protected void read(final ByteBuf buf) {
+        pos = BlockPos.fromLong(buf.readLong());
+        status = WorkerStatus.values()[buf.readUnsignedByte()];
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeLong(pos.toLong());
         buf.writeByte(status.ordinal());
-    }
-
-    @Override
-    public IMessage onMessage(final PktEFabricatorWorkerStatusUpdate message, final MessageContext ctx) {
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            processPacket(message);
-        }
-        return null;
     }
 
 }

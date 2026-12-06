@@ -11,6 +11,7 @@ import ic2.core.block.comp.Energy;
 import ic2.core.energy.grid.EnergyNetLocal;
 import ic2.core.energy.grid.Tile;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
@@ -20,7 +21,7 @@ import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.eventhandler.Event;
 
 import java.util.Collections;
-import java.util.IdentityHashMap;
+
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -50,7 +51,7 @@ public final class IC2EnergyNetRecovery {
         if (incomingStatus != Status.CURRENT) return true;
 
         Map<BlockPos, Tile> registered = access.nova$getRegisteredTiles();
-        Set<Tile> seen = Collections.newSetFromMap(new IdentityHashMap<>());
+        Set<Tile> seen = new ReferenceOpenHashSet<>();
         List<StaleNode> stale = new ObjectArrayList<>();
         for (IEnergyTile subTile : subTiles) {
             BlockPos subPos = EnergyNet.instance.getPos(subTile);
@@ -88,7 +89,7 @@ public final class IC2EnergyNetRecovery {
             // This call waits for an in-flight change step on the main thread. The worker never waits on us.
             Tile registered = enet.getTile(EnergyNet.instance.getPos(incoming));
             if (registered == null || registered.getMainTile() != incoming) return;
-            Set<Object> events = Collections.newSetFromMap(new IdentityHashMap<>());
+            Set<Object> events = new ReferenceOpenHashSet<>();
             Set<Object> previousEvents = NOTIFICATION_EVENTS.get();
             NOTIFICATION_EVENTS.set(events);
             try {

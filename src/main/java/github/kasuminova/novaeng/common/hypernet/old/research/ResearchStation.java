@@ -3,11 +3,11 @@ package github.kasuminova.novaeng.common.hypernet.old.research;
 import crafttweaker.annotations.ZenRegister;
 import github.kasuminova.mmce.common.event.recipe.FactoryRecipeTickEvent;
 import github.kasuminova.mmce.common.event.recipe.RecipeCheckEvent;
-import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
 import github.kasuminova.novaeng.common.handler.HyperNetEventHandler;
 import github.kasuminova.novaeng.common.hypernet.old.Database;
 import github.kasuminova.novaeng.common.hypernet.old.NetNode;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktResearchTaskComplete;
 import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
 import hellfirepvp.modularmachinery.ModularMachinery;
@@ -219,7 +219,7 @@ public class ResearchStation extends NetNode {
         if (player == null) {
             return;
         }
-        NovaEngineeringCore.NET_CHANNEL.sendTo(new PktResearchTaskComplete(currentResearching), player);
+        NovaNetwork.sendToClient(player, new PktResearchTaskComplete(currentResearching));
     }
 
     public void writeResearchProgressToDatabase() {

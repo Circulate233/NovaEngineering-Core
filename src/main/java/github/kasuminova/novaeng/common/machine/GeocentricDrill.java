@@ -30,7 +30,6 @@ import net.minecraft.util.NonNullList;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.oredict.OreDictionary;
 
-import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
@@ -143,16 +142,15 @@ public class GeocentricDrill implements MachineSpecial {
         machine.setInternalParallelism(MAX_PARALLELISM);
 
         Map<String, ItemStack> rawOres = new Object2ObjectLinkedOpenHashMap<>();
-        Arrays.stream(OreDictionary.getOreNames())
-              .filter(oreName -> oreName.startsWith("rawOre"))
-              .forEach(oreName -> {
-                  NonNullList<ItemStack> ores = OreDictionary.getOres(oreName);
-                  if (!ores.isEmpty() && !oreName.equals("rawOreAluminium")) {
-                      ItemStack stack = ores.getFirst().copy();
-                      stack.setCount(ORE_COUNT);
-                      rawOres.put(oreName, stack);
-                  }
-              });
+        for (String oreName : OreDictionary.getOreNames()) {
+            if (!oreName.startsWith("rawOre") || oreName.equals("rawOreAluminium")) continue;
+            NonNullList<ItemStack> ores = OreDictionary.getOres(oreName);
+            if (!ores.isEmpty()) {
+                ItemStack stack = ores.getFirst().copy();
+                stack.setCount(ORE_COUNT);
+                rawOres.put(oreName, stack);
+            }
+        }
 
         addOres(rawOres);
         addGeocentricQuartzCrystalOre(rawOres);

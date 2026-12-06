@@ -15,10 +15,10 @@ import github.kasuminova.novaeng.client.gui.widget.SizedRow;
 import github.kasuminova.novaeng.client.gui.widget.efabricator.event.EFGUIDataUpdateEvent;
 import github.kasuminova.novaeng.common.container.data.EFabricatorData;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorWorker;
-import it.unimi.dsi.fastutil.objects.ObjectLists;
 import lombok.Getter;
 import net.minecraft.client.resources.I18n;
 
+import java.util.Collections;
 
 public class StatisticPanel extends SizedRow {
 
@@ -68,9 +68,9 @@ public class StatisticPanel extends SizedRow {
 
         public Modules() {
             setWidthHeight(WIDTH, HEIGHT);
-            this.patternBusCount = new MultiLineLabel(ObjectLists.singleton(I18n.format("gui.efabricator.pattern_bus.count", 0)));
-            this.parallelProcCount = new MultiLineLabel(ObjectLists.singleton(I18n.format("gui.efabricator.parallel_proc.count", 0)));
-            this.workerCount = new MultiLineLabel(ObjectLists.singleton(I18n.format("gui.efabricator.worker.count", 0)));
+            this.patternBusCount = new MultiLineLabel(Collections.singletonList(I18n.format("gui.efabricator.pattern_bus.count", 0)));
+            this.parallelProcCount = new MultiLineLabel(Collections.singletonList(I18n.format("gui.efabricator.parallel_proc.count", 0)));
+            this.workerCount = new MultiLineLabel(Collections.singletonList(I18n.format("gui.efabricator.worker.count", 0)));
             addWidgets(
                 level.setMargin(2, 0, 2, 2),
                 patternBusCount
@@ -101,13 +101,13 @@ public class StatisticPanel extends SizedRow {
                 if (data == null) {
                     return super.onGuiEvent(event);
                 }
-                patternBusCount.setContents(ObjectLists.singleton(
+                patternBusCount.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.pattern_bus.count", data.length() * 2))
                 );
-                parallelProcCount.setContents(ObjectLists.singleton(
+                parallelProcCount.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.parallel_proc.count", data.length() * 2))
                 );
-                workerCount.setContents(ObjectLists.singleton(
+                workerCount.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.worker.count", data.length()))
                 );
             }
@@ -219,8 +219,7 @@ public class StatisticPanel extends SizedRow {
                     queueDepth = data.level().applyOverclockQueueDepth(queueDepth);
                 }
                 int works = 0;
-                final var workers = data.workers();
-                for (int index = 0; index < workers.size(); index++) works += workers.get(index).queueLength();
+                for (EFabricatorData.WorkerStatus worker : data.workers()) works += worker.queueLength();
 
                 queueStatisticsBar.setMaxProgress(length * queueDepth)
                                   .setProgress(works);
@@ -245,10 +244,10 @@ public class StatisticPanel extends SizedRow {
 
             public Info() {
                 setWidthHeight(WIDTH - (9 + 2 + 2), HEIGHT);
-                this.progressPercent = new MultiLineLabel(ObjectLists.singleton(
+                this.progressPercent = new MultiLineLabel(Collections.singletonList(
                     I18n.format("gui.efabricator.crafting_progress.0", 0)
                 ));
-                this.progress = new MultiLineLabel(ObjectLists.singleton(
+                this.progress = new MultiLineLabel(Collections.singletonList(
                     I18n.format("gui.efabricator.crafting_progress.1", 0, 0)
                 ));
                 addWidgets(
@@ -268,10 +267,10 @@ public class StatisticPanel extends SizedRow {
             }
 
             public Info setProgress(int prog, int max) {
-                progressPercent.setContents(ObjectLists.singleton(
+                progressPercent.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.crafting_progress.0", max <= 0 ? 0 : prog * 100 / max)
                 ));
-                progress.setContents(ObjectLists.singleton(
+                progress.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.crafting_progress.1", prog, max)
                 ));
                 return this;
@@ -350,13 +349,13 @@ public class StatisticPanel extends SizedRow {
 
             public Info() {
                 setWidthHeight(WIDTH - (9 + 2 + 2), HEIGHT);
-                this.parallelism = new MultiLineLabel(ObjectLists.singleton(
+                this.parallelism = new MultiLineLabel(Collections.singletonList(
                     I18n.format("gui.efabricator.total_parallelism", 0)
                 ));
-                this.parallelismLimit = new MultiLineLabel(ObjectLists.singleton(
+                this.parallelismLimit = new MultiLineLabel(Collections.singletonList(
                     I18n.format("gui.efabricator.total_parallelism.limit", 0)
                 ));
-                this.parallelismOverflow = new MultiLineLabel(ObjectLists.singleton(
+                this.parallelismOverflow = new MultiLineLabel(Collections.singletonList(
                     I18n.format("gui.efabricator.total_parallelism.overflow", 0, 0)
                 ));
                 addWidgets(
@@ -382,14 +381,14 @@ public class StatisticPanel extends SizedRow {
             }
 
             public Info setParallelism(int parallelism, int parallelismLimit) {
-                this.parallelism.setContents(ObjectLists.singleton(
+                this.parallelism.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.total_parallelism", parallelism)
                 ));
-                this.parallelismLimit.setContents(ObjectLists.singleton(
+                this.parallelismLimit.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.total_parallelism.limit", parallelismLimit)
                 ));
                 int overflow = Math.max(parallelism - parallelismLimit, 0);
-                this.parallelismOverflow.setContents(ObjectLists.singleton(
+                this.parallelismOverflow.setContents(Collections.singletonList(
                     I18n.format("gui.efabricator.total_parallelism.overflow", overflow, overflow == 0 ? 0 : (overflow * 100 / parallelism))
                 ));
                 return this;

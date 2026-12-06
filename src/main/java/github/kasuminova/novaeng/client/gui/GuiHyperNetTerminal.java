@@ -11,6 +11,7 @@ import github.kasuminova.novaeng.common.hypernet.old.Database;
 import github.kasuminova.novaeng.common.hypernet.old.HyperNetTerminal;
 import github.kasuminova.novaeng.common.hypernet.old.research.ResearchCognitionData;
 import github.kasuminova.novaeng.common.hypernet.old.research.ResearchStationType;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktResearchTaskProvide;
 import github.kasuminova.novaeng.common.network.PktResearchTaskProvideCreative;
 import github.kasuminova.novaeng.common.network.PktResearchTaskReset;
@@ -25,7 +26,6 @@ import hellfirepvp.modularmachinery.client.gui.GuiContainerBase;
 import hellfirepvp.modularmachinery.common.crafting.helper.CraftingStatus;
 import hellfirepvp.modularmachinery.common.util.IOInventory;
 import hellfirepvp.modularmachinery.common.util.MiscUtils;
-import io.netty.util.internal.ThrowableUtil;
 import it.unimi.dsi.fastutil.objects.Object2DoubleOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ObjectLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
@@ -191,33 +191,9 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
         updateRenderingData();
     }
 
-    @Override
-    protected void drawGuiContainerForegroundLayer(int mouseX, int mouseY) {
-        int x = mouseX - guiLeft;
-        int y = mouseY - guiTop;
-
-        try {
-            drawTitle();
-            updateSearchTextField();
-
-            GlStateManager.pushMatrix();
-            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-            GlStateManager.scale(FONT_SCALE, FONT_SCALE, FONT_SCALE);
-
-            drawNetworkAndControllerStatus();
-            drawCardStatus();
-
-            GlStateManager.scale(1F, 1F, 1F);
-            GlStateManager.popMatrix();
-
-            updateAndDrawScrollbar();
-
-            renderDataList(x, y);
-
-            drawScreen(mouseX, mouseY);
-        } catch (Exception e) {
-            NovaEngineeringCore.log.warn(ThrowableUtil.stackTraceToString(e));
-        }
+    private static void appendDependencyName(final StringBuilder output, final ResearchCognitionData dependency) {
+        if (!output.isEmpty()) output.append(TextFormatting.RESET).append(", ");
+        output.append(dependency.getTranslatedName());
     }
 
     protected void drawScreen(int mouseX, int mouseY) {
@@ -252,6 +228,50 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
         }
     }
 
+    @Override
+    protected void drawGuiContainerForegroundLayer(int mouseX, int mouseY) {
+        int x = mouseX - guiLeft;
+        int y = mouseY - guiTop;
+
+        try {
+            drawTitle();
+            updateSearchTextField();
+
+            GlStateManager.pushMatrix();
+            GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
+            GlStateManager.scale(FONT_SCALE, FONT_SCALE, FONT_SCALE);
+
+            drawNetworkAndControllerStatus();
+            drawCardStatus();
+
+            GlStateManager.scale(1F, 1F, 1F);
+            GlStateManager.popMatrix();
+
+            updateAndDrawScrollbar();
+
+            renderDataList(x, y);
+
+            drawScreen(mouseX, mouseY);
+        } catch (Exception e) {
+            NovaEngineeringCore.log.warn("HyperNet operation failed", e);
+        }
+    }
+
+    protected List<ResearchCognitionData> getMissingResearches(ResearchCognitionData data) {
+        final List<ResearchCognitionData> missing = new ObjectArrayList<>();
+        final List<ResearchCognitionData> dependencies = data.getDependencies();
+        if (dependencies instanceof RandomAccess) {
+            for (int index = 0; index < dependencies.size(); index++) {
+                final ResearchCognitionData dependency = dependencies.get(index);
+                if (!unlockedData.contains(dependency)) missing.add(dependency);
+            }
+        } else {
+            for (final ResearchCognitionData dependency : dependencies)
+                if (!unlockedData.contains(dependency)) missing.add(dependency);
+        }
+        return missing;
+    }
+
     protected void drawStartBtnOverlayAndHoveringText(final int mouseX, final int mouseY) {
         final ObjectArrayList<String> hoveredTip = new ObjectArrayList<>();
         List<String> warnTip = new ObjectArrayList<>();
@@ -273,7 +293,7 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
         List<ResearchCognitionData> missingDependencies = getMissingResearches(data);
         if (!missingDependencies.isEmpty()) {
             final StringBuilder dependencyNames = new StringBuilder();
-            if (missingDependencies instanceof java.util.RandomAccess) {
+            if (missingDependencies instanceof RandomAccess) {
                 for (int index = 0; index < missingDependencies.size(); index++) {
                     appendDependencyName(dependencyNames, missingDependencies.get(index));
                 }
@@ -291,7 +311,7 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
         }
 
         if (!current.locked()) {
-            drawButtonOverlay(44, 22);
+            drawButtonOverlay(44);
             hoveredTip.add(I18n.format("gui.terminal_controller.data.unlocked"));
         } else if (errorTip.isEmpty()) {
             hoveredTip.add(I18n.format("gui.terminal_controller.screen.info.start"));
@@ -301,7 +321,7 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
             hoveredTip.addAll(warnTip);
             hoveredTip.add(I18n.format("gui.terminal_controller.screen.info.reset"));
         } else {
-            drawButtonOverlay(28, 22);
+            drawButtonOverlay(28);
             hoveredTip.add(I18n.format("gui.terminal_controller.screen.info.start.error"));
             hoveredTip.addAll(errorTip);
             hoveredTip.add(I18n.format("gui.terminal_controller.screen.info.reset"));
@@ -319,31 +339,11 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
         }
     }
 
-    protected List<ResearchCognitionData> getMissingResearches(ResearchCognitionData data) {
-        final List<ResearchCognitionData> missing = new ObjectArrayList<>();
-        final List<ResearchCognitionData> dependencies = data.getDependencies();
-        if (dependencies instanceof RandomAccess) {
-            for (int index = 0; index < dependencies.size(); index++) {
-                final ResearchCognitionData dependency = dependencies.get(index);
-                if (!unlockedData.contains(dependency)) missing.add(dependency);
-            }
-        } else {
-            for (final ResearchCognitionData dependency : dependencies)
-                if (!unlockedData.contains(dependency)) missing.add(dependency);
-        }
-        return missing;
-    }
-
-    private static void appendDependencyName(final StringBuilder output, final ResearchCognitionData dependency) {
-        if (output.length() > 0) output.append(TextFormatting.RESET).append(", ");
-        output.append(dependency.getTranslatedName());
-    }
-
-    protected void drawButtonOverlay(int textureX, int textureY) {
+    protected void drawButtonOverlay(int textureX) {
         this.mc.getTextureManager().bindTexture(TEXTURES_TERMINAL_ELEMENTS);
         GlStateManager.disableDepth();
         GlStateManager.color(1.0F, 1.0F, 1.0F, 1.0F);
-        drawTexturedModalRect(316, 143, textureX, textureY, 16, 16);
+        drawTexturedModalRect(316, 143, textureX, 22, 16, 16);
         GlStateManager.enableDepth();
     }
 
@@ -747,18 +747,18 @@ public class GuiHyperNetTerminal extends GuiContainerBase<ContainerHyperNetTermi
 
         if (startResearch.mousePressed(mc, x, y)) {
             if (mouseButton == 0 && current != null && current.locked() && canStartResearch(current.data())) {
-                NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktResearchTaskProvide(current.data()));
+                NovaNetwork.sendToServer(new PktResearchTaskProvide(current.data()));
                 startResearch.playPressSound(mc.getSoundHandler());
                 return;
             }
             if (mouseButton == 1) {
-                NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktResearchTaskReset());
+                NovaNetwork.sendToServer(new PktResearchTaskReset());
                 startResearch.playPressSound(mc.getSoundHandler());
                 return;
             }
             EntityPlayerSP player = Minecraft.getMinecraft().player;
             if (mouseButton == 2 && current != null && current.locked() && player != null && player.isCreative()) {
-                NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktResearchTaskProvideCreative(current.data()));
+                NovaNetwork.sendToServer(new PktResearchTaskProvideCreative(current.data()));
                 startResearch.playPressSound(mc.getSoundHandler());
                 return;
             }

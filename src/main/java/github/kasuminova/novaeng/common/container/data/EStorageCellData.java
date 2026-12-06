@@ -1,50 +1,20 @@
 package github.kasuminova.novaeng.common.container.data;
 
-import appeng.api.storage.ICellInventory;
-import appeng.api.storage.ICellInventoryHandler;
-import appeng.api.storage.data.IAEItemStack;
-import appeng.tile.inventory.AppEngCellInventory;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
-import github.kasuminova.novaeng.common.estorage.ECellDriveWatcher;
-import github.kasuminova.novaeng.common.estorage.EStorageCellHandler;
 import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
-import net.minecraft.item.ItemStack;
 
-public record EStorageCellData(DriveStorageType type, DriveStorageLevel level, int usedTypes, long usedBytes) {
+import java.util.Objects;
+
+public record EStorageCellData(DriveStorageLevel level, long usedTypes, long totalTypes, long usedBytes,
+                               long totalBytes) {
 
     public static EStorageCellData from(final EStorageCellDrive drive) {
-        AppEngCellInventory driveInv = drive.getDriveInv();
-        ItemStack stack = driveInv.getStackInSlot(0);
-        if (stack.isEmpty()) {
+        if (!(drive.getDriveInv().peekStackInSlot(0).getItem() instanceof EStorageCell cell)) {
             return null;
         }
-        EStorageCellHandler handler = EStorageCellHandler.getHandler(stack);
-        if (handler == null) {
-            return null;
-        }
-        EStorageCell<?> cell = (EStorageCell<?>) stack.getItem();
-        DriveStorageType type = EStorageCellDrive.getCellType(cell);
-        if (type == null) {
-            return null;
-        }
-        DriveStorageLevel level = cell.getLevel();
-        ECellDriveWatcher<IAEItemStack> watcher = drive.getWatcher();
-        if (watcher == null) {
-            return null;
-        }
-        ICellInventoryHandler<?> cellInventory = (ICellInventoryHandler<?>) watcher.getInternal();
-        if (cellInventory == null) {
-            return null;
-        }
-        ICellInventory<?> cellInv = cellInventory.getCellInv();
-        if (cellInv == null) {
-            return null;
-        }
-        long storedTypes = cellInv.getStoredItemTypes();
-        long usedBytes = cellInv.getUsedBytes();
-        return new EStorageCellData(type, level, (int) storedTypes, usedBytes);
+        var inventory = Objects.requireNonNull(drive.getCellInventory());
+        return new EStorageCellData(cell.getLevel(), inventory.getStoredTypes(), inventory.getTotalTypes(),
+            cell.getUsedBytes(inventory), cell.getBytes(drive.getDriveInv().peekStackInSlot(0)));
     }
-
 }

@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorController;
 import github.kasuminova.novaeng.common.container.data.EFabricatorData;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
@@ -8,17 +9,12 @@ import io.netty.buffer.ByteBuf;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiScreen;
-import net.minecraft.item.ItemStack;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.List;
 
-public class PktEFabricatorGUIData implements IMessage, IMessageHandler<PktEFabricatorGUIData, IMessage> {
+public class PktEFabricatorGUIData extends ClientboundPacket {
 
     private EFabricatorData data = null;
 
@@ -46,7 +42,7 @@ public class PktEFabricatorGUIData implements IMessage, IMessageHandler<PktEFabr
             final var queue = worker.getQueue();
             final EFabricatorWorker.CraftWork peek = queue.peek();
             statuses.add(new EFabricatorData.WorkerStatus(
-                peek != null ? peek.getOutput() : ItemStack.EMPTY, queue.size()));
+                peek != null ? peek.getRemainingOutput() : null, queue.size()));
         }
         return statuses;
     }
@@ -54,10 +50,11 @@ public class PktEFabricatorGUIData implements IMessage, IMessageHandler<PktEFabr
     public PktEFabricatorGUIData() {
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    protected static void processPacket(final PktEFabricatorGUIData message) {
-        EFabricatorData data = message.data;
-        GuiScreen cur = Minecraft.getMinecraft().currentScreen;
+    public void handleClient(Minecraft minecraft) {
+        EFabricatorData data = this.data;
+        GuiScreen cur = minecraft.currentScreen;
         if (!(cur instanceof GuiEFabricatorController efGUI)) {
             return;
         }
@@ -68,21 +65,13 @@ public class PktEFabricatorGUIData implements IMessage, IMessageHandler<PktEFabr
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         data = EFabricatorData.read(buf);
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         data.write(buf);
-    }
-
-    @Override
-    public IMessage onMessage(final PktEFabricatorGUIData message, final MessageContext ctx) {
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            Minecraft.getMinecraft().addScheduledTask(() -> processPacket(message));
-        }
-        return null;
     }
 
 }

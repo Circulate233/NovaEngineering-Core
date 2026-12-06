@@ -42,16 +42,13 @@ public class OreControlList extends IngredientList {
     public OreControlList setStackList(final Map<String, ItemStack> oreList, final Set<String> accelerateOres) {
         getWidgets().clear();
 
-        Map<String, ItemStack> accelerateOreList = new Object2ObjectLinkedOpenHashMap<>();
-        Map<String, ItemStack> defaultOreList = new Object2ObjectLinkedOpenHashMap<>();
-        for (Map.Entry<String, ItemStack> entry : oreList.entrySet()) {
-            if (accelerateOres.contains(entry.getKey())) accelerateOreList.put(entry.getKey(), entry.getValue());
-            else defaultOreList.put(entry.getKey(), entry.getValue());
-        }
-
-        Map<String, ItemStack> merged = new Object2ObjectLinkedOpenHashMap<>();
-        merged.putAll(accelerateOreList);
-        merged.putAll(defaultOreList);
+        final Map<String, ItemStack> merged = new Object2ObjectLinkedOpenHashMap<>(oreList.size());
+        oreList.forEach((name, stack) -> {
+            if (accelerateOres.contains(name)) merged.put(name, stack);
+        });
+        oreList.forEach((name, stack) -> {
+            if (!accelerateOres.contains(name)) merged.put(name, stack);
+        });
 
         float chance = 1F / (merged.size() + (accelerateOres.size() * GeocentricDrill.ACCELERATE_MULTIPLIER));
         Row row = new Row();

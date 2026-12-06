@@ -1,17 +1,16 @@
 package github.kasuminova.novaeng.common.tile.ecotech.estorage;
 
-import appeng.api.config.Actionable;
+import ae2.api.config.Actionable;
+import ae2.api.networking.events.GridPowerStorageChanged;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageEnergyCell;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.EnergyCellStatus;
 import lombok.Getter;
-import lombok.Setter;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraftforge.fml.common.FMLCommonHandler;
 
-public class EStorageEnergyCell extends EStoragePart implements Comparable<EStorageEnergyCell> {
+public class EStorageEnergyCell extends EStoragePart {
 
-    @Setter
     @Getter
     protected double energyStored = 0D;
     @Getter
@@ -61,44 +60,28 @@ public class EStorageEnergyCell extends EStoragePart implements Comparable<EStor
     }
 
     public double injectPower(final double amt, final Actionable mode) {
-        if (mode == Actionable.SIMULATE) {
-            final double fakeBattery = energyStored + amt;
-            if (fakeBattery > maxEnergyStore) {
-                return fakeBattery - maxEnergyStore;
-            }
-            return 0;
-        }
-
-        if (amt < 0.000001) {
-            return 0;
-        }
-        if (energyStored >= maxEnergyStore) {
-            return amt;
-        }
-
-        final double maxCanInsert = maxEnergyStore - energyStored;
-        final double toInsert = Math.min(amt, maxCanInsert);
-
-        energyStored += toInsert;
-        recalculateCap = true;
-        return amt - toInsert;
+        double accepted = Math.min(amt, maxEnergyStore - energyStored);
+        if (mode == Actionable.MODULATE && accepted > 0) updateEnergy(energyStored + accepted);
+        return amt - accepted;
     }
 
     public double extractPower(final double amt, final Actionable mode) {
-        if (mode == Actionable.SIMULATE) {
-            return Math.min(this.energyStored, amt);
+        double extracted = Math.min(amt, energyStored);
+        if (mode == Actionable.MODULATE && extracted > 0) updateEnergy(energyStored - extracted);
+        return extracted;
+    }
+
+    public void setEnergyStored(double value) {
+        updateEnergy(value);
+        if (partController != null && partController.getChannel() != null) {
+            partController.getChannel().powerStorageChanged(GridPowerStorageChanged.ChangeType.VALUES_CHANGED);
         }
+    }
 
-        if (energyStored <= 0) {
-            return 0;
-        }
-
-        final double maxCanExtract = energyStored;
-        final double toExtract = Math.min(amt, maxCanExtract);
-
-        energyStored -= toExtract;
+    private void updateEnergy(double value) {
+        energyStored = value;
         recalculateCap = true;
-        return toExtract;
+        if (world != null) markChunkDirty();
     }
 
     public double getFillFactor() {
@@ -131,9 +114,5 @@ public class EStorageEnergyCell extends EStoragePart implements Comparable<EStor
         tag.setDouble("maxEnergyStore", maxEnergyStore);
     }
 
-    @Override
-    public int compareTo(final EStorageEnergyCell o) {
-        return Double.compare(o.energyStored, energyStored);
-    }
 
 }

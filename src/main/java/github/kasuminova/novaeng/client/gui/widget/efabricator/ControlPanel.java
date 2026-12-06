@@ -2,7 +2,7 @@ package github.kasuminova.novaeng.client.gui.widget.efabricator;
 
 import github.kasuminova.mmce.client.gui.widget.container.Row;
 import github.kasuminova.mmce.client.gui.widget.event.GuiEvent;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorController;
 import github.kasuminova.novaeng.client.gui.widget.Button6State;
 import github.kasuminova.novaeng.client.gui.widget.efabricator.event.EFGUIDataUpdateEvent;
@@ -29,9 +29,9 @@ public class ControlPanel extends Row {
                 .setTextureLocation(GuiEFabricatorController.TEXTURES_ELEMENTS)
                 .setOnClickedListener(button -> {
                     if (overclocking.isClicked()) {
-                        NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.ENABLE_OVERCLOCKING));
+                        NovaNetwork.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.ENABLE_OVERCLOCKING));
                     } else {
-                        NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.DISABLE_OVERCLOCKING));
+                        NovaNetwork.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.DISABLE_OVERCLOCKING));
                     }
                 })
                 .setTooltipFunction(button -> {
@@ -53,9 +53,9 @@ public class ControlPanel extends Row {
                 .setTextureLocation(GuiEFabricatorController.TEXTURES_ELEMENTS)
                 .setOnClickedListener(button -> {
                     if (activeCooling.isClicked()) {
-                        NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.ENABLE_ACTIVE_COOLANT));
+                        NovaNetwork.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.ENABLE_ACTIVE_COOLANT));
                     } else {
-                        NovaEngineeringCore.NET_CHANNEL.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.DISABLE_ACTIVE_COOLANT));
+                        NovaNetwork.sendToServer(new PktEFabricatorGUIAction(PktEFabricatorGUIAction.Action.DISABLE_ACTIVE_COOLANT));
                     }
                 })
                 .setTooltipFunction(button -> {

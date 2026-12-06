@@ -1,8 +1,8 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.client.gui.GuiEStorageController;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageType;
 import github.kasuminova.novaeng.common.container.data.EStorageCellData;
 import github.kasuminova.novaeng.common.container.data.EStorageEnergyData;
 import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
@@ -12,16 +12,12 @@ import io.netty.buffer.ByteBuf;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiScreen;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.List;
 
-public class PktEStorageGUIData implements IMessage, IMessageHandler<PktEStorageGUIData, IMessage> {
+public class PktEStorageGUIData extends ClientboundPacket {
 
     protected final List<EStorageCellData> dataList = new ObjectArrayList<>();
     protected EStorageEnergyData energyData = null;
@@ -32,7 +28,7 @@ public class PktEStorageGUIData implements IMessage, IMessageHandler<PktEStorage
     public PktEStorageGUIData(final EStorageController controller) {
         List<EStorageCellDrive> drives = controller.getCellDrives();
         for (EStorageCellDrive drive : drives) {
-            if (!(drive.getDriveInv().getStackInSlot(0).getItem() instanceof EStorageCell<?> cell)
+            if (!(drive.getDriveInv().peekStackInSlot(0).getItem() instanceof EStorageCell cell)
                 || !drive.isCellSupported(cell.getLevel())) continue;
             EStorageCellData data = EStorageCellData.from(drive);
             if (data != null) dataList.add(data);
@@ -40,71 +36,49 @@ public class PktEStorageGUIData implements IMessage, IMessageHandler<PktEStorage
         energyData = new EStorageEnergyData(controller.getEnergyStored(), controller.getMaxEnergyStore(), controller.getEnergyConsumePerTick());
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    protected static void processPacket(final PktEStorageGUIData message) {
-        List<EStorageCellData> dataList = message.dataList;
-        EStorageEnergyData energyData = message.energyData;
-        GuiScreen cur = Minecraft.getMinecraft().currentScreen;
-        if (!(cur instanceof GuiEStorageController)) {
+    public void handleClient(Minecraft minecraft) {
+        GuiScreen cur = minecraft.currentScreen;
+        if (!(cur instanceof GuiEStorageController controllerGUI)) {
             return;
         }
-        List<EStorageCellData> sorted = new ObjectArrayList<>(dataList);
-        sorted.sort((o1, o2) -> {
+        dataList.sort((o1, o2) -> {
             int byteResult = Long.compare(o2.usedBytes(), o1.usedBytes());
             if (byteResult != 0) return byteResult;
-            int typeResult = Integer.compare(o2.usedTypes(), o1.usedTypes());
+            int typeResult = Long.compare(o2.usedTypes(), o1.usedTypes());
             if (typeResult != 0) return typeResult;
             return Integer.compare(o2.level().ordinal(), o1.level().ordinal());
         });
 
-        Minecraft.getMinecraft().addScheduledTask(() -> {
-            GuiScreen currentScreen = Minecraft.getMinecraft().currentScreen;
-            if (!(currentScreen instanceof GuiEStorageController controllerGUI)) {
-                return;
-            }
-            controllerGUI.setCellDataList(sorted);
-            controllerGUI.setEnergyData(energyData);
-            controllerGUI.onDataReceived();
-        });
+        controllerGUI.setCellDataList(dataList);
+        controllerGUI.setEnergyData(energyData);
+        controllerGUI.onDataReceived();
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         int size = buf.readInt();
         for (int i = 0; i < size; i++) {
-            int type = buf.readByte();
-            int level = buf.readByte();
-            int usedTypes = buf.readShort();
-            long usedBytes = buf.readLong();
-            dataList.add(new EStorageCellData(DriveStorageType.byOrdinal(type), DriveStorageLevel.byOrdinal(level), usedTypes, usedBytes));
+            DriveStorageLevel level = DriveStorageLevel.byOrdinal(buf.readUnsignedByte());
+            dataList.add(new EStorageCellData(level, buf.readLong(), buf.readLong(), buf.readLong(), buf.readLong()));
         }
         energyData = new EStorageEnergyData(buf.readDouble(), buf.readDouble(), buf.readDouble());
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeInt(dataList.size());
         dataList.forEach(data -> {
-            int type = data.type().ordinal();
-            int level = data.level().ordinal();
-            int usedTypes = data.usedTypes();
-            long usedBytes = data.usedBytes();
-            buf.writeByte(type);
-            buf.writeByte(level);
-            buf.writeShort(usedTypes);
-            buf.writeLong(usedBytes);
+            buf.writeByte(data.level().ordinal());
+            buf.writeLong(data.usedTypes());
+            buf.writeLong(data.totalTypes());
+            buf.writeLong(data.usedBytes());
+            buf.writeLong(data.totalBytes());
         });
         buf.writeDouble(energyData.energyStored());
         buf.writeDouble(energyData.maxEnergyStore());
         buf.writeDouble(energyData.energyConsumePerTick());
-    }
-
-    @Override
-    public IMessage onMessage(final PktEStorageGUIData message, final MessageContext ctx) {
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            processPacket(message);
-        }
-        return null;
     }
 
 }

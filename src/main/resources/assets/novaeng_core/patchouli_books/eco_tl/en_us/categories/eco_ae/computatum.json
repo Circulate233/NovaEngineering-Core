@@ -1,7 +1,0 @@
-{
-	"name": "§bECO-C Computation Subsystem",
-	"description": "Upgraded Crafting Processor",
-	"icon": "novaeng_core:extendable_calculator_subsystem_l4",
-	"sortnum": 2,
-	"parent": "novaeng_core:eco_ae"
-}

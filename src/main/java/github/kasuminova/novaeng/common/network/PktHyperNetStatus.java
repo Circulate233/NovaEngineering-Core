@@ -1,16 +1,17 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.common.hypernet.old.ComputationCenter;
 import github.kasuminova.novaeng.common.hypernet.old.ComputationCenterCache;
 import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
 import io.netty.buffer.ByteBuf;
+import net.minecraft.client.Minecraft;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraftforge.fml.common.network.ByteBufUtils;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
 
-public class PktHyperNetStatus implements IMessage, IMessageHandler<PktHyperNetStatus, IMessage> {
+public class PktHyperNetStatus extends ClientboundPacket {
     private NBTTagCompound statusTag = null;
     private ComputationCenter center = null;
 
@@ -22,12 +23,12 @@ public class PktHyperNetStatus implements IMessage, IMessageHandler<PktHyperNetS
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         this.statusTag = ByteBufUtils.readTag(buf);
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         NBTTagCompound statusTag = new NBTTagCompound();
 
         statusTag.setString("centerType", center.getType().getTypeName());
@@ -41,10 +42,11 @@ public class PktHyperNetStatus implements IMessage, IMessageHandler<PktHyperNetS
     }
 
     @Override
-    public IMessage onMessage(final PktHyperNetStatus message, final MessageContext ctx) {
-        NBTTagCompound statusTag = message.statusTag;
+    @SideOnly(Side.CLIENT)
+    public void handleClient(Minecraft minecraft) {
+        NBTTagCompound statusTag = this.statusTag;
         if (statusTag == null) {
-            return null;
+            return;
         }
 
         if (!statusTag.hasKey("centerType")
@@ -53,7 +55,7 @@ public class PktHyperNetStatus implements IMessage, IMessageHandler<PktHyperNetS
             || !statusTag.hasKey("budgetComputationPoint")
             || !statusTag.hasKey("availableComputationPoint")
             || !statusTag.hasKey("computationPointConsumption")) {
-            return null;
+            return;
         }
 
         ComputationCenterCache.setType(RegistryHyperNet.getComputationCenterType(statusTag.getString("centerType")));
@@ -62,7 +64,6 @@ public class PktHyperNetStatus implements IMessage, IMessageHandler<PktHyperNetS
         ComputationCenterCache.setBudgetComputationPoint(statusTag.getDouble("budgetComputationPoint"));
         ComputationCenterCache.setAvailableComputationPoint(statusTag.getDouble("availableComputationPoint"));
         ComputationCenterCache.setComputationPointConsumption(statusTag.getDouble("computationPointConsumption"));
-        return null;
     }
 
 }

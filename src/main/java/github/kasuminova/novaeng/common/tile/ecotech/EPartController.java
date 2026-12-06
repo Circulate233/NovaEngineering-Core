@@ -7,6 +7,8 @@ import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.common.tile.TileCustomController;
 import github.kasuminova.novaeng.common.util.EPartMap;
 import hellfirepvp.modularmachinery.ModularMachinery;
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import net.minecraft.block.Block;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.tileentity.TileEntity;
@@ -58,9 +60,12 @@ public abstract class EPartController<P extends EPart<?>> extends TileCustomCont
     @Override
     protected void updateComponents() {
         super.updateComponents();
+        var previous = new ObjectOpenHashSet<P>();
+        parts.forEachPart(previous::add);
+        var added = new ObjectArrayList<P>();
         clearParts();
-        this.foundPattern.getTileBlocksArray().forEach((pos, info) -> {
-            BlockPos realPos = getPos().add(pos);
+        this.foundPattern.getTileBlocksArray().forEach((relativePos, info) -> {
+            BlockPos realPos = getPos().add(relativePos);
             if (!this.getWorld().isBlockLoaded(realPos)) {
                 return;
             }
@@ -72,12 +77,18 @@ public abstract class EPartController<P extends EPart<?>> extends TileCustomCont
                 P part = (P) te;
                 part.setController(this);
                 parts.addPart(part);
+                if (!previous.remove(part) && assembled) added.add(part);
                 onAddPart(part);
             } catch (ClassCastException e) {
                 NovaEngineeringCore.log.error("Invalid EPart found at {} !", realPos);
                 NovaEngineeringCore.log.error(e);
             }
         });
+        for (var removed : previous) {
+            if (assembled) removed.onDisassembled();
+            removed.setController(null);
+        }
+        added.forEach(EPart::onAssembled);
     }
 
     protected abstract void onAddPart(P part);

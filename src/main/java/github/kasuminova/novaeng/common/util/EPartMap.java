@@ -12,13 +12,14 @@ import java.util.function.Consumer;
 
 public class EPartMap<P extends EPart<?>> {
 
+    private final ObjectArrayList<P> members = new ObjectArrayList<>();
     protected final Map<Class<?>, List<P>> parts = new Reference2ObjectOpenHashMap<>();
 
-    public P addPart(final P part) {
+    public void addPart(final P part) {
+        members.add(part);
         parts.computeIfAbsent(part.getClass(), k -> new ObjectArrayList<>()).add(part);
         for (Class<?> clazz : ClassUtils.getAllSuperClasses(part.getClass(), EPart.class))
             parts.computeIfAbsent(clazz, k -> new ObjectArrayList<>()).add(part);
-        return part;
     }
 
     public <R extends P> List<R> getParts(final Class<R> partClass) {
@@ -26,27 +27,34 @@ public class EPartMap<P extends EPart<?>> {
     }
 
     public void forEachPart(final Consumer<P> consumer) {
-        for (List<P> partList : parts.values())
-            for (int index = 0; index < partList.size(); index++) consumer.accept(partList.get(index));
+        int size = members.size();
+        Object[] arrays = members.elements();
+        for (int i = 0; i < size; i++) {
+            consumer.accept((P) arrays[i]);
+        }
     }
 
     public void assemble(final EPartController<P> controller) {
-        forEachPart(part -> {
-            part.setController(controller);
-            part.onAssembled();
-        });
+        int size = members.size();
+        Object[] arrays = members.elements();
+        for (int i = 0; i < size; i++) {
+            ((P) arrays[i]).setController(controller);
+            ((P) arrays[i]).onAssembled();
+        }
     }
 
     public void disassemble() {
-        forEachPart(part -> {
-            part.onDisassembled();
-            part.setController(null);
-        });
-        parts.clear();
+        int size = members.size();
+        Object[] arrays = members.elements();
+        for (int i = 0; i < size; i++) {
+            ((P) arrays[i]).onDisassembled();
+            ((P) arrays[i]).setController(null);
+        }
+        clear();
     }
 
     public void clear() {
-        forEachPart(part -> part.setController(null));
+        members.clear();
         parts.clear();
     }
 

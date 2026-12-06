@@ -12,7 +12,6 @@ import github.kasuminova.novaeng.common.util.collection.Int2ObjectBiMap;
 import github.kasuminova.novaeng.common.util.collection.Int2ObjectHashBiMap;
 import github.kasuminova.novaeng.common.util.collection.PrimitiveBiMaps;
 
-import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.IntSet;
 
 import net.minecraft.util.ResourceLocation;
@@ -453,9 +452,8 @@ public abstract class MixinForgeRegistryPrimitiveBiMap<V extends IForgeRegistryE
     @Overwrite
     public ForgeRegistry.Snapshot makeSnapshot() {
         final ForgeRegistry.Snapshot snapshot = new ForgeRegistry.Snapshot();
-        for (Int2ObjectMap.Entry<V> entry : ((Int2ObjectBiMap<V>) ids).int2ObjectEntrySet()) {
-            PrimitiveBiMaps.putObjectInt(snapshot.ids, getKey(entry.getValue()), entry.getIntKey());
-        }
+        ((Int2ObjectBiMap<V>) ids).forEachIntObject((id, value) ->
+            PrimitiveBiMaps.putObjectInt(snapshot.ids, getKey(value), id));
         snapshot.aliases.putAll(aliases);
         ((IntSet) snapshot.blocked).addAll((IntSet) blocked);
         snapshot.dummied.addAll(dummies);

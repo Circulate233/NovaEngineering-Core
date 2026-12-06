@@ -1,15 +1,9 @@
 package github.kasuminova.novaeng.common.handler;
 
-import appeng.api.config.SecurityPermissions;
-import appeng.api.networking.IGrid;
-import appeng.api.networking.IGridNode;
-import appeng.api.networking.energy.IEnergyGrid;
-import appeng.api.networking.security.ISecurityGrid;
-import appeng.me.helpers.IGridProxyable;
-import appeng.tile.inventory.AppEngCellInventory;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.util.inv.AppEngCellInventory;
 import github.kasuminova.novaeng.common.container.ContainerEStorageController;
-import github.kasuminova.novaeng.common.estorage.EStorageCellHandler;
+import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
+import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.network.PktEStorageGUIData;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
@@ -28,25 +22,12 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
 import net.minecraftforge.fml.relauncher.Side;
 
+import java.util.Objects;
+
 @SuppressWarnings("MethodMayBeStatic")
 public class EStorageEventHandler {
 
     public static final EStorageEventHandler INSTANCE = new EStorageEventHandler();
-
-    private static boolean canInteract(final EntityPlayer player, final IGridProxyable proxyable) {
-        final IGridNode gn = proxyable.getProxy().getNode();
-        if (gn != null) {
-            final IGrid g = gn.getGrid();
-            final IEnergyGrid eg = g.getCache(IEnergyGrid.class);
-            if (!eg.isNetworkPowered()) {
-                return true;
-            }
-
-            final ISecurityGrid sg = g.getCache(ISecurityGrid.class);
-            return sg.hasPermission(player, SecurityPermissions.BUILD);
-        }
-        return true;
-    }
 
     @SubscribeEvent(priority = EventPriority.LOW)
     public void onRightClickBlock(PlayerInteractEvent.RightClickBlock event) {
@@ -73,7 +54,7 @@ public class EStorageEventHandler {
         EStorageController controller = drive.getController();
         if (controller != null) {
             EStorageMEChannel channel = controller.getChannel();
-            if (channel != null && !canInteract(player, channel)) {
+            if (channel != null && !player.canPlayerEdit(event.getPos(), Objects.requireNonNull(event.getFace()), player.getHeldItem(hand))) {
                 player.sendMessage(new TextComponentTranslation("novaeng.estorage_cell_drive.player.no_permission"));
                 event.setCanceled(true);
                 return;
@@ -85,7 +66,7 @@ public class EStorageEventHandler {
         AppEngCellInventory inv = drive.getDriveInv();
         ItemStack stackInSlot = inv.getStackInSlot(0);
         if (stackInSlot.isEmpty()) {
-            if (stackInHand.isEmpty() || EStorageCellHandler.getHandler(stackInHand) == null) {
+            if (stackInHand.isEmpty() || !(stackInHand.getItem() instanceof EStorageCell)) {
                 return;
             }
             player.setItemStackToSlot(EntityEquipmentSlot.MAINHAND, inv.insertItem(0, stackInHand.copy(), false));
@@ -121,7 +102,7 @@ public class EStorageEventHandler {
             return;
         }
         EStorageController controller = containerESController.getOwner();
-        NovaEngineeringCore.NET_CHANNEL.sendTo(new PktEStorageGUIData(controller), player);
+        NovaNetwork.sendToClient(player, new PktEStorageGUIData(controller));
     }
 
 }

@@ -112,10 +112,8 @@ public abstract class MixinPlayerChunkMapCache {
         if (radius == playerViewRadius) {
             return;
         }
-        for (var entry : novaeng$chunkCaches.entrySet()) {
-            EntityPlayerMP player = entry.getKey();
-            entry.getValue().clear(key -> novaeng$evict(player, key));
-        }
+        novaeng$chunkCaches.forEach((player, cache) ->
+            cache.clear(key -> novaeng$evict(player, key)));
         novaeng$chunkCaches.clear();
     }
 

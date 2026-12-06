@@ -4,6 +4,7 @@ import github.kasuminova.novaeng.common.advancement.IndexedInventoryCriterion;
 import github.kasuminova.novaeng.common.advancement.InventoryEvaluation;
 import it.unimi.dsi.fastutil.ints.IntArrayList;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectMap;
+import it.unimi.dsi.fastutil.objects.Reference2ObjectMaps;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 import net.minecraft.advancements.critereon.ItemPredicate;
@@ -160,9 +161,9 @@ public class MixinInventoryChangeTrigger$Instance implements IndexedInventoryCri
         }
 
         return this.full.test(fullCount)
-                && this.empty.test(emptyCount)
-                && this.occupied.test(occupiedCount)
-                && remaining == 0;
+            && this.empty.test(emptyCount)
+            && this.occupied.test(occupiedCount)
+            && remaining == 0;
     }
 
     @Unique
@@ -200,7 +201,9 @@ public class MixinInventoryChangeTrigger$Instance implements IndexedInventoryCri
         }
 
         final Reference2ObjectMap<Item, int[]> frozen = new Reference2ObjectOpenHashMap<>(byItem.size());
-        for (final Reference2ObjectMap.Entry<Item, IntArrayList> entry : byItem.reference2ObjectEntrySet()) {
+        final var entries = Reference2ObjectMaps.fastIterator(byItem);
+        while (entries.hasNext()) {
+            final var entry = entries.next();
             frozen.put(entry.getKey(), entry.getValue().toIntArray());
         }
         this.nova$anyItem = anyItem.toIntArray();

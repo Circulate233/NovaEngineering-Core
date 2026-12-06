@@ -15,8 +15,15 @@ public final class RuntimeEventAllocationTransform {
     private RuntimeEventAllocationTransform() { }
 
     public static boolean apply(final ClassNode type) {
-        if (!EVENT.equals(type.name) || type.fields.stream().noneMatch(field ->
-            "bars".equals(field.name) && "Ljava/util/Set;".equals(field.desc))) return false;
+        if (!EVENT.equals(type.name)) return false;
+        boolean hasBars = false;
+        for (var field : type.fields) {
+            if ("bars".equals(field.name) && "Ljava/util/Set;".equals(field.desc)) {
+                hasBars = true;
+                break;
+            }
+        }
+        if (!hasBars) return false;
         MethodNode constructor = null;
         for (final MethodNode method : type.methods) {
             if ("<init>".equals(method.name)

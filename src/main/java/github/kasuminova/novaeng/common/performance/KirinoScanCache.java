@@ -66,7 +66,13 @@ public final class KirinoScanCache {
             final Map<String, ClassInfo> classes = selected(result, annotation);
             final Key key = key(packages, result.getClasspathFiles());
             if (key != null && (COMPONENT.equals(annotation) || STRUCT.equals(annotation))) {
-                final boolean unchanged = key.archives().stream().allMatch(archive -> archive.equals(observed.get(archive.path())));
+                boolean unchanged = true;
+                for (var archive : key.archives()) {
+                    if (!archive.equals(observed.get(archive.path()))) {
+                        unchanged = false;
+                        break;
+                    }
+                }
                 if (unchanged) {
                     final String next = COMPONENT.equals(annotation) ? STRUCT : COMPONENT;
                     pending = new Pending(key, next, selected(result, next));

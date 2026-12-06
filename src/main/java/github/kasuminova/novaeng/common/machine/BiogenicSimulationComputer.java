@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.common.machine;
 
-import appeng.util.Platform;
+import ae2.util.Platform;
 import crafttweaker.CraftTweakerAPI;
 import crafttweaker.api.item.IItemStack;
 import crafttweaker.api.minecraft.CraftTweakerMC;
@@ -46,9 +46,8 @@ public final class BiogenicSimulationComputer implements MachineSpecial {
         }
         HyperNetHelper.proxyMachineForHyperNet(MACHINEID);
         for (int index = 0; index < MODELS.length; index++) {
-            final int i = index;
-            final String modelKey = "ysqname" + i, countKey = "ysqddcs" + i, prepare = "prepare" + i;
-            RecipeBuilder.newBuilder("moxll" + i, MACHINEID, 1, 0).addItemInput(CraftTweakerAPI.oreDict.get("dataModel")).setTag("dataModel")
+            final String modelKey = "ysqname" + index, countKey = "ysqddcs" + index, prepare = "prepare" + index;
+            RecipeBuilder.newBuilder("moxll" + index, MACHINEID, 1, 0).addItemInput(CraftTweakerAPI.oreDict.get("dataModel")).setTag("dataModel")
                          .setNBTChecker((controller, item) -> {
                              controller.getController().getCustomDataTag().setTag(prepare, CraftTweakerMC.getItemStack(item).writeToNBT(new NBTTagCompound()));
                              return true;
@@ -75,8 +74,8 @@ public final class BiogenicSimulationComputer implements MachineSpecial {
                              }
                          }).addOutput(BLANK).setParallelized(false)
                          .addRecipeTooltip("将数据模型写入数位演算模块", "请将数据模型放入控制器正上方的微型物品输入仓中")
-                         .setThreadName(MODELS[i]).setLoadJEI(i == 0).build();
-            final var simulation = RecipeBuilder.newBuilder("moni" + i, MACHINEID, 60, 0).addEnergyPerTickInput(1000000).addItemInput(CLAY)
+                         .setThreadName(MODELS[index]).setLoadJEI(index == 0).build();
+            final var simulation = RecipeBuilder.newBuilder("moni" + index, MACHINEID, 60, 0).addEnergyPerTickInput(1000000).addItemInput(CLAY)
                                                 .addPreCheckHandler(event -> {
                                                     final var data = event.getController().getCustomDataTag();
                                                     final int parallelism = Math.max(data.getInteger("parallelism"), 1);
@@ -99,9 +98,9 @@ public final class BiogenicSimulationComputer implements MachineSpecial {
                                                     final var data = event.getController().getCustomDataTag();
                                                     data.setLong(countKey, data.getLong(countKey) + event.getFactoryRecipeThread().getActiveRecipe().getParallelism());
                                                 }).addRecipeTooltip("使用数位演算模块进行模拟,并且输出物质", "概率继承自模拟室,并且每个等级额外提高2%", "等级为0的模型需要60倍的时间和20倍能量来进行初步推算")
-                                                .setThreadName(MODELS[i]).setLoadJEI(i == 0);
+                                                .setThreadName(MODELS[index]).setLoadJEI(index == 0);
             RecipePrimerHyperNet.requireComputationPoint(simulation, 100).build();
-            final var export = RecipeBuilder.newBuilder("mxdc" + i, MACHINEID, 1).addItemInput(BLANK)
+            final var export = RecipeBuilder.newBuilder("mxdc" + index, MACHINEID, 1).addItemInput(BLANK)
                                             .addPreCheckHandler(event -> {
                                                 if (!event.getController().getCustomDataTag().hasKey(modelKey)) {
                                                     event.setFailed("没有可以导出的数据");
@@ -110,7 +109,7 @@ public final class BiogenicSimulationComputer implements MachineSpecial {
                                             .addOutput(CraftTweakerAPI.oreDict.get("dataModel"));
             RecipePrimerEx.setLore(export, "§6提取出写入的模型").addItemModifier((controller, item) -> this.outputData(controller, modelKey, countKey))
                           .setParallelized(false).addRecipeTooltip("将数据模型从数位演算模块导出", "会先从哪个数据里导出？谁知道呢,试试不就知道了")
-                          .setThreadName(MODELS[i]).setLoadJEI(i == 0).build();
+                          .setThreadName(MODELS[index]).setLoadJEI(index == 0).build();
         }
         machine.addMachineEventHandler(ControllerGUIRenderEvent.class, event -> {
             final var data = event.getController().getCustomDataTag();

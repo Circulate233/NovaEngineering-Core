@@ -1,9 +1,7 @@
 package github.kasuminova.novaeng.common.integration.theoneprobe;
 
-import appeng.api.storage.data.IAEItemStack;
-import appeng.me.cluster.implementations.CraftingCPUCluster;
+import ae2.me.cluster.implementations.CraftingCPUCluster;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
-import github.kasuminova.novaeng.common.ecalculator.ECPUCluster;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorThreadCore;
 import github.kasuminova.novaeng.common.util.ColorUtils;
@@ -22,7 +20,6 @@ import net.minecraft.util.text.TextFormatting;
 import net.minecraft.world.World;
 
 import java.awt.Color;
-import java.util.List;
 
 public class ECalculatorInfoProvider implements IProbeInfoProvider {
 
@@ -32,13 +29,7 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
     public static final Color MID_COLOR = new Color(0xCCFFFF00);
     public static final Color FULL_COLOR = new Color(0xCCFF4500);
 
-    private static final int CPU_USAGE_GREEN_THRESHOLD = 400;
-    private static final int CPU_USAGE_YELLOW_THRESHOLD = 800;
-    private static final int CPU_USAGE_RED_THRESHOLD = 1200;
 
-    private static final int GLOBAL_CPU_USAGE_GREEN_THRESHOLD = 2000;
-    private static final int GLOBAL_CPU_USAGE_YELLOW_THRESHOLD = 4000;
-    private static final int GLOBAL_CPU_USAGE_RED_THRESHOLD = 6000;
 
     private ECalculatorInfoProvider() {
     }
@@ -53,7 +44,7 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
             return;
         }
 
-        final List<CraftingCPUCluster> cpus = threadCore.getCpus();
+        final var cpus = threadCore.getCpus();
         final int maxThreads = threadCore.getMaxThreads();
         final int maxHyperThreads = threadCore.getMaxHyperThreads();
         float percent = (float) cpus.size() / (maxThreads + maxHyperThreads);
@@ -80,7 +71,7 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
         box = newBox(probeInfo).vertical();
         box.text("{*top.ecalculator.thread_core.crafting*}");
         for (final CraftingCPUCluster cpu : cpus) {
-            final IAEItemStack output = cpu.getFinalOutput();
+            final var output = cpu.craftingLogic.getFinalJobOutput();
             if (output == null) {
                 continue;
             }
@@ -88,30 +79,13 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
             final IProbeInfo taskBox = newBox(box).vertical();
             IProbeInfo row = taskBox.horizontal(taskBox.defaultLayoutStyle().alignment(ElementAlignment.ALIGN_CENTER));
 
-            final long count = output.getStackSize();
-            final ItemStack stack = output.getCachedItemStack(1);
+            final long count = output.amount();
+            final ItemStack stack = output.what().wrapForDisplayOrFilter();
             row.item(stack);
             row.itemLabel(stack);
             row.text("  x " + count);
 
-            final ECPUCluster ecpu = ECPUCluster.from(cpu);
-            int cpuUsagePerTick = ecpu.novaeng_ec$getTimeRecorder().usedTimeAvg();
-            int parallelismPerTick = ecpu.novaeng_ec$getParallelismRecorder().usedTimeAvg();
-            row = taskBox.horizontal();
 
-            TextFormatting cpuUsageColor;
-            if (cpuUsagePerTick < CPU_USAGE_GREEN_THRESHOLD) {
-                cpuUsageColor = TextFormatting.GREEN;
-            } else if (cpuUsagePerTick < CPU_USAGE_YELLOW_THRESHOLD) {
-                cpuUsageColor = TextFormatting.YELLOW;
-            } else if (cpuUsagePerTick < CPU_USAGE_RED_THRESHOLD) {
-                cpuUsageColor = TextFormatting.RED;
-            } else {
-                cpuUsageColor = TextFormatting.DARK_RED;
-            }
-
-            row.text("{*top.ecalculator.thread_core.avg_time_usage*}" + cpuUsageColor + cpuUsagePerTick + TextFormatting.RESET + "µs/t");
-            row.text("{*top.ecalculator.thread_core.avg_parallelism*}" + TextFormatting.DARK_PURPLE + parallelismPerTick + "/t");
         }
     }
 
@@ -171,32 +145,8 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
         leftInfo.text("{*top.ecalculator.controller.parallelism*}");
         rightInfo.text(TextFormatting.DARK_PURPLE + NovaEngUtils.formatDecimal(parallelism));
 
-        int totalParallelismPerSecond = 0;
-        int totalCPUUsagePerSecond = 0;
-        for (ECalculatorThreadCore core : controller.getThreadCores()) {
-            for (var cpu : core.getCpus()) {
-                final ECPUCluster ecpu = ECPUCluster.from(cpu);
-                totalParallelismPerSecond += ecpu.novaeng_ec$getParallelismRecorder().usedTimeAvg();
-                totalCPUUsagePerSecond += ecpu.novaeng_ec$getTimeRecorder().usedTimeAvg();
-            }
-        }
 
-        leftInfo.text("{*top.ecalculator.controller.avg_parallelism*}");
-        rightInfo.text(TextFormatting.DARK_PURPLE + NovaEngUtils.formatDecimal(totalParallelismPerSecond) + "/t");
 
-        TextFormatting cpuUsageColor;
-        if (totalCPUUsagePerSecond < GLOBAL_CPU_USAGE_GREEN_THRESHOLD) {
-            cpuUsageColor = TextFormatting.GREEN;
-        } else if (totalCPUUsagePerSecond < GLOBAL_CPU_USAGE_YELLOW_THRESHOLD) {
-            cpuUsageColor = TextFormatting.YELLOW;
-        } else if (totalCPUUsagePerSecond < GLOBAL_CPU_USAGE_RED_THRESHOLD) {
-            cpuUsageColor = TextFormatting.RED;
-        } else {
-            cpuUsageColor = TextFormatting.DARK_RED;
-        }
-
-        leftInfo.text("{*top.ecalculator.controller.avg_time_usage*}");
-        rightInfo.text(cpuUsageColor + NovaEngUtils.formatDecimal(totalCPUUsagePerSecond) + "µs/t");
     }
 
     private static int darkenColor(int color) {

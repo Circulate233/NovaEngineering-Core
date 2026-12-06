@@ -1,21 +1,17 @@
 package github.kasuminova.novaeng.common.network;
 
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import ae2.core.network.ServerboundPacket;
 import github.kasuminova.novaeng.common.CommonProxy;
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorController;
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorPatternSearch;
 import github.kasuminova.novaeng.common.container.data.EFabricatorPatternData;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.ModularMachinery;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.util.math.BlockPos;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 
-public class PktEFabricatorGUIAction implements IMessage, IMessageHandler<PktEFabricatorGUIAction, IMessage> {
+public class PktEFabricatorGUIAction extends ServerboundPacket {
 
     private Action action = null;
 
@@ -27,60 +23,51 @@ public class PktEFabricatorGUIAction implements IMessage, IMessageHandler<PktEFa
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         this.action = Action.VALUES[buf.readByte()];
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         buf.writeByte(this.action.ordinal());
     }
 
     @Override
-    public IMessage onMessage(final PktEFabricatorGUIAction message, final MessageContext ctx) {
-        final EntityPlayerMP player = ctx.getServerHandler().player;
-        final Action action = message.action;
-
-        ModularMachinery.EXECUTE_MANAGER.addSyncTask(() -> {
-            if (action == Action.SWITCH_GUI) {
-                if (player.openContainer instanceof ContainerEFabricatorController efGUI) {
-                    final EFabricatorController owner = efGUI.getOwner();
-                    final BlockPos pos = owner.getPos();
-                    player.openGui(Tags.MOD_ID, CommonProxy.GuiType.EFABRICATOR_PATTERN_SEARCH.ordinal(), owner.getWorld(), pos.getX(), pos.getY(), pos.getZ());
-                    if (player.openContainer instanceof ContainerEFabricatorPatternSearch efPatternSearch) {
-                        NovaEngineeringCore.NET_CHANNEL.sendTo(
-                            new PktEFabricatorPatternSearchGUIUpdate(
-                                PktEFabricatorPatternSearchGUIUpdate.UpdateType.FULL,
-                                EFabricatorPatternData.ofFull(efPatternSearch.getOwner())
-                            ),
-                            player
-                        );
-                    }
-                    return;
-                }
-
+    public void handleServer(EntityPlayerMP player) {
+        if (action == Action.SWITCH_GUI) {
+            if (player.openContainer instanceof ContainerEFabricatorController efGUI) {
+                final EFabricatorController owner = efGUI.getOwner();
+                final BlockPos pos = owner.getPos();
+                player.openGui(Tags.MOD_ID, CommonProxy.GuiType.EFABRICATOR_PATTERN_SEARCH.ordinal(), owner.getWorld(), pos.getX(), pos.getY(), pos.getZ());
                 if (player.openContainer instanceof ContainerEFabricatorPatternSearch efPatternSearch) {
-                    EFabricatorController owner = efPatternSearch.getOwner();
-                    BlockPos pos = owner.getPos();
-                    player.openGui(Tags.MOD_ID, CommonProxy.GuiType.EFABRICATOR_CONTROLLER.ordinal(), owner.getWorld(), pos.getX(), pos.getY(), pos.getZ());
-                    return;
+                    NovaNetwork.sendToClient(player, new PktEFabricatorPatternSearchGUIUpdate(
+                        PktEFabricatorPatternSearchGUIUpdate.UpdateType.FULL,
+                        EFabricatorPatternData.ofFull(efPatternSearch.getOwner())
+                    ));
                 }
                 return;
             }
 
-            if (!(player.openContainer instanceof ContainerEFabricatorController efGUI)) {
+            if (player.openContainer instanceof ContainerEFabricatorPatternSearch efPatternSearch) {
+                EFabricatorController owner = efPatternSearch.getOwner();
+                BlockPos pos = owner.getPos();
+                player.openGui(Tags.MOD_ID, CommonProxy.GuiType.EFABRICATOR_CONTROLLER.ordinal(), owner.getWorld(), pos.getX(), pos.getY(), pos.getZ());
                 return;
             }
+            return;
+        }
 
-            EFabricatorController owner = efGUI.getOwner();
-            switch (action) {
-                case ENABLE_OVERCLOCKING -> owner.setOverclocked(true);
-                case DISABLE_OVERCLOCKING -> owner.setOverclocked(false);
-                case ENABLE_ACTIVE_COOLANT -> owner.setActiveCooling(true);
-                case DISABLE_ACTIVE_COOLANT -> owner.setActiveCooling(false);
-            }
-        });
-        return null;
+        if (!(player.openContainer instanceof ContainerEFabricatorController efGUI)) {
+            return;
+        }
+
+        EFabricatorController owner = efGUI.getOwner();
+        switch (action) {
+            case ENABLE_OVERCLOCKING -> owner.setOverclocked(true);
+            case DISABLE_OVERCLOCKING -> owner.setOverclocked(false);
+            case ENABLE_ACTIVE_COOLANT -> owner.setActiveCooling(true);
+            case DISABLE_ACTIVE_COOLANT -> owner.setActiveCooling(false);
+        }
     }
 
     public enum Action {

@@ -25,11 +25,11 @@ import java.net.URL;
 import java.net.URLClassLoader;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Set;
 import java.util.zip.ZipFile;
 
@@ -86,9 +86,14 @@ public final class MixinConfigIntegrityTest {
                 @Override
                 public Void visitClass(final ClassTree tree, final String owner) {
                     final String name = (owner == null ? prefix + "." : owner + "$") + tree.getSimpleName();
-                    final boolean mixin = tree.getModifiers().getAnnotations().stream().anyMatch(annotation ->
-                        annotation.getAnnotationType().toString().equals("Mixin")
-                            || annotation.getAnnotationType().toString().equals("org.spongepowered.asm.mixin.Mixin"));
+                    boolean mixin = false;
+                    for (var annotation : tree.getModifiers().getAnnotations()) {
+                        String type = annotation.getAnnotationType().toString();
+                        if (type.equals("Mixin") || type.equals("org.spongepowered.asm.mixin.Mixin")) {
+                            mixin = true;
+                            break;
+                        }
+                    }
                     types.put(name, mixin);
                     return super.visitClass(tree, name);
                 }
@@ -178,8 +183,7 @@ public final class MixinConfigIntegrityTest {
             "customloadingscreen.MixinTextureAnimatorUploadMemory",
             "jei.MixinJeiStarterHashCacheCleanup", "jei.MixinRecipeRegistryIndexMemory", "jei.MixinHeiTableMemoryAccess").contains(name))
             return "client";
-        if (Set.of("mekanism.MixinFrequencyManagerTick", "mekanism.MixinMekanismFrequencyManagerLifecycle",
-            "minecraft.MixinLazyAttributeModifierMaps", "minecraft.MixinLazyPathHeap", "minecraft.MixinLazyPathFinder",
+        if (Set.of("minecraft.MixinLazyAttributeModifierMaps", "minecraft.MixinLazyPathHeap", "minecraft.MixinLazyPathFinder",
             "minecraft.MixinAttributeNameIndex", "minecraft.MixinAttributeNameIndexStorage",
             "enderio.MixinRecipesRegistration", "mmce.MixinBlockInformationIngredients",
             "mmce.MixinActiveRecipeLazyData", "mmce.MixinItemHandlerGenericCopy",
@@ -191,7 +195,7 @@ public final class MixinConfigIntegrityTest {
     }
 
     private static List<CompilationUnitTree> parse(final List<Path> paths) throws Exception {
-        final var compiler = ToolProvider.getSystemJavaCompiler();
+        final var compiler = Objects.requireNonNull(ToolProvider.getSystemJavaCompiler(), "Tests require a JDK");
         require(compiler != null, "Run this test with a JDK");
         final var diagnostics = new DiagnosticCollector<JavaFileObject>();
         try (final var manager = compiler.getStandardFileManager(diagnostics, null, null)) {
@@ -199,8 +203,9 @@ public final class MixinConfigIntegrityTest {
                 List.of("-proc:none", "-encoding", "UTF-8"), null, manager.getJavaFileObjectsFromPaths(paths));
             final List<CompilationUnitTree> result = new ObjectArrayList<>();
             task.parse().forEach(result::add);
-            require(diagnostics.getDiagnostics().stream().noneMatch(d -> d.getKind() == Diagnostic.Kind.ERROR),
-                "Source parse errors: " + diagnostics.getDiagnostics());
+            for (var diagnostic : diagnostics.getDiagnostics()) {
+                require(diagnostic.getKind() != Diagnostic.Kind.ERROR, "Source parse errors: " + diagnostic);
+            }
             return result;
         }
     }
@@ -251,13 +256,13 @@ public final class MixinConfigIntegrityTest {
             require(result == 0, "Compile actual MixinDecisions against the config API");
             final Set<String> mods = Set.of("actinium", "celeritasextra", "moreoverlays", "mekanism",
                 "mekanismmultiblockmachine", "ftbquests", "itemfilters", "jei", "enderio", "geckolib3",
-                "appliedenergistics2", "modularmachinery", "tconstruct", "astralsorcery", "neofontrender",
+                "modularmachinery", "tconstruct", "astralsorcery", "neofontrender",
                 "neofontrender_ui_enhancements", "customloadingscreen", "enderutilities", "endercore",
                 "crafttweaker", "zenutils", "journeymap", "draconicevolution", "nuclearcraft",
                 "extrabotany", "theoneprobe", "itemborders", "circulation_networks", "tconevo");
             final List<Set<String>> scenarios = new ObjectArrayList<>();
             scenarios.add(Set.of());
-            scenarios.add(Collections.unmodifiableSet(mods));
+            scenarios.add(mods);
             for (final String omitted : mods) {
                 final Set<String> present = new ObjectOpenHashSet<>(mods);
                 present.remove(omitted);
@@ -326,9 +331,6 @@ public final class MixinConfigIntegrityTest {
                             for (final String name : List.of("MixinLightOverlayRenderer", "MixinLightScannerBase")) {
                                 gate(actual, settings, "CLIENT", "optimizeLightOverlay", enabled, "moreoverlays." + name, enabled && present.contains("moreoverlays"));
                             }
-                            for (final String name : List.of("MixinFrequencyManagerTick", "MixinMekanismFrequencyManagerLifecycle")) {
-                                gate(actual, settings, "SERVER", "optimizeFrequencyManagers", enabled, "mekanism." + name, enabled && present.contains("mekanism"));
-                            }
                             for (final String name : List.of("MixinLazyAttributeModifierMaps", "MixinLazyPathHeap", "MixinLazyPathFinder", "MixinAttributeNameIndex", "MixinAttributeNameIndexStorage")) {
                                 gate(actual, settings, "SERVER", "optimizeEntityConstruction", enabled, "minecraft." + name, enabled);
                             }
@@ -394,16 +396,6 @@ public final class MixinConfigIntegrityTest {
                     enabled && present.containsAll(group.getKey()));
             }
         }
-        final Object performance = config.getField("PERFORMANCE").get(null);
-        final var enumCache = performance.getClass().getField("cacheEnumValuesArrays");
-        for (final boolean enums : List.of(false, true)) {
-            enumCache.setBoolean(performance, enums);
-            for (final String name : List.of("ae2.MixinAEPartLocationLookup", "ae2.MixinCableBusLightValues", "ae2.MixinFacingToRotationLookup")) {
-                gate(actual, config, "PERFORMANCE", "reduceRuntimeAllocations", enabled, name,
-                    enabled && enums && present.contains("appliedenergistics2"));
-            }
-        }
-        enumCache.setBoolean(performance, true);
     }
 
     private static void checkJourneyMapGates(final Class<?> actual, final Class<?> config) throws Exception {

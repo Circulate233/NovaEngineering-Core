@@ -5,6 +5,7 @@ import github.kasuminova.novaeng.common.handler.HyperNetMachineEventHandler;
 import github.kasuminova.novaeng.common.hypernet.old.HyperNetTerminal;
 import github.kasuminova.novaeng.common.hypernet.old.machine.AssemblyLine;
 import github.kasuminova.novaeng.common.hypernet.old.recipe.HyperNetRecipeManager;
+import github.kasuminova.novaeng.common.integration.ae2.NonUniversalStorageCells;
 import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
 import github.kasuminova.novaeng.common.registry.RegistryMachineSpecial;
 import hellfirepvp.modularmachinery.ModularMachinery;
@@ -69,5 +70,11 @@ public class IntegrationCRT {
                 machineSpecial.init(machine);
             }
         });
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    @Optional.Method(modid = "zenutils")
+    public void onStorageCellRecipesReloaded(ScriptReloadEvent.Post event) {
+        NonUniversalStorageCells.removeRecipes();
     }
 }

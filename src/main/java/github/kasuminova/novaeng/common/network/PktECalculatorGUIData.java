@@ -1,19 +1,16 @@
 package github.kasuminova.novaeng.common.network;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.client.gui.GuiECalculatorController;
 import github.kasuminova.novaeng.common.container.data.ECalculatorData;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiScreen;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessage;
-import net.minecraftforge.fml.common.network.simpleimpl.IMessageHandler;
-import net.minecraftforge.fml.common.network.simpleimpl.MessageContext;
 import net.minecraftforge.fml.relauncher.Side;
 import net.minecraftforge.fml.relauncher.SideOnly;
 
-public class PktECalculatorGUIData implements IMessage, IMessageHandler<PktECalculatorGUIData, IMessage> {
+public class PktECalculatorGUIData extends ClientboundPacket {
 
     private ECalculatorData data = null;
 
@@ -24,10 +21,10 @@ public class PktECalculatorGUIData implements IMessage, IMessageHandler<PktECalc
         this.data = ECalculatorData.from(controller);
     }
 
+    @Override
     @SideOnly(Side.CLIENT)
-    protected static void processPacket(final PktECalculatorGUIData message) {
-        ECalculatorData data = message.data;
-        GuiScreen cur = Minecraft.getMinecraft().currentScreen;
+    public void handleClient(Minecraft minecraft) {
+        GuiScreen cur = minecraft.currentScreen;
         if (!(cur instanceof GuiECalculatorController ecGUI)) {
             return;
         }
@@ -38,21 +35,13 @@ public class PktECalculatorGUIData implements IMessage, IMessageHandler<PktECalc
     }
 
     @Override
-    public void fromBytes(final ByteBuf buf) {
+    protected void read(final ByteBuf buf) {
         data = ECalculatorData.read(buf);
     }
 
     @Override
-    public void toBytes(final ByteBuf buf) {
+    protected void write(final ByteBuf buf) {
         data.write(buf);
-    }
-
-    @Override
-    public IMessage onMessage(final PktECalculatorGUIData message, final MessageContext ctx) {
-        if (FMLCommonHandler.instance().getSide().isClient()) {
-            Minecraft.getMinecraft().addScheduledTask(() -> processPacket(message));
-        }
-        return null;
     }
 
 }
