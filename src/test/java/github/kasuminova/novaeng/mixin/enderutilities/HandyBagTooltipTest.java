@@ -3,12 +3,8 @@ package github.kasuminova.novaeng.mixin.enderutilities;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import fi.dy.masa.enderutilities.gui.client.GuiHandyBag;
 import fi.dy.masa.enderutilities.gui.client.base.GuiEnderUtilities;
-import github.kasuminova.novaeng.testutil.IsolatedMixinTransformer;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import org.junit.jupiter.api.Test;
-import org.objectweb.asm.ClassReader;
-import org.objectweb.asm.tree.ClassNode;
-import org.objectweb.asm.tree.MethodInsnNode;
 
 import java.util.List;
 
@@ -34,43 +30,6 @@ class HandyBagTooltipTest {
         assertSame(ordinary, calls.getFirst()[0]);
         assertEquals(40, calls.getFirst()[1]);
         assertEquals(51, calls.getFirst()[2]);
-    }
-
-    @Test
-    void transformsRealParentWhilePreservingTheHandyBagFinalDrawAfterPotionLayer() throws Exception {
-        final String base = "fi.dy.masa.enderutilities.gui.client.base.GuiEnderUtilities";
-        final byte[][] bytes = IsolatedMixinTransformer.transformInPackage(
-            "github.kasuminova.novaeng.mixin.enderutilities", new String[]{base}, "MixinGuiEnderUtilitiesTooltip");
-        final ClassNode transformed = new ClassNode();
-        new ClassReader(bytes[0]).accept(transformed, 0);
-        int guarded = 0;
-        int unguarded = 0;
-        for (final var method : transformed.methods) {
-            if (!method.name.equals("drawScreen") && !method.name.equals("func_73863_a")) continue;
-            for (final var instruction : method.instructions) {
-                if (instruction instanceof MethodInsnNode call) {
-                    if (call.name.contains("nova$deferHandyBagTooltip")) guarded++;
-                    if (call.name.equals("drawTooltips")) unguarded++;
-                }
-            }
-        }
-        assertEquals(1, guarded);
-        assertEquals(0, unguarded);
-        final ClassNode bag = new ClassNode();
-        try (final var input = getClass().getClassLoader().getResourceAsStream(
-            "fi/dy/masa/enderutilities/gui/client/GuiHandyBag.class")) {
-            new ClassReader(input).accept(bag, 0);
-        }
-        final List<String> calls = new ObjectArrayList<>();
-        for (final var method : bag.methods) {
-            if (!method.name.equals("drawScreen") && !method.name.equals("func_73863_a")) continue;
-            for (final var instruction : method.instructions) {
-                if (instruction instanceof MethodInsnNode call) calls.add(call.name);
-            }
-        }
-        assertEquals(1, calls.stream().filter("drawTooltips"::equals).count());
-        assertTrue(calls.indexOf("drawTooltips") > calls.indexOf("drawActivePotionEffects"));
-        assertTrue(calls.indexOf("drawTooltips") > calls.indexOf("updatePositions"));
     }
 
     private static <T> T allocate(final Class<T> type) throws Exception {

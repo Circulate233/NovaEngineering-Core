@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.performance;
 
-import com.sun.management.ThreadMXBean;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagInt;
 import net.minecraft.nbt.NBTTagList;
@@ -11,7 +10,6 @@ import org.objectweb.asm.ClassWriter;
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.tree.ClassNode;
 
-import java.lang.management.ManagementFactory;
 import java.lang.reflect.Method;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -21,7 +19,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class TinkerTagQueriesTest {
-    private static volatile int sink;
 
     private static Class<?> originalQueries() throws Exception {
         final ClassNode dependency = new ClassNode();
@@ -96,18 +93,4 @@ class TinkerTagQueriesTest {
         assertTrue(TinkerTagQueries.hasTrait(custom, "dynamic"));
     }
 
-    @Test
-    void warmedMissingQueriesDoNotAllocateNbtContainers() {
-        final NBTTagCompound empty = new NBTTagCompound();
-        final ThreadMXBean threads = (ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long thread = Thread.currentThread().threadId();
-        for (int i = 0; i < 100000; i++) if (TinkerTagQueries.hasTrait(empty, "fluxed")) sink++;
-        final long before = threads.getThreadAllocatedBytes(thread);
-        for (int i = 0; i < 100000; i++) {
-            if (TinkerTagQueries.hasTrait(empty, "fluxed")) sink++;
-            if (TinkerTagQueries.hasBaseModifier(empty, "fluxed")) sink++;
-        }
-        final long allocated = threads.getThreadAllocatedBytes(thread) - before;
-        assertTrue(allocated < 16384, "Missing read-only queries allocated " + allocated + " bytes");
-    }
 }

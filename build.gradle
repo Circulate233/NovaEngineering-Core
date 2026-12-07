@@ -395,7 +395,6 @@ test {
     dependsOn loggingAgentJar
     systemProperty 'novaeng.test.loggingAgentJar', loggingAgentJar.get().archiveFile.get().asFile.absolutePath
     systemProperty 'novaeng.test.projectDir', layout.projectDirectory.asFile.absolutePath
-    systemProperty 'novaeng.test.refmap', layout.buildDirectory.file('mixin/novaeng_core.refmap.json').get().asFile.absolutePath
     systemProperty 'novaeng.test.srgToNamed', layout.buildDirectory.file('moddev/artifacts/intermediateToNamed.tsrg').get().asFile.absolutePath
     systemProperty 'novaeng.test.srgMappings', layout.buildDirectory.file('moddev/artifacts/intermediateToNamed.srg').get().asFile.absolutePath
     javaLauncher.set(javaToolchains.launcherFor {
@@ -406,20 +405,6 @@ test {
             showStandardStreams = true
         }
     }
-}
-
-tasks.register('benchmarkSpawning', JavaExec) {
-    group = 'verification'
-    description = 'Compare vanilla spawning bookkeeping with the primitive candidates and bounded entity counter'
-    dependsOn tasks.named('testClasses')
-    classpath = sourceSets.test.runtimeClasspath
-    mainClass = 'github.kasuminova.novaeng.common.performance.SpawnPerformanceBenchmark'
-    javaLauncher.set(javaToolchains.launcherFor {
-        languageVersion = JavaLanguageVersion.of(25)
-    })
-    def mode = providers.gradleProperty('spawnBenchmarkMode').getOrElse('all')
-    def reportName = mode == 'worldgen3' ? 'worldgen-scan-and-veins.csv' : mode == 'worldgen2' ? 'worldgen-algorithms.csv' : mode == 'worldgen' ? 'worldgen-hotspots.csv' : mode == 'ticks' ? 'tick-hotspots.csv' : mode == 'reuse' ? 'spawning-reuse.csv' : 'spawning.csv'
-    args layout.buildDirectory.file("reports/benchmarks/${reportName}").get().asFile.absolutePath, mode
 }
 
 tasks.withType(JavaCompile).configureEach {

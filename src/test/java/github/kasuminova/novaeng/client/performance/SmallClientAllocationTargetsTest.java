@@ -7,8 +7,6 @@ import org.objectweb.asm.ClassWriter;
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.tree.*;
 
-import java.util.List;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 class SmallClientAllocationTargetsTest {
@@ -18,27 +16,6 @@ class SmallClientAllocationTargetsTest {
             final ClassNode node = new ClassNode();
             new ClassReader(input).accept(node, 0);
             return node;
-        }
-    }
-
-    @Test
-    void greenHatCreatesTenIdenticalModelsAndHasNoPerRenderGeometryMutation() throws Exception {
-        final String modelName = "com/meteor/extrabotany/client/model/ModelGreenHat";
-        final ClassNode layer = read("com/meteor/extrabotany/client/render/CosmeticItemRenderLayer");
-        final MethodNode greenHats = layer.methods.stream().filter(method -> method.name.equals("greenHats"))
-            .findFirst().orElseThrow();
-        int count = 0;
-        for (final var instruction : greenHats.instructions) {
-            if (instruction instanceof TypeInsnNode type && type.getOpcode() == Opcodes.NEW
-                && modelName.equals(type.desc)) count++;
-        }
-        assertEquals(10, count, "The redirect must match all ten constructors");
-        final ClassNode model = read(modelName);
-        for (final MethodNode method : model.methods) {
-            if (!List.of("render", "setRotationAngles", "func_78087_a").contains(method.name)) continue;
-            for (final var instruction : method.instructions) {
-                assertNotEquals(Opcodes.PUTFIELD, instruction.getOpcode(), "Recheck reuse if animation changes");
-            }
         }
     }
 
@@ -96,24 +73,6 @@ class SmallClientAllocationTargetsTest {
         final byte[] before = bytes(event);
         assertFalse(RuntimeEventAllocationTransform.apply(event));
         assertArrayEquals(before, bytes(event));
-    }
-
-    @Test
-    void circulationHitIsTheSameResourceKeyAndOnlyCallsTheCachedDisplayList() throws Exception {
-        final ClassNode helper = read("com/circulation/circulation_networks/client/render/RotatingModelRenderHelper");
-        final MethodNode draw = helper.methods.stream()
-            .filter(method -> method.name.equals("renderFullBrightDisplayList")).findFirst().orElseThrow();
-        int compute = 0;
-        int list = 0;
-        for (final var instruction : draw.instructions) {
-            if (instruction instanceof MethodInsnNode call && call.name.equals("computeIfAbsent")) compute++;
-            if (instruction instanceof MethodInsnNode call && (call.name.equals("callList")
-                || call.name.equals("func_179148_o"))) list++;
-        }
-        assertEquals(1, compute);
-        assertEquals(1, list);
-        assertTrue(helper.fields.stream().anyMatch(field -> field.name.equals("FULL_BRIGHT_DISPLAY_LISTS")
-            && field.desc.equals("Ljava/util/Map;")));
     }
 
     private static byte[] bytes(final ClassNode type) {

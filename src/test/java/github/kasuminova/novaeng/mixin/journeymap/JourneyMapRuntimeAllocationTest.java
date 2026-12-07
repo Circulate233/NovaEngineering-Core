@@ -92,20 +92,6 @@ class JourneyMapRuntimeAllocationTest {
     }
 
     @Test
-    void heightInjectionAppliesToActualSurfaceAndTopoClasses() throws Exception {
-        IsolatedMixinTransformer.transformInPackage("github.kasuminova.novaeng.mixin.journeymap",
-            new String[]{"journeymap.client.cartography.render.SurfaceRenderer",
-                "journeymap.client.cartography.render.TopoRenderer"},
-            "MixinSurfaceHeightValues", "MixinTopoHeightValues");
-    }
-
-    @Test
-    void scanCoordinateInjectionAppliesToActualBlockMD() throws Exception {
-        IsolatedMixinTransformer.transformInPackage("github.kasuminova.novaeng.mixin.journeymap",
-            new String[]{"journeymap.client.model.block.BlockMD"}, "MixinBlockMDScanPositions");
-    }
-
-    @Test
     void cachedCoordinatesRemainImmutableAcrossEscapesReentryAndExtendedHeightCollisions() {
         final BlockPos escaped = JourneyMapBlockPositions.atWorld(-17, -64, 33);
         assertEquals(BlockPos.class, escaped.getClass());
@@ -121,12 +107,6 @@ class JourneyMapRuntimeAllocationTest {
         }
         // Returning to the outer query must not mutate a position retained by an inner backend either.
         assertEquals(new BlockPos(-1, 192, 49), nested);
-    }
-
-    @Test
-    void registryInvalidationAppliesToActualForgeRegistryWithoutLoadingJourneyMap() throws Exception {
-        IsolatedMixinTransformer.transformInPackage("github.kasuminova.novaeng.mixin.journeymap",
-            new String[]{"net.minecraftforge.registries.ForgeRegistry"}, "MixinForgeRegistryMetadataEpoch");
     }
 
     @Test

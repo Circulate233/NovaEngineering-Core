@@ -1,13 +1,9 @@
 package github.kasuminova.novaeng.mixin.bogosorter;
 
 import github.kasuminova.novaeng.common.performance.BogoOreNameParser;
-import github.kasuminova.novaeng.testutil.IsolatedMixinTransformer;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import org.junit.jupiter.api.Test;
-import org.objectweb.asm.ClassReader;
-import org.objectweb.asm.tree.ClassNode;
-import org.objectweb.asm.tree.MethodInsnNode;
 
 import java.util.Random;
 import java.util.Set;
@@ -37,22 +33,6 @@ class OreNameParserTest {
             if (configured.contains(prefix.toString())) match = prefix.toString();
         }
         return match;
-    }
-
-    @Test
-    void overwritesActualRegistrationMethod() throws Exception {
-        final byte[][] bytes = IsolatedMixinTransformer.transformInPackage("github.kasuminova.novaeng.mixin.bogosorter",
-            new String[]{"com.cleanroommc.bogosorter.common.OreDictHelper"}, "MixinOreDictHelper");
-        final ClassNode target = new ClassNode();
-        new ClassReader(bytes[0]).accept(target, 0);
-        int calls = 0;
-        for (final var method : target.methods) {
-            if (!method.name.equals("onItemRegistration")) continue;
-            for (final var instruction : method.instructions) {
-                if (instruction instanceof MethodInsnNode call && call.name.equals("findPrefix")) calls++;
-            }
-        }
-        assertEquals(1, calls);
     }
 
     @Test

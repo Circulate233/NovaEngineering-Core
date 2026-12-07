@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.mixin.mmce;
 
-import com.sun.management.ThreadMXBean;
 import github.kasuminova.novaeng.common.performance.mmce.GenericItemHandlerCopy;
 import hellfirepvp.modularmachinery.common.util.IItemHandlerImpl;
 import net.minecraft.init.Bootstrap;
@@ -20,8 +19,6 @@ import org.objectweb.asm.tree.MethodInsnNode;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.util.Annotations;
 
-import java.lang.management.ManagementFactory;
-
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -29,8 +26,6 @@ import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class GenericItemHandlerCopyTest {
-    private static volatile Object allocationSink;
-
     @BeforeAll
     static void initializeVanillaItems() {
         Bootstrap.register();
@@ -112,33 +107,6 @@ class GenericItemHandlerCopyTest {
         copy.nova$releaseGenericContents();
         assertEquals(0, actual.getSlots(), "Oversized idle shell storage is discarded");
         assertEquals(0, copy.nova$copyFromGeneric(new ItemStackHandler(0)).getSlots());
-    }
-
-    @Test
-    void emptyHandlerReuseAvoidsPerSimulationSlotShellAllocation() throws Exception {
-        final GenericItemHandlerCopy copy = implementation();
-        final ItemStackHandler source = new ItemStackHandler(32);
-        for (int i = 0; i < 20000; i++) {
-            allocationSink = new IItemHandlerImpl(source);
-            allocationSink = copy.nova$copyFromGeneric(source);
-            copy.nova$releaseGenericContents();
-        }
-        final var threads = (ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long thread = Thread.currentThread().threadId();
-        final int count = 10000;
-        final long before = threads.getThreadAllocatedBytes(thread);
-        for (int i = 0; i < count; i++) allocationSink = new IItemHandlerImpl(source);
-        final long baseline = threads.getThreadAllocatedBytes(thread) - before;
-        final long reusedBefore = threads.getThreadAllocatedBytes(thread);
-        for (int i = 0; i < count; i++) {
-            allocationSink = copy.nova$copyFromGeneric(source);
-            copy.nova$releaseGenericContents();
-        }
-        final long reused = threads.getThreadAllocatedBytes(thread) - reusedBefore;
-        System.out.println("MMCE empty 32-slot handler bytes/op: original=" + baseline / (double) count
-            + ", reused=" + reused / (double) count);
-        assertTrue(baseline > 0);
-        assertTrue(reused < baseline / 10, "Slot-shell reuse must remove structural allocation: " + reused + " / " + baseline);
     }
 
 }

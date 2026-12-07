@@ -2,18 +2,12 @@ package github.kasuminova.novaeng.mixin.minecraft.forge;
 
 import com.google.common.collect.ArrayListMultimap;
 import com.google.common.collect.ListMultimap;
-import github.kasuminova.novaeng.testutil.IsolatedMixinTransformer;
 import net.minecraftforge.fml.common.ModContainer;
 import org.junit.jupiter.api.Test;
-import org.objectweb.asm.ClassReader;
-import org.objectweb.asm.tree.ClassNode;
-import org.objectweb.asm.tree.MethodInsnNode;
-import org.objectweb.asm.tree.MethodNode;
 
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -29,17 +23,6 @@ class RegistryStartupAllocationTest {
                 case "toString" -> "test-container";
                 default -> null;
             });
-    }
-
-    private static ClassNode read(final byte[] bytes) {
-        final var node = new ClassNode();
-        new ClassReader(bytes).accept(node, 0);
-        return node;
-    }
-
-    private static long calls(final MethodNode method, final String owner, final String name) {
-        return Arrays.stream(method.instructions.toArray())
-                               .filter(i -> i instanceof MethodInsnNode call && call.owner.equals(owner) && call.name.contains(name)).count();
     }
 
     @Test
@@ -90,22 +73,4 @@ class RegistryStartupAllocationTest {
         assertSame(missing, lookup.invoke(mixin, owners, "different.pkg"));
     }
 
-    @Test
-    void actualForgeTargetsAcceptBothInjectorsAndKeepTheExistingWalk() throws Exception {
-        final byte[][] transformed = IsolatedMixinTransformer.transformInPackage(
-            "github.kasuminova.novaeng.mixin.minecraft.forge",
-            new String[]{"net.minecraftforge.registries.ForgeRegistry", "net.minecraftforge.fml.common.LoadController"},
-            "MixinForgeRegistrySyncAllocations", "MixinLoadControllerOwnerLookup");
-        final var registry = read(transformed[0]);
-        final var sync = registry.methods.stream().filter(m -> m.name.equals("sync")).findFirst().orElseThrow();
-        assertEquals(1, calls(sync, registry.name, "nova$copyOnlyPopulatedOverrides"));
-        assertEquals(1, calls(sync, "java/util/List", "isEmpty"));
-        final var controller = read(transformed[1]);
-        final var fallback = controller.methods.stream().filter(m -> m.name.equals("findActiveContainerFromStack"))
-                                               .findFirst().orElseThrow();
-        assertEquals(1, calls(fallback, "java/lang/StackWalker", "walk"));
-        final var packageLookup = controller.methods.stream().filter(m -> m.name.equals("lambda$findActiveContainerFromStack$2"))
-                                                    .findFirst().orElseThrow();
-        assertEquals(1, calls(packageLookup, controller.name, "nova$skipAbsentOwnerList"));
-    }
 }

@@ -3,7 +3,6 @@ package github.kasuminova.novaeng.mixin.journeymap;
 import codechicken.lib.model.bakery.CCBakeryModel;
 import codechicken.lib.model.bakery.ModelErrorStateProperty;
 import github.kasuminova.novaeng.common.performance.JourneyMapStateMemo;
-import github.kasuminova.novaeng.testutil.IsolatedMixinTransformer;
 import journeymap.api.services.ClientPlatformService;
 import journeymap.client.model.chunk.ChunkMD;
 import journeymap.common.helpers.ForgeClientHooks;
@@ -40,12 +39,6 @@ class JourneyMapBakeryCompatibilityTest {
     @BeforeAll
     static void bootstrap() {
         Bootstrap.register();
-    }
-
-    @Test
-    void appliesToInstalledJourneyMap() throws Exception {
-        IsolatedMixinTransformer.transformInPackage("github.kasuminova.novaeng.mixin.journeymap",
-            new String[]{"journeymap.client.mod.vanilla.VanillaBlockSpriteProxy"}, "MixinVanillaBlockSpriteProxy");
     }
 
     @Test

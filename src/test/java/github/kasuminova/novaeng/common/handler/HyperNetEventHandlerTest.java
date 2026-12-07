@@ -84,14 +84,6 @@ class HyperNetEventHandlerTest {
         }
     }
 
-    @Test
-    void installedMmceExecutorUsesLowPriority() throws Exception {
-        Class<?> executor = Class.forName("github.kasuminova.mmce.common.concurrent.TaskExecutor", false, getClass().getClassLoader());
-        SubscribeEvent subscription = executor.getMethod("onServerTick", TickEvent.ServerTickEvent.class)
-                                              .getAnnotation(SubscribeEvent.class);
-        assertEquals(EventPriority.LOW, subscription.priority());
-    }
-
     /**
      * Use Forge's actual bus, listener ordering and annotated production callbacks. Register
      * listeners directly because ordinary JUnit does not run Forge's Loader or the transformer

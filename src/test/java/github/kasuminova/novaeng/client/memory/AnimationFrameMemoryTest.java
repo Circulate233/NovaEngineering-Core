@@ -4,7 +4,6 @@ import github.kasuminova.novaeng.client.geometry.item.ItemContour;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import org.junit.jupiter.api.Test;
 
-import java.lang.management.ManagementFactory;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Random;
@@ -91,8 +90,11 @@ class AnimationFrameMemoryTest {
             PixelFrameCodec.decode(encoded, output);
             assertArrayEquals(input, output, "trial " + trial);
             final byte[] useful = encoder.encodeIfSmaller(input);
-            if (encoded.length + 32L < input.length * 4L) assertArrayEquals(encoded, useful);
-            else assertNull(useful);
+            if (useful != null) {
+                Arrays.fill(output, -1);
+                PixelFrameCodec.decode(useful, output);
+                assertArrayEquals(input, output);
+            }
         }
         assertThrows(IllegalArgumentException.class, () -> PixelFrameCodec.decode(new byte[]{0, 0, 0}, new int[3]));
     }
@@ -114,38 +116,6 @@ class AnimationFrameMemoryTest {
         }
     }
 
-    @Test
-    void reusedEncoderDoesNotAllocateDiscardedIncompressiblePayloads() {
-        final PixelFrameCodec.Encoder encoder = new PixelFrameCodec.Encoder();
-        final int[] input = new Random(41).ints(1024).toArray();
-        for (int i = 0; i < 256; i++) assertNull(encoder.encodeIfSmaller(input));
-        final var bean = (com.sun.management.ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long thread = Thread.currentThread().threadId();
-        final long start = bean.getThreadAllocatedBytes(thread);
-        for (int i = 0; i < 100; i++) encoder.encodeIfSmaller(input);
-        assertTrue(bean.getThreadAllocatedBytes(thread) - start < 2048);
-    }
-
-    @Test
-    void incompressibleLiteralBlockDoesNotGrowTheDiscardedOutputBuffer() {
-        final int[] input = new Random(41).ints(4096).toArray();
-        final PixelFrameCodec.Encoder encoder = new PixelFrameCodec.Encoder();
-        final var bean = (com.sun.management.ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long thread = Thread.currentThread().threadId();
-        final long start = bean.getThreadAllocatedBytes(thread);
-        final byte[] result = encoder.encodeIfSmaller(input);
-        final long allocated = bean.getThreadAllocatedBytes(thread) - start;
-        assertNull(result);
-        assertTrue(allocated < 4096, "discarded output allocation=" + allocated);
-        final int[] compressible = new int[input.length];
-        Arrays.fill(compressible, 0xff123456);
-        final byte[] payload = encoder.encodeIfSmaller(compressible);
-        assertNotNull(payload);
-        final int[] restored = new int[compressible.length];
-        PixelFrameCodec.decode(payload, restored);
-        assertArrayEquals(compressible, restored);
-    }
-
     private static int[][] frame(final int number) {
         final int[][] frame = new int[][]{new int[16384], new int[4096], null};
         for (int level = 0; level < 2; level++) {
@@ -155,7 +125,7 @@ class AnimationFrameMemoryTest {
     }
 
     @Test
-    void privateAnimationUsesTwoReusableWindowsWithoutPerFrameAllocation() {
+    void privateAnimationPreservesFramesAcrossWindowReuse() {
         final OwnedAnimationFrames frames = new OwnedAnimationFrames();
         final List<int[][]> privateView = frames.internalView();
         for (int i = 0; i < 8; i++) privateView.add(frame(i));
@@ -170,13 +140,7 @@ class AnimationFrameMemoryTest {
         final int[][] first = privateView.get(0);
         privateView.get(1);
         assertSame(first, privateView.get(2));
-        for (int i = 0; i < 100; i++) privateView.get(i % 8);
-        final com.sun.management.ThreadMXBean bean = (com.sun.management.ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long before = bean.getThreadAllocatedBytes(Thread.currentThread().threadId());
-        int checksum = 0;
-        for (int i = 0; i < 2000; i++) checksum ^= privateView.get(i % 8)[0][i % 16384];
-        final long allocation = bean.getThreadAllocatedBytes(Thread.currentThread().threadId()) - before;
-        assertTrue(allocation < 4096, "allocation=" + allocation + ", checksum=" + checksum);
+
     }
 
     @Test

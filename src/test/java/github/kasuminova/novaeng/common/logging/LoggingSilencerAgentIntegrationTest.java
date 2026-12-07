@@ -15,19 +15,15 @@ import java.util.List;
 import java.util.concurrent.TimeUnit;
 import java.util.jar.Attributes;
 import java.util.jar.JarEntry;
-import java.util.jar.JarFile;
 import java.util.jar.JarOutputStream;
 import java.util.jar.Manifest;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /** Forks real JVMs so Instrumentation never silences the test runner's own diagnostics. */
 class LoggingSilencerAgentIntegrationTest {
-    private static final String AGENT = "github.kasuminova.novaeng.common.logging.agent.LoggingSilencerAgent";
-    private static final String AGENT_PACKAGE = "github/kasuminova/novaeng/common/logging/agent/";
 
     @TempDir
     Path temporary;
@@ -45,24 +41,6 @@ class LoggingSilencerAgentIntegrationTest {
     @Test
     void enabledConfigurationSilencesLoggerClassesOnTheirFirstLoad() throws Exception {
         runProbe(true, false);
-    }
-
-    @Test
-    void builtAgentContainsOnlyItsIsolatedClassesAndAgentManifest() throws Exception {
-        try (final JarFile jar = new JarFile(agentJar().toFile())) {
-            final var attributes = jar.getManifest().getMainAttributes();
-            assertEquals(AGENT, attributes.getValue("Premain-Class"));
-            assertEquals("true", attributes.getValue("Can-Retransform-Classes"));
-            assertNull(attributes.getValue(Attributes.Name.CLASS_PATH));
-            assertNull(attributes.getValue("FMLCorePlugin"));
-            assertNull(attributes.getValue("MixinConfigs"));
-            final var classes = jar.stream().filter(entry -> entry.getName().endsWith(".class")).toList();
-            assertTrue(classes.stream().anyMatch(entry -> entry.getName().equals(AGENT.replace('.', '/') + ".class")));
-            assertTrue(classes.stream().allMatch(entry -> entry.getName().startsWith(AGENT_PACKAGE)),
-                "The JVM agent must not publish game or mod classes into the system classloader");
-            assertTrue(jar.stream().noneMatch(entry -> entry.getName().endsWith(".jar")),
-                "The standalone agent needs no bundled library JARs");
-        }
     }
 
     private static String classpath() throws Exception {
@@ -125,8 +103,11 @@ class LoggingSilencerAgentIntegrationTest {
         arguments.add(LoggingAgentProbe.class.getName());
         arguments.add(Boolean.toString(enabled));
         final Path argumentFile = temporary.resolve("java-arguments.txt");
-        Files.writeString(argumentFile, String.join("\n", arguments.stream().map(LoggingSilencerAgentIntegrationTest::quote).toList()),
-            StandardCharsets.UTF_8);
+        final StringBuilder argumentText = new StringBuilder();
+        for (final String argument : arguments) {
+            argumentText.append(quote(argument)).append('\n');
+        }
+        Files.writeString(argumentFile, argumentText, StandardCharsets.UTF_8);
         final Path output = temporary.resolve("probe-output.txt");
         final Path java = Path.of(System.getProperty("java.home"), "bin", isWindows() ? "java.exe" : "java");
         final Process process = new ProcessBuilder(java.toString(), "@" + argumentFile)

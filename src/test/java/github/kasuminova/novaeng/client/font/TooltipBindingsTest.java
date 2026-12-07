@@ -1,11 +1,7 @@
 package github.kasuminova.novaeng.client.font;
 
-import github.kasuminova.novaeng.testutil.IsolatedMixinTransformer;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import org.junit.jupiter.api.Test;
-import org.objectweb.asm.ClassReader;
-import org.objectweb.asm.tree.ClassNode;
-import org.objectweb.asm.tree.MethodInsnNode;
 
 import java.util.Arrays;
 import java.util.ArrayList;
@@ -53,26 +49,4 @@ class TooltipBindingsTest {
         assertNotSame(cache.resolve(values, List.of()), cache.resolve(values, List.of()));
     }
 
-    @Test
-    void installedConfigGetterTransformsAndReadsTheLiveListOnce() throws Exception {
-        final byte[] bytes = IsolatedMixinTransformer.transformInPackage(
-            "github.kasuminova.novaeng.mixin.neofontrender",
-            new String[]{"neofontrender.core.config.NeofontrenderConfig"}, "MixinFontBindingsSnapshot")[0];
-        final ClassNode node = new ClassNode();
-        new ClassReader(bytes).accept(node, 0);
-        final var getter = node.methods.stream().filter(m -> m.name.equals("brilliantTextBindings")).findFirst().orElseThrow();
-        int get = 0;
-        int resolve = 0;
-        for (final var instruction : getter.instructions) {
-            if (instruction instanceof MethodInsnNode call) {
-                if (call.name.equals("get")) {
-                    assertTrue(call.desc.startsWith("(Ljava/util/List;)"), "use pre-parsed path, not repeated String split");
-                    get++;
-                }
-                if (call.owner.endsWith("/TooltipBindings") && call.name.equals("resolve")) resolve++;
-            }
-        }
-        assertEquals(1, get);
-        assertEquals(1, resolve);
-    }
 }

@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.performance;
 
-import com.sun.management.ThreadMXBean;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
@@ -14,7 +13,6 @@ import mezz.jei.recipes.RecipeCategoryComparator;
 import mezz.jei.recipes.RecipeMap;
 import org.junit.jupiter.api.Test;
 
-import java.lang.management.ManagementFactory;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
@@ -31,8 +29,6 @@ import java.util.Random;
  * Runs without launching Minecraft; baseline is the installed HEI private method, not a copied algorithm.
  */
 public class HeiGenericInsertionTest {
-    private static volatile Object escaped;
-
     public static void main(String[] args) throws Exception {
         List<List<String>> cases = new ObjectArrayList<>(List.of(
             List.of(), List.of("a"), Collections.singletonList(null),
@@ -77,7 +73,6 @@ public class HeiGenericInsertionTest {
         }
         capacityOrder();
         System.out.println("PASS: " + cases.size() * 2 + " installed-bytecode replay cases; exceptions, identity/order, mutable detached lists");
-        if (args.length > 0 && args[0].equals("--capacity")) capacityExperiment();
     }
 
     private static void equal(Object expected, Object actual) {
@@ -136,30 +131,6 @@ public class HeiGenericInsertionTest {
         copy.add("b");
         equal(List.of("a"), original);
         IngredientGroups.flatten(List.of()).add("mutable");
-    }
-
-    private static void capacityExperiment() {
-        var bean = (ThreadMXBean) ManagementFactory.getThreadMXBean();
-        bean.setThreadAllocatedMemoryEnabled(true);
-        Object key = new Object();
-        for (int round = 0; round < 5; round++) {
-            for (int size = 0; size <= 1; size++) {
-                for (boolean small : new boolean[]{false, true}) {
-                    long before = bean.getThreadAllocatedBytes(Thread.currentThread().threadId());
-                    long start = System.nanoTime();
-                    int count = 200_000;
-                    for (int i = 0; i < count; i++) {
-                        Map<Object, Object> map = small ? new Reference2ObjectOpenHashMap<>(1) : new Reference2ObjectOpenHashMap<>();
-                        if (size == 1) map.put(key, key);
-                        escaped = map;
-                    }
-                    long elapsed = System.nanoTime() - start;
-                    long allocated = bean.getThreadAllocatedBytes(Thread.currentThread().threadId()) - before;
-                    System.out.printf("round=%d size=%d expected=%s bytes/op=%.1f ns/op=%.1f%n", round, size,
-                        small ? "1" : "default", (double) allocated / count, (double) elapsed / count);
-                }
-            }
-        }
     }
 
     @Test

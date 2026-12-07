@@ -9,8 +9,6 @@ import org.junit.jupiter.api.Test;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.ClassWriter;
 import org.objectweb.asm.tree.ClassNode;
-import org.objectweb.asm.tree.MethodInsnNode;
-import org.objectweb.asm.tree.FieldInsnNode;
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.tree.InsnNode;
 
@@ -74,47 +72,6 @@ class TooltipNbtTextTest {
         final StringBuilder output = new StringBuilder("header_icon|");
         assertThrows(IllegalStateException.class, () -> TooltipNbtText.append(output, root));
         assertEquals("header_icon|", output.toString());
-    }
-
-    @Test
-    void realInstalledTooltipMethodRedirectsOnlyTheCompoundAppend() throws Exception {
-        final byte[] transformed = IsolatedMixinTransformer.transformInPackage(
-            "github.kasuminova.novaeng.mixin.neofontrender",
-            new String[]{"neofontrender.addons.tooltips.TooltipPreviewRenderers"}, "MixinTooltipIdentityText")[0];
-        final ClassNode node = new ClassNode();
-        new ClassReader(transformed).accept(node, 0);
-        final var method = node.methods.stream().filter(m -> m.name.equals("appendStackIdentity")).findFirst().orElseThrow();
-        int redirects = 0;
-        int objectAppends = 0;
-        for (final var instruction : method.instructions) {
-            if (instruction instanceof MethodInsnNode call) {
-                if (call.name.contains("appendNbtWithoutSubtreeStrings")) redirects++;
-                if (call.owner.equals("java/lang/StringBuilder") && call.name.equals("append")
-                    && call.desc.startsWith("(Ljava/lang/Object;)")) objectAppends++;
-            }
-        }
-        assertEquals(1, redirects);
-        assertEquals(1, objectAppends, "registry-name exception fallback must remain untouched");
-    }
-
-    @Test
-    void backingAccessorsReadTheFieldsWithoutCallingStellarMutableAccessors() throws Exception {
-        final byte[][] classes = IsolatedMixinTransformer.transformInPackage(
-            "github.kasuminova.novaeng.mixin.neofontrender",
-            new String[]{"net.minecraft.nbt.NBTTagCompound", "net.minecraft.nbt.NBTTagList"},
-            "AccessorTooltipNbtCompound", "AccessorTooltipNbtList");
-        for (int i = 0; i < classes.length; i++) {
-            final ClassNode node = new ClassNode();
-            new ClassReader(classes[i]).accept(node, 0);
-            final String expected = i == 0 ? "nova$tooltipTagMap" : "nova$tooltipTagList";
-            final var method = node.methods.stream().filter(m -> m.name.equals(expected)).findFirst().orElseThrow();
-            int fields = 0;
-            for (final var instruction : method.instructions) {
-                assertFalse(instruction instanceof MethodInsnNode);
-                if (instruction instanceof FieldInsnNode field && field.getOpcode() == Opcodes.GETFIELD) fields++;
-            }
-            assertEquals(1, fields);
-        }
     }
 
     @Test

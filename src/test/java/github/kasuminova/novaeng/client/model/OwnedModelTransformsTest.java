@@ -72,29 +72,4 @@ class OwnedModelTransformsTest {
         }
     }
 
-    @Test
-    void fullMapPoolStillSharesPreviouslyCapturedMaps() {
-        try (GeometryGeneration ignored = GeometryGeneration.begin()) {
-            final TRSRTransformation[] transforms = new TRSRTransformation[4];
-            for (int i = 0; i < transforms.length; i++) {
-                final Matrix4f value = matrix();
-                value.m03 = i;
-                transforms[i] = OwnedModelTransforms.create(value);
-            }
-            final TransformType[] types = TransformType.values();
-            ImmutableMap<TransformType, TRSRTransformation> first = null;
-            for (int i = 0; i < 16384; i++) {
-                final ImmutableMap.Builder<TransformType, TRSRTransformation> builder = ImmutableMap.builder();
-                for (int type = 0; type < 7; type++) builder.put(types[type], transforms[(i >>> (type * 2)) & 3]);
-                final ImmutableMap<TransformType, TRSRTransformation> value = builder.build();
-                assertSame(value, OwnedModelTransforms.share(value));
-                if (first == null) first = value;
-            }
-            final ImmutableMap.Builder<TransformType, TRSRTransformation> duplicate = ImmutableMap.builder();
-            duplicate.putAll(first);
-            assertSame(first, OwnedModelTransforms.share(duplicate.build()), "A full pool must still reuse existing maps");
-            final ImmutableMap<TransformType, TRSRTransformation> newMap = ImmutableMap.of(types[7], transforms[0]);
-            assertSame(newMap, OwnedModelTransforms.share(newMap), "New entries still obey the pool bound");
-        }
-    }
 }

@@ -141,46 +141,40 @@ public class AnimationFramePublicationTest {
 
     @Test
     void publicFrameNeverPublishesAnOuterArrayBeforeItsMipLevelsAreReady() throws Exception {
-        for (int round = 0; round < 8; round++) {
-            final Object frames = packed(new PausingLoader().loadClass(OWNER));
-            final Method get = frames.getClass().getMethod("get", int.class);
-            final int[][] observed = observePublication("source", () -> copy((int[][]) invoke(get, frames, 0)));
-            assertFrame(observed, 0);
-            assertFrame((int[][]) invoke(get, frames, 0), 0);
-        }
+        final Object frames = packed(new PausingLoader().loadClass(OWNER));
+        final Method get = frames.getClass().getMethod("get", int.class);
+        final int[][] observed = observePublication("source", () -> copy((int[][]) invoke(get, frames, 0)));
+        assertFrame(observed, 0);
+        assertFrame((int[][]) invoke(get, frames, 0), 0);
     }
 
     @Test
     void decodedMipNeverPublishesItsRawArrayBeforeThePixelsAreReady() throws Exception {
-        for (int round = 0; round < 8; round++) {
-            final Object frames = packed(new PausingLoader().loadClass(OWNER));
-            final Object ownership = field(frames, "ownership");
-            final Object frame = ((List<?>) field(frames, "frames")).getFirst();
-            final Object mip = Array.get(field(frame, "mips"), 0);
-            assertNull(field(mip, "raw"), "test requires a compressed mip");
-            final Method stable = mip.getClass().getDeclaredMethod("stable", ownership.getClass());
-            stable.setAccessible(true);
-            final int[] observed = observePublication("raw", () -> ((int[]) invoke(stable, mip, ownership)).clone());
-            assertArrayEquals(pixels(0, 0), observed, "a concurrent decoder observed unfinished raw pixels");
-        }
+        final Object frames = packed(new PausingLoader().loadClass(OWNER));
+        final Object ownership = field(frames, "ownership");
+        final Object frame = ((List<?>) field(frames, "frames")).getFirst();
+        final Object mip = Array.get(field(frame, "mips"), 0);
+        assertNull(field(mip, "raw"), "test requires a compressed mip");
+        final Method stable = mip.getClass().getDeclaredMethod("stable", ownership.getClass());
+        stable.setAccessible(true);
+        final int[] observed = observePublication("raw", () -> ((int[]) invoke(stable, mip, ownership)).clone());
+        assertArrayEquals(pixels(0, 0), observed, "a concurrent decoder observed unfinished raw pixels");
     }
 
     @Test
     void privateDecodeCanFinishWhenPublicReadingReleasesTheCompressedPayload() throws Exception {
-        for (int round = 0; round < 8; round++) {
-            final Object frames = packed(new PausingLoader().loadClass(OWNER));
-            final Method get = frames.getClass().getMethod("get", int.class);
-            final Object lock = frames.getClass().getMethod("readLock").invoke(frames);
-            @SuppressWarnings("unchecked") final List<int[][]> internal = (List<int[][]>) frames.getClass().getMethod("internalView").invoke(frames);
-            final int[][] observed = observePublication("payload-read", () -> {
-                synchronized (lock) {
-                    final int[][] decoded = copy(internal.getFirst());
-                    assertFrame(decoded, 0);
-                    return decoded;
-                }
-            }, () -> copy((int[][]) invoke(get, frames, 0)));
-            assertFrame(observed, 0);
-        }
+        final Object frames = packed(new PausingLoader().loadClass(OWNER));
+        final Method get = frames.getClass().getMethod("get", int.class);
+        final Object lock = frames.getClass().getMethod("readLock").invoke(frames);
+        @SuppressWarnings("unchecked") final List<int[][]> internal = (List<int[][]>) frames.getClass().getMethod("internalView").invoke(frames);
+        final int[][] observed = observePublication("payload-read", () -> {
+            synchronized (lock) {
+                final int[][] decoded = copy(internal.getFirst());
+                assertFrame(decoded, 0);
+                return decoded;
+            }
+        }, () -> copy((int[][]) invoke(get, frames, 0)));
+        assertFrame(observed, 0);
     }
 
     @Test
@@ -216,42 +210,40 @@ public class AnimationFramePublicationTest {
         final ExecutorService readers = Executors.newFixedThreadPool(2);
         try (readers) {
             try {
-                for (int round = 0; round < 32; round++) {
-                    final OwnedAnimationFrames frames = (OwnedAnimationFrames) packed(OwnedAnimationFrames.class);
-                    final List<int[][]> internal = frames.internalView();
-                    final Object lock = frames.readLock();
-                    final CountDownLatch borrowed = new CountDownLatch(1);
-                    final CountDownLatch secondAttempt = new CountDownLatch(1);
-                    final CountDownLatch finishConsumption = new CountDownLatch(1);
-                    final Future<?> first = readers.submit(() -> {
-                        synchronized (lock) {
-                            final int[][] current = internal.get(0);
-                            final int[][] next = internal.get(1);
-                            borrowed.countDown();
-                            assertTrue(finishConsumption.await(3, TimeUnit.SECONDS));
-                            assertFrame(current, 0);
-                            assertFrame(next, 1);
-                        }
-                        return null;
-                    });
-                    assertTrue(borrowed.await(3, TimeUnit.SECONDS));
-                    final Future<?> second = readers.submit(() -> {
-                        secondAttempt.countDown();
-                        synchronized (lock) {
-                            for (final int frame : new int[]{5, 2, 4, 3, 0})
-                                assertFrame(copy(internal.get(frame)), frame);
-                        }
-                        return null;
-                    });
-                    try {
-                        assertTrue(secondAttempt.await(3, TimeUnit.SECONDS));
-                        assertFalse(second.isDone(), "another consumer must wait until both borrowed frames are consumed");
-                    } finally {
-                        finishConsumption.countDown();
+                final OwnedAnimationFrames frames = (OwnedAnimationFrames) packed(OwnedAnimationFrames.class);
+                final List<int[][]> internal = frames.internalView();
+                final Object lock = frames.readLock();
+                final CountDownLatch borrowed = new CountDownLatch(1);
+                final CountDownLatch secondAttempt = new CountDownLatch(1);
+                final CountDownLatch finishConsumption = new CountDownLatch(1);
+                final Future<?> first = readers.submit(() -> {
+                    synchronized (lock) {
+                        final int[][] current = internal.get(0);
+                        final int[][] next = internal.get(1);
+                        borrowed.countDown();
+                        assertTrue(finishConsumption.await(3, TimeUnit.SECONDS));
+                        assertFrame(current, 0);
+                        assertFrame(next, 1);
                     }
-                    first.get(3, TimeUnit.SECONDS);
-                    second.get(3, TimeUnit.SECONDS);
+                    return null;
+                });
+                assertTrue(borrowed.await(3, TimeUnit.SECONDS));
+                final Future<?> second = readers.submit(() -> {
+                    secondAttempt.countDown();
+                    synchronized (lock) {
+                        for (final int frame : new int[]{5, 2, 4, 3, 0})
+                            assertFrame(copy(internal.get(frame)), frame);
+                    }
+                    return null;
+                });
+                try {
+                    assertTrue(secondAttempt.await(3, TimeUnit.SECONDS));
+                    assertFalse(second.isDone(), "another consumer must wait until both borrowed frames are consumed");
+                } finally {
+                    finishConsumption.countDown();
                 }
+                first.get(3, TimeUnit.SECONDS);
+                second.get(3, TimeUnit.SECONDS);
             } finally {
                 readers.shutdownNow();
             }

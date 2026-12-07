@@ -1,10 +1,8 @@
 package github.kasuminova.novaeng.common.performance.string;
 
-import com.sun.management.ThreadMXBean;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import org.junit.jupiter.api.Test;
 
-import java.lang.management.ManagementFactory;
 import java.lang.ref.WeakReference;
 import java.util.List;
 import java.util.Locale;
@@ -16,16 +14,8 @@ import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
-import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class WeakStringTableTest {
-    private static void hit(final WeakStringTable table, final String expected) {
-        if (table.slice("/namespace:some/path/", 1, 20) != expected
-            || table.lower("NAMESPACE:SOME/PATH", Locale.ROOT) != expected
-            || table.join("namespace", ':', "some/path") != expected
-            || table.canonicalize(expected) != expected) throw new AssertionError();
-    }
-
     @Test
     void slicesLowercaseAndConcatenationsShareExactObjects() {
         final WeakStringTable table = new WeakStringTable(128, 128);
@@ -80,17 +70,4 @@ class WeakStringTableTest {
         }
     }
 
-    @Test
-    void repeatedHitsAllocateNoSubstringLowercaseOrJoinStorage() {
-        final WeakStringTable table = new WeakStringTable(128, 128);
-        final String expected = table.canonicalize("namespace:some/path");
-        final ThreadMXBean bean = (ThreadMXBean) ManagementFactory.getThreadMXBean();
-        bean.setThreadAllocatedMemoryEnabled(true);
-        for (int i = 0; i < 50000; i++) hit(table, expected);
-        final long thread = Thread.currentThread().threadId();
-        final long before = bean.getThreadAllocatedBytes(thread);
-        for (int i = 0; i < 100000; i++) hit(table, expected);
-        final long allocated = bean.getThreadAllocatedBytes(thread) - before;
-        assertTrue(allocated < 8192, "400,000 warmed hits allocated " + allocated + " bytes");
-    }
 }

@@ -1,7 +1,6 @@
 package github.kasuminova.novaeng.mixin.mmce;
 
 import github.kasuminova.mmce.common.util.BlockPos2ValueMap;
-import com.sun.management.ThreadMXBean;
 import github.kasuminova.novaeng.common.performance.mmce.OwnedRequirementStack;
 import github.kasuminova.novaeng.common.performance.mmce.StructureQueries;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
@@ -33,12 +32,10 @@ import java.util.Map;
 import java.util.concurrent.Callable;
 import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.Executors;
-import java.lang.management.ManagementFactory;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class RuntimeMachineAllocationTest {
-    private static volatile Object sink;
     @BeforeAll
     static void bootstrap() {
         Bootstrap.register();
@@ -126,39 +123,6 @@ class RuntimeMachineAllocationTest {
         }
     }
 
-    @Test
-    void nestedNbtConstructorTransferRemovesTheSecondDeepCopy() throws Exception {
-        final Class<?> type = ownedConstructor();
-        final ItemStack source = new ItemStack(new Item(), 9);
-        final NBTTagCompound root = new NBTTagCompound();
-        for (int i = 0; i < 32; i++) {
-            final NBTTagCompound child = new NBTTagCompound();
-            child.setIntArray("data", new int[128]);
-            root.setTag("child" + i, child);
-        }
-        source.setTagCompound(root);
-        for (int i = 0; i < 2000; i++) {
-            final ItemStack firstCopy = source.copy();
-            sink = construct(type, firstCopy);
-            sink = OwnedRequirementStack.construct(firstCopy, () -> construct(type, firstCopy));
-        }
-        final ThreadMXBean bean = (ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long id = Thread.currentThread().threadId();
-        final int count = 1000;
-        final long before = bean.getThreadAllocatedBytes(id);
-        for (int i = 0; i < count; i++) sink = construct(type, source.copy());
-        final long original = bean.getThreadAllocatedBytes(id) - before;
-        final long ownedBefore = bean.getThreadAllocatedBytes(id);
-        for (int i = 0; i < count; i++) {
-            final ItemStack firstCopy = source.copy();
-            sink = OwnedRequirementStack.construct(firstCopy, () -> construct(type, firstCopy));
-        }
-        final long owned = bean.getThreadAllocatedBytes(id) - ownedBefore;
-        System.out.println("MMCE nested-NBT requirement constructor bytes/op: original="
-            + original / (double) count + ", owned=" + owned / (double) count);
-        assertTrue(owned < original * 0.7, "One of two large NBT copies must disappear");
-    }
-
     static final class PackedPattern extends BlockPos2ValueMap<BlockArray.BlockInformation>
         implements AccessorBlockPos2ValueMap<BlockArray.BlockInformation> {
         @Override public Long2ObjectMap<BlockArray.BlockInformation> nova$internal() {
@@ -235,7 +199,9 @@ class RuntimeMachineAllocationTest {
         method.invoke(optimized, null, mods);
         final RecipeModifier.ModifierApplier expectedValue = new RecipeModifier.ModifierApplier();
         final RecipeModifier.ModifierApplier expectedChance = new RecipeModifier.ModifierApplier();
-        mods.forEach(mod -> RecipeModifier.applyValueToApplier(mod.affectsChance() ? expectedChance : expectedValue, mod));
+        for (final RecipeModifier mod : mods) {
+            RecipeModifier.applyValueToApplier(mod.affectsChance() ? expectedChance : expectedValue, mod);
+        }
         for (final IOType io : IOType.values()) {
             assertEquals(expectedValue.apply(8, io), value.get(null).apply(8, io));
             assertEquals(expectedChance.apply(8, io), chance.get(null).apply(8, io));

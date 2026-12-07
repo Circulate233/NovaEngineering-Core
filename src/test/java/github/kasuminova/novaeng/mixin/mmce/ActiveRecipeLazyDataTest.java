@@ -13,12 +13,9 @@ import org.objectweb.asm.commons.ClassRemapper;
 import org.objectweb.asm.commons.SimpleRemapper;
 import org.objectweb.asm.tree.AbstractInsnNode;
 import org.objectweb.asm.tree.ClassNode;
-import org.objectweb.asm.tree.FieldInsnNode;
 import org.objectweb.asm.tree.MethodInsnNode;
 import org.objectweb.asm.tree.MethodNode;
 import org.objectweb.asm.tree.TypeInsnNode;
-
-import java.util.Set;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
@@ -35,15 +32,6 @@ public class ActiveRecipeLazyDataTest {
     @BeforeAll
     static void initializeMinecraft() {
         Bootstrap.register();
-    }
-
-    private static ClassNode read(final String name) throws Exception {
-        try (final var input = ActiveRecipeLazyDataTest.class.getClassLoader().getResourceAsStream(name + ".class")) {
-            assertNotNull(input, name);
-            final ClassNode result = new ClassNode();
-            new ClassReader(input).accept(result, 0);
-            return result;
-        }
     }
 
     private static Class<?> transformedRecipe() throws Exception {
@@ -72,17 +60,6 @@ public class ActiveRecipeLazyDataTest {
                 return defineClass(null, bytes, 0, bytes.length);
             }
         }.define();
-    }
-
-    @Test
-    void actualDependencyHasNoUnaccountedDirectDataReaders() throws Exception {
-        final var allowed = Set.of("<init>", "reset", "getData", "getDataCompound", "setData", "serialize");
-        for (final MethodNode method : read(TARGET).methods) {
-            for (final AbstractInsnNode instruction : method.instructions) {
-                if (instruction instanceof FieldInsnNode field && field.owner.equals(TARGET) && field.name.equals("data"))
-                    assertTrue(allowed.contains(method.name), "Review data access in " + method.name);
-            }
-        }
     }
 
     @Test

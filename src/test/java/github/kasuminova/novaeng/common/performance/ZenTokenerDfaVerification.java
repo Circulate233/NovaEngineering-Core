@@ -1,7 +1,5 @@
 package github.kasuminova.novaeng.common.performance;
 
-import com.sun.management.ThreadMXBean;
-import org.apache.logging.log4j.LogManager;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.ClassWriter;
 import org.objectweb.asm.tree.ClassNode;
@@ -11,7 +9,6 @@ import stanhebben.zenscript.parser.TokenStream;
 
 import java.io.ByteArrayInputStream;
 import java.io.DataInputStream;
-import java.lang.management.ManagementFactory;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.MessageDigest;
@@ -27,10 +24,6 @@ public final class ZenTokenerDfaVerification {
     }
 
     static void main(final String[] args) throws Exception {
-        if (args.length > 0 && args[0].startsWith("--bench-")) {
-            benchmark(args[0].equals("--bench-patched"));
-            return;
-        }
         final String[] regexps = (String[]) ZenTokenerDfaGenerator.field("REGEXPS");
         final int[] finals = (int[]) ZenTokenerDfaGenerator.field("FINALS");
         final CompiledDFA original = (CompiledDFA) ZenTokenerDfaGenerator.field("DFA");
@@ -161,15 +154,4 @@ public final class ZenTokenerDfaVerification {
             ZenTokenerDfaGenerator.table(ZenTokenerDfaGenerator.canonical((CompiledDFA) ZenTokenerDfaGenerator.field("DFA")))), "patched initializer differs");
     }
 
-    private static void benchmark(final boolean patch) throws Exception {
-        final byte[] bytes = transformed(patch);
-        // The client has initialized logging long before ZenTokener. Exclude logging bootstrap in both arms.
-        LogManager.getLogger("NovaEng/ZenTokenerDfa");
-        final var bean = (ThreadMXBean) ManagementFactory.getThreadMXBean();
-        final long allocated = bean.getThreadAllocatedBytes(Thread.currentThread().threadId());
-        final long start = System.nanoTime();
-        initialize(bytes);
-        System.out.printf("%s %.3f ms %.3f MiB%n", patch ? "patched" : "original", (System.nanoTime() - start) / 1e6,
-            (bean.getThreadAllocatedBytes(Thread.currentThread().threadId()) - allocated) / 1048576.0);
-    }
 }
