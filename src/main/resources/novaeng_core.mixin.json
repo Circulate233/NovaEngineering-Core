@@ -1494,6 +1494,7 @@
     "journeymap.MixinBlockMDScanPositions",
     "journeymap.MixinFileHandler",
     "journeymap.MixinJMChunkSnapshotWriter",
+    "journeymap.MixinJmBlockAccess",
     "journeymap.MixinSurfaceHeightValues",
     "journeymap.MixinTextureCacheArchiveNames",
     "journeymap.MixinThemeTexturePreload",

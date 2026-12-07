@@ -298,7 +298,7 @@ dependencies {
             config = project.file('accesstransformers/immersive-engineering.cfg')
         }
     }
-    modCompileOnly("curse.maven:journeymap-32274:9049805") {
+    modCompileOnly("curse.maven:journeymap-32274:9743599") {
         accessTransformers.configure(it) {
             config = project.file('accesstransformers/journeymap.cfg')
         }
