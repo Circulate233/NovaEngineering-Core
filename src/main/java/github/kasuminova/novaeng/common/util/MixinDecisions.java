@@ -68,9 +68,6 @@ public final class MixinDecisions {
                 return neoFontRenderLoaded && isPresent("neofontrender_ui_enhancements")
                     && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;
             }
-            case "neofontrender.MixinFontBindingsSnapshot" -> {
-                return neoFontRenderLoaded && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;
-            }
             case "draconicevolution.MixinFusionInjectorScan" -> {
                 return draconicEvolutionLoaded && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;
             }
@@ -147,7 +144,7 @@ public final class MixinDecisions {
             case "customloadingscreen.MixinTextureAnimatorUploadMemory" -> {
                 return isPresent("customloadingscreen") && NovaEngCoreConfig.CLIENT.optimizeRetainedRenderBuffers;
             }
-            case "neofontrender.MixinTextRouteCacheKeyHash", "neofontrender.MixinFontConfigPaths",
+            case "neofontrender.MixinTextRouteCacheKeyHash",
                  "neofontrender.MixinCosmicReusableWords" -> {
                 return neoFontRenderLoaded && NovaEngCoreConfig.CLIENT.optimizeMenuWorkingAllocations;
             }

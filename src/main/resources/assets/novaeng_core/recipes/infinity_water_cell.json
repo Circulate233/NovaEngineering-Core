@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "MCM",
+    "DDD"
+  ],
+  "key": {
+    "G": { "item": "ae2:quartz_glass" },
+    "M": { "item": "minecraft:water_bucket" },
+    "C": { "item": "ae2:cell_component_16k" },
+    "D": { "type": "forge:ore_dict", "ore": "gemDiamond" }
+  },
+  "result": {
+    "item": "ae2additions:infinity_cell",
+    "count": 1,
+    "nbt": "{InfinityKeys:[{FluidName:\"water\",Amount:1,\"#t\":\"ae2:f\"}],InfinityVariant:\"infinity_water\"}"
+  }
+}

@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 @Mixin(value = JmBlockAccess.class, remap = false)
 public abstract class MixinJmBlockAccess {
 
-    // Match Forge's render access: looking up a tile must not create or register it.
     @Redirect(method = "getTileEntity(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;",
         at = @At(value = "INVOKE",
             target = "Lnet/minecraft/world/World;getTileEntity(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;"),

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "MCM",
+    "DDD"
+  ],
+  "key": {
+    "G": { "item": "ae2:quartz_glass" },
+    "M": { "item": "minecraft:cobblestone" },
+    "C": { "item": "ae2:cell_component_16k" },
+    "D": { "type": "forge:ore_dict", "ore": "gemDiamond" }
+  },
+  "result": {
+    "item": "ae2additions:infinity_cell",
+    "count": 1,
+    "nbt": "{InfinityKeys:[{id:\"minecraft:cobblestone\",Count:1b,Damage:0s,\"#t\":\"ae2:i\"}],InfinityVariant:\"infinity_cobblestone\"}"
+  }
+}

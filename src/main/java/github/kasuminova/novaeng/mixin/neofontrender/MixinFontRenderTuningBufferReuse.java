@@ -1,20 +1,16 @@
 package github.kasuminova.novaeng.mixin.neofontrender;
 
-import github.kasuminova.novaeng.client.font.FontGlStateScratch;
 import github.kasuminova.novaeng.client.font.FontProjection;
+import neofontrender.core.font.support.FontRenderTuning;
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
-import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-import java.nio.FloatBuffer;
-
-@Pseudo
-@Mixin(targets = "neofontrender.core.font.support.FontRenderTuning", remap = false)
+@Mixin(value = FontRenderTuning.class, remap = false)
 public abstract class MixinFontRenderTuningBufferReuse {
     @Shadow
     @Final
@@ -22,16 +18,6 @@ public abstract class MixinFontRenderTuningBufferReuse {
     @Shadow
     @Final
     private static float[] PROJECTION;
-
-    @Redirect(
-        method = "updateFromCurrentGlState(Z)Lneofontrender/core/font/support/FontRenderTuning$DrawContext;",
-        at = @At(value = "INVOKE", target = "Lorg/lwjgl/BufferUtils;createFloatBuffer(I)Ljava/nio/FloatBuffer;", remap = false),
-        remap = false,
-        require = 1
-    )
-    private static FloatBuffer nova$reuseMatrixBuffer(final int size) {
-        return FontGlStateScratch.floats(size);
-    }
 
     @Redirect(method = "updateFromCurrentGlState(Z)Lneofontrender/core/font/support/FontRenderTuning$DrawContext;",
         at = @At(value = "INVOKE", target = "Lneofontrender/core/font/support/FontRenderTuning;projectToFramebuffer([F[FFFFII)[F"), require = 1)
@@ -41,7 +27,8 @@ public abstract class MixinFontRenderTuningBufferReuse {
     }
 
     /**
-     * @author NovaEngineering @reason Avoid three projected points and their eye/clip arrays per draw.
+     * @author NovaEngineering
+     * @reason Avoid three projected points and their eye/clip arrays per draw.
      */
     @Overwrite
     static float measureProjectedPixelScale(final float[] modelview, final float[] projection, final int width, final int height) {
@@ -49,7 +36,8 @@ public abstract class MixinFontRenderTuningBufferReuse {
     }
 
     /**
-     * @author NovaEngineering @reason Evaluate projected corner bounds with scalars.
+     * @author NovaEngineering
+     * @reason Evaluate projected corner bounds with scalars.
      */
     @Overwrite
     public static boolean isCurrentTextQuadVisible(final float x, final float y, final float width, final float height, final float minPixelHeight) {

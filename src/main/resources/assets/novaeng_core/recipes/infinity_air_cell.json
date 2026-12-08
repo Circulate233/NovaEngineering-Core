@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GMG",
+    "MCM",
+    "DDD"
+  ],
+  "key": {
+    "G": { "item": "ae2:quartz_glass" },
+    "M": {
+      "type": "forge:nbt",
+      "item": "ic2:fluid_cell",
+      "data": 0,
+      "nbt": "{Fluid:{FluidName:\"ic2air\",Amount:1000}}"
+    },
+    "C": { "item": "ae2:cell_component_16k" },
+    "D": { "type": "forge:ore_dict", "ore": "gemDiamond" }
+  },
+  "result": {
+    "item": "ae2additions:infinity_cell",
+    "count": 1,
+    "nbt": "{InfinityKeys:[{FluidName:\"ic2air\",Amount:1,\"#t\":\"ae2:f\"}],InfinityVariant:\"novaeng_air\"}"
+  }
+}
