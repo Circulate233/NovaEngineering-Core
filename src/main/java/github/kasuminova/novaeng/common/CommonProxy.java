@@ -11,8 +11,6 @@ import github.kasuminova.novaeng.common.container.ContainerEFabricatorPatternSea
 import github.kasuminova.novaeng.common.container.ContainerEStorageController;
 import github.kasuminova.novaeng.common.container.ContainerGeocentricDrill;
 import github.kasuminova.novaeng.common.container.ContainerHyperNetTerminal;
-import github.kasuminova.novaeng.common.container.ContainerModularServerAssembler;
-import github.kasuminova.novaeng.common.container.ContainerSingularityCore;
 import github.kasuminova.novaeng.common.enchantment.MagicBreaking;
 import github.kasuminova.novaeng.common.handler.ECalculatorEventHandler;
 import github.kasuminova.novaeng.common.handler.EFabricatorEventHandler;
@@ -42,7 +40,6 @@ import github.kasuminova.novaeng.common.machine.IllumPool;
 import github.kasuminova.novaeng.common.machine.LifeExtractsAltar;
 import github.kasuminova.novaeng.common.machine.MMAltar;
 import github.kasuminova.novaeng.common.machine.MaterialSequenceProcessing;
-import github.kasuminova.novaeng.common.machine.SingularityCore;
 import github.kasuminova.novaeng.common.machine.SpaceGenerator;
 import github.kasuminova.novaeng.common.machine.drills.DifferentWorld;
 import github.kasuminova.novaeng.common.machine.drills.ManaOreDrill;
@@ -56,7 +53,6 @@ import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
 import github.kasuminova.novaeng.common.registry.RegistryItems;
 import github.kasuminova.novaeng.common.registry.RegistryMachineSpecial;
 import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
-import github.kasuminova.novaeng.common.tile.TileModularServerAssembler;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorPatternBus;
@@ -142,9 +138,6 @@ public class CommonProxy implements IGuiHandler {
             if (Mods.ASTRAL_SORCERY.isPresent() && Mods.BOTANIA.isPresent()) {
                 RegistryMachineSpecial.registrySpecialMachine(IllumPool.INSTANCE);
             }
-            if (Mods.GECKOLIB.isPresent()) {
-                RegistryMachineSpecial.registrySpecialMachine(SingularityCore.INSTANCE);
-            }
             if (Mods.BM2.isPresent()) {
                 RegistryMachineSpecial.registrySpecialMachine(MMAltar.INSTANCE);
                 RegistryMachineSpecial.registrySpecialMachine(LifeExtractsAltar.INSTANCE);
@@ -196,11 +189,7 @@ public class CommonProxy implements IGuiHandler {
         }
         return switch (type) {
             case HYPERNET_TERMINAL -> new ContainerHyperNetTerminal((TileHyperNetTerminal) present, player);
-            case MODULAR_SERVER_ASSEMBLER ->
-                new ContainerModularServerAssembler((TileModularServerAssembler) present, player);
             case ESTORAGE_CONTROLLER -> new ContainerEStorageController((EStorageController) present, player);
-            case SINGULARITY_CORE ->
-                new ContainerSingularityCore((github.kasuminova.novaeng.common.tile.machine.SingularityCore) present, player);
             case EFABRICATOR_CONTROLLER -> {
                 final var controller = (EFabricatorController) present;
                 yield hasDeniedAccess(controller, player) ? null : new ContainerEFabricatorController(controller, player);
@@ -230,8 +219,8 @@ public class CommonProxy implements IGuiHandler {
     }
 
     public enum GuiType {
-        HYPERNET_TERMINAL(TileHyperNetTerminal.class), MODULAR_SERVER_ASSEMBLER(TileModularServerAssembler.class),
-        ESTORAGE_CONTROLLER(EStorageController.class), SINGULARITY_CORE(github.kasuminova.novaeng.common.tile.machine.SingularityCore.class),
+        HYPERNET_TERMINAL(TileHyperNetTerminal.class),
+        ESTORAGE_CONTROLLER(EStorageController.class),
         EFABRICATOR_CONTROLLER(EFabricatorController.class), EFABRICATOR_PATTERN_SEARCH(EFabricatorController.class),
         EFABRICATOR_PATTERN_BUS(EFabricatorPatternBus.class), GEOCENTRIC_DRILL_CONTROLLER(GeocentricDrillController.class),
         ECALCULATOR_CONTROLLER(ECalculatorController.class), MACHINE_ASSEMBLY_TOOL(null);

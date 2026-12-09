@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.client;
 
-import github.kasuminova.mmce.client.renderer.MachineControllerRenderer;
 import github.kasuminova.novaeng.client.book.BookTransformerAppendModifiers;
 import github.kasuminova.novaeng.client.gui.GuiECalculatorController;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorController;
@@ -10,8 +9,6 @@ import github.kasuminova.novaeng.client.gui.GuiEStorageController;
 import github.kasuminova.novaeng.client.gui.GuiGeocentricDrill;
 import github.kasuminova.novaeng.client.gui.GuiHyperNetTerminal;
 import github.kasuminova.novaeng.client.gui.GuiMachineAssemblyTool;
-import github.kasuminova.novaeng.client.gui.GuiModularServerAssembler;
-import github.kasuminova.novaeng.client.gui.GuiSingularityCore;
 import github.kasuminova.novaeng.client.handler.BlockAngelRendererHandler;
 import github.kasuminova.novaeng.client.handler.ClientEventHandler;
 import github.kasuminova.novaeng.client.handler.HyperNetClientEventHandler;
@@ -27,18 +24,15 @@ import github.kasuminova.novaeng.common.item.ItemRawOre;
 import github.kasuminova.novaeng.common.registry.RegistryBlocks;
 import github.kasuminova.novaeng.common.registry.RegistryItems;
 import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
-import github.kasuminova.novaeng.common.tile.TileModularServerAssembler;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorPatternBus;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
 import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
-import github.kasuminova.novaeng.common.tile.machine.SingularityCore;
 import github.kasuminova.novaeng.common.util.MixinDecisions;
 import github.kasuminova.novaeng.common.util.NovaBlockColors;
 import github.kasuminova.novaeng.common.util.NovaItemColors;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.base.Mods;
 import it.unimi.dsi.fastutil.ints.IntArrayList;
 import it.unimi.dsi.fastutil.ints.IntList;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
@@ -70,7 +64,6 @@ import net.minecraftforge.client.model.ModelLoaderRegistry;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.config.Config;
 import net.minecraftforge.common.config.ConfigManager;
-import net.minecraftforge.fml.client.registry.ClientRegistry;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
@@ -195,10 +188,6 @@ public class ClientProxy extends CommonProxy {
 
         itemDisplayTooltip = ObjectLists.singleton(I18n.format("key.novaeng.item_display.tooltip", "Ctrl + L"));
 
-        if (Mods.GECKOLIB.isPresent()) {
-            ClientRegistry.bindTileEntitySpecialRenderer(SingularityCore.class, MachineControllerRenderer.INSTANCE);
-        }
-
         TitleUtils.setTitle("*PreInit*");
     }
 
@@ -298,10 +287,7 @@ public class ClientProxy extends CommonProxy {
 
         return switch (type) {
             case HYPERNET_TERMINAL -> new GuiHyperNetTerminal((TileHyperNetTerminal) present, player);
-            case MODULAR_SERVER_ASSEMBLER ->
-                new GuiModularServerAssembler((TileModularServerAssembler) present, player);
             case ESTORAGE_CONTROLLER -> new GuiEStorageController((EStorageController) present, player);
-            case SINGULARITY_CORE -> new GuiSingularityCore((SingularityCore) present, player);
             case EFABRICATOR_CONTROLLER -> new GuiEFabricatorController((EFabricatorController) present, player);
             case EFABRICATOR_PATTERN_SEARCH -> new GuiEFabricatorPatternSearch((EFabricatorController) present, player);
             case EFABRICATOR_PATTERN_BUS -> new GuiEFabricatorPatternBus((EFabricatorPatternBus) present, player);

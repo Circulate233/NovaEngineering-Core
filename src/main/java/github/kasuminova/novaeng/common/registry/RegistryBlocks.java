@@ -5,9 +5,7 @@ import github.kasuminova.novaeng.common.block.BlockAngel;
 import github.kasuminova.novaeng.common.block.BlockDreamEnergyPort;
 import github.kasuminova.novaeng.common.block.BlockGeocentricDrillController;
 import github.kasuminova.novaeng.common.block.BlockHyperNetTerminal;
-import github.kasuminova.novaeng.common.block.BlockModularServerAssembler;
 import github.kasuminova.novaeng.common.block.BlockRedstoneLogicalPort;
-import github.kasuminova.novaeng.common.block.BlockSingularityCoreController;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorCasing;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorCellDrive;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorController;
@@ -45,7 +43,6 @@ import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorPatternB
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorWorker;
 import github.kasuminova.novaeng.common.item.estorage.ItemEStorageController;
 import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
-import github.kasuminova.novaeng.common.tile.TileModularServerAssembler;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorMEChannel;
@@ -64,7 +61,6 @@ import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageEnergyCell;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageMEChannel;
 import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
-import github.kasuminova.novaeng.common.tile.machine.SingularityCore;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import hellfirepvp.modularmachinery.common.block.BlockCustomName;
 import hellfirepvp.modularmachinery.common.block.BlockDynamicColor;
@@ -97,9 +93,7 @@ public class RegistryBlocks {
 
     public static void registerBlocks() {
         prepareItemBlockRegister(registerBlock(BlockHyperNetTerminal.INSTANCE));
-        prepareItemBlockRegister(registerBlock(BlockModularServerAssembler.INSTANCE));
         prepareItemBlockRegister(new ItemBlockAngel(registerBlock(BlockAngel.INSTANCE)));
-        prepareItemBlockRegister(registerBlock(BlockSingularityCoreController.INSTANCE));
         prepareItemBlockRegister(registerBlock(BlockGeocentricDrillController.INSTANCE));
         prepareItemBlockRegister(registerBlock(BlockRedstoneLogicalPort.INSTANCE));
         if (NovaEngCoreConfig.SERVER.specialMachine) {
@@ -159,8 +153,6 @@ public class RegistryBlocks {
 
     public static void registerTileEntities() {
         registerTileEntity(TileHyperNetTerminal.class, "hypernet_terminal");
-        registerTileEntity(TileModularServerAssembler.class, "modular_server_assembler");
-        registerTileEntity(SingularityCore.class, "singularity_core");
         registerTileEntity(GeocentricDrillController.class, "geocentric_drill_controller");
 
         // EStorage

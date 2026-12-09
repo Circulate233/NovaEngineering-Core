@@ -36,6 +36,7 @@ repositories {
     }
     mavenCentral()
     mavenLocal() // Must be last for caching to work
+    maven { url = 'https://jitpack.io' }
 }
 
 configurations.named('mcpAccessTransformerScan').configure {
@@ -70,6 +71,7 @@ dependencies {
     modImplementation 'CraftTweaker2:ZenScript:4.1.20.718'
 
     modImplementation 'curse.maven:fugue-1005815:8878028'
+    modImplementation 'com.github.Circulate233:PrototypeEngineering:v0.1.1'
     modCompileOnly("curse.maven:component-model-hider-940949:4885858")
     modCompileOnly("curse.maven:resource-loader-226447:2477566")
     modCompileOnly 'curse.maven:base-246996:3440963'

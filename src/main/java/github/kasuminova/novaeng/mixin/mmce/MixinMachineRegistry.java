@@ -2,7 +2,6 @@ package github.kasuminova.novaeng.mixin.mmce;
 
 import github.kasuminova.novaeng.common.block.BlockGeocentricDrillController;
 import github.kasuminova.novaeng.common.block.BlockHyperNetTerminal;
-import github.kasuminova.novaeng.common.block.BlockSingularityCoreController;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorController;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.BlockEFabricatorController;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageController;
@@ -36,10 +35,6 @@ public class MixinMachineRegistry {
         ResourceLocation registryName = machine.getRegistryName();
         if (registryName.getPath().equals("hypernet_terminal")) {
             BlockController.MACHINE_CONTROLLERS.put(machine, BlockHyperNetTerminal.INSTANCE);
-            return true;
-        }
-        if (registryName.getPath().equals("singularity_core")) {
-            BlockController.MACHINE_CONTROLLERS.put(machine, BlockSingularityCoreController.INSTANCE);
             return true;
         }
         if (registryName.getPath().equals(GeocentricDrill.REGISTRY_NAME.getPath())) {
