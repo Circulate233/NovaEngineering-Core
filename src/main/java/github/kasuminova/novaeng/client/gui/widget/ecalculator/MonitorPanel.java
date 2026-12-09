@@ -62,6 +62,7 @@ public class MonitorPanel extends SizedRow {
         private int maxHyperThreads;
         private long energyUsage;
         private int totalParallelism;
+        private double averageMicros;
 
         public DataPanel() {
             setWidthHeight(WIDTH, HEIGHT);
@@ -134,7 +135,7 @@ public class MonitorPanel extends SizedRow {
                 GlStateManager.pushMatrix();
                 GlStateManager.translate(13, 43, 0);
                 {
-                    final String cpuUsage = "— µs/t";
+                    final String cpuUsage = NovaEngUtils.formatDecimal(averageMicros) + " µs/t";
                     fr.drawStringWithShadow(cpuUsage, 0, 0, 0xFFFFFF);
                 }
                 GlStateManager.popMatrix();
@@ -188,6 +189,7 @@ public class MonitorPanel extends SizedRow {
                     this.maxHyperThreads += core.maxHyperThreads();
                 }
                 this.energyUsage = Math.round(data.idlePower());
+                this.averageMicros = data.averageMicros();
                 this.totalParallelism = data.accelerators();
             }
             return super.onGuiEvent(event);
@@ -271,6 +273,8 @@ public class MonitorPanel extends SizedRow {
             );
 
             private final long usedMemory;
+            private final double averageDispatches;
+            private final double averageMicros;
 
             public Task(final ECalculatorData.ECPUData ecpuData) {
                 setWidthHeight(WIDTH, HEIGHT);
@@ -278,6 +282,8 @@ public class MonitorPanel extends SizedRow {
                 setMargin(2, 0, 2, 0);
                 final GenericStack crafting = ecpuData.crafting();
                 this.usedMemory = ecpuData.usedMemory();
+                this.averageDispatches = ecpuData.averageDispatches();
+                this.averageMicros = ecpuData.averageMicros();
                 addWidget(new SlotItemVirtualJEI(AEStackDisplay.toItemStack(crafting)).setAbsXY(ITEM_OFFSET_X, ITEM_OFFSET_Y));
             }
 
@@ -286,8 +292,8 @@ public class MonitorPanel extends SizedRow {
                 BACKGROUND.render(renderPos, gui);
                 super.renderInternal(gui, renderSize, renderPos, mousePos);
                 final String memory = NovaEngUtils.formatNumber(usedMemory) + "B";
-                final String parallelism = "—/t";
-                final String cpuUsage = "—µs/t";
+                final String parallelism = NovaEngUtils.formatDecimal(averageDispatches) + "/t";
+                final String cpuUsage = NovaEngUtils.formatDecimal(averageMicros) + "µs/t";
 
                 final FontRenderer fr = gui.getGui().mc.fontRenderer;
                 final float width = 38 / .8F;

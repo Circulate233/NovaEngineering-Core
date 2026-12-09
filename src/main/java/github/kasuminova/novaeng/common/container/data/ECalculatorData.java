@@ -11,31 +11,39 @@ import net.minecraft.network.PacketBuffer;
 import java.util.List;
 
 public record ECalculatorData(long totalStorage, long usedMemory, long usedExtraStorage, int accelerators,
-                              double idlePower,
+                              double idlePower, double averageMicros,
                               List<ThreadCoreData> threadCores, List<ECPUData> ecpuList) {
 
     public static ECalculatorData from(final ECalculatorController controller) {
         final long totalStorage = controller.getTotalBytes();
         final int accelerators = controller.getSharedParallelism();
         final List<ECalculatorThreadCore> threadCores = controller.getThreadCores();
-        final List<ThreadCoreData> dataList = new ObjectArrayList<>();
+        final List<ThreadCoreData> dataList = new ObjectArrayList<>(threadCores.size());
         var jobs = new ObjectArrayList<ECPUData>();
         long overhead = 0;
-        for (var core : threadCores) {
+        double averageMicros = 0;
+        for (int coreIndex = 0; coreIndex < threadCores.size(); coreIndex++) {
+            final var core = threadCores.get(coreIndex);
             int hyperThreads = 0;
-            for (var cpu : core.getCpus()) {
+            final var cpus = core.getCpus();
+            for (int cpuIndex = 0; cpuIndex < cpus.size(); cpuIndex++) {
+                final var cpu = cpus.get(cpuIndex);
                 overhead += cpu.getExtraBytes();
                 if (cpu.getExtraBytes() > 0) hyperThreads++;
+                final var logic = cpu.getECOLogic();
+                final double cpuMicros = logic.getAverageMicros();
+                averageMicros += cpuMicros;
                 var output = cpu.craftingLogic.getFinalJobOutput();
-                if (output != null) jobs.add(new ECPUData(output, cpu.getAvailableStorage()));
+                if (output != null) jobs.add(new ECPUData(output, cpu.getAvailableStorage(),
+                    logic.getAverageDispatches(), cpuMicros));
             }
-            dataList.add(new ThreadCoreData(core.getControllerLevel(), core.getCpus().size() - hyperThreads,
+            dataList.add(new ThreadCoreData(core.getControllerLevel(), cpus.size() - hyperThreads,
                 hyperThreads, core.getMaxThreads(), core.getMaxHyperThreads()));
         }
         var channel = controller.getChannel();
         var node = channel == null ? null : channel.getGridNode();
         return new ECalculatorData(totalStorage, controller.getUsedBytes() - overhead, overhead, accelerators,
-            node == null ? 0 : node.getIdlePowerUsage(), dataList, jobs);
+            node == null ? 0 : node.getIdlePowerUsage(), averageMicros, dataList, jobs);
     }
 
     public static ECalculatorData read(final ByteBuf buf) {
@@ -44,8 +52,9 @@ public record ECalculatorData(long totalStorage, long usedMemory, long usedExtra
         long usedExtraStorage = buf.readLong();
         int accelerators = buf.readInt();
         double idlePower = buf.readDouble();
+        double averageMicros = buf.readDouble();
         int threadCoreSize = buf.readInt();
-        List<ThreadCoreData> threadCores = new ObjectArrayList<>();
+        List<ThreadCoreData> threadCores = new ObjectArrayList<>(threadCoreSize);
         if (threadCoreSize > 0) {
             for (int i = 0; i < threadCoreSize; i++) {
                 Levels type = Levels.byOrdinal(buf.readByte());
@@ -57,13 +66,14 @@ public record ECalculatorData(long totalStorage, long usedMemory, long usedExtra
             }
         }
         int ecpuSize = buf.readInt();
-        List<ECPUData> ecpuList = new ObjectArrayList<>();
+        List<ECPUData> ecpuList = new ObjectArrayList<>(ecpuSize);
+        final PacketBuffer packet = new PacketBuffer(buf);
         if (ecpuSize > 0) {
             for (int i = 0; i < ecpuSize; i++) {
-                ecpuList.add(new ECPUData(GenericStack.readBuffer(new PacketBuffer(buf)), buf.readLong()));
+                ecpuList.add(new ECPUData(GenericStack.readBuffer(packet), buf.readLong(), buf.readDouble(), buf.readDouble()));
             }
         }
-        return new ECalculatorData(totalStorage, usedMemory, usedExtraStorage, accelerators, idlePower, threadCores, ecpuList);
+        return new ECalculatorData(totalStorage, usedMemory, usedExtraStorage, accelerators, idlePower, averageMicros, threadCores, ecpuList);
     }
 
     public void write(final ByteBuf buf) {
@@ -72,22 +82,28 @@ public record ECalculatorData(long totalStorage, long usedMemory, long usedExtra
         buf.writeLong(usedExtraStorage);
         buf.writeInt(accelerators);
         buf.writeDouble(idlePower);
+        buf.writeDouble(averageMicros);
         buf.writeInt(threadCores.size());
-        threadCores.forEach(threadCore -> {
+        for (int index = 0; index < threadCores.size(); index++) {
+            final ThreadCoreData threadCore = threadCores.get(index);
             buf.writeByte(threadCore.type.ordinal());
             buf.writeByte(threadCore.threads);
             buf.writeByte(threadCore.hyperThreads);
             buf.writeByte(threadCore.maxThreads);
             buf.writeByte(threadCore.maxHyperThreads);
-        });
+        }
         buf.writeInt(ecpuList.size());
-        ecpuList.forEach(ecpu -> {
-            GenericStack.writeBuffer(ecpu.crafting, new PacketBuffer(buf));
+        final PacketBuffer packet = new PacketBuffer(buf);
+        for (int index = 0; index < ecpuList.size(); index++) {
+            final ECPUData ecpu = ecpuList.get(index);
+            GenericStack.writeBuffer(ecpu.crafting, packet);
             buf.writeLong(ecpu.usedMemory);
-        });
+            buf.writeDouble(ecpu.averageDispatches);
+            buf.writeDouble(ecpu.averageMicros);
+        }
     }
 
-    public record ECPUData(GenericStack crafting, long usedMemory) {
+    public record ECPUData(GenericStack crafting, long usedMemory, double averageDispatches, double averageMicros) {
     }
 
     public record ThreadCoreData(Levels type, int threads, int hyperThreads, int maxThreads, int maxHyperThreads) {

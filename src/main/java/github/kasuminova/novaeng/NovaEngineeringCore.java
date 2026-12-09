@@ -35,7 +35,7 @@ import org.apache.logging.log4j.Logger;
 @Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION,
     dependencies = "required-after:modularmachinery@[2.3.0,);" +
         "required-after:theoneprobe;" +
-        "required-after:ae2@[1.1.2,);" +
+        "required-after:ae2@[1.1.3,);" +
         "required-after:universa_cell@[1.0.0,);required-after:megacells;" +
         "required-after-client:lumenized@[1.0.2,);" +
         "after:astralsorcery"

@@ -102,7 +102,7 @@ dependencies {
     modCompileOnly 'curse.maven:FTB-Library-237167:2985811'
     modCompileOnly 'curse.maven:FTBU-237102:3157548'
     // AE2 Supergiant migration: keep these versions aligned with the modpack.
-    modImplementation 'curse.maven:applied-energistics-2-supergiant-1768768:9666388'
+    modImplementation 'curse.maven:applied-energistics-2-supergiant-1768768:10139790'
     modRuntimeOnly 'curse.maven:applied-compatibility-1768819:9750171'
     modImplementation 'curse.maven:megacells-supergiant-1785107:9453723'
     modCompileOnly 'curse.maven:applied-mekanistics-supergiant-1774417:9423604'
@@ -233,8 +233,6 @@ dependencies {
     modCompileOnly 'curse.maven:more-flux-storage-1492345:7805126'
     modCompileOnly 'curse.maven:more-overlays-243478:2745657'
     modCompileOnly 'curse.maven:mrcrayfish-furniture-mod-55438:3865259'
-    modCompileOnly 'curse.maven:omlib-254334:3466259'
-    modCompileOnly 'curse.maven:openmodularturrets-224663:3466431'
     // Last 2026-11-19 client disk audit: analysis/2026-11-19-client-startup/hei.md.
     modCompileOnly 'curse.maven:packagedauto-308380:9688038'
     modCompileOnly 'curse.maven:packagingprovider-1334934:7329789'

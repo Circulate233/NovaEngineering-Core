@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.integration.theoneprobe;
 
-import ae2.me.cluster.implementations.CraftingCPUCluster;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorThreadCore;
@@ -29,8 +28,12 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
     public static final Color MID_COLOR = new Color(0xCCFFFF00);
     public static final Color FULL_COLOR = new Color(0xCCFF4500);
 
-
-
+    private static final int CPU_USAGE_GREEN_THRESHOLD = 400;
+    private static final int CPU_USAGE_YELLOW_THRESHOLD = 800;
+    private static final int CPU_USAGE_RED_THRESHOLD = 1200;
+    private static final int GLOBAL_CPU_USAGE_GREEN_THRESHOLD = 2000;
+    private static final int GLOBAL_CPU_USAGE_YELLOW_THRESHOLD = 4000;
+    private static final int GLOBAL_CPU_USAGE_RED_THRESHOLD = 6000;
     private ECalculatorInfoProvider() {
     }
 
@@ -70,7 +73,8 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
 
         box = newBox(probeInfo).vertical();
         box.text("{*top.ecalculator.thread_core.crafting*}");
-        for (final CraftingCPUCluster cpu : cpus) {
+        for (int index = 0; index < cpus.size(); index++) {
+            final var cpu = cpus.get(index);
             final var output = cpu.craftingLogic.getFinalJobOutput();
             if (output == null) {
                 continue;
@@ -85,7 +89,15 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
             row.itemLabel(stack);
             row.text("  x " + count);
 
-
+            final var logic = cpu.getECOLogic();
+            final double micros = logic.getAverageMicros();
+            final TextFormatting usageColor = usageColor(micros, CPU_USAGE_GREEN_THRESHOLD,
+                CPU_USAGE_YELLOW_THRESHOLD, CPU_USAGE_RED_THRESHOLD);
+            row = taskBox.horizontal();
+            row.text("{*top.ecalculator.thread_core.avg_time_usage*}" + usageColor
+                + NovaEngUtils.formatDecimal(micros) + TextFormatting.RESET + "µs/t");
+            row.text("{*top.ecalculator.thread_core.avg_parallelism*}" + TextFormatting.DARK_PURPLE
+                + NovaEngUtils.formatDecimal(logic.getAverageDispatches()) + "/t");
         }
     }
 
@@ -115,10 +127,20 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
         int totalWorking = 0;
         int maxThreads = 0;
         int maxHyperThreads = 0;
-        for (ECalculatorThreadCore core : controller.getThreadCores()) {
-            totalWorking += core.getCpus().size();
+        double averageDispatches = 0;
+        double averageMicros = 0;
+        final var cores = controller.getThreadCores();
+        for (int coreIndex = 0; coreIndex < cores.size(); coreIndex++) {
+            final ECalculatorThreadCore core = cores.get(coreIndex);
+            final var cpus = core.getCpus();
+            totalWorking += cpus.size();
             maxThreads += core.getMaxThreads();
             maxHyperThreads += core.getMaxHyperThreads();
+            for (int cpuIndex = 0; cpuIndex < cpus.size(); cpuIndex++) {
+                final var logic = cpus.get(cpuIndex).getECOLogic();
+                averageDispatches += logic.getAverageDispatches();
+                averageMicros += logic.getAverageMicros();
+            }
         }
         percent = (float) totalWorking / (maxThreads + maxHyperThreads);
         color = ColorUtils.getGradientColor(new Color[]{
@@ -145,8 +167,19 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
         leftInfo.text("{*top.ecalculator.controller.parallelism*}");
         rightInfo.text(TextFormatting.DARK_PURPLE + NovaEngUtils.formatDecimal(parallelism));
 
+        leftInfo.text("{*top.ecalculator.controller.avg_parallelism*}");
+        rightInfo.text(TextFormatting.DARK_PURPLE + NovaEngUtils.formatDecimal(averageDispatches) + "/t");
+        leftInfo.text("{*top.ecalculator.controller.avg_time_usage*}");
+        rightInfo.text(usageColor(averageMicros, GLOBAL_CPU_USAGE_GREEN_THRESHOLD,
+            GLOBAL_CPU_USAGE_YELLOW_THRESHOLD, GLOBAL_CPU_USAGE_RED_THRESHOLD)
+            + NovaEngUtils.formatDecimal(averageMicros) + "µs/t");
+    }
 
-
+    private static TextFormatting usageColor(final double micros, final int green, final int yellow, final int red) {
+        if (micros < green) return TextFormatting.GREEN;
+        if (micros < yellow) return TextFormatting.YELLOW;
+        if (micros < red) return TextFormatting.RED;
+        return TextFormatting.DARK_RED;
     }
 
     private static int darkenColor(int color) {

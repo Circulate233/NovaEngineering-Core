@@ -21,10 +21,10 @@ class ECalculatorDataTest {
     @Test
     void monitorRoundTripsConcurrentItemAndFluidJobsWithTheirAmounts() {
         AETestEnvironment.initialize();
-        var data = new ECalculatorData(16384, 2000, 100, 4, 1.5,
+        var data = new ECalculatorData(16384, 2000, 100, 4, 1.5, 234.75,
             List.of(new ECalculatorData.ThreadCoreData(Levels.L4, 1, 1, 1, 1)),
-            List.of(new ECalculatorData.ECPUData(new GenericStack(AEItemKey.of(Items.DIAMOND), 4), 1000),
-                new ECalculatorData.ECPUData(new GenericStack(Objects.requireNonNull(AEFluidKey.of(FluidRegistry.WATER)), 3_000_000_000L), 1000)));
+            List.of(new ECalculatorData.ECPUData(new GenericStack(AEItemKey.of(Items.DIAMOND), 4), 1000, 12.5, 200.25),
+                new ECalculatorData.ECPUData(new GenericStack(Objects.requireNonNull(AEFluidKey.of(FluidRegistry.WATER)), 3_000_000_000L), 1000, 0.125, 34.5)));
         var buffer = Unpooled.buffer();
         try {
             data.write(buffer);

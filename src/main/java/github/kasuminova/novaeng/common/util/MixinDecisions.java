@@ -47,6 +47,13 @@ public final class MixinDecisions {
 
     public static boolean shouldApply(final String mixinName) {
         switch (mixinName) {
+            case "mekanism.MixinDisableQIOProcessing", "minecraft.forge.MixinDisableQIOProcessingRecipes" -> {
+                return isPresent("mekanismqioprocessing") && NovaEngCoreConfig.PERFORMANCE.disableMekanismQIOProcessing;
+            }
+            case "mekanism.MixinDisableQIOProcessingJei" -> {
+                return isPresent("mekanismqioprocessing") && isPresent("jei")
+                    && NovaEngCoreConfig.PERFORMANCE.disableMekanismQIOProcessing;
+            }
             case "enderio.MixinCollidableComponent", "enderio.MixinBlockConduitBundleBounds",
                  "enderio.AccessorEnderIoProfiler", "enderio.MixinRelayingModelProfilerLabels" -> {
                 return enderioLoaded && isPresent("endercore") && NovaEngCoreConfig.PERFORMANCE.reduceRuntimeAllocations;

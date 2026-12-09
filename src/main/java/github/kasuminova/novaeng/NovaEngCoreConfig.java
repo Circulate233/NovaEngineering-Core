@@ -45,6 +45,11 @@ public class NovaEngCoreConfig {
     @SuppressWarnings("CanBeFinal")
     public static class Performance {
         @Config.RequiresMcRestart
+        @Config.Name("DisableMekanismQIOProcessing")
+        @Config.Comment("Disable QIO Processing content registrations, recipes, integrations, startup scans and automation services while keeping the module loaded and base QIO storage enabled. Set this consistently on both sides.")
+        public boolean disableMekanismQIOProcessing = false;
+
+        @Config.RequiresMcRestart
         @Config.Name("DisableLogOutput")
         @Config.Comment("Replace game, loader, Log4j and JUL logging methods with no-op bodies. Disabled by default. Requires -javaagent:<path-to-NovaCore-logging-agent.jar>; the standalone agent reads this setting before the loader starts. Disables all log levels, including errors. Does not suppress ordinary System.out/System.err output or evaluate fewer arguments at the caller.")
         public boolean disableLogOutput = false;
