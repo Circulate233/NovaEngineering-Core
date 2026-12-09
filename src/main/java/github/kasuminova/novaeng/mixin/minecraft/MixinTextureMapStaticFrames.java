@@ -3,7 +3,7 @@ package github.kasuminova.novaeng.mixin.minecraft;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import github.kasuminova.novaeng.client.memory.OwnedAnimationFrames;
-import github.kasuminova.novaeng.client.memory.PixelFrameCodec;
+import github.kasuminova.novaeng.client.memory.StaticSpriteFrames;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.client.renderer.texture.TextureMap;
 import net.minecraft.client.resources.IResourceManager;
@@ -18,8 +18,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import java.util.Map;
 
 /**
- * Static sprites no longer need their CPU-side frame arrays after the atlas has
- * uploaded them. Animated sprites keep their frames for animation updates.
+ * Static sprites no longer need their CPU-side frame arrays after the atlas has uploaded them, but
+ * Forge's item model baking reads them to build the side quads of generated items. The frames are
+ * therefore only queued here and released by {@link MixinModelManager} after the model bake.
+ * Animated sprites keep their frames for animation updates.
  */
 @Mixin(TextureMap.class)
 public abstract class MixinTextureMapStaticFrames {
@@ -46,16 +48,8 @@ public abstract class MixinTextureMapStaticFrames {
     }
 
     @Inject(method = "loadTextureAtlas", at = @At("RETURN"), require = 1)
-    private void nova$dropStaticSpriteFrames(final IResourceManager resourceManager, final CallbackInfo callbackInfo) {
-        PixelFrameCodec.Encoder encoder = null;
-        for (final TextureAtlasSprite sprite : this.mapRegisteredSprites.values()) {
-            if (!sprite.hasAnimationMetadata()) {
-                sprite.clearFramesTextureData();
-            } else if (sprite.framesTextureData instanceof OwnedAnimationFrames owned) {
-                if (encoder == null) encoder = new PixelFrameCodec.Encoder();
-                owned.pack(encoder);
-            }
-        }
+    private void nova$queueStaticSpriteFrames(final IResourceManager resourceManager, final CallbackInfo callbackInfo) {
+        StaticSpriteFrames.enqueue(this.mapRegisteredSprites.values());
     }
 
 }
