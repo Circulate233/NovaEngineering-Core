@@ -1,7 +1,5 @@
 package github.kasuminova.novaeng.mixin.minecraft;
 
-import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import github.kasuminova.novaeng.client.memory.OwnedAnimationFrames;
 import github.kasuminova.novaeng.client.memory.StaticSpriteFrames;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
@@ -10,9 +8,9 @@ import net.minecraft.client.resources.IResourceManager;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
-import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.util.Map;
@@ -30,21 +28,12 @@ public abstract class MixinTextureMapStaticFrames {
     @Final
     public Map<String, TextureAtlasSprite> mapRegisteredSprites;
 
-    /** Cleanroom performs the initial upload synchronously in this Forge-named method. */
-    @WrapOperation(method = "finishLoading", remap = false, require = 1, at = @At(value = "INVOKE", remap = true,
-        target = "Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;getFrameTextureData(I)[[I"))
-    private int[][] nova$borrowFinishedUpload(final TextureAtlasSprite sprite, final int frame,
-                                             final Operation<int[][]> original) {
-        return nova$initialUploadPixels(sprite, frame, original);
-    }
-
-    @Unique
-    private static int[][] nova$initialUploadPixels(final TextureAtlasSprite sprite, final int frame,
-                                                   final Operation<int[][]> original) {
-        if (sprite.getClass() == TextureAtlasSprite.class && sprite.framesTextureData instanceof OwnedAnimationFrames owned) {
-            return owned.internalView().get(frame);
+    @Redirect(method = "finishLoading", remap = false, require = 1, at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/texture/TextureAtlasSprite;getFrameTextureData(I)[[I", remap = true))
+    private int[][] nova$borrowFinishedUpload(TextureAtlasSprite instance, int index) {
+        if (instance.getClass() == TextureAtlasSprite.class && instance.framesTextureData instanceof OwnedAnimationFrames owned) {
+            return owned.internalView().get(index);
         }
-        return original.call(sprite, frame);
+        return instance.getFrameTextureData(index);
     }
 
     @Inject(method = "loadTextureAtlas", at = @At("RETURN"), require = 1)

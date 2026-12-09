@@ -1,10 +1,9 @@
 package github.kasuminova.novaeng.client.memory;
 
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Set;
 
@@ -19,7 +18,7 @@ import java.util.Set;
  * been baked.</p>
  */
 public final class StaticSpriteFrames {
-    private static final List<TextureAtlasSprite> PENDING = new ArrayList<>();
+    private static final List<TextureAtlasSprite> PENDING = new ObjectArrayList<>();
 
     private StaticSpriteFrames() {
     }
@@ -32,15 +31,16 @@ public final class StaticSpriteFrames {
     }
 
     public static void releaseAfterBake() {
-        final List<TextureAtlasSprite> pending;
+        final ObjectArrayList<TextureAtlasSprite> pending;
         synchronized (StaticSpriteFrames.class) {
             if (PENDING.isEmpty()) return;
-            pending = new ArrayList<>(PENDING);
+            pending = new ObjectArrayList<>(PENDING);
             PENDING.clear();
         }
-        final Set<TextureAtlasSprite> released = Collections.newSetFromMap(new IdentityHashMap<>());
+        final Set<TextureAtlasSprite> released = new ReferenceOpenHashSet<>();
         PixelFrameCodec.Encoder encoder = null;
-        for (final TextureAtlasSprite sprite : pending) {
+        for (var i = 0; i < pending.size(); i++) {
+            TextureAtlasSprite sprite = pending.get(i);
             if (!released.add(sprite)) continue;
             if (!sprite.hasAnimationMetadata()) {
                 sprite.clearFramesTextureData();
