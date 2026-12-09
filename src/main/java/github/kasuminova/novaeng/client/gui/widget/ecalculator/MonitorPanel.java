@@ -72,98 +72,92 @@ public class MonitorPanel extends SizedRow {
         public void render(final WidgetGui gui, final RenderSize renderSize, final RenderPos renderPos, final MousePos mousePos) {
             GlStateManager.pushMatrix();
             GlStateManager.translate(renderPos.posX() + 2, renderPos.posY() + 2, 0);
+            final FontRenderer fr = gui.getGui().mc.fontRenderer;
+
+            // Used Memory
+            GlStateManager.pushMatrix();
+            GlStateManager.translate(4, 4, 0);
             {
-                final FontRenderer fr = gui.getGui().mc.fontRenderer;
-
-                // Used Memory
-                GlStateManager.pushMatrix();
-                GlStateManager.translate(4, 4, 0);
-                {
-                    final int length = 32;
-                    String memStr = NovaEngUtils.formatNumber(this.usedMemory) + 'B';
-                    if (memStr.length() > 6) {
-                        memStr = NovaEngUtils.formatNumber(this.usedMemory, 0);
-                    }
-                    final String usedMemory = TextFormatting.YELLOW + "U:" + memStr;
-                    memStr = NovaEngUtils.formatNumber(this.usedExtraStorage) + 'B';
-                    if (memStr.length() > 6) {
-                        memStr = NovaEngUtils.formatNumber(this.usedExtraStorage, 0);
-                    }
-                    final String usedExtraMemory = TextFormatting.RED + "E:" + memStr + TextFormatting.RESET;
-                    int offsetX = length - fr.getStringWidth(usedMemory);
-                    fr.drawStringWithShadow(usedMemory, offsetX, 0, 0xFFFFFF);
-                    offsetX = length - fr.getStringWidth(usedExtraMemory);
-                    fr.drawStringWithShadow(usedExtraMemory, offsetX, 10, 0xFFFFFF);
+                final int length = 32;
+                String memStr = NovaEngUtils.formatNumber(this.usedMemory) + 'B';
+                if (memStr.length() > 6) {
+                    memStr = NovaEngUtils.formatNumber(this.usedMemory, 0);
                 }
-                GlStateManager.popMatrix();
-
-                // Total Memory
-                GlStateManager.pushMatrix();
-                GlStateManager.translate(44, 4, 0);
-                {
-                    String memStr = NovaEngUtils.formatNumber(this.totalStorage) + 'B';
-                    if (memStr.length() > 6) {
-                        memStr = NovaEngUtils.formatNumber(this.totalStorage, 0);
-                    }
-                    final String totalMemory = TextFormatting.GREEN + "T:" + memStr;
-                    fr.drawStringWithShadow(totalMemory, 0, 0, 0xFFFFFF);
-                    final String percentage = TextFormatting.GRAY + NovaEngUtils.formatPercent(this.usedMemory + this.usedExtraStorage, this.totalStorage);
-                    fr.drawStringWithShadow(percentage, 0, 10, 0xFFFFFF);
+                final String usedMemory = TextFormatting.YELLOW + "U:" + memStr;
+                memStr = NovaEngUtils.formatNumber(this.usedExtraStorage) + 'B';
+                if (memStr.length() > 6) {
+                    memStr = NovaEngUtils.formatNumber(this.usedExtraStorage, 0);
                 }
-                GlStateManager.popMatrix();
-
-                // Threads
-                GlStateManager.pushMatrix();
-                GlStateManager.translate(13, 30, 0);
-                {
-                    final String threads = String.valueOf(this.threads);
-                    final String hyperThreads = String.valueOf(this.hyperThreads);
-                    final String maxThreads = String.valueOf(this.maxThreads);
-                    final String maxHyperThreads = String.valueOf(this.maxHyperThreads);
-                    final String formatted = String.format("%s (%s%s%s) / %s (%s%s%s)",
-                        threads,
-                        TextFormatting.RED, hyperThreads, TextFormatting.RESET,
-                        maxThreads,
-                        TextFormatting.YELLOW, maxHyperThreads, TextFormatting.RESET
-                    );
-
-                    fr.drawStringWithShadow(formatted, 0, 0, 0xFFFFFF);
-                }
-                GlStateManager.popMatrix();
-
-                // CPU Usage
-                GlStateManager.pushMatrix();
-                GlStateManager.translate(13, 43, 0);
-                {
-                    final String cpuUsage = NovaEngUtils.formatDecimal(averageMicros) + " µs/t";
-                    fr.drawStringWithShadow(cpuUsage, 0, 0, 0xFFFFFF);
-                }
-                GlStateManager.popMatrix();
-
-                // Energy
-                GlStateManager.pushMatrix();
-                GlStateManager.translate(13, 56 + 1, 0);
-                GlStateManager.scale(.7F, .7F, .7F);
-                {
-                    final String energyUsage = String.format("%s AE/t", NovaEngUtils.formatNumber(this.energyUsage));
-                    fr.drawStringWithShadow(energyUsage, 0, 0, 0xFFFFFF);
-                }
-                GlStateManager.popMatrix();
-
-                // Total Parallelism
-                GlStateManager.pushMatrix();
-                if (this.totalParallelism >= 100_000) {
-                    GlStateManager.translate(53, 56 + 1, 0);
-                    GlStateManager.scale(.8F, .8F, .8F);
-                } else {
-                    GlStateManager.translate(53, 56, 0);
-                }
-                {
-                    final String totalParallelism = String.valueOf(this.totalParallelism);
-                    fr.drawStringWithShadow(totalParallelism, 0, 0, 0xFFFFFF);
-                }
-                GlStateManager.popMatrix();
+                final String usedExtraMemory = TextFormatting.RED + "E:" + memStr + TextFormatting.RESET;
+                int offsetX = length - fr.getStringWidth(usedMemory);
+                fr.drawStringWithShadow(usedMemory, offsetX, 0, 0xFFFFFF);
+                offsetX = length - fr.getStringWidth(usedExtraMemory);
+                fr.drawStringWithShadow(usedExtraMemory, offsetX, 10, 0xFFFFFF);
             }
+            GlStateManager.popMatrix();
+
+            // Total Memory
+            GlStateManager.pushMatrix();
+            GlStateManager.translate(44, 4, 0);
+            String memStr = NovaEngUtils.formatNumber(this.totalStorage) + 'B';
+            if (memStr.length() > 6) {
+                memStr = NovaEngUtils.formatNumber(this.totalStorage, 0);
+            }
+            final String totalMemory = TextFormatting.GREEN + "T:" + memStr;
+            fr.drawStringWithShadow(totalMemory, 0, 0, 0xFFFFFF);
+            final String percentage = TextFormatting.GRAY + NovaEngUtils.formatPercent(this.usedMemory + this.usedExtraStorage, this.totalStorage);
+            fr.drawStringWithShadow(percentage, 0, 10, 0xFFFFFF);
+            GlStateManager.popMatrix();
+
+            // Threads
+            GlStateManager.pushMatrix();
+            GlStateManager.translate(13, 30, 0);
+            {
+                final String threads = String.valueOf(this.threads);
+                final String hyperThreads = String.valueOf(this.hyperThreads);
+                final String maxThreads = String.valueOf(this.maxThreads);
+                final String maxHyperThreads = String.valueOf(this.maxHyperThreads);
+                final String formatted = String.format("%s (%s%s%s) / %s (%s%s%s)",
+                    threads,
+                    TextFormatting.RED, hyperThreads, TextFormatting.RESET,
+                    maxThreads,
+                    TextFormatting.YELLOW, maxHyperThreads, TextFormatting.RESET
+                );
+
+                fr.drawStringWithShadow(formatted, 0, 0, 0xFFFFFF);
+            }
+            GlStateManager.popMatrix();
+
+            // CPU Usage
+            GlStateManager.pushMatrix();
+            GlStateManager.translate(13, 43, 0);
+            final String cpuUsage = NovaEngUtils.formatDecimal(averageMicros) + " µs/t";
+            fr.drawStringWithShadow(cpuUsage, 0, 0, 0xFFFFFF);
+            GlStateManager.popMatrix();
+
+            // Energy
+            GlStateManager.pushMatrix();
+            GlStateManager.translate(13, 56 + 1, 0);
+            GlStateManager.scale(.7F, .7F, .7F);
+            {
+                final String energyUsage = String.format("%s AE/t", NovaEngUtils.formatNumber(this.energyUsage));
+                fr.drawStringWithShadow(energyUsage, 0, 0, 0xFFFFFF);
+            }
+            GlStateManager.popMatrix();
+
+            // Total Parallelism
+            GlStateManager.pushMatrix();
+            if (this.totalParallelism >= 100_000) {
+                GlStateManager.translate(53, 56 + 1, 0);
+                GlStateManager.scale(.8F, .8F, .8F);
+            } else {
+                GlStateManager.translate(53, 56, 0);
+            }
+            {
+                final String totalParallelism = String.valueOf(this.totalParallelism);
+                fr.drawStringWithShadow(totalParallelism, 0, 0, 0xFFFFFF);
+            }
+            GlStateManager.popMatrix();
             GlStateManager.color(1F, 1F, 1F, 1F);
             GlStateManager.popMatrix();
         }
@@ -299,22 +293,18 @@ public class MonitorPanel extends SizedRow {
                 final float width = 38 / .8F;
                 GlStateManager.pushMatrix();
                 GlStateManager.translate(renderPos.posX() + 24, renderPos.posY() + 2, 0);
-                {
-                    MEMORY_ICON.render(new RenderPos(0, 0), gui);
-                    PARALLELISM_ICON.render(new RenderPos(0, 8), gui);
+                MEMORY_ICON.render(new RenderPos(0, 0), gui);
+                PARALLELISM_ICON.render(new RenderPos(0, 8), gui);
 
-                    GlStateManager.pushMatrix();
-                    GlStateManager.scale(.8F, .8F, .8F);
-                    {
-                        float strWidth = fr.getStringWidth(memory);
-                        fr.drawStringWithShadow(memory, width - strWidth, 0, 0xFFFFFFFF);
-                        strWidth = fr.getStringWidth(parallelism);
-                        fr.drawStringWithShadow(parallelism, width - strWidth, 10, 0xFFFFFFFF);
-                        strWidth = fr.getStringWidth(cpuUsage);
-                        fr.drawStringWithShadow(cpuUsage, width - strWidth, 19, 0xFFFFFFFF);
-                    }
-                    GlStateManager.popMatrix();
-                }
+                GlStateManager.pushMatrix();
+                GlStateManager.scale(.8F, .8F, .8F);
+                float strWidth = fr.getStringWidth(memory);
+                fr.drawStringWithShadow(memory, width - strWidth, 0, 0xFFFFFFFF);
+                strWidth = fr.getStringWidth(parallelism);
+                fr.drawStringWithShadow(parallelism, width - strWidth, 10, 0xFFFFFFFF);
+                strWidth = fr.getStringWidth(cpuUsage);
+                fr.drawStringWithShadow(cpuUsage, width - strWidth, 19, 0xFFFFFFFF);
+                GlStateManager.popMatrix();
                 GlStateManager.popMatrix();
             }
 
