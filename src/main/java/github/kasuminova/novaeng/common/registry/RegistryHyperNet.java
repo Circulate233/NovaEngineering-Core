@@ -2,30 +2,19 @@ package github.kasuminova.novaeng.common.registry;
 
 import com.google.common.base.Preconditions;
 import crafttweaker.annotations.ZenRegister;
-import crafttweaker.api.item.IItemStack;
-import crafttweaker.api.minecraft.CraftTweakerMC;
-import github.kasuminova.mmce.common.upgrade.UpgradeType;
 import github.kasuminova.novaeng.common.hypernet.old.ComputationCenterType;
-import github.kasuminova.novaeng.common.hypernet.old.DataProcessor;
-import github.kasuminova.novaeng.common.hypernet.old.DataProcessorType;
 import github.kasuminova.novaeng.common.hypernet.old.Database;
 import github.kasuminova.novaeng.common.hypernet.old.DatabaseType;
 import github.kasuminova.novaeng.common.hypernet.old.NetNode;
 import github.kasuminova.novaeng.common.hypernet.old.research.ResearchCognitionData;
 import github.kasuminova.novaeng.common.hypernet.old.research.ResearchStation;
 import github.kasuminova.novaeng.common.hypernet.old.research.ResearchStationType;
-import github.kasuminova.novaeng.common.hypernet.old.upgrade.type.ProcessorModuleCPUType;
-import github.kasuminova.novaeng.common.hypernet.old.upgrade.type.ProcessorModuleGPUType;
-import github.kasuminova.novaeng.common.hypernet.old.upgrade.type.ProcessorModuleRAMType;
 import hellfirepvp.modularmachinery.ModularMachinery;
 import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
 import it.unimi.dsi.fastutil.objects.Object2ObjectLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
-import lombok.Getter;
 import net.minecraft.command.ICommandSender;
-import net.minecraft.init.Items;
-import net.minecraft.item.Item;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.text.TextComponentString;
 import stanhebben.zenscript.annotations.ZenClass;
@@ -45,14 +34,9 @@ public class RegistryHyperNet {
     private static final Set<ResourceLocation> COMPUTATION_CENTERS = new ObjectOpenHashSet<>();
     private static final Map<ResourceLocation, Class<? extends NetNode>> REGISTERED_NODE_TYPE = new Object2ObjectOpenHashMap<>();
     private static final Map<String, ComputationCenterType> COMPUTATION_CENTER_TYPE = new Object2ObjectOpenHashMap<>();
-    private static final Map<String, DataProcessorType> DATA_PROCESSOR_TYPE = new Object2ObjectOpenHashMap<>();
     private static final Map<String, ResearchStationType> RESEARCH_STATION_TYPE = new Object2ObjectOpenHashMap<>();
     private static final Map<String, DatabaseType> DATABASE_TYPE = new Object2ObjectOpenHashMap<>();
     private static final Map<String, ResearchCognitionData> RESEARCH_COGNITION = new Object2ObjectLinkedOpenHashMap<>();
-    private static final Map<UpgradeType, ProcessorModuleCPUType> DATA_PROCESSOR_MODULE_CPU_TYPE = new Object2ObjectOpenHashMap<>();
-    private static final Map<UpgradeType, ProcessorModuleRAMType> DATA_PROCESSOR_MODULE_RAM_TYPE = new Object2ObjectOpenHashMap<>();
-    @Getter
-    private static Item hyperNetConnectCard = Items.AIR;
 
     public static boolean isHyperNetSupported(@Nullable final DynamicMachine machine) {
         if (machine == null) {
@@ -104,12 +88,6 @@ public class RegistryHyperNet {
     }
 
     @ZenMethod
-    public static void addDataProcessorType(@Nonnull final DataProcessorType type) {
-        DATA_PROCESSOR_TYPE.put(type.getTypeName(), type);
-        registerHyperNetNode(new ResourceLocation(ModularMachinery.MODID, type.getTypeName()), DataProcessor.class);
-    }
-
-    @ZenMethod
     public static void addResearchStationType(@Nonnull final ResearchStationType type) {
         RESEARCH_STATION_TYPE.put(type.getTypeName(), type);
         registerHyperNetNode(new ResourceLocation(ModularMachinery.MODID, type.getTypeName()), ResearchStation.class);
@@ -128,15 +106,6 @@ public class RegistryHyperNet {
 
     public static Collection<ComputationCenterType> getAllComputationsCenterTypes() {
         return Collections.unmodifiableCollection(COMPUTATION_CENTER_TYPE.values());
-    }
-
-    @ZenMethod
-    public static DataProcessorType getDataProcessorType(@Nonnull final String typeName) {
-        return DATA_PROCESSOR_TYPE.get(typeName);
-    }
-
-    public static Collection<DataProcessorType> getAllDataProcessorTypes() {
-        return Collections.unmodifiableCollection(DATA_PROCESSOR_TYPE.values());
     }
 
     @ZenMethod
@@ -189,53 +158,17 @@ public class RegistryHyperNet {
     }
 
     @ZenMethod
-    public static ProcessorModuleCPUType getDataProcessorModuleCPUType(final UpgradeType upgradeType) {
-        return DATA_PROCESSOR_MODULE_CPU_TYPE.get(upgradeType);
-    }
-
-    @ZenMethod
-    public static ProcessorModuleGPUType getDataProcessorModuleGPUType(final UpgradeType upgradeType) {
-        ProcessorModuleCPUType gpuType = DATA_PROCESSOR_MODULE_CPU_TYPE.get(upgradeType);
-        return !(gpuType instanceof ProcessorModuleGPUType) ? null : (ProcessorModuleGPUType) gpuType;
-    }
-
-    @ZenMethod
-    public static ProcessorModuleRAMType getDataProcessorModuleRAMType(final UpgradeType upgradeType) {
-        return DATA_PROCESSOR_MODULE_RAM_TYPE.get(upgradeType);
-    }
-
-    public static void addDataProcessorModuleCPUType(final UpgradeType upgradeType, final ProcessorModuleCPUType type) {
-        DATA_PROCESSOR_MODULE_CPU_TYPE.put(upgradeType, type);
-    }
-
-    public static void addDataProcessorModuleRAMType(final UpgradeType upgradeType, final ProcessorModuleRAMType type) {
-        DATA_PROCESSOR_MODULE_RAM_TYPE.put(upgradeType, type);
-    }
-
-    @ZenMethod
-    public static void setHyperNetConnectCard(IItemStack stackCT) {
-        hyperNetConnectCard = CraftTweakerMC.getItemStack(stackCT).getItem();
-    }
-
-    public static void setHyperNetConnectCard(final Item hyperNetConnectCard) {
-        RegistryHyperNet.hyperNetConnectCard = hyperNetConnectCard;
-    }
-
-    @ZenMethod
     public static void clearRegistry() {
         SUPPORTED_MACHINERY.clear();
         COMPUTATION_CENTER_TYPE.clear();
 
         REGISTERED_NODE_TYPE.clear();
 
-        DATA_PROCESSOR_TYPE.clear();
         DATABASE_TYPE.clear();
 
         RESEARCH_STATION_TYPE.clear();
         RESEARCH_COGNITION.clear();
 
-        DATA_PROCESSOR_MODULE_CPU_TYPE.clear();
-        DATA_PROCESSOR_MODULE_RAM_TYPE.clear();
     }
 
     public static void clearRegistry(ICommandSender sender) {
@@ -244,9 +177,6 @@ public class RegistryHyperNet {
         );
         sender.sendMessage(new TextComponentString(String.format(
             "[NovaEng-Core] Cleared %s computation center type registry.", COMPUTATION_CENTER_TYPE.size()))
-        );
-        sender.sendMessage(new TextComponentString(String.format(
-            "[NovaEng-Core] Cleared %s data processor type registry.", DATA_PROCESSOR_TYPE.size()))
         );
         sender.sendMessage(new TextComponentString(String.format(
             "[NovaEng-Core] Cleared %s research station type registry.", RESEARCH_STATION_TYPE.size()))
@@ -259,12 +189,6 @@ public class RegistryHyperNet {
         );
         sender.sendMessage(new TextComponentString(String.format(
             "[NovaEng-Core] Cleared %s research cognition registry.", RESEARCH_COGNITION.size()))
-        );
-        sender.sendMessage(new TextComponentString(String.format(
-            "[NovaEng-Core] Cleared %s data processor cpu type registry.", DATA_PROCESSOR_MODULE_CPU_TYPE.size()))
-        );
-        sender.sendMessage(new TextComponentString(String.format(
-            "[NovaEng-Core] Cleared %s data processor ram type registry.", DATA_PROCESSOR_MODULE_RAM_TYPE.size()))
         );
 
         clearRegistry();

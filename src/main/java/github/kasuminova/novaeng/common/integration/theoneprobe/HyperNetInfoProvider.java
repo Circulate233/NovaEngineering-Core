@@ -2,7 +2,6 @@ package github.kasuminova.novaeng.common.integration.theoneprobe;
 
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
 import github.kasuminova.novaeng.common.hypernet.old.ComputationCenter;
-import github.kasuminova.novaeng.common.hypernet.old.DataProcessor;
 import github.kasuminova.novaeng.common.hypernet.old.Database;
 import github.kasuminova.novaeng.common.hypernet.old.NetNode;
 import github.kasuminova.novaeng.common.hypernet.old.NetNodeCache;
@@ -12,7 +11,6 @@ import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
 import hellfirepvp.modularmachinery.common.tiles.base.TileMultiblockMachineController;
-import hellfirepvp.modularmachinery.common.util.MiscUtils;
 import mcjty.theoneprobe.api.ElementAlignment;
 import mcjty.theoneprobe.api.IProbeHitData;
 import mcjty.theoneprobe.api.IProbeInfo;
@@ -67,10 +65,7 @@ public class HyperNetInfoProvider implements IProbeInfoProvider {
             probeInfo.text("{*top.hypernet.offline*}");
         }
 
-        if (node instanceof DataProcessor) {
-            IProbeInfo box = newBox(probeInfo);
-            processDataProcessorTOP((DataProcessor) node, newVertical(box), newVertical(box));
-        } else if (node instanceof ResearchStation) {
+        if (node instanceof ResearchStation) {
             IProbeInfo box = newBox(probeInfo);
             processResearchStationTOP((ResearchStation) node, newVertical(box), newVertical(box), probeInfo);
         } else if (node instanceof Database) {
@@ -105,30 +100,6 @@ public class HyperNetInfoProvider implements IProbeInfoProvider {
             leftInfo.text("{*top.hypernet.computation_point_generation*}" + provision);
             rightInfo.text(TextFormatting.AQUA + NovaEngUtils.formatFLOPS(provision));
         }
-    }
-
-    private static void processDataProcessorTOP(final DataProcessor processor,
-                                                final IProbeInfo leftInfo,
-                                                final IProbeInfo rightInfo) {
-        double maxGeneration = processor.getMaxGeneration();
-        double load = Math.min(processor.getComputationalLoad(), maxGeneration);
-        float efficiency = processor.getEfficiency();
-        int storedHU = processor.getStoredHU();
-        float heatPercent = processor.getOverHeatPercent();
-
-        leftInfo.text("{*top.hypernet.processor.generation*}");
-        rightInfo.text(TextFormatting.AQUA + NovaEngUtils.formatFLOPS(load) +
-            " / " + NovaEngUtils.formatFLOPS(maxGeneration));
-
-        leftInfo.text("{*top.hypernet.processor.load*}");
-        rightInfo.text(TextFormatting.AQUA + formatPercent(load, maxGeneration));
-
-        leftInfo.text("{*top.hypernet.processor.efficiency*}");
-        rightInfo.text(TextFormatting.GREEN + formatPercent(efficiency, 1.0F));
-
-        leftInfo.text("{*top.hypernet.processor.heat*}");
-        rightInfo.text(TextFormatting.RED + MiscUtils.formatDecimal(storedHU) + "HU (" +
-            formatPercent(heatPercent, 1.0F) + ")");
     }
 
     private static IProbeInfo newVertical(final IProbeInfo probeInfo) {

@@ -4,7 +4,6 @@ import github.kasuminova.novaeng.NovaEngCoreConfig;
 import github.kasuminova.novaeng.common.block.BlockAngel;
 import github.kasuminova.novaeng.common.block.BlockDreamEnergyPort;
 import github.kasuminova.novaeng.common.block.BlockGeocentricDrillController;
-import github.kasuminova.novaeng.common.block.BlockHyperNetTerminal;
 import github.kasuminova.novaeng.common.block.BlockRedstoneLogicalPort;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorCasing;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorCellDrive;
@@ -39,7 +38,6 @@ import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorMEChanne
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorParallelProc;
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorPatternBus;
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorWorker;
-import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorMEChannel;
@@ -89,7 +87,6 @@ public class RegistryBlocks {
     public static final List<Block> BLOCK_MODEL_TO_REGISTER = new ObjectArrayList<>();
 
     public static void registerBlocks() {
-        prepareItemBlockRegister(registerBlock(BlockHyperNetTerminal.INSTANCE));
         prepareItemBlockRegister(new ItemBlockAngel(registerBlock(BlockAngel.INSTANCE)));
         prepareItemBlockRegister(registerBlock(BlockGeocentricDrillController.INSTANCE));
         prepareItemBlockRegister(registerBlock(BlockRedstoneLogicalPort.INSTANCE));
@@ -149,7 +146,6 @@ public class RegistryBlocks {
     }
 
     public static void registerTileEntities() {
-        registerTileEntity(TileHyperNetTerminal.class, "hypernet_terminal");
         registerTileEntity(GeocentricDrillController.class, "geocentric_drill_controller");
 
         // EStorage

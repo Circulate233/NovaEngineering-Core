@@ -10,7 +10,6 @@ import github.kasuminova.novaeng.common.container.ContainerEFabricatorPatternBus
 import github.kasuminova.novaeng.common.container.ContainerEFabricatorPatternSearch;
 import github.kasuminova.novaeng.common.container.ContainerEStorageController;
 import github.kasuminova.novaeng.common.container.ContainerGeocentricDrill;
-import github.kasuminova.novaeng.common.container.ContainerHyperNetTerminal;
 import github.kasuminova.novaeng.common.enchantment.MagicBreaking;
 import github.kasuminova.novaeng.common.handler.ECalculatorEventHandler;
 import github.kasuminova.novaeng.common.handler.EFabricatorEventHandler;
@@ -20,15 +19,12 @@ import github.kasuminova.novaeng.common.handler.FTBHandler;
 import github.kasuminova.novaeng.common.handler.HyperNetEventHandler;
 import github.kasuminova.novaeng.common.handler.HyperNetMachineEventHandler;
 import github.kasuminova.novaeng.common.handler.IEHandler;
-import github.kasuminova.novaeng.common.handler.MachineAssemblyHandler;
 import github.kasuminova.novaeng.common.handler.OreHandler;
 import github.kasuminova.novaeng.common.handler.PrimerOreEvents;
 import github.kasuminova.novaeng.common.handler.RegistryRemapHandler;
 import github.kasuminova.novaeng.common.handler.WorldCacheCleanupHandler;
 import github.kasuminova.novaeng.common.handler.WorldLoadedHandler;
-import github.kasuminova.novaeng.common.hypernet.old.HyperNetTerminal;
 import github.kasuminova.novaeng.common.hypernet.old.machine.AssemblyLine;
-import github.kasuminova.novaeng.common.hypernet.old.recipe.HyperNetRecipeManager;
 import github.kasuminova.novaeng.common.integration.IntegrationCRT;
 import github.kasuminova.novaeng.common.integration.ae2.NonUniversalStorageCells;
 import github.kasuminova.novaeng.common.integration.ic2.IntegrationIC2;
@@ -47,12 +43,9 @@ import github.kasuminova.novaeng.common.machine.drills.MineralExtractor;
 import github.kasuminova.novaeng.common.machine.drills.OrichalcosDrill;
 import github.kasuminova.novaeng.common.machine.drills.SmallOreDrill;
 import github.kasuminova.novaeng.common.machine.drills.VoidMiner;
-import github.kasuminova.novaeng.common.registry.RegistryAssembly;
 import github.kasuminova.novaeng.common.registry.RegistryBlocks;
-import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
 import github.kasuminova.novaeng.common.registry.RegistryItems;
 import github.kasuminova.novaeng.common.registry.RegistryMachineSpecial;
-import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorPatternBus;
@@ -62,11 +55,9 @@ import github.kasuminova.novaeng.common.trait.Register;
 import github.kasuminova.novaeng.common.util.MachineCoolants;
 import github.kasuminova.novaeng.common.util.MixinDecisions;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.ModularMachinery;
 import hellfirepvp.modularmachinery.common.base.Mods;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.tileentity.TileEntity;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.world.World;
@@ -113,7 +104,6 @@ public class CommonProxy implements IGuiHandler {
         MinecraftForge.EVENT_BUS.register(EnchantmentHandler.INSTANCE);
         MinecraftForge.EVENT_BUS.register(OreHandler.INSTANCE);
         MinecraftForge.EVENT_BUS.register(PrimerOreEvents.INSTANCE);
-        MinecraftForge.EVENT_BUS.register(MachineAssemblyHandler.INSTANCE);
         if (Loader.isModLoaded("ftbquests")) {
             MinecraftForge.EVENT_BUS.register(FTBHandler.INSTANCE);
         }
@@ -127,13 +117,11 @@ public class CommonProxy implements IGuiHandler {
     }
 
     public void init() {
-        RegistryHyperNet.registerHyperNetNode(new ResourceLocation(ModularMachinery.MODID, "hypernet_terminal"), HyperNetTerminal.class);
         if (Loader.isModLoaded("theoneprobe")) {
             IntegrationTOP.registerProvider();
         }
         RecipeAdapterExtended.registerAdapter();
         AssemblyLine.registerNetNode();
-        HyperNetRecipeManager.registerRecipes();
         if (NovaEngCoreConfig.SERVER.specialMachine) {
             if (Mods.ASTRAL_SORCERY.isPresent() && Mods.BOTANIA.isPresent()) {
                 RegistryMachineSpecial.registrySpecialMachine(IllumPool.INSTANCE);
@@ -164,7 +152,6 @@ public class CommonProxy implements IGuiHandler {
     }
 
     public void postInit() {
-        RegistryAssembly.INSTANCE.regAll();
         MachineCoolants.INSTANCE.init();
         HyperNetMachineEventHandler.registerHandler();
         OreHandler.registry();
@@ -188,7 +175,6 @@ public class CommonProxy implements IGuiHandler {
             }
         }
         return switch (type) {
-            case HYPERNET_TERMINAL -> new ContainerHyperNetTerminal((TileHyperNetTerminal) present, player);
             case ESTORAGE_CONTROLLER -> new ContainerEStorageController((EStorageController) present, player);
             case EFABRICATOR_CONTROLLER -> {
                 final var controller = (EFabricatorController) present;
@@ -209,7 +195,6 @@ public class CommonProxy implements IGuiHandler {
                 yield controller != null && controller.getChannel() != null && !Platform.hasPermissions(new DimensionalBlockPos(controller), player)
                     ? null : new ContainerECalculatorController(controller, player);
             }
-            case MACHINE_ASSEMBLY_TOOL -> null;
         };
     }
 
@@ -219,11 +204,10 @@ public class CommonProxy implements IGuiHandler {
     }
 
     public enum GuiType {
-        HYPERNET_TERMINAL(TileHyperNetTerminal.class),
         ESTORAGE_CONTROLLER(EStorageController.class),
         EFABRICATOR_CONTROLLER(EFabricatorController.class), EFABRICATOR_PATTERN_SEARCH(EFabricatorController.class),
         EFABRICATOR_PATTERN_BUS(EFabricatorPatternBus.class), GEOCENTRIC_DRILL_CONTROLLER(GeocentricDrillController.class),
-        ECALCULATOR_CONTROLLER(ECalculatorController.class), MACHINE_ASSEMBLY_TOOL(null);
+        ECALCULATOR_CONTROLLER(ECalculatorController.class);
         public static final GuiType[] VALUES = values();
         public final Class<? extends TileEntity> requiredTileEntity;
 

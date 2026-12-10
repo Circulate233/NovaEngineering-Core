@@ -1,7 +1,6 @@
 package github.kasuminova.novaeng.mixin.mmce;
 
 import github.kasuminova.novaeng.common.block.BlockGeocentricDrillController;
-import github.kasuminova.novaeng.common.block.BlockHyperNetTerminal;
 import github.kasuminova.novaeng.common.machine.GeocentricDrill;
 import hellfirepvp.modularmachinery.common.block.BlockController;
 import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
@@ -29,10 +28,6 @@ public class MixinMachineRegistry {
     private static boolean filterSpecialMachine(final List<Object> instance, final Object e) {
         DynamicMachine machine = (DynamicMachine) e;
         ResourceLocation registryName = machine.getRegistryName();
-        if (registryName.getPath().equals("hypernet_terminal")) {
-            BlockController.MACHINE_CONTROLLERS.put(machine, BlockHyperNetTerminal.INSTANCE);
-            return true;
-        }
         if (registryName.getPath().equals(GeocentricDrill.REGISTRY_NAME.getPath())) {
             BlockController.MACHINE_CONTROLLERS.put(machine, BlockGeocentricDrillController.INSTANCE);
             return true;

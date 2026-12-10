@@ -22,11 +22,6 @@ public class NetNodeCache {
     private static final Map<TileMultiblockMachineController, NetNode> CACHED_NODES = new ConcurrentHashMap<>();
 
     @ZenMethod
-    public static DataProcessor getDataProcessor(IMachineController ctrl) {
-        return getCache(ctrl.getController(), DataProcessor.class);
-    }
-
-    @ZenMethod
     public static Database getDatabase(IMachineController ctrl) {
         return getCache(ctrl.getController(), Database.class);
     }

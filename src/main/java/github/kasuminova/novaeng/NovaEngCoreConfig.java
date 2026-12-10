@@ -28,9 +28,6 @@ public class NovaEngCoreConfig {
     @Config.Name("Performance")
     public static Performance PERFORMANCE = new Performance();
 
-    @Config.Name("MachineAssemblyTool")
-    public static MachineAssemblyTool MACHINE_ASSEMBLY_TOOL = new MachineAssemblyTool();
-
     static {
         ConfigManager.register(NovaEngCoreConfig.class);
     }
@@ -691,7 +688,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Propagate leaf support through four queue layers, retaining block probes, Forge callbacks and decay decisions.")
         public boolean optimizeLeafDecayPropagation = true;
 
-
         @Config.RequiresMcRestart
         @Config.Name("OptimizeRtgBiomeWeights")
         @Config.Comment("Skip zero RTG biome samples without changing float accumulation or terrain evaluation order.")
@@ -762,7 +758,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Reuse CoFH World's immutable per-material replacement predicates and read each candidate state once; replacement checks, RNG calls and block notifications remain unchanged.")
         public boolean optimizeWorldgenOrePredicates = true;
 
-
         @Config.RequiresMcRestart
         @Config.Comment("Precompute CoFH cluster ellipsoid Z distances and use their exact float minimum to skip impossible X/Y branches. Float arithmetic, repeated placements, callbacks and random draws remain unchanged.")
         public boolean optimizeOreVeinGeometry = true;
@@ -819,10 +814,4 @@ public class NovaEngCoreConfig {
         public boolean guardForgeNetworkReplyTarget = true;
     }
 
-    public static class MachineAssemblyTool {
-        @Config.Name("BuildBudgetMillis")
-        @Config.RangeInt(min = 1, max = 50)
-        @Config.Comment("Time per server tick shared by all active machine assembly jobs, including planning and block updates.")
-        public int buildBudgetMillis = 10;
-    }
 }

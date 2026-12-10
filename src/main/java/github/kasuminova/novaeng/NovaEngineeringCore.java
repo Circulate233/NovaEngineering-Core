@@ -1,7 +1,6 @@
 package github.kasuminova.novaeng;
 
 import github.kasuminova.novaeng.common.CommonProxy;
-import github.kasuminova.novaeng.common.assembly.AssemblyConstructionTasks;
 import github.kasuminova.novaeng.common.command.CommandBuilder;
 import github.kasuminova.novaeng.common.command.CommandSPacketProfiler;
 import github.kasuminova.novaeng.common.handler.WorldLoadedHandler;
@@ -35,6 +34,7 @@ import org.apache.logging.log4j.Logger;
 @Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION,
     dependencies = "required-after:modularmachinery@[2.3.0,);" +
         "required-after:theoneprobe;" +
+        "required-after:prototype_eng;" +
         "required-after:ae2@[1.1.3,);" +
         "required-after:universa_cell@[1.0.0,);required-after:megacells;" +
         "required-after-client:lumenized@[1.0.2,);" +
@@ -115,7 +115,6 @@ public class NovaEngineeringCore {
 
     @Mod.EventHandler
     public void onServerStopping(FMLServerStoppingEvent event) {
-        AssemblyConstructionTasks.clear();
         BandwidthStats.logSummary("server stopping");
         log.info("{}服务器正在关闭，正在生成网络包报告。", TextFormatting.BLUE);
         for (final String message : SPacketProfiler.getProfilerMessages()) {

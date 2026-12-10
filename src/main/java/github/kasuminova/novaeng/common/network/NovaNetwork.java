@@ -23,7 +23,6 @@ public final class NovaNetwork {
 
     public static void init() {
         registerClientbound(PktHyperNetStatus.class);
-        registerClientbound(PktTerminalGuiData.class);
         registerClientbound(PktResearchTaskComplete.class);
         registerClientbound(PktCellDriveStatusUpdate.class);
         registerClientbound(PktEStorageGUIData.class);
@@ -34,14 +33,10 @@ public final class NovaNetwork {
         registerClientbound(PktECalculatorGUIData.class);
         registerClientbound(PktMouseItemUpdate.class);
         registerServerbound(PktItemDisplay.class);
-        registerServerbound(PktResearchTaskProvide.class);
-        registerServerbound(PktResearchTaskReset.class);
-        registerServerbound(PktResearchTaskProvideCreative.class);
         registerServerbound(PktEFabricatorGUIAction.class);
         registerServerbound(PktEFabricatorPatternSearchGUIAction.class);
         registerServerbound(PktCProfilerReply.class);
         registerServerbound(PktGeocentricDrillControl.class);
-        registerClientbound(PktConstructionEffect.class);
     }
 
     private static <T extends ClientboundPacket> void registerClientbound(Class<T> type) {

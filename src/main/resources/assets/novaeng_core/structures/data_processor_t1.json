@@ -1,0 +1,996 @@
+{
+  "parts": [
+    {
+      "x": -2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:technical@4"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "#input"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:technical@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:technical@4"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "#computer"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:technical@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:technical@4"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "#energy"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "#computer"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:technical1@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": [
+        "chisel:technical@4"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": 0,
+      "y": -2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 3,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 2,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 4,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 1,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 2,
+      "y": -1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@15"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": [
+        "chisel:technicalnew@2"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": [
+        "chisel:technical@9"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": [
+        "chisel:factory@8"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": [
+        "chisel:technical@11"
+      ]
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": [
+        "chisel:technical1@4"
+      ]
+    }
+  ]
+}

@@ -7,14 +7,9 @@ import github.kasuminova.novaeng.client.gui.GuiEFabricatorPatternBus;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorPatternSearch;
 import github.kasuminova.novaeng.client.gui.GuiEStorageController;
 import github.kasuminova.novaeng.client.gui.GuiGeocentricDrill;
-import github.kasuminova.novaeng.client.gui.GuiHyperNetTerminal;
-import github.kasuminova.novaeng.client.gui.GuiMachineAssemblyTool;
 import github.kasuminova.novaeng.client.handler.BlockAngelRendererHandler;
 import github.kasuminova.novaeng.client.handler.ClientEventHandler;
-import github.kasuminova.novaeng.client.handler.HyperNetClientEventHandler;
-import github.kasuminova.novaeng.client.handler.MachineAssemblyHandlerClient;
 import github.kasuminova.novaeng.client.model.raw_ore.RawOreModelLoader;
-import github.kasuminova.novaeng.client.render.construction.ClientConstructionEffects;
 import github.kasuminova.novaeng.client.util.ExJEI;
 import github.kasuminova.novaeng.client.util.TitleUtils;
 import github.kasuminova.novaeng.common.CommonProxy;
@@ -23,7 +18,6 @@ import github.kasuminova.novaeng.common.command.ExportResearchDataToJson;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
 import github.kasuminova.novaeng.common.registry.RegistryBlocks;
 import github.kasuminova.novaeng.common.registry.RegistryItems;
-import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorPatternBus;
@@ -180,11 +174,8 @@ public class ClientProxy extends CommonProxy {
     @Override
     public void preInit() {
         super.preInit();
-        MinecraftForge.EVENT_BUS.register(HyperNetClientEventHandler.INSTANCE);
         MinecraftForge.EVENT_BUS.register(ClientEventHandler.INSTANCE);
         MinecraftForge.EVENT_BUS.register(BlockAngelRendererHandler.INSTANCE);
-        MinecraftForge.EVENT_BUS.register(MachineAssemblyHandlerClient.INSTANCE);
-        MinecraftForge.EVENT_BUS.register(ClientConstructionEffects.INSTANCE);
 
         itemDisplayTooltip = ObjectLists.singleton(I18n.format("key.novaeng.item_display.tooltip", "Ctrl + L"));
 
@@ -286,14 +277,12 @@ public class ClientProxy extends CommonProxy {
         }
 
         return switch (type) {
-            case HYPERNET_TERMINAL -> new GuiHyperNetTerminal((TileHyperNetTerminal) present, player);
             case ESTORAGE_CONTROLLER -> new GuiEStorageController((EStorageController) present, player);
             case EFABRICATOR_CONTROLLER -> new GuiEFabricatorController((EFabricatorController) present, player);
             case EFABRICATOR_PATTERN_SEARCH -> new GuiEFabricatorPatternSearch((EFabricatorController) present, player);
             case EFABRICATOR_PATTERN_BUS -> new GuiEFabricatorPatternBus((EFabricatorPatternBus) present, player);
             case GEOCENTRIC_DRILL_CONTROLLER -> new GuiGeocentricDrill((GeocentricDrillController) present, player);
             case ECALCULATOR_CONTROLLER -> new GuiECalculatorController((ECalculatorController) present, player);
-            case MACHINE_ASSEMBLY_TOOL -> new GuiMachineAssemblyTool(player);
         };
     }
 
