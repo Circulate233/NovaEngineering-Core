@@ -124,7 +124,7 @@ public final class NetworkDevices {
                 .recreated(NetworkCenter.DEVICE).build());
             event.assembly(assembly(event, "research_station_t" + tier)
                 .instanceFactory(type -> new ResearchStationController(type, index + 1,
-                    Reference2DoubleMaps.emptyMap(), STATION_ENERGY[index]))
+                    ResearchProjects.stationRates(index + 1), STATION_ENERGY[index]))
                 .recreated(ResearchStation.DEVICE).build());
         }
         List<ComputerRecipe> cooling = coolingRecipes();
