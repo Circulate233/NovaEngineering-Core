@@ -2,7 +2,7 @@ package github.kasuminova.novaeng.common.block.ecotech.estorage;
 
 import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.block.BlockController;
+import com.circulation.prototype_eng.block.MachineControllerBlock;
 import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.EntityLivingBase;
@@ -24,7 +24,7 @@ public class BlockEStorageTail extends BlockEStorage {
     protected BlockEStorageTail(final String level) {
         this.setDefaultState(this.blockState.getBaseState()
                                             .withProperty(FacingProp.HORIZONTALS, EnumFacing.NORTH)
-                                            .withProperty(BlockController.FORMED, false)
+                                            .withProperty(MachineControllerBlock.FORMED, false)
         );
         this.setRegistryName(new ResourceLocation(Tags.MOD_ID, "estorage_tail_" + level));
         this.setTranslationKey(Tags.MOD_ID + '.' + "estorage_tail_" + level);
@@ -56,7 +56,7 @@ public class BlockEStorageTail extends BlockEStorage {
     @Nonnull
     @Override
     protected BlockStateContainer createBlockState() {
-        return new BlockStateContainer(this, FacingProp.HORIZONTALS, BlockController.FORMED);
+        return new BlockStateContainer(this, FacingProp.HORIZONTALS, MachineControllerBlock.FORMED);
     }
 
 }

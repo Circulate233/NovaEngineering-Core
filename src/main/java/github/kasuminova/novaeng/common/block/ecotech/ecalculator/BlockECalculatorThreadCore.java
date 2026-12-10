@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.common.block.ecotech.ecalculator;
 
-import github.kasuminova.mmce.common.util.Sides;
+import net.minecraftforge.fml.common.FMLCommonHandler;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.Levels;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.ThreadCoreStatus;
@@ -93,7 +93,7 @@ public class BlockECalculatorThreadCore extends BlockECalculatorPart {
         TileEntity te = worldIn.getTileEntity(pos);
         ItemStack dropped = new ItemStack(item);
 
-        if (te == null || Sides.isRunningOnClient()) {
+        if (te == null || FMLCommonHandler.instance().getEffectiveSide().isClient()) {
             spawnAsEntity(worldIn, pos, dropped);
             worldIn.removeTileEntity(pos);
             return;

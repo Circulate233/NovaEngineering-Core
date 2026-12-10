@@ -32,16 +32,13 @@ import github.kasuminova.novaeng.common.item.ItemBlockAngel;
 import github.kasuminova.novaeng.common.item.ItemBlockME;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
 import github.kasuminova.novaeng.common.item.ecalculator.ItemECalculatorCellDrive;
-import github.kasuminova.novaeng.common.item.ecalculator.ItemECalculatorController;
 import github.kasuminova.novaeng.common.item.ecalculator.ItemECalculatorMEChannel;
 import github.kasuminova.novaeng.common.item.ecalculator.ItemECalculatorParallelProc;
 import github.kasuminova.novaeng.common.item.ecalculator.ItemECalculatorThreadCore;
-import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorController;
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorMEChannel;
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorParallelProc;
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorPatternBus;
 import github.kasuminova.novaeng.common.item.efabriactor.ItemEFabricatorWorker;
-import github.kasuminova.novaeng.common.item.estorage.ItemEStorageController;
 import github.kasuminova.novaeng.common.tile.TileHyperNetTerminal;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
@@ -101,9 +98,9 @@ public class RegistryBlocks {
         }
 
         // EStorage
-        prepareItemBlockRegister(new ItemEStorageController(registerBlock(BlockEStorageController.L4)));
-        prepareItemBlockRegister(new ItemEStorageController(registerBlock(BlockEStorageController.L6)));
-        prepareItemBlockRegister(new ItemEStorageController(registerBlock(BlockEStorageController.L9)));
+        BLOCK_MODEL_TO_REGISTER.add(BlockEStorageController.L4);
+        BLOCK_MODEL_TO_REGISTER.add(BlockEStorageController.L6);
+        BLOCK_MODEL_TO_REGISTER.add(BlockEStorageController.L9);
         prepareItemBlockRegister(registerBlock(BlockEStorageEnergyCell.L4));
         prepareItemBlockRegister(registerBlock(BlockEStorageEnergyCell.L6));
         prepareItemBlockRegister(registerBlock(BlockEStorageEnergyCell.L9));
@@ -113,9 +110,9 @@ public class RegistryBlocks {
         prepareItemBlockRegister(registerBlock(BlockEStorageCasing.INSTANCE));
 
         // EFabricator
-        prepareItemBlockRegister(new ItemEFabricatorController(registerBlock(BlockEFabricatorController.L4)));
-        prepareItemBlockRegister(new ItemEFabricatorController(registerBlock(BlockEFabricatorController.L6)));
-        prepareItemBlockRegister(new ItemEFabricatorController(registerBlock(BlockEFabricatorController.L9)));
+        BLOCK_MODEL_TO_REGISTER.add(BlockEFabricatorController.L4);
+        BLOCK_MODEL_TO_REGISTER.add(BlockEFabricatorController.L6);
+        BLOCK_MODEL_TO_REGISTER.add(BlockEFabricatorController.L9);
         prepareItemBlockRegister(new ItemEFabricatorParallelProc(registerBlock(BlockEFabricatorParallelProc.L4)));
         prepareItemBlockRegister(new ItemEFabricatorParallelProc(registerBlock(BlockEFabricatorParallelProc.L6)));
         prepareItemBlockRegister(new ItemEFabricatorParallelProc(registerBlock(BlockEFabricatorParallelProc.L9)));
@@ -130,9 +127,9 @@ public class RegistryBlocks {
         prepareItemBlockRegister(registerBlock(BlockEFabricatorCasing.INSTANCE));
 
         // ECalculator
-        prepareItemBlockRegister(new ItemECalculatorController(registerBlock(BlockECalculatorController.L4)));
-        prepareItemBlockRegister(new ItemECalculatorController(registerBlock(BlockECalculatorController.L6)));
-        prepareItemBlockRegister(new ItemECalculatorController(registerBlock(BlockECalculatorController.L9)));
+        BLOCK_MODEL_TO_REGISTER.add(BlockECalculatorController.L4);
+        BLOCK_MODEL_TO_REGISTER.add(BlockECalculatorController.L6);
+        BLOCK_MODEL_TO_REGISTER.add(BlockECalculatorController.L9);
         prepareItemBlockRegister(new ItemECalculatorParallelProc(registerBlock(BlockECalculatorParallelProc.L4)));
         prepareItemBlockRegister(new ItemECalculatorParallelProc(registerBlock(BlockECalculatorParallelProc.L6)));
         prepareItemBlockRegister(new ItemECalculatorParallelProc(registerBlock(BlockECalculatorParallelProc.L9)));

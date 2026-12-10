@@ -1,32 +1,29 @@
 package github.kasuminova.novaeng.common.tile.ecotech.efabricator;
 
+import ae2.api.orientation.BlockOrientation;
+import com.circulation.prototype_eng.api.machine.MachineType;
+import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
+
 import ae2.api.config.Actionable;
 import ae2.api.config.PowerMultiplier;
 import ae2.api.stacks.GenericStack;
 import ae2.api.stacks.KeyCounter;
 import ae2.api.storage.StorageHelper;
 import github.kasuminova.novaeng.NovaEngineeringCore;
-import github.kasuminova.novaeng.client.util.BlockModelHider;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.BlockEFabricatorController;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.prop.Levels;
 import github.kasuminova.novaeng.common.network.PktEFabricatorGUIData;
 import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorWorker.CraftWork;
-import github.kasuminova.novaeng.common.util.Functions;
 import github.kasuminova.novaeng.common.util.MachineCoolants;
-import hellfirepvp.modularmachinery.client.ClientProxy;
-import hellfirepvp.modularmachinery.common.machine.IOType;
-import hellfirepvp.modularmachinery.common.machine.MachineRegistry;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.block.Block;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.math.BlockPos;
 import net.minecraftforge.common.util.Constants;
-import net.minecraftforge.fluids.FluidStack;
-import net.minecraftforge.fluids.capability.IFluidHandler;
-import net.minecraftforge.fml.common.FMLCommonHandler;
+import com.circulation.prototype_eng.api.machine.component.MachineHatches;
+import com.circulation.prototype_eng.api.storage.ResourceStorage;
+import github.kasuminova.novaeng.common.integration.prototype.ECOCooling;
 
 import javax.annotation.Nullable;
 import java.util.List;
@@ -35,12 +32,8 @@ import java.util.Objects;
 public final class EFabricatorController extends EPartController<EFabricatorPart> {
     public static final int MAX_COOLANT_CACHE = 100000;
     public static final int WORK_DELAY = 20;
-    public static final List<BlockPos> HIDE_POS_LIST = Functions.asList(
-        new BlockPos(0, 1, 0), new BlockPos(0, -1, 0), new BlockPos(0, 1, 1), new BlockPos(0, 0, 1), new BlockPos(0, -1, 1),
-        new BlockPos(1, 1, 0), new BlockPos(1, 0, 0), new BlockPos(1, -1, 0), new BlockPos(1, 1, 1), new BlockPos(1, 0, 1), new BlockPos(1, -1, 1),
-        new BlockPos(-1, 1, 0), new BlockPos(-1, 0, 0), new BlockPos(-1, -1, 0), new BlockPos(-1, 1, 1), new BlockPos(-1, 0, 1), new BlockPos(-1, -1, 1));
-    private final ObjectArrayList<IFluidHandler> coolantInputHandlers = new ObjectArrayList<>();
-    private final ObjectArrayList<IFluidHandler> coolantOutputHandlers = new ObjectArrayList<>();
+    private final ObjectArrayList<ResourceStorage> coolantInputHandlers = new ObjectArrayList<>();
+    private final ObjectArrayList<ResourceStorage> coolantOutputHandlers = new ObjectArrayList<>();
     private final KeyCounter outputBuffer = new KeyCounter();
     private double energyConsumePerTick = 64.0;
     private EFabricatorMEChannel channel;
@@ -58,12 +51,15 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     private volatile boolean guiDataDirty;
 
     public EFabricatorController() {
-        this.workMode = WorkMode.SYNC;
     }
 
-    public EFabricatorController(final ResourceLocation machine) {
-        this();
-        this.parentMachine = MachineRegistry.getRegistry().getMachine(machine);
+    public EFabricatorController(MachineType type, BlockOrientation orientation) {
+        super(type, orientation);
+    }
+
+    @Override
+    protected boolean acceptsPart(AbstractEPart<?> part) {
+        return part instanceof EFabricatorPart;
     }
 
     private static int roundToInt(final double value) {
@@ -77,28 +73,6 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
             return Integer.MIN_VALUE;
         }
         return (int) Math.round(value);
-    }
-
-    private static int capacity(final ObjectArrayList<IFluidHandler> handlers) {
-        int total = 0;
-        for (int index = 0; index < handlers.size(); index++) {
-            final IFluidHandler handler = handlers.get(index);
-            for (final var property : handler.getTankProperties()) {
-                total += Math.min(property.getCapacity(), Integer.MAX_VALUE - total);
-                if (total == Integer.MAX_VALUE) {
-                    return total;
-                }
-            }
-        }
-        return total;
-    }
-
-    public ObjectArrayList<IFluidHandler> getCoolantInputHandlers() {
-        return this.coolantInputHandlers;
-    }
-
-    public ObjectArrayList<IFluidHandler> getCoolantOutputHandlers() {
-        return this.coolantOutputHandlers;
     }
 
     public KeyCounter getOutputBuffer() {
@@ -235,11 +209,9 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     @Override
     public boolean onSyncTick() {
         if (this.channel == null || !this.channel.getMainNode().isActive()) {
-            this.tickExecutor = null;
             return false;
         }
         if (--this.workDelay > 0) {
-            this.tickExecutor = null;
             return false;
         }
         this.workDelay = this.maxWorkDelay;
@@ -274,48 +246,25 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     }
 
     public void supplyCoolantCache() {
-        if (this.coolantCache >= MAX_COOLANT_CACHE) {
-            return;
-        }
-        for (int inputIndex = 0; inputIndex < this.coolantInputHandlers.size(); inputIndex++) {
-            final var inputHandler = this.coolantInputHandlers.get(inputIndex);
-            for (final var property : inputHandler.getTankProperties()) {
-                final var contents = property.getContents();
-                if (contents == null || contents.amount == 0) {
-                    continue;
-                }
-                final var coolant = MachineCoolants.INSTANCE.getCoolant(contents.getFluid());
-                if (coolant == null) {
-                    continue;
-                }
-                for (int outputIndex = 0; outputIndex < this.coolantOutputHandlers.size(); outputIndex++) {
-                    final var outputHandler = this.coolantOutputHandlers.get(outputIndex);
-                    final int maximum = coolant.maxCanConsume(inputHandler, outputHandler);
-                    if (maximum <= 0) {
-                        continue;
-                    }
-                    final int required = MAX_COOLANT_CACHE - this.coolantCache;
-                    int multiple = required / coolant.coolantUnit();
-                    if (multiple * coolant.coolantUnit() < required) {
-                        multiple++;
-                    }
-                    multiple = Math.min(multiple, maximum);
-                    if (multiple <= 0) {
-                        continue;
-                    }
-                    final var input = coolant.input();
-                    inputHandler.drain(new FluidStack(input, multiple * input.amount), true);
-                    final var output = coolant.output();
-                    if (output != null) {
-                        outputHandler.fill(new FluidStack(output, multiple * output.amount), true);
-                    }
-                    this.coolantCache += multiple * coolant.coolantUnit();
-                    if (this.coolantCache >= MAX_COOLANT_CACHE) {
-                        return;
+        for (var input : coolantInputHandlers) {
+            for (var coolant : MachineCoolants.INSTANCE.getCoolants()) {
+                if (coolantCache >= MAX_COOLANT_CACHE) return;
+                if (coolant.output() == null) {
+                    addCoolant(ECOCooling.consume(input, null, coolant, MAX_COOLANT_CACHE - coolantCache));
+                } else {
+                    for (var output : coolantOutputHandlers) {
+                        if (coolantCache >= MAX_COOLANT_CACHE) return;
+                        addCoolant(ECOCooling.consume(input, output, coolant, MAX_COOLANT_CACHE - coolantCache));
                     }
                 }
             }
         }
+    }
+
+    private void addCoolant(int amount) {
+        if (amount <= 0) return;
+        coolantCache += amount;
+        markDirty();
     }
 
     double drawPower(double amount) {
@@ -355,19 +304,10 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     @Override
     public void updateComponents() {
         super.updateComponents();
-        final var workers = this.getDynamicPattern("workers");
-        this.length = workers == null ? 0 : workers.getSize();
-        for (final var components : this.foundComponents.values()) {
-            for (final var component : components.values()) {
-                final var handler = component.providedComponent();
-                if (handler instanceof IFluidHandler fluid) {
-                    if (component.getComponent().getIOType() == IOType.INPUT) {
-                        this.coolantInputHandlers.add(fluid);
-                    } else {
-                        this.coolantOutputHandlers.add(fluid);
-                    }
-                }
-            }
+        this.length = extensionLength();
+        for (var hatch : MachineHatches.get(machine()).resources()) {
+            if (hatch.input() != null) this.coolantInputHandlers.add(hatch.input());
+            if (hatch.output() != null) this.coolantOutputHandlers.add(hatch.output());
         }
         this.updateParallelism();
         this.updateWorkDelay();
@@ -435,6 +375,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
             throw new IllegalArgumentException("Cannot round NaN value.");
         }
         this.coolantCache -= (int) Math.round(consumed);
+        if (consumed != 0) markDirty();
         this.workDelay = this.maxWorkDelay - speedup;
         this.speedupApplied = true;
     }
@@ -541,50 +482,23 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
 
     public void consumeCoolant(final int amount) {
         this.coolantCache -= amount;
+        if (amount != 0) markDirty();
     }
 
     public int getCoolantInputCap() {
-        return capacity(this.coolantInputHandlers);
+        return ECOCooling.capacity(coolantInputHandlers);
     }
 
     public int getCoolantOutputCap() {
-        return capacity(this.coolantOutputHandlers);
+        return ECOCooling.capacity(coolantOutputHandlers);
     }
 
     public int getCoolantInputFluids() {
-        int total = 0;
-        for (int index = 0; index < this.coolantInputHandlers.size(); index++) {
-            final var handler = this.coolantInputHandlers.get(index);
-            for (final var property : handler.getTankProperties()) {
-                final var contents = property.getContents();
-                if (contents == null || contents.amount == 0 || MachineCoolants.INSTANCE.getCoolant(contents.getFluid()) == null) {
-                    continue;
-                }
-                total += Math.min(contents.amount, Integer.MAX_VALUE - total);
-                if (total == Integer.MAX_VALUE) {
-                    return total;
-                }
-            }
-        }
-        return total;
+        return ECOCooling.amount(coolantInputHandlers, true);
     }
 
     public int getCoolantOutputFluids() {
-        int total = 0;
-        for (int index = 0; index < this.coolantOutputHandlers.size(); index++) {
-            final var handler = this.coolantOutputHandlers.get(index);
-            for (final var property : handler.getTankProperties()) {
-                final var contents = property.getContents();
-                if (contents == null || contents.amount == 0) {
-                    continue;
-                }
-                total += Math.min(contents.amount, Integer.MAX_VALUE - total);
-                if (total == Integer.MAX_VALUE) {
-                    return total;
-                }
-            }
-        }
-        return total;
+        return ECOCooling.amount(coolantOutputHandlers, false);
     }
 
     @Override
@@ -592,40 +506,8 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         return BlockEFabricatorController.class;
     }
 
-    private void refreshClientModel() {
-        ClientProxy.clientScheduler.addRunnable(() -> {
-            BlockModelHider.hideOrShowBlocks(HIDE_POS_LIST, this);
-            this.notifyStructureFormedState(this.isStructureFormed());
-        }, 0);
-    }
-
-    @Override
-    public void validate() {
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            this.refreshClientModel();
-        }
-    }
-
-    @Override
-    public void invalidate() {
-        super.invalidate();
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            BlockModelHider.hideOrShowBlocks(HIDE_POS_LIST, this);
-        }
-    }
-
-    @Override
-    public void onLoad() {
-        super.onLoad();
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            this.refreshClientModel();
-        }
-    }
-
     @Override
     public void readCustomNBT(final NBTTagCompound tag) {
-        final boolean previouslyLoaded = this.loaded;
-        this.loaded = false;
         super.readCustomNBT(tag);
         this.totalCrafted = tag.getLong("totalCrafted");
         this.setOverclocked(tag.getBoolean("overclock"));
@@ -635,10 +517,6 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         for (var stack : GenericStack.readList(tag.getTagList("outputBuffer", Constants.NBT.TAG_COMPOUND))) {
             Objects.requireNonNull(stack, "Invalid EFabricator output in saved data");
             outputBuffer.add(stack.what(), stack.amount());
-        }
-        this.loaded = previouslyLoaded;
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            this.refreshClientModel();
         }
     }
 

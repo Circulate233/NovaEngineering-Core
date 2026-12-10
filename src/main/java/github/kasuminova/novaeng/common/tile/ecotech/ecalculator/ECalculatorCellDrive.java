@@ -147,7 +147,7 @@ public class ECalculatorCellDrive extends ECalculatorPart implements InternalInv
         }
 
         if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            notifyUpdate();
+            markForUpdate();
         }
     }
 
@@ -172,8 +172,8 @@ public class ECalculatorCellDrive extends ECalculatorPart implements InternalInv
     }
 
     @Override
-    public void notifyUpdate() {
-        super.notifyUpdate();
+    public void markForUpdate() {
+        super.markForUpdate();
         if (world == null) {
             return;
         }

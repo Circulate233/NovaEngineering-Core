@@ -2,11 +2,7 @@ package github.kasuminova.novaeng.mixin.mmce;
 
 import github.kasuminova.novaeng.common.block.BlockGeocentricDrillController;
 import github.kasuminova.novaeng.common.block.BlockHyperNetTerminal;
-import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorController;
-import github.kasuminova.novaeng.common.block.ecotech.efabricator.BlockEFabricatorController;
-import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageController;
 import github.kasuminova.novaeng.common.machine.GeocentricDrill;
-import github.kasuminova.novaeng.novaeng_core.Tags;
 import hellfirepvp.modularmachinery.common.block.BlockController;
 import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
 import hellfirepvp.modularmachinery.common.machine.MachineRegistry;
@@ -39,19 +35,6 @@ public class MixinMachineRegistry {
         }
         if (registryName.getPath().equals(GeocentricDrill.REGISTRY_NAME.getPath())) {
             BlockController.MACHINE_CONTROLLERS.put(machine, BlockGeocentricDrillController.INSTANCE);
-            return true;
-        }
-        ResourceLocation novaEngResLoc = new ResourceLocation(Tags.MOD_ID, registryName.getPath());
-        if (BlockEStorageController.REGISTRY.containsKey(novaEngResLoc)) {
-            BlockController.MACHINE_CONTROLLERS.put(machine, BlockEStorageController.REGISTRY.get(novaEngResLoc));
-            return true;
-        }
-        if (BlockEFabricatorController.REGISTRY.containsKey(novaEngResLoc)) {
-            BlockController.MACHINE_CONTROLLERS.put(machine, BlockEFabricatorController.REGISTRY.get(novaEngResLoc));
-            return true;
-        }
-        if (BlockECalculatorController.REGISTRY.containsKey(novaEngResLoc)) {
-            BlockController.MACHINE_CONTROLLERS.put(machine, BlockECalculatorController.REGISTRY.get(novaEngResLoc));
             return true;
         }
         instance.add(e);

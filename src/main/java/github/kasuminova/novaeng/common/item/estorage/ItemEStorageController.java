@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.common.item.estorage;
 
-import hellfirepvp.modularmachinery.common.block.BlockController;
-import hellfirepvp.modularmachinery.common.item.ItemBlockController;
+import ae2.block.AEBaseBlockItem;
+import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageController;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.client.util.ITooltipFlag;
 import net.minecraft.item.ItemStack;
@@ -11,17 +11,17 @@ import org.jetbrains.annotations.Nullable;
 import javax.annotation.Nonnull;
 import java.util.List;
 
-public class ItemEStorageController extends ItemBlockController {
+public class ItemEStorageController extends AEBaseBlockItem {
 
-    public ItemEStorageController(final BlockController ctrlBlock) {
+    public ItemEStorageController(final BlockEStorageController ctrlBlock) {
         super(ctrlBlock);
     }
 
     @Override
-    public void addInformation(final ItemStack stack, @Nullable final World worldIn, final List<String> tooltip, final ITooltipFlag flagIn) {
+    public void addCheckedInformation(final ItemStack stack, @Nullable final World worldIn, final List<String> tooltip, final ITooltipFlag flagIn) {
         tooltip.add(I18n.format("novaeng.extendable_storage_subsystem.info.0"));
         tooltip.add(I18n.format("novaeng.extendable_storage_subsystem.info.1"));
-        super.addInformation(stack, worldIn, tooltip, flagIn);
+        super.addCheckedInformation(stack, worldIn, tooltip, flagIn);
     }
 
     @Nonnull

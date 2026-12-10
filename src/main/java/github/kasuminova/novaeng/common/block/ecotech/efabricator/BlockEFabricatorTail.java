@@ -4,7 +4,7 @@ import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorTail;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.block.BlockController;
+import com.circulation.prototype_eng.block.MachineControllerBlock;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.BlockStateContainer;
@@ -37,7 +37,7 @@ public class BlockEFabricatorTail extends BlockEFabricatorPart {
         this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
         this.setDefaultState(this.blockState.getBaseState()
                                             .withProperty(FacingProp.HORIZONTALS, EnumFacing.NORTH)
-                                            .withProperty(BlockController.FORMED, false)
+                                            .withProperty(MachineControllerBlock.FORMED, false)
         );
         this.setRegistryName(new ResourceLocation(Tags.MOD_ID, "efabricator_tail_" + level));
         this.setTranslationKey(Tags.MOD_ID + '.' + "efabricator_tail_" + level);
@@ -57,13 +57,13 @@ public class BlockEFabricatorTail extends BlockEFabricatorPart {
 
     @Override
     public int getLightValue(@Nonnull final IBlockState state) {
-        return state.getValue(BlockController.FORMED) ? 10 : 0;
+        return state.getValue(MachineControllerBlock.FORMED) ? 10 : 0;
     }
 
     @Override
     public IBlockState getActualState(final IBlockState state, final IBlockAccess worldIn, final BlockPos pos) {
         if (worldIn.getTileEntity(pos) instanceof EFabricatorTail tail) {
-            return state.withProperty(BlockController.FORMED, tail.isFormed());
+            return state.withProperty(MachineControllerBlock.FORMED, tail.isFormed());
         }
         return super.getActualState(state, worldIn, pos);
     }
@@ -94,7 +94,7 @@ public class BlockEFabricatorTail extends BlockEFabricatorPart {
     @Nonnull
     @Override
     protected BlockStateContainer createBlockState() {
-        return new BlockStateContainer(this, FacingProp.HORIZONTALS, BlockController.FORMED);
+        return new BlockStateContainer(this, FacingProp.HORIZONTALS, MachineControllerBlock.FORMED);
     }
 
 }

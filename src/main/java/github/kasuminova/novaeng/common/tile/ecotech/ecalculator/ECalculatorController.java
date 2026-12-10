@@ -1,67 +1,25 @@
 package github.kasuminova.novaeng.common.tile.ecotech.ecalculator;
 
+import ae2.api.orientation.BlockOrientation;
+import com.circulation.prototype_eng.api.machine.MachineType;
+import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
+
 import ae2.me.cluster.implementations.CraftingCPUCluster;
-import github.kasuminova.mmce.common.helper.IDynamicPatternInfo;
-import github.kasuminova.mmce.common.util.DynamicPattern;
 import github.kasuminova.novaeng.NovaEngineeringCore;
-import github.kasuminova.novaeng.client.util.BlockModelHider;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorController;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.Levels;
 import github.kasuminova.novaeng.common.ecalculator.ECPUCluster;
 import github.kasuminova.novaeng.common.network.PktECalculatorGUIData;
 import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
-import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.ModularMachinery;
-import hellfirepvp.modularmachinery.client.ClientProxy;
-import hellfirepvp.modularmachinery.common.machine.MachineRegistry;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.block.Block;
-import net.minecraft.nbt.NBTTagCompound;
-import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.math.BlockPos;
-import net.minecraftforge.fml.common.FMLCommonHandler;
 
 import java.util.List;
 
 public class ECalculatorController extends EPartController<ECalculatorPart> {
 
-    public static final BlockPos[] HIDE_POS_LIST = new BlockPos[] {
-        // Center
-        new BlockPos(0, 1, 0),
-        new BlockPos(0, -1, 0),
 
-        new BlockPos(0, 1, 1),
-        new BlockPos(0, 0, 1),
-        new BlockPos(0, -1, 1),
 
-        // Left
-        new BlockPos(1, 1, 0),
-        new BlockPos(1, 0, 0),
-        new BlockPos(1, -1, 0),
-
-        new BlockPos(1, 1, 1),
-        new BlockPos(1, 0, 1),
-        new BlockPos(1, -1, 1),
-
-        // Right
-        new BlockPos(-1, 1, 0),
-        new BlockPos(-1, 0, 0),
-        new BlockPos(-1, -1, 0),
-
-        new BlockPos(-1, 1, 1),
-        new BlockPos(-1, 0, 1),
-        new BlockPos(-1, -1, 1)
-    };
-
-    public static final BlockPos[] TAIL_HIDE_POS_LIST = new BlockPos[]{
-        new BlockPos(0, -1, 1),
-        new BlockPos(0, -1, 0),
-        new BlockPos(0, 0, 1),
-        new BlockPos(0, 1, 1),
-        new BlockPos(0, 1, 0)
-    };
-
-    protected BlockECalculatorController parentController = null;
 
     protected ECalculatorMEChannel channel = null;
     protected ECPUCluster virtualCPU = null;
@@ -72,14 +30,16 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
     protected PktECalculatorGUIData guiDataPacket = null;
     protected volatile boolean guiDataDirty = false;
 
-    public ECalculatorController(final ResourceLocation machineRegistryName) {
-        this();
-        this.parentMachine = MachineRegistry.getRegistry().getMachine(machineRegistryName);
-        this.parentController = BlockECalculatorController.REGISTRY.get(new ResourceLocation(Tags.MOD_ID, machineRegistryName.getPath()));
+    public ECalculatorController() {
     }
 
-    public ECalculatorController() {
-        this.workMode = WorkMode.SYNC;
+    public ECalculatorController(MachineType type, BlockOrientation orientation) {
+        super(type, orientation);
+    }
+
+    @Override
+    protected boolean acceptsPart(AbstractEPart<?> part) {
+        return part instanceof ECalculatorPart;
     }
 
     @Override
@@ -90,7 +50,7 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
             createVirtualCPU();
             onClusterChanged();
         }
-        if (this.ticksExisted % 5 == 0) {
+        if (world.getTotalWorldTime() % 5 == 0) {
             updateGUIDataPacket();
         }
         return false;
@@ -106,7 +66,7 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
     }
 
     @Override
-    protected void disassemble() {
+    public void disassemble() {
         if (virtualCPU != null) virtualCPU.destroy();
         super.disassemble();
         this.virtualCPU = null;
@@ -238,16 +198,16 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
     }
 
     public Levels getLevel() {
-        if (parentController == BlockECalculatorController.L4) {
+        if (getParentController() == BlockECalculatorController.L4) {
             return Levels.L4;
         }
-        if (parentController == BlockECalculatorController.L6) {
+        if (getParentController() == BlockECalculatorController.L6) {
             return Levels.L6;
         }
-        if (parentController == BlockECalculatorController.L9) {
+        if (getParentController() == BlockECalculatorController.L9) {
             return Levels.L9;
         }
-        NovaEngineeringCore.log.warn("Invalid ECalculator controller level: {}", parentController);
+        NovaEngineeringCore.log.warn("Invalid ECalculator controller level: {}", getParentController());
         return Levels.L4;
     }
 
@@ -267,93 +227,8 @@ public class ECalculatorController extends EPartController<ECalculatorPart> {
         return guiDataPacket;
     }
 
-    @Override
-    public void validate() {
-        if (!FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            return;
-        }
-
-        ClientProxy.clientScheduler.addRunnable(() -> {
-            List<BlockPos> posList = new ObjectArrayList<>(HIDE_POS_LIST);
-            processDynamicPatternHidePos(posList);
-            BlockModelHider.hideOrShowBlocks(posList, this);
-            notifyStructureFormedState(isStructureFormed());
-        }, 0);
-    }
-
-    @Override
-    public void invalidate() {
-        super.invalidate();
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            List<BlockPos> posList = new ObjectArrayList<>(HIDE_POS_LIST);
-            processDynamicPatternHidePos(posList);
-            BlockModelHider.hideOrShowBlocks(posList, this);
-        }
-    }
-
-    @Override
-    public void onLoad() {
-        super.onLoad();
-        if (!FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            return;
-        }
-        ClientProxy.clientScheduler.addRunnable(() -> {
-            List<BlockPos> posList = new ObjectArrayList<>(HIDE_POS_LIST);
-            processDynamicPatternHidePos(posList);
-            BlockModelHider.hideOrShowBlocks(posList, this);
-            notifyStructureFormedState(isStructureFormed());
-        }, 0);
-    }
-
-    @Override
-    public void readCustomNBT(final NBTTagCompound compound) {
-        boolean prevLoaded = loaded;
-        loaded = false;
-
-        super.readCustomNBT(compound);
-
-        loaded = prevLoaded;
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient()) {
-            ClientProxy.clientScheduler.addRunnable(() -> {
-                List<BlockPos> posList = new ObjectArrayList<>(HIDE_POS_LIST);
-                processDynamicPatternHidePos(posList);
-                BlockModelHider.hideOrShowBlocks(posList, this);
-                notifyStructureFormedState(isStructureFormed());
-            }, 0);
-        }
-    }
-
-    @Override
-    protected void readMachineNBT(final NBTTagCompound compound) {
-        super.readMachineNBT(compound);
-        if (compound.hasKey("parentMachine")) {
-            ResourceLocation rl = new ResourceLocation(compound.getString("parentMachine"));
-            parentMachine = MachineRegistry.getRegistry().getMachine(rl);
-            if (parentMachine != null) {
-                this.parentController = BlockECalculatorController.REGISTRY.get(new ResourceLocation(Tags.MOD_ID, parentMachine.getRegistryName().getPath()));
-            } else {
-                ModularMachinery.log.info("Couldn't find machine named " + rl + " for controller at " + getPos());
-            }
-        }
-    }
-
-    private void processDynamicPatternHidePos(final List<BlockPos> posList) {
-        IDynamicPatternInfo workers = getDynamicPattern("workers");
-        if (workers != null) {
-            int size = workers.getSize();
-            DynamicPattern pattern = workers.getPattern();
-            BlockPos offset = pattern.getStructureSizeOffset();
-            offset = new BlockPos(offset.getX() * size, offset.getY() * size, offset.getZ() * size);
-            offset = offset.add(pattern.getStructureSizeOffsetStart());
-
-            for (final BlockPos tailHidePos : TAIL_HIDE_POS_LIST) {
-                posList.add(offset.add(tailHidePos));
-            }
-        }
-    }
-
     public BlockECalculatorController getParentController() {
-        return parentController;
+        return getBlockType() instanceof BlockECalculatorController block ? block : null;
     }
 
     @Override

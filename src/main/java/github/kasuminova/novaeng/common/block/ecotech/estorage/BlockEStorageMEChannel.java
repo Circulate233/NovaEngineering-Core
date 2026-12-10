@@ -2,7 +2,7 @@ package github.kasuminova.novaeng.common.block.ecotech.estorage;
 
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageMEChannel;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.CommonProxy;
+import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;
@@ -23,7 +23,7 @@ public class BlockEStorageMEChannel extends BlockEStoragePart {
         this.setResistance(10.0F);
         this.setSoundType(SoundType.METAL);
         this.setHarvestLevel("pickaxe", 1);
-        this.setCreativeTab(CommonProxy.creativeTabModularMachinery);
+        this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
         this.setDefaultState(this.blockState.getBaseState());
         this.setRegistryName(new ResourceLocation(Tags.MOD_ID, "estorage_me_channel"));
         this.setTranslationKey(Tags.MOD_ID + '.' + "estorage_me_channel");

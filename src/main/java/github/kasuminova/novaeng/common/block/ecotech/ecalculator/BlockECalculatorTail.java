@@ -1,11 +1,10 @@
 package github.kasuminova.novaeng.common.block.ecotech.ecalculator;
 
-import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.Levels;
 import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorPart;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorTail;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.block.BlockController;
+import com.circulation.prototype_eng.block.MachineControllerBlock;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;
@@ -35,7 +34,7 @@ public class BlockECalculatorTail extends BlockECalculatorPart {
         this.setTranslationKey(Tags.MOD_ID + '.' + "ecalculator_tail_" + level);
         this.setDefaultState(this.blockState.getBaseState()
                                             .withProperty(FacingProp.HORIZONTALS, EnumFacing.NORTH)
-                                            .withProperty(BlockController.FORMED, false)
+                                            .withProperty(MachineControllerBlock.FORMED, false)
         );
     }
 
@@ -53,17 +52,12 @@ public class BlockECalculatorTail extends BlockECalculatorPart {
             return state;
         }
 
-        Levels level = part.getControllerLevel();
-        if (level == null) {
-            return state;
-        }
-
-        return state.withProperty(BlockController.FORMED, Boolean.TRUE);
+        return state.withProperty(MachineControllerBlock.FORMED, part.getControllerLevel() != null);
     }
 
     @Override
     public int getLightValue(@Nonnull final IBlockState state) {
-        return state.getValue(BlockController.FORMED) ? 10 : 0;
+        return state.getValue(MachineControllerBlock.FORMED) ? 10 : 0;
     }
 
     @Nonnull
@@ -92,7 +86,7 @@ public class BlockECalculatorTail extends BlockECalculatorPart {
     @Nonnull
     @Override
     protected BlockStateContainer createBlockState() {
-        return new BlockStateContainer(this, FacingProp.HORIZONTALS, BlockController.FORMED);
+        return new BlockStateContainer(this, FacingProp.HORIZONTALS, MachineControllerBlock.FORMED);
     }
 
 }

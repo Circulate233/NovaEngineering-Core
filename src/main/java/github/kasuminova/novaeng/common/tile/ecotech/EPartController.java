@@ -1,138 +1,117 @@
 package github.kasuminova.novaeng.common.tile.ecotech;
 
-import github.kasuminova.mmce.common.world.MMWorldEventListener;
-import github.kasuminova.mmce.common.world.MachineComponentManager;
-import github.kasuminova.novaeng.NovaEngineeringCore;
-import github.kasuminova.novaeng.common.block.prop.FacingProp;
-import github.kasuminova.novaeng.common.tile.TileCustomController;
+import ae2.api.orientation.BlockOrientation;
+import com.circulation.prototype_eng.api.machine.MachineType;
+import github.kasuminova.novaeng.common.integration.prototype.ECOMachines;
+import com.circulation.prototype_eng.api.structure.StructureMatch;
+import com.circulation.prototype_eng.machine.ControllerData;
+import com.circulation.prototype_eng.machine.MachineControllerBlockEntity;
 import github.kasuminova.novaeng.common.util.EPartMap;
-import hellfirepvp.modularmachinery.ModularMachinery;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import net.minecraft.block.Block;
-import net.minecraft.block.state.IBlockState;
-import net.minecraft.tileentity.TileEntity;
+import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.EnumFacing;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Vec3i;
-import net.minecraft.world.World;
-import net.minecraftforge.fml.common.FMLCommonHandler;
+import net.minecraft.util.ResourceLocation;
 
-public abstract class EPartController<P extends EPart<?>> extends TileCustomController {
-
+public abstract class EPartController<P extends EPart<?>> extends MachineControllerBlockEntity {
     protected final EPartMap<P> parts = new EPartMap<>();
-    protected boolean assembled = false;
+    protected boolean assembled;
+    private StructureMatch acceptedMatch;
+
+    protected EPartController() {
+    }
+
+    protected EPartController(MachineType type, BlockOrientation orientation) {
+        super(type, orientation);
+    }
 
     @Override
-    public void doControllerTick() {
-        if (!this.doStructureCheck() || !this.isStructureFormed()) {
+    public void transformOrientation(java.util.function.UnaryOperator<BlockOrientation> transformation) {
+        super.transformOrientation(current -> {
+            var next = transformation.apply(current);
+            return next.getSide(ae2.api.orientation.RelativeSide.TOP) == EnumFacing.UP
+                && next.getSide(ae2.api.orientation.RelativeSide.FRONT).getAxis().isHorizontal() ? next : current;
+        });
+    }
+
+    public final void structureUpdated() {
+        var current = machine();
+        var match = current == null ? null : current.lifecycle().structureMatch();
+        if (!formed() || match == null || checkControllerShared()) {
             disassemble();
             return;
         }
-        if (!assemble()) {
-            return;
-        }
-
-        if (onSyncTick()) {
-            this.tickExecutor = ModularMachinery.EXECUTE_MANAGER.addTask(this::onAsyncTick, timeRecorder.usedTimeAvg());
+        acceptedMatch = match;
+        updateComponents();
+        if (!assembled) {
+            assembled = true;
+            parts.assemble(this);
         }
     }
 
-    public boolean checkControllerShared() {
-        BlockPos pos = getPos();
-        World world = getWorld();
-        if (world.getTileEntity(pos.up(2)) instanceof EPartController<?> partController) {
-            if (partController.getControllerBlock() == getControllerBlock()) {
-                return true;
-            }
+    public final void tickECO() {
+        if (!formed() || checkControllerShared()) {
+            disassemble();
+            return;
         }
-        if (world.getTileEntity(pos.down(2)) instanceof EPartController<?> partController) {
-            return partController.getControllerBlock() == getControllerBlock();
+        if (!assembled) structureUpdated();
+        if (assembled) onSyncTick();
+    }
+
+    public boolean checkControllerShared() {
+        for (int offset : new int[]{-2, 2}) {
+            var neighbor = pos.add(0, offset, 0);
+            if (world.isBlockLoaded(neighbor) && world.getTileEntity(neighbor) instanceof EPartController<?> controller
+                && controller.getControllerBlock() == getControllerBlock()) return true;
         }
         return false;
     }
 
     protected abstract boolean onSyncTick();
 
-    protected void onAsyncTick() {
-    }
-
-    @Override
     protected void updateComponents() {
-        super.updateComponents();
         var previous = new ObjectOpenHashSet<P>();
         parts.forEachPart(previous::add);
-        var added = new ObjectArrayList<P>();
         clearParts();
-        this.foundPattern.getTileBlocksArray().forEach((relativePos, info) -> {
-            BlockPos realPos = getPos().add(relativePos);
-            if (!this.getWorld().isBlockLoaded(realPos)) {
-                return;
+        for (var position : acceptedMatch.allBlocks()) {
+            if (!world.isBlockLoaded(position)) continue;
+            if (!(world.getTileEntity(position) instanceof AbstractEPart<?> candidate) || !acceptsPart(candidate)) continue;
+            @SuppressWarnings("unchecked") P part = (P) candidate;
+            if (part.getController() != null && part.getController() != this) {
+                part.getController().disassemble();
             }
-            TileEntity te = this.getWorld().getTileEntity(realPos);
-            if (!(te instanceof AbstractEPart<?>)) {
-                return;
-            }
-            try {
-                P part = (P) te;
-                part.setController(this);
-                parts.addPart(part);
-                if (!previous.remove(part) && assembled) added.add(part);
-                onAddPart(part);
-            } catch (ClassCastException e) {
-                NovaEngineeringCore.log.error("Invalid EPart found at {} !", realPos);
-                NovaEngineeringCore.log.error(e);
-            }
-        });
-        for (var removed : previous) {
-            if (assembled) removed.onDisassembled();
-            removed.setController(null);
+            part.setController(this);
+            parts.addPart(part);
+            onAddPart(part);
+            if (!previous.remove(part) && assembled) part.onAssembled();
         }
-        added.forEach(EPart::onAssembled);
+        for (var removed : previous) {
+            removed.setController(null);
+            if (assembled) removed.onDisassembled();
+        }
     }
+
+    protected abstract boolean acceptsPart(AbstractEPart<?> part);
 
     protected abstract void onAddPart(P part);
 
-    @Override
-    protected boolean canCheckStructure() {
-        if (lastStructureCheckTick == -1 || (isStructureFormed() && !assembled)) {
-            return true;
-        }
-        if (ticksExisted % 40 == 0) {
-            return true;
-        }
-        if (isStructureFormed()) {
-            BlockPos pos = getPos();
-            Vec3i min = foundPattern.getMin();
-            Vec3i max = foundPattern.getMax();
-            return MMWorldEventListener.INSTANCE.isAreaChanged(getWorld(), pos.add(min), pos.add(max));
-        }
-        return ticksExisted % Math.min(structureCheckDelay + this.structureCheckCounter * 5, maxStructureCheckDelay) == 0;
-    }
+    protected abstract Class<? extends Block> getControllerBlock();
 
-    protected boolean assemble() {
-        if (assembled) {
-            return true;
-        }
-        if (checkControllerShared()) {
-            disassemble();
-            return false;
-        }
-        assembled = true;
-        parts.assemble(this);
-        return true;
-    }
-
-    protected void disassemble() {
-        if (!assembled) {
-            return;
-        }
+    public void disassemble() {
         assembled = false;
         parts.disassemble();
+        clearParts();
+        acceptedMatch = null;
     }
 
     protected void clearParts() {
         parts.clear();
+    }
+
+    public int extensionLength() {
+        if (acceptedMatch == null) return 0;
+        return acceptedMatch.children().stream().filter(match -> match.structure().id().getPath().endsWith("/extension"))
+            .mapToInt(StructureMatch::repetitions).findFirst().orElse(0);
     }
 
     public EPartMap<P> getParts() {
@@ -143,67 +122,53 @@ public abstract class EPartController<P extends EPart<?>> extends TileCustomCont
         return assembled;
     }
 
-    @Override
-    protected void checkRotation() {
-        if (controllerRotation != null) {
-            return;
-        }
-        IBlockState state = getWorld().getBlockState(getPos());
-        if (getControllerBlock().isInstance(state.getBlock())) {
-            controllerRotation = state.getValue(FacingProp.HORIZONTALS);
-        } else {
-            NovaEngineeringCore.log.warn("Invalid EPartController block at {} !", getPos());
-            controllerRotation = EnumFacing.NORTH;
-        }
+    public boolean isStructureFormed() {
+        return formed();
     }
 
-    protected abstract Class<? extends Block> getControllerBlock();
+    public void markNoUpdateSync() {
+        markDirty();
+    }
 
-    @Override
-    public void validate() {
-        tileEntityInvalid = false;
-        loaded = true;
+    public void markChunkDirty() {
+        markDirty();
     }
 
     @Override
-    public void invalidate() {
-        tileEntityInvalid = true;
-        loaded = false;
-        foundComponents.forEach(
-            (k, v) -> v.forEach((te, component) ->
-                MachineComponentManager.INSTANCE.removeOwner(te, this)
-            )
-        );
+    protected void setRemoved() {
         disassemble();
+        super.setRemoved();
     }
 
     @Override
-    public void onLoad() {
-        lastStructureCheckTick = -1;
-        loaded = true;
-    }
-
-    @Override
-    public void onChunkUnload() {
-        super.onChunkUnload();
+    protected void onChunkUnloaded() {
         disassemble();
+        super.onChunkUnloaded();
     }
 
     @Override
-    public boolean isWorking() {
-        return assembled;
-    }
-
-    @Override
-    public void updateContainingBlockInfo() {
-        super.updateContainingBlockInfo();
-        if (FMLCommonHandler.instance().getEffectiveSide().isClient() && world != null) {
-            final IBlockState state = world.getBlockState(pos);
-            final IBlockState actual = state.getActualState(world, pos);
-            if (state != actual) {
-                world.setBlockState(pos, actual);
-            }
+    public void loadTag(NBTTagCompound tag) {
+        disassemble();
+        if (!tag.hasKey("Machine")) {
+            var legacy = new ResourceLocation(tag.getString("parentMachine"));
+            var type = ECOMachines.type(legacy.getPath());
+            tag = tag.copy();
+            tag.setTag("Machine", new ControllerData(type.id(),
+                BlockOrientation.get(EnumFacing.byHorizontalIndex(tag.getByte("rotation")), EnumFacing.UP), null).encode());
         }
+        super.loadTag(tag);
+        readCustomNBT(tag);
     }
 
+    @Override
+    public void saveAdditional(NBTTagCompound tag) {
+        super.saveAdditional(tag);
+        writeCustomNBT(tag);
+    }
+
+    protected void readCustomNBT(NBTTagCompound tag) {
+    }
+
+    protected void writeCustomNBT(NBTTagCompound tag) {
+    }
 }

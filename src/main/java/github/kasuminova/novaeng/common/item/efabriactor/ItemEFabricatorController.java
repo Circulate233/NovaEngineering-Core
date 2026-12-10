@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.common.item.efabriactor;
 
-import hellfirepvp.modularmachinery.common.block.BlockController;
-import hellfirepvp.modularmachinery.common.item.ItemBlockController;
+import ae2.block.AEBaseBlockItem;
+import github.kasuminova.novaeng.common.block.ecotech.efabricator.BlockEFabricatorController;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.client.util.ITooltipFlag;
 import net.minecraft.item.ItemStack;
@@ -12,17 +12,17 @@ import org.jetbrains.annotations.Nullable;
 import javax.annotation.Nonnull;
 import java.util.List;
 
-public class ItemEFabricatorController extends ItemBlockController {
+public class ItemEFabricatorController extends AEBaseBlockItem {
 
-    public ItemEFabricatorController(final BlockController ctrlBlock) {
+    public ItemEFabricatorController(final BlockEFabricatorController ctrlBlock) {
         super(ctrlBlock);
     }
 
     @Override
-    public void addInformation(final @NotNull ItemStack stack, @Nullable final World worldIn, final List<String> tooltip, final @NotNull ITooltipFlag flagIn) {
+    public void addCheckedInformation(final @NotNull ItemStack stack, @Nullable final World worldIn, final List<String> tooltip, final @NotNull ITooltipFlag flagIn) {
         tooltip.add(I18n.format("novaeng.extendable_fabricator_subsystem.info.0"));
         tooltip.add(I18n.format("novaeng.extendable_fabricator_subsystem.info.1"));
-        super.addInformation(stack, worldIn, tooltip, flagIn);
+        super.addCheckedInformation(stack, worldIn, tooltip, flagIn);
     }
 
     @Nonnull

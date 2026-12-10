@@ -1,6 +1,6 @@
 package github.kasuminova.novaeng.common.tile.ecotech.ecalculator;
 
-import github.kasuminova.mmce.common.util.Sides;
+import net.minecraftforge.fml.common.FMLCommonHandler;
 import github.kasuminova.novaeng.common.ecalculator.ECPUCluster;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.nbt.NBTTagCompound;
@@ -168,7 +168,7 @@ public class ECalculatorThreadCore extends ECalculatorPart {
         compound.setByte("maxClusterCountHyperThread", (byte) maxHyperThreads);
         compound.setByte("threads", (byte) this.cpus.size());
 
-        if (Sides.isRunningOnClient() || (Sides.isRunningOnServer() && WRITE_CPU_NBT.get())) {
+        if (FMLCommonHandler.instance().getEffectiveSide().isClient() || (FMLCommonHandler.instance().getEffectiveSide().isServer() && WRITE_CPU_NBT.get())) {
             writeCPUNBT(compound);
         }
     }

@@ -5,7 +5,7 @@ import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 
-import java.util.Collections;
+import it.unimi.dsi.fastutil.objects.ObjectLists;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Consumer;
@@ -23,7 +23,7 @@ public class EPartMap<P extends EPart<?>> {
     }
 
     public <R extends P> List<R> getParts(final Class<R> partClass) {
-        return (List<R>) parts.getOrDefault(partClass, Collections.emptyList());
+        return (List<R>) parts.getOrDefault(partClass, ObjectLists.emptyList());
     }
 
     public void forEachPart(final Consumer<P> consumer) {
@@ -47,8 +47,8 @@ public class EPartMap<P extends EPart<?>> {
         int size = members.size();
         Object[] arrays = members.elements();
         for (int i = 0; i < size; i++) {
-            ((P) arrays[i]).onDisassembled();
             ((P) arrays[i]).setController(null);
+            ((P) arrays[i]).onDisassembled();
         }
         clear();
     }

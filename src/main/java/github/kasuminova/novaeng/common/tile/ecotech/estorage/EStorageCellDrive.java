@@ -154,11 +154,6 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
         driveInv.setItemDirect(0, new ItemStack(tag.getCompoundTag("matrix")));
         writing = tag.getBoolean("writing");
         displayedCapacity = DriveStorageCapacity.values()[tag.getByte("displayCapacity")];
-    }
-
-    @Override
-    public void readNetNBT(NBTTagCompound tag) {
-        super.readNetNBT(tag);
         updateContainingBlockInfo();
     }
 
