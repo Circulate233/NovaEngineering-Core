@@ -192,7 +192,7 @@ dependencies {
             config = project.file('accesstransformers/ender-utilities.cfg')
         }
     }
-    modImplementation("curse.maven:actinium-1-12-2-optimization-1650442:9871109")
+    modCompileOnly("curse.maven:actinium-1-12-2-optimization-1650442:9871109")
     modImplementation("curse.maven:chisel-235279:2915375")
     modImplementation 'curse.maven:environmental-materials-278825:2691535'
     modImplementation 'curse.maven:progressive-bosses-289466:2821822'
