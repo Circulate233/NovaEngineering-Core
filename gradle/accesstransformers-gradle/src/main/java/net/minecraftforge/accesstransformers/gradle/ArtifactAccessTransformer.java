@@ -4,6 +4,7 @@
  */
 package net.minecraftforge.accesstransformers.gradle;
 
+import github.kasuminova.novaeng.gradle.UnsignedJar;
 import net.minecraftforge.accesstransformers.gradle.shadow.net.minecraftforge.util.hash.HashStore;
 import org.gradle.api.Action;
 import org.gradle.api.Project;
@@ -166,8 +167,11 @@ public abstract class ArtifactAccessTransformer implements TransformAction<Artif
             }
 
             LOGGER.info("Access transformer completed. Output jar: {}", outJar.getAbsolutePath());
-            cache.add("outJar", outJar).save();
         }
+
+        // AT changes signed class bytes. Also clean outputs restored from the older local cache.
+        UnsignedJar.strip(outJar.toPath());
+        cache.add("outJar", outJar).save();
 
         var output = outputs.file(outJarName).toPath();
         try {
