@@ -65,7 +65,7 @@ class HeiIndexMemoryTest {
         final Object2ObjectOpenHashMap<Object, Map<?, ?>> rows = new Object2ObjectOpenHashMap<>(128);
         final Reference2ObjectOpenHashMap<Object, Object> identityRow = new Reference2ObjectOpenHashMap<>(128);
         final String firstKey = "equal";
-        final String secondKey = "equal";
+        final String secondKey = new String(firstKey);
         final ObjectArrayList<Object> list = new ObjectArrayList<>(128);
         final Object value = new Object();
         list.add(value);
@@ -132,7 +132,7 @@ class HeiIndexMemoryTest {
                 case 2 -> assertEquals(baseline.remove(key, value), optimized.remove(key, value));
                 case 3 -> assertEquals(baseline.computeIfAbsent(key, ignored -> value),
                     optimized.computeIfAbsent(key, ignored -> value));
-                case 4 -> assertEquals(baseline.remove(key), keysView.remove(key));
+                case 4 -> assertEquals(baseline.keySet().remove(key), keysView.remove(key));
                 case 5 -> {
                     final var entry = new AbstractMap.SimpleEntry<>(key, value);
                     assertEquals(baseline.entrySet().remove(entry), entriesView.remove(entry));

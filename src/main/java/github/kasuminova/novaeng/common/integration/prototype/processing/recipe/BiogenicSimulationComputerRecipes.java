@@ -70,9 +70,6 @@ public final class BiogenicSimulationComputerRecipes {
     private static final String TEXT = "novaeng.biogenic_simulation_computer.";
     private static final ResourceLocation ENERGY = id("biogenic_simulation_computer/energy");
     private static final ResourceLocation COMPUTATION = id("biogenic_simulation_computer/network");
-    public static final ComponentType<MachineInstance, MachineRecipeRequirements> NETWORK =
-        new ComponentType<>(COMPUTATION, _ -> _ -> NETWORK_REQUIREMENTS, ObjectLists.emptyList(),
-            ObjectSets.singleton(MachineNetworkDevice.DEFAULT));
     private static final int SIMULATION_TICKS = 60;
     private static final int INITIAL_TICKS = 3_600;
     private static final long SIMULATION_ENERGY = 1_000_000L;
@@ -147,6 +144,9 @@ public final class BiogenicSimulationComputerRecipes {
     private static final RecipeRequirement<NetworkRecipeWork.Binding> COMPUTATION_REQUIREMENT =
         BATCH_COMPUTATION.requirement(COMPUTATION, binding(NetworkWorkRequirements.EMPTY));
     private static final ObjectList<RecipeRequirement<?>> NETWORK_REQUIREMENTS = ObjectList.of(COMPUTATION_REQUIREMENT);
+    public static final ComponentType<MachineInstance, MachineRecipeRequirements> NETWORK =
+        new ComponentType<>(COMPUTATION, _ -> _ -> NETWORK_REQUIREMENTS, ObjectLists.emptyList(),
+            ObjectSets.singleton(MachineNetworkDevice.DEFAULT));
 
     private BiogenicSimulationComputerRecipes() {
     }

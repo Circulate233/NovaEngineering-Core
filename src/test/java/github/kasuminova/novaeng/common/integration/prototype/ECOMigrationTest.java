@@ -7,7 +7,7 @@ import ae2.api.stacks.AEKeyType;
 import com.circulation.prototype_eng.api.machine.MachineRuntimeRegistrationEvent;
 import com.circulation.prototype_eng.api.machine.MachineTypeRegistrationEvent;
 import com.circulation.prototype_eng.api.machine.MachineTypeRegistry;
-import com.circulation.prototype_eng.api.scheduler.ExecutionMode;
+import com.circulation.prototype_eng.api.scheduler.ControllerExecutionPolicy;
 import com.circulation.prototype_eng.api.storage.HatchMode;
 import com.circulation.prototype_eng.api.storage.HatchTier;
 import com.circulation.prototype_eng.api.structure.MachineStructure;
@@ -52,6 +52,7 @@ import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageEnergyCell
 import github.kasuminova.novaeng.common.util.MachineCoolants;
 import github.kasuminova.novaeng.testutil.AETestEnvironment;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.Reference2LongMaps;
 import net.minecraft.block.Block;
@@ -105,7 +106,8 @@ class ECOMigrationTest {
         var predicates = new StructurePredicateRegistry();
         BuiltinStructurePredicates.register(predicates);
         predicates.freeze();
-        structures = StructureJsonLoader.readDirectory(Path.of("src/main/resources/assets/novaeng_core/prototype_eng/structures/eco"))
+        structures = StructureJsonLoader.readDirectory(Path.of(System.getProperty("novaeng.test.projectDir"))
+                                        .resolve("src/main/resources/assets/novaeng_core/prototype_eng/structures/eco"))
                                         .resolve(new StructureCatalog(ObjectLists.emptyList()), predicates, new ForgeStructureBlocks());
     }
 
@@ -169,7 +171,8 @@ class ECOMigrationTest {
             assertSame(type, block.type());
             assertEquals(type.id(), block.getRegistryName());
             assertEquals(type.id(), type.controllerModel());
-            assertEquals(ExecutionMode.MAIN_THREAD, type.executionMode());
+            assertEquals(type.id().getPath().contains("fabricator")
+                ? ControllerExecutionPolicy.FULL_ASYNC : ControllerExecutionPolicy.SYNCHRONOUS, type.executionPolicy());
             for (var facing : EnumFacing.HORIZONTALS) {
                 var orientation = BlockOrientation.get(facing, EnumFacing.UP);
                 var state = block.state(block.getDefaultState(), orientation);
@@ -212,22 +215,33 @@ class ECOMigrationTest {
         var water = AEFluidKey.of(FluidRegistry.WATER);
         var lava = AEFluidKey.of(FluidRegistry.LAVA);
         var coolant = new MachineCoolants.Coolant(new FluidStack(FluidRegistry.WATER, 1),
-            new FluidStack(FluidRegistry.LAVA, 320), 190);
-        var input = fluids(1000);
-        var output = fluids(640);
-        input.insert(water, 10, Actionable.MODULATE);
-        assertEquals(380, ECOCooling.consume(input, output, coolant, 1000));
-        assertEquals(8, input.amount(water));
-        assertEquals(640, output.amount(lava));
-        assertEquals(0, ECOCooling.consume(input, output, coolant, 1000));
-        assertEquals(8, input.amount(water));
-        output.extract(lava, 640, Actionable.MODULATE);
-        assertEquals(190, ECOCooling.consume(input, output, coolant, 1));
-        assertEquals(7, input.amount(water));
-        assertEquals(320, output.amount(lava));
-        var consumed = new MachineCoolants.Coolant(new FluidStack(FluidRegistry.WATER, 1), null, 240);
-        assertEquals(480, ECOCooling.consume(input, null, consumed, 241));
-        assertEquals(5, input.amount(water));
+            new FluidStack(FluidRegistry.LAVA, 320), 190, water, lava);
+        var coolants = MachineCoolants.INSTANCE.getCoolants();
+        var previous = new ObjectArrayList<>(coolants);
+        try {
+            coolants.clear();
+            coolants.add(coolant);
+            var input = fluids(1000);
+            var output = fluids(640);
+            input.insert(water, 10, Actionable.MODULATE);
+            assertEquals(380, ECOCooling.consume(input, ObjectLists.singleton(output), 1000));
+            assertEquals(8, input.amount(water));
+            assertEquals(640, output.amount(lava));
+            assertEquals(0, ECOCooling.consume(input, ObjectLists.singleton(output), 1000));
+            assertEquals(8, input.amount(water));
+            output.extract(lava, 640, Actionable.MODULATE);
+            assertEquals(190, ECOCooling.consume(input, ObjectLists.singleton(output), 1));
+            assertEquals(7, input.amount(water));
+            assertEquals(320, output.amount(lava));
+            var consumed = new MachineCoolants.Coolant(new FluidStack(FluidRegistry.WATER, 1), null, 240, water, null);
+            coolants.clear();
+            coolants.add(consumed);
+            assertEquals(480, ECOCooling.consume(input, ObjectLists.emptyList(), 241));
+            assertEquals(5, input.amount(water));
+        } finally {
+            coolants.clear();
+            coolants.addAll(previous);
+        }
     }
 
     @Test
