@@ -7,7 +7,9 @@ import net.minecraft.client.renderer.block.model.IBakedModel;
 import java.util.Arrays;
 import java.util.Map;
 
-/** Ordered identity key; selector order affects 1.12.2 random seeds and first-model metadata. */
+/**
+ * Ordered identity key; selector order affects 1.12.2 random seeds and first-model metadata.
+ */
 final class MultipartModelKey {
     private static final ThreadLocal<MultipartModelKey> LOOKUP = ThreadLocal.withInitial(MultipartModelKey::new);
     private Object[] predicates;

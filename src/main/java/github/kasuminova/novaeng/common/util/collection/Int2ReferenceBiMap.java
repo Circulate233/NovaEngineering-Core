@@ -1,12 +1,11 @@
 package github.kasuminova.novaeng.common.util.collection;
 
 import com.google.common.collect.BiMap;
-import org.jetbrains.annotations.NotNull;
-
 import it.unimi.dsi.fastutil.ints.Int2ReferenceMap;
 import it.unimi.dsi.fastutil.ints.IntSet;
 import it.unimi.dsi.fastutil.objects.ObjectSet;
 import it.unimi.dsi.fastutil.objects.ReferenceSet;
+import org.jetbrains.annotations.NotNull;
 
 @SuppressWarnings("unused")
 public interface Int2ReferenceBiMap<V> extends BiMap<Integer, V> {

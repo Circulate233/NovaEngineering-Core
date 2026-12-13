@@ -16,7 +16,9 @@ public interface GameRuleBooleanFastPath {
     @Nullable
     Result match(String value);
 
-    /** Exact field values produced before vanilla's failed integer and double parses. */
+    /**
+     * Exact field values produced before vanilla's failed integer and double parses.
+     */
     record Result(boolean booleanValue, int integerValue) {
     }
 }

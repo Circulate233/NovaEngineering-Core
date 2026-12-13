@@ -8,7 +8,10 @@ import org.junit.jupiter.api.Test;
 
 import java.lang.reflect.Field;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class ForgelinProxyTest {
     public static Object proxy;
@@ -43,7 +46,8 @@ public class ForgelinProxyTest {
     void customAdapterStillOwnsProxyAssignment() throws Exception {
         final boolean[] called = {false};
         final KotlinAdapter custom = new KotlinAdapter() {
-            @Override public void setProxy(Field field, Class<?> target, Object value) {
+            @Override
+            public void setProxy(Field field, Class<?> target, Object value) {
                 called[0] = true;
             }
         };

@@ -33,7 +33,9 @@ public final class ChunkNbtRetention {
     private final WeakReference<NBTTagCompound> original;
     private final int encodedLength;
     private NBTTagCompound retained;
-    /** Deferred in-memory section data; this is deliberately not an NBT tag. */
+    /**
+     * Deferred in-memory section data; this is deliberately not an NBT tag.
+     */
     private byte[] encoded;
 
     private ChunkNbtRetention(final NBTTagCompound original, final NBTTagCompound retained,

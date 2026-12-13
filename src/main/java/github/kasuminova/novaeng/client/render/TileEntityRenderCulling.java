@@ -164,12 +164,12 @@ public final class TileEntityRenderCulling {
     }
 
     private static final class Pass {
+        private final ObjectArrayList<Approval> approvals = new ObjectArrayList<>(2);
         private ICamera camera;
         private World world;
         private TileEntity approvedTile;
         private TileEntity preparedRendererTile;
         private TileEntitySpecialRenderer<TileEntity> preparedRenderer;
-        private final ObjectArrayList<Approval> approvals = new ObjectArrayList<>(2);
         private int approvalDepth;
         private double x;
         private double y;

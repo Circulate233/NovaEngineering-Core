@@ -1,7 +1,86 @@
 {
-  "parent": "modularmachinery:block/blockmodel_overlay_all",
+  "parent": "minecraft:block/block",
   "textures": {
-    "bg_all": "contenttweaker:blocks/extrememachineblock",
-    "ov_all": "circulation_networks:item/endercore_crystal"
-  }
+    "bg_all": "novaeng_core:blocks/extrememachineblock",
+    "ov_all": "circulation_networks:item/endercore_crystal",
+    "particle": "#bg_all"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bg_all",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#bg_all",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#bg_all",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#bg_all",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#bg_all",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#bg_all",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#ov_all",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#ov_all",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#ov_all",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#ov_all",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#ov_all",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#ov_all",
+          "cullface": "east"
+        }
+      }
+    }
+  ]
 }

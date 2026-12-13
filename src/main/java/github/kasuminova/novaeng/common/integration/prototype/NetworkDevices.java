@@ -2,11 +2,11 @@ package github.kasuminova.novaeng.common.integration.prototype;
 
 import ae2.api.stacks.AEFluidKey;
 import ae2.api.stacks.GenericStack;
+import com.circulation.prototype_eng.api.component.ComponentType;
 import com.circulation.prototype_eng.api.machine.ComputerController;
 import com.circulation.prototype_eng.api.machine.DataCenterController;
-import com.circulation.prototype_eng.api.machine.MachineRuntimeRegistrationEvent;
-import com.circulation.prototype_eng.api.component.ComponentType;
 import com.circulation.prototype_eng.api.machine.MachineInstance;
+import com.circulation.prototype_eng.api.machine.MachineRuntimeRegistrationEvent;
 import com.circulation.prototype_eng.api.machine.MachineType;
 import com.circulation.prototype_eng.api.machine.MachineTypeRegistrationEvent;
 import com.circulation.prototype_eng.api.machine.NetworkCenterController;
@@ -22,29 +22,23 @@ import com.circulation.prototype_eng.api.network.resource.NetworkComputerCompone
 import com.circulation.prototype_eng.api.research.ResearchRegistry;
 import com.circulation.prototype_eng.api.research.station.ResearchStation;
 import com.circulation.prototype_eng.api.structure.StructureMatch;
+import crazypants.enderio.base.init.ModObject;
 import github.kasuminova.novaeng.novaeng_core.Tags;
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.Reference2DoubleMaps;
-import net.minecraft.client.renderer.block.model.ModelResourceLocation;
 import net.minecraft.client.resources.I18n;
-import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.client.event.ModelRegistryEvent;
-import net.minecraftforge.client.model.ModelLoader;
-import net.minecraftforge.event.RegistryEvent;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
+import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
-import net.minecraftforge.fml.common.registry.ForgeRegistries;
 import net.minecraftforge.fml.relauncher.Side;
-
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
-import it.unimi.dsi.fastutil.objects.ObjectLists;
 
 import java.util.List;
 import java.util.Locale;
-import java.util.Objects;
 
 import static github.kasuminova.novaeng.common.integration.prototype.NovaNetworkResources.COMPUTE;
 import static github.kasuminova.novaeng.common.integration.prototype.NovaNetworkResources.COOLING;
@@ -58,101 +52,77 @@ public final class NetworkDevices {
     private static final long[] COMPUTER_ENERGY = {1_000, 100_000, 1_000_000, 5_000_000};
     private static final double[] COMPUTE_LIMITS = {20, 2_000, 24_000, 80_000};
     private static final long[] STATION_ENERGY = {10_000, 2_000_000, 25_000_000};
-    private static final List<Module> MODULES = ObjectArrayList.of(
-        new Module("hypernet_cpu_t1", false, 1, 20_000),
-        new Module("hypernet_cpu_t2", false, 5, 90_000),
-        new Module("hypernet_cpu_t3", false, 60, 200_000),
-        new Module("hypernet_cpu_t4", false, 675, 7_000_000),
-        new Module("hypernet_gpu_t1", false, 25, 300_000),
-        new Module("hypernet_gpu_t2", false, 375, 1_000_000),
-        new Module("hypernet_gpu_t3", false, 5_000, 70_000_000),
-        new Module("hypernet_gpu_max", false, 800_000, 1_500_000_000),
-        new Module("hypernet_ram_t1", true, 2, 2_000),
-        new Module("hypernet_ram_t2", true, 10, 20_000),
-        new Module("hypernet_ram_t3", true, 125, 150_000),
-        new Module("hypernet_ram_t4", true, 1_250, 1_000_000),
-        new Module("hypernet_ram_t5", true, 12_500, 15_000_000),
-        new Module("hypernet_ram_max", true, 800_000, 15_000_000_000L)
-    );
     private static final ComponentType<MachineInstance, MachineDataCenterStorage> DATABASE =
         MachineDataCenterStorage.component(id("database_t1/storage"), 1, 30, ResearchRegistry.INSTANCE);
+    private static List<ComputerRecipe> coolingRecipes;
 
     private NetworkDevices() {
     }
 
     @SubscribeEvent
-    public static void items(RegistryEvent.Register<Item> event) {
-        for (Module module : MODULES) {
-            event.getRegistry().register(new NetworkComponentItem(module.name, module.memory, module.capacity, module.energy,
-                module.name.endsWith("_max")));
-        }
-    }
-
-    @SubscribeEvent
     public static void components(NetworkComputerComponentRegistrationEvent event) {
-        Item item = Objects.requireNonNull(ForgeRegistries.ITEMS.getValue(new ResourceLocation("enderio", "item_material")), "EnderIO materials");
         var definition = NetworkComponentItem.definition(false, 20, 50_000);
-        event.registry().register(new ItemStack(item, 1, 42), (_, _) -> definition);
+        event.registry().register(new ItemStack(ModObject.itemMaterial.getItem(), 1, 42), (_, _) -> definition);
     }
 
     @SubscribeEvent
     public static void machines(MachineTypeRegistrationEvent event) {
         for (int tier = 1; tier <= 3; tier++) {
+            int index = tier - 1;
             String center = "computation_center_t" + tier;
-            event.registry().register(builder(center).component(NetworkCenter.DEVICE).build());
-            String station = "research_station_t" + tier;
-            event.registry().register(builder(station).component(ResearchStation.DEVICE).build());
-        }
-        for (int tier = 1; tier <= 4; tier++) {
-            int index = tier - 1;
-            event.registry().register(builder("data_processor_t" + tier).component(ComputerController.COMPONENTS)
-                .component(ComputerController.DEVICE).networkEvent(value -> computerSupply(value, index)).build());
-        }
-        event.registry().register(builder("database_t1").component(DATABASE).component(DataCenter.DEVICE).build());
-    }
-
-    private static MachineType.Builder builder(String name) {
-        return MachineType.builder(id(name), text("machine.novaeng_core." + name), id(name + "/shape")).component(MachineOwnership.TYPE);
-    }
-
-    @SubscribeEvent
-    public static void runtime(MachineRuntimeRegistrationEvent event) {
-        for (int tier = 1; tier <= 3; tier++) {
-            int index = tier - 1;
-            event.assembly(assembly(event, "computation_center_t" + tier)
+            event.registry().register(builder(center)
                 .instanceFactory(type -> new NetworkCenterController(type, index + 1, CENTER_CONNECTIONS[index], CENTER_ENERGY[index]))
                 .recreated(NetworkCenter.DEVICE).build());
-            event.assembly(assembly(event, "research_station_t" + tier)
+            String station = "research_station_t" + tier;
+            event.registry().register(builder(station)
                 .instanceFactory(type -> new ResearchStationController(type, index + 1,
                     ResearchProjects.stationRates(index + 1), STATION_ENERGY[index]))
                 .recreated(ResearchStation.DEVICE).build());
         }
-        List<ComputerRecipe> cooling = coolingRecipes();
         for (int tier = 1; tier <= 4; tier++) {
-            double limit = computeLimit(tier - 1, tier == 4 ? 10 : 1);
-            event.assembly(assembly(event, "data_processor_t" + tier)
-                .instanceFactory(type -> new NetworkComputerController(type, Reference2DoubleMaps.singleton(COMPUTE, limit), cooling))
-                .computerRecipes(cooling).recreated(ComputerController.COMPONENTS, ComputerController.DEVICE).build());
+            int index = tier - 1;
+            double limit = computeLimit(index, tier == 4 ? 10 : 1);
+            event.registry().register(builder("data_processor_t" + tier)
+                .instanceFactory(type -> new NetworkComputerController(type, Reference2DoubleMaps.singleton(COMPUTE, limit), coolingRecipes()))
+                .recreated(ComputerController.COMPONENTS).recreated(ComputerController.DEVICE)
+                .networkEvent(value -> computerSupply(value, index)).build());
         }
-        event.assembly(assembly(event, "database_t1").instanceFactory(type -> new DataCenterController(type, DATABASE))
+        event.registry().register(builder("database_t1")
+            .instanceFactory(type -> new DataCenterController(type, DATABASE))
             .component(DATABASE, MachineDataCenterStorage.CODEC).recreated(DataCenter.DEVICE).build());
     }
 
-    private static MachineAssembly.Builder assembly(MachineRuntimeRegistrationEvent event, String name) {
-        event.structure(NetworkStructures.load(name));
-        return MachineAssembly.builder(Objects.requireNonNull(event.registry().get(id(name))), "pe-network-v1");
+    private static MachineType.Builder builder(String name) {
+        return MachineType.builder(id(name), text("machine.novaeng_core." + name), id(name + "/shape"))
+                          .saveRevision("pe-network-v1").component(MachineOwnership.TYPE);
+    }
+
+    @SubscribeEvent
+    public static void runtime(MachineRuntimeRegistrationEvent event) {
+        List<ComputerRecipe> cooling = coolingRecipes();
+        for (int tier = 1; tier <= 4; tier++) {
+            var type = event.registry().get(id("data_processor_t" + tier));
+            event.assembly(MachineAssembly.builder(type, type.saveRevision()).computerRecipes(cooling).build());
+        }
     }
 
     static List<ComputerRecipe> coolingRecipes() {
-        return ObjectArrayList.of(cooling("ice", 100, 3_000),
-            cooling("liquid_nitrogen", 8, 3_000),
-            cooling("cryotheum", 7, 3_000));
+        if (coolingRecipes == null) {
+            coolingRecipes = new ObjectArrayList<>(3);
+            addCooling("ice", 100);
+            addCooling("liquid_nitrogen", 8);
+            addCooling("cryotheum", 7);
+        }
+        return coolingRecipes;
     }
 
-    private static ComputerRecipe cooling(String fluid, int amount, int cooling) {
-        return new ComputerRecipe(id("computer_cooling/" + fluid),
-            ObjectLists.singleton(new GenericStack(AEFluidKey.of(Objects.requireNonNull(FluidRegistry.getFluid(fluid), fluid)), amount)),
-            Reference2DoubleMaps.singleton(COOLING, cooling));
+    private static void addCooling(String name, int amount) {
+        Fluid fluid = FluidRegistry.getFluid(name);
+        if (fluid != null) {
+            coolingRecipes.add(new ComputerRecipe(id("computer_cooling/" + name),
+                ObjectLists.singleton(new GenericStack(AEFluidKey.of(fluid), amount)),
+                Reference2DoubleMaps.singleton(COOLING, 3_000)));
+        }
     }
 
     static double computeLimit(int tier, int sections) {
@@ -164,11 +134,13 @@ public final class NetworkDevices {
 
     private static void computerSupply(NetworkDeviceEvent event, int tier) {
         var computer = (ComputerController) event.machine();
-        int sections = tier == 3 ? matrixSize(computer.lifecycle().structureMatch()) : 1;
+        var lifecycle = computer.lifecycle();
+        int sections = tier == 3 ? matrixSize(lifecycle == null ? null : lifecycle.structureMatch()) : 1;
         var values = event.values();
         values.resources.computeDoubleIfPresent(COMPUTE, (_, amount) -> Math.min(amount, computeLimit(tier, sections)));
         long componentEnergy = computer.installedInventory().energyPerTick();
-        if (componentEnergy > 0) values.energyMultiplier *= 1 + (double) COMPUTER_ENERGY[tier] * sections / componentEnergy;
+        if (componentEnergy > 0)
+            values.energyMultiplier *= 1 + (double) COMPUTER_ENERGY[tier] * sections / componentEnergy;
     }
 
     private static int matrixSize(StructureMatch match) {
@@ -181,9 +153,6 @@ public final class NetworkDevices {
             }
         }
         throw new IllegalStateException("Matrix computer has no matched matrix sections");
-    }
-
-    private record Module(String name, boolean memory, double capacity, long energy) {
     }
 
     @Mod.EventBusSubscriber(modid = Tags.MOD_ID, value = Side.CLIENT)
@@ -199,7 +168,7 @@ public final class NetworkDevices {
                 return;
             }
             List<String> lines = event.getToolTip();
-            if (key.equals(new ResourceLocation("enderio", "item_material")) && stack.getMetadata() == 42) {
+            if (stack.getMetadata() == 42 && stack.getItem() == ModObject.itemMaterial.getItem()) {
                 componentTooltip(lines, false, 20, 50_000);
                 return;
             }
@@ -207,11 +176,9 @@ public final class NetworkDevices {
                 return;
             }
             String name = key.getPath();
-            for (Module module : MODULES) {
-                if (name.equals(module.name)) {
-                    componentTooltip(lines, module.memory, module.capacity, module.energy);
-                    return;
-                }
+            if (stack.getItem() instanceof NetworkComponentItem component) {
+                componentTooltip(lines, component.memory(), component.capacity(), component.energy());
+                return;
             }
             for (int tier = 1; tier <= 3; tier++) {
                 if (name.equals("computation_center_t" + tier + "_controller")) {
@@ -246,7 +213,7 @@ public final class NetworkDevices {
                 line(lines, "compute_rule");
                 line(lines, "resource_cost");
                 for (ComputerRecipe recipe : coolingRecipes()) {
-                    GenericStack input = recipe.unitInputs().get(0);
+                    GenericStack input = recipe.unitInputs().getFirst();
                     line(lines, "coolant", input.what().getDisplayName().getFormattedText(), number(input.amount()),
                         number(recipe.unitResources().getDouble(COOLING)));
                 }
@@ -270,12 +237,5 @@ public final class NetworkDevices {
             lines.add(I18n.format("tooltip.novaeng_core.network." + key, values));
         }
 
-        @SubscribeEvent
-        public static void models(ModelRegistryEvent event) {
-            for (Module module : MODULES) {
-                Item item = Objects.requireNonNull(ForgeRegistries.ITEMS.getValue(id(module.name)));
-                ModelLoader.setCustomModelResourceLocation(item, 0, new ModelResourceLocation(id(module.name), "inventory"));
-            }
-        }
     }
 }

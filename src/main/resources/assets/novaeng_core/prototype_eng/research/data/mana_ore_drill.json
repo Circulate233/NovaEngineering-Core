@@ -1,0 +1,9 @@
+{
+  "title": "Mana-Powered Machinery",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:elementiumpick"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "blockBronze"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "item": "artisanworktables:worktable",
+      "data": 5
+    },
+    "D": {
+      "item": "ic2:tool_box"
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 6
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:tool_box"
+    }
+  ]
+}

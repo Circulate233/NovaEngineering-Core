@@ -1,0 +1,20 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "prototype_eng:block_casing"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:redstone_logical_port"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "prototype_eng:block_casing"
+    }
+  ]
+}

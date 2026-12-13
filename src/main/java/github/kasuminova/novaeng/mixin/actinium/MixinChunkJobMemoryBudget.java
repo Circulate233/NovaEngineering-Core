@@ -17,12 +17,19 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 
 import java.util.function.Consumer;
 
-/** Uses fields on the existing job instead of allocating a lease or wrapping its consumer. */
+/**
+ * Uses fields on the existing job instead of allocating a lease or wrapping its consumer.
+ */
 @Mixin(value = ChunkJobTyped.class, remap = false)
 public abstract class MixinChunkJobMemoryBudget {
-    @Shadow @Final @Mutable private Consumer<?> consumer;
-    @Unique private long nova$reservedBytes;
-    @Unique private boolean nova$accounted;
+    @Shadow
+    @Final
+    @Mutable
+    private Consumer<?> consumer;
+    @Unique
+    private long nova$reservedBytes;
+    @Unique
+    private boolean nova$accounted;
 
     @Redirect(method = "<init>", at = @At(value = "FIELD",
         target = "Ldhj/embeddedt/embeddium/impl/render/chunk/compile/executor/ChunkJobTyped;consumer:Ljava/util/function/Consumer;",
@@ -56,7 +63,9 @@ public abstract class MixinChunkJobMemoryBudget {
         try {
             ((Consumer<Object>) callback).accept(result);
         } catch (final Throwable failure) {
-            if (output != null) { ((BudgetOutputAccess) output).nova$releaseOutputBudget(); }
+            if (output != null) {
+                ((BudgetOutputAccess) output).nova$releaseOutputBudget();
+            }
             throw failure;
         }
     }

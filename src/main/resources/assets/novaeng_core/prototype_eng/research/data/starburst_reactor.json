@@ -1,0 +1,9 @@
+{
+  "title": "§6A New Star above the Ark",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:starburst_reactor_controller"
+  }
+}

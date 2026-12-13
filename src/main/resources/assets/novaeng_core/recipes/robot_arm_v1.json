@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "B B",
+    "  C"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:electric_motor_v1"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "stickIron"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "circuitAdvanced"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:robot_arm_v1"
+  }
+}

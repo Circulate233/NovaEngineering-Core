@@ -51,9 +51,7 @@ public class PktEStorageGUIData extends ClientboundPacket {
             return Integer.compare(o2.level().ordinal(), o1.level().ordinal());
         });
 
-        controllerGUI.setCellDataList(dataList);
-        controllerGUI.setEnergyData(energyData);
-        controllerGUI.onDataReceived();
+        controllerGUI.onDataReceived(dataList, energyData);
     }
 
     @Override

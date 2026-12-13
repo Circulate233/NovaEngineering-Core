@@ -34,9 +34,7 @@ public final class CclModelGeometryCache {
      * <p>Weak keys rather than a clear() hook, because nothing here outlives the model:
      * the value is a plain {@code int[]} that does not reference its key, so once a
      * resource reload rebuilds the models the old entries become unreachable and go
-     * away on their own. (That only works because of the missing back-reference - a
-     * cache whose value holds its own key, as the HyperNet controller caches do, keeps
-     * the key strongly reachable and has to be cleared by hand.)</p>
+     * away on their own.</p>
      *
      * <p>Also concurrent: {@code remember} and {@code replay} run on whichever thread
      * is drawing, and the previous {@code Object2ObjectOpenHashMap} was not safe for
@@ -69,7 +67,9 @@ public final class CclModelGeometryCache {
         return true;
     }
 
-    /** Records the vertices the library has just written for this model. */
+    /**
+     * Records the vertices the library has just written for this model.
+     */
     public static void remember(final Object model, final CCRenderState state) {
         if (state == null || CACHE.containsKey(model)) {
             return;

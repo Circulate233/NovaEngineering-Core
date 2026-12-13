@@ -1,15 +1,11 @@
 package github.kasuminova.novaeng.common.handler;
 
 import ae2.util.inv.AppEngCellInventory;
-import github.kasuminova.novaeng.common.container.ContainerEStorageController;
 import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
-import github.kasuminova.novaeng.common.network.NovaNetwork;
-import github.kasuminova.novaeng.common.network.PktEStorageGUIData;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageMEChannel;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
@@ -19,8 +15,6 @@ import net.minecraft.world.World;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
-import net.minecraftforge.fml.common.gameevent.TickEvent;
-import net.minecraftforge.fml.relauncher.Side;
 
 import java.util.Objects;
 
@@ -83,26 +77,4 @@ public class EStorageEventHandler {
         player.sendMessage(new TextComponentTranslation("novaeng.estorage_cell_drive.player.removed"));
         event.setCanceled(true);
     }
-
-    @SubscribeEvent
-    public void onPlayerTick(TickEvent.PlayerTickEvent event) {
-        if (event.phase != TickEvent.Phase.START || event.side == Side.CLIENT) {
-            return;
-        }
-        if (!(event.player instanceof final EntityPlayerMP player)) {
-            return;
-        }
-        if (!(player.openContainer instanceof ContainerEStorageController containerESController)) {
-            return;
-        }
-        World world = player.getEntityWorld();
-        int tickExisted = containerESController.getTickExisted();
-        containerESController.setTickExisted(tickExisted + 1);
-        if (world.getTotalWorldTime() % 20 != 0 && tickExisted > 1) {
-            return;
-        }
-        EStorageController controller = containerESController.getOwner();
-        NovaNetwork.sendToClient(player, new PktEStorageGUIData(controller));
-    }
-
 }

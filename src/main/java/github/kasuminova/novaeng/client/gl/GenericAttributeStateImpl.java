@@ -17,7 +17,9 @@ public final class GenericAttributeStateImpl implements GenericAttributeState {
     private GenericAttributeStateImpl() {
     }
 
-    /** Returns the shared facade whose actual state remains isolated per GL thread. */
+    /**
+     * Returns the shared facade whose actual state remains isolated per GL thread.
+     */
     public static GenericAttributeState instance() {
         return INSTANCE;
     }

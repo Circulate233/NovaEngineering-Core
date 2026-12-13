@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.common.performance;
 
-/** The ASCII, case-insensitive Minecraft formatting pattern, without allocating a regex matcher. */
+/**
+ * The ASCII, case-insensitive Minecraft formatting pattern, without allocating a regex matcher.
+ */
 public final class FormattingText {
     private FormattingText() {
     }

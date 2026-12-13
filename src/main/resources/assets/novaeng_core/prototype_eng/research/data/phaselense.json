@@ -1,0 +1,10 @@
+{
+  "title": "Phase Refining",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "ebwizardry:magic_crystal",
+    "meta": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "AAB",
+    "BAA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "ingotManganeseDioxide"
+    },
+    "B": {
+      "item": "nuclearcraft:ingot",
+      "data": 15
+    }
+  },
+  "result": {
+    "item": "nuclearcraft:ingot_block",
+    "data": 15
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:ingot"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:ingot_block"
+    }
+  ]
+}

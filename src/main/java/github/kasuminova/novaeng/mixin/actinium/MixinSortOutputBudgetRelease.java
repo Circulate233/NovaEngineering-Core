@@ -12,7 +12,10 @@ public abstract class MixinSortOutputBudgetRelease {
     @Redirect(method = "delete", at = @At(value = "INVOKE",
         target = "Ldhj/embeddedt/embeddium/impl/common/util/NativeBuffer;free()V"), require = 1)
     private void nova$disposeBudget(final NativeBuffer buffer) {
-        try { buffer.free(); }
-        finally { ((BudgetOutputAccess) this).nova$releaseOutputBudget(); }
+        try {
+            buffer.free();
+        } finally {
+            ((BudgetOutputAccess) this).nova$releaseOutputBudget();
+        }
     }
 }

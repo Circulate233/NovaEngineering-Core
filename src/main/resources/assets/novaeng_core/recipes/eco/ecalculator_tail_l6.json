@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "gravisuite:crafting",
+      "data": 2
+    },
+    "B": {
+      "item": "novaeng_core:industrial_circuit_v2"
+    },
+    "C": {
+      "item": "novaeng_core:electric_motor_v3"
+    },
+    "D": {
+      "item": "novaeng_core:ecalculator_tail_l4"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_tail_l6"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "gravisuite:crafting"
+    }
+  ]
+}

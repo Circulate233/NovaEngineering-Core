@@ -1,0 +1,10 @@
+{
+  "title": "Installing the HyperNet Base Environment",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "thermalfoundation:material",
+    "meta": 24
+  }
+}

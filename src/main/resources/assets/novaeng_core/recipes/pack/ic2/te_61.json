@@ -1,0 +1,64 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "DEF",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "mets:super_circuit"
+    },
+    "B": {
+      "item": "minecraft:glowstone"
+    },
+    "C": {
+      "item": "thermalfoundation:material",
+      "data": 359
+    },
+    "D": {
+      "item": "mekanism:basicblock2",
+      "data": 3,
+      "nbt": "{tier: 1}",
+      "type": "minecraft:item_nbt"
+    },
+    "E": {
+      "item": "ic2:resource",
+      "data": 13
+    },
+    "F": {
+      "item": "mekanism:basicblock2",
+      "data": 4,
+      "nbt": "{tier: 1}",
+      "type": "minecraft:item_nbt"
+    }
+  },
+  "result": {
+    "item": "ic2:te",
+    "data": 61,
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:resource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:te"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:basicblock2"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:super_circuit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "thermalfoundation:material"
+    }
+  ]
+}

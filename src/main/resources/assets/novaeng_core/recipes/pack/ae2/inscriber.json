@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "C C",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:piston"
+    },
+    "C": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "ae2:inscriber"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:inscriber"
+    }
+  ]
+}

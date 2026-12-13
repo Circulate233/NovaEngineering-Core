@@ -31,6 +31,12 @@ public abstract class MixinTextureCTMConnectToCache {
     @Unique
     private Reference2ObjectOpenHashMap<IBlockState, Object2ByteMap<IBlockState>[]> nova$connectionsByDirection;
 
+    @SuppressWarnings("unchecked")
+    @Unique
+    private static Object2ByteMap<IBlockState>[] nova$newFacingArray() {
+        return new Object2ByteMap[EnumFacing.values().length];
+    }
+
     /**
      * @author circulation
      * @reason Cache connections by source state and direction without allocating composite lookup keys.
@@ -52,7 +58,7 @@ public abstract class MixinTextureCTMConnectToCache {
     @Unique
     private Object2ByteMap<IBlockState> nova$connectionsFor(final IBlockState from, final EnumFacing dir) {
         Reference2ObjectOpenHashMap<IBlockState, Object2ByteMap<IBlockState>[]> byDirection =
-                this.nova$connectionsByDirection;
+            this.nova$connectionsByDirection;
         if (byDirection == null) {
             byDirection = new Reference2ObjectOpenHashMap<>();
             this.nova$connectionsByDirection = byDirection;
@@ -67,17 +73,11 @@ public abstract class MixinTextureCTMConnectToCache {
         return connections;
     }
 
-    @SuppressWarnings("unchecked")
-    @Unique
-    private static Object2ByteMap<IBlockState>[] nova$newFacingArray() {
-        return new Object2ByteMap[EnumFacing.values().length];
-    }
-
     @Unique
     private boolean nova$connects(final CTMLogic logic, final IBlockState from, final IBlockState to,
                                   final EnumFacing dir) {
         final BiPredicate<EnumFacing, IBlockState> checks = this.connectionChecks;
         return checks != null ? checks.test(dir, to)
-                              : CTMLogic.StateComparisonCallback.DEFAULT.connects(logic, from, to, dir);
+            : CTMLogic.StateComparisonCallback.DEFAULT.connects(logic, from, to, dir);
     }
 }

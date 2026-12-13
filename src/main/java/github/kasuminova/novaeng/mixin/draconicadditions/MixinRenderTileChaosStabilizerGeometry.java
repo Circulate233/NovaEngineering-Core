@@ -54,9 +54,9 @@ public abstract class MixinRenderTileChaosStabilizerGeometry {
         remap = false, require = 1
     )
     private static void nova$replayOrCapture(final CCModel model, final CCRenderState state,
-                                              final IVertexOperation[] ops) {
+                                             final IVertexOperation[] ops) {
         if (NovaEngCoreConfig.CLIENT.optimizeDraconicModelGeometry
-                && CclModelGeometryCache.replay(model, state, ops)) {
+            && CclModelGeometryCache.replay(model, state, ops)) {
             return;
         }
         model.render(state, ops);

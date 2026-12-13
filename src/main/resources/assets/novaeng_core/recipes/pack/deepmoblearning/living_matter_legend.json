@@ -1,0 +1,52 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "deepmoblearning:living_matter_extraterrestrial"
+    },
+    "B": {
+      "item": "deepmoblearning:living_matter_hellish"
+    },
+    "C": {
+      "item": "deepmoblearning:living_matter_overworldian"
+    },
+    "D": {
+      "item": "deepmoblearning:glitch_infused_ingot"
+    },
+    "E": {
+      "item": "novaeng_core:hxs"
+    }
+  },
+  "result": {
+    "item": "deepmoblearning:living_matter_legend",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:glitch_infused_ingot"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:living_matter_extraterrestrial"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:living_matter_hellish"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:living_matter_legend"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:living_matter_overworldian"
+    }
+  ]
+}

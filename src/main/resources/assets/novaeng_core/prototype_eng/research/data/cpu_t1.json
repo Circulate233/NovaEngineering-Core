@@ -1,0 +1,9 @@
+{
+  "title": "CPU - Primitive Fabrication",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:hypernet_cpu_t1"
+  }
+}

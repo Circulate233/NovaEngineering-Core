@@ -26,13 +26,19 @@ import org.jetbrains.annotations.NotNull;
  */
 public class EntityExtendedArrow extends EntityArrow {
 
-    /** 与原数据包 `damage: 30.0` 一致，实际伤害为飞行速度乘以此倍率。 */
+    /**
+     * 与原数据包 `damage: 30.0` 一致，实际伤害为飞行速度乘以此倍率。
+     */
     private static final float DAMAGE_MULTIPLIER = 30.0F;
     private static final float PUNCH = 0.5F;
-    /** 原数据包 `gravity: 0.01`，原版固定重力为 0.05。 */
+    /**
+     * 原数据包 `gravity: 0.01`，原版固定重力为 0.05。
+     */
     private static final float GRAVITY = 0.01F;
     private static final double VANILLA_GRAVITY = 0.05D;
-    /** 原版在水中施加 0.6 的阻力，乘以此值可抵消。 */
+    /**
+     * 原版在水中施加 0.6 的阻力，乘以此值可抵消。
+     */
     private static final double WATER_DRAG_COMPENSATION = 1.65D;
 
     private static final float EXTRA_MAGIC_DAMAGE = 60.0F;
@@ -151,7 +157,7 @@ public class EntityExtendedArrow extends EntityArrow {
     @Override
     @NotNull
     protected ItemStack getArrowStack() {
-        return new ItemStack(RegistryExtended.ARROW_ITEM);
+        return RegistryExtended.ARROW_ITEM.stack();
     }
 
     @Override

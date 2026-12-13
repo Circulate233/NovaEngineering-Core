@@ -8,7 +8,9 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
 
-/** Keeps a legacy HashMap field descriptor while routing hot operations to a lock-free map. */
+/**
+ * Keeps a legacy HashMap field descriptor while routing hot operations to a lock-free map.
+ */
 public class NonBlockingHashMapFacade<K, V> extends HashMap<K, V> {
 
     private final NonBlockingHashMap<K, V> delegate = new NonBlockingHashMap<>();

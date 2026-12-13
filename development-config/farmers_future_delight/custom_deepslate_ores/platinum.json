@@ -1,0 +1,17 @@
+{
+  "material": "platinum",
+  "ore": "block:thermalfoundation:ore@6",
+  "generation": [
+    {
+      "template": "common",
+      "count": 0,
+      "size": 4,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Platinum Ore",
+    "zh_cn": "深层铂矿石"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "DCD"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:atomicalloy"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "sheetHDPE"
+    },
+    "C": {
+      "item": "novaeng_core:field_generator_v1"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "stickHDPE"
+    }
+  },
+  "result": {
+    "item": "mekanismmultiblockmachine:gas_adsorption_fractionation_module"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:atomicalloy"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanismmultiblockmachine:gas_adsorption_fractionation_module"
+    }
+  ]
+}

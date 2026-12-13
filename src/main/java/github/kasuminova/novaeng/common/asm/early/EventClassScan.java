@@ -2,7 +2,9 @@ package github.kasuminova.novaeng.common.asm.early;
 
 import org.objectweb.asm.ClassReader;
 
-/** Helpers for Forge's early transformers; deliberately independent of Forge configuration and game classes. */
+/**
+ * Helpers for Forge's early transformers; deliberately independent of Forge configuration and game classes.
+ */
 public final class EventClassScan {
     private static final String SUBSCRIBER = "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;";
 
@@ -26,10 +28,15 @@ public final class EventClassScan {
                         offset += length;
                     }
                     case 3, 4, 9, 10, 11, 12, 17, 18 -> offset += 4;
-                    case 5, 6 -> { offset += 8; index++; }
+                    case 5, 6 -> {
+                        offset += 8;
+                        index++;
+                    }
                     case 7, 8, 16, 19, 20 -> offset += 2;
                     case 15 -> offset += 3;
-                    default -> { return true; } // Let Forge/ASM retain diagnostics for unknown formats.
+                    default -> {
+                        return true;
+                    } // Let Forge/ASM retain diagnostics for unknown formats.
                 }
                 if (offset > bytes.length) return true;
             }

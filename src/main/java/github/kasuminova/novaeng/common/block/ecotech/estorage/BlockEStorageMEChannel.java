@@ -1,8 +1,8 @@
 package github.kasuminova.novaeng.common.block.ecotech.estorage;
 
+import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageMEChannel;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.IBlockState;

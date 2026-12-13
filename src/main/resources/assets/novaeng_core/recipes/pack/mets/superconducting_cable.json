@@ -1,0 +1,36 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CCC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "mets:niobium_titanium_plate"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "plateAdvancedAlloy"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "plateEnergium"
+    }
+  },
+  "result": {
+    "item": "mets:superconducting_cable",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:niobium_titanium_plate"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:superconducting_cable"
+    }
+  ]
+}

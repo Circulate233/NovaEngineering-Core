@@ -15,8 +15,10 @@ public abstract class MixinRenderSectionMemoryBudget {
     @Redirect(method = "submitRebuildTasks", at = @At(value = "INVOKE",
         target = "Ldhj/embeddedt/embeddium/impl/render/chunk/compile/executor/ChunkJobCollector;canOffer()Z"), require = 1)
     private boolean nova$admitBeforeSnapshot(final ChunkJobCollector called,
-                                            final ChunkJobCollector collector, final ChunkUpdateType type) {
-        if (!called.canOffer()) { return false; }
+                                             final ChunkJobCollector collector, final ChunkUpdateType type) {
+        if (!called.canOffer()) {
+            return false;
+        }
         if (type.isImportant() || BuildMemory.BUDGET.canSchedule(
             (long) NovaEngCoreConfig.PERFORMANCE.chunkBuildMemoryBudgetMiB << 20)) {
             return true;

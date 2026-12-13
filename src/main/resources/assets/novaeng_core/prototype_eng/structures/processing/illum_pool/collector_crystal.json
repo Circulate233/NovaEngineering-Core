@@ -1,0 +1,29 @@
+{
+  "id": "novaeng_core:illum_pool/collector_crystal",
+  "type": "template",
+  "pattern": [
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockcelestialcollectorcrystal",
+      "meta": 0,
+      "predicates": [
+        {
+          "id": "novaeng_core:illum_collector_crystal"
+        }
+      ],
+      "display": {
+        "blocks": [
+          {
+            "blockId": "astralsorcery:blockcelestialcollectorcrystal",
+            "meta": 0
+          }
+        ],
+        "tileNbt": "{collectorType:1b}"
+      }
+    }
+  ]
+}

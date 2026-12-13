@@ -1,0 +1,17 @@
+{
+  "material": "magiccrystal",
+  "ore": "block:ebwizardry:crystal_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 7,
+      "size": 5,
+      "minY": -59,
+      "maxY": -35
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Crystal Ore",
+    "zh_cn": "深层水晶矿石"
+  }
+}

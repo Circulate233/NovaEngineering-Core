@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "chest"
+    },
+    "B": {
+      "item": "ic2:tool_box"
+    }
+  },
+  "result": {
+    "item": "artisanworktables:toolbox"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:toolbox"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:tool_box"
+    }
+  ]
+}

@@ -3,6 +3,7 @@ package github.kasuminova.novaeng.common.performance;
 import net.minecraft.util.math.MathHelper;
 
 import java.util.Arrays;
+import java.util.BitSet;
 import java.util.random.RandomGenerator;
 
 public final class OreVeinGenerator {
@@ -59,6 +60,11 @@ public final class OreVeinGenerator {
                     final int column = (blockX - scratch.x) << scratch.axisShift | blockZ - scratch.z;
                     final int start = minY - scratch.y;
                     final int end = maxY - scratch.y;
+                    if (size > 64) {
+                        final int base = column << scratch.heightShift;
+                        scratch.large.set(base + start, base + end + 1);
+                        continue;
+                    }
                     final long mask = ((1L << (end - start + 1)) - 1L) << start;
                     scratch.columns[column] |= (int) mask;
                     scratch.firstColumn = Math.min(scratch.firstColumn, column);
@@ -67,6 +73,15 @@ public final class OreVeinGenerator {
             }
         }
         boolean generated = false;
+        if (size > 64) {
+            final int heightMask = (1 << scratch.heightShift) - 1;
+            for (int bit = scratch.large.nextSetBit(0); bit >= 0; bit = scratch.large.nextSetBit(bit + 1)) {
+                int column = bit >>> scratch.heightShift;
+                generated |= target.place(scratch.x + (column >>> scratch.axisShift), scratch.y + (bit & heightMask),
+                    scratch.z + (column & scratch.axisMask));
+            }
+            return generated;
+        }
         for (int column = scratch.firstColumn; column <= scratch.lastColumn; column++) {
             int values = scratch.columns[column];
             while (values != 0) {
@@ -182,6 +197,8 @@ public final class OreVeinGenerator {
 
     public static final class Scratch {
         private final int[] columns = new int[1024];
+        private BitSet large;
+        private int heightShift;
         private int x;
         private int y;
         private int z;
@@ -198,6 +215,14 @@ public final class OreVeinGenerator {
             this.axisMask = (1 << this.axisShift) - 1;
             this.x = x - reach;
             this.y = y - 8;
+            // FFD scales clusters up to 1000%. Allocate wider columns only for non-default scales.
+            if (size > 64) {
+                int vertical = (size + 15) / 16 + 3;
+                this.y = y - vertical;
+                this.heightShift = 32 - Integer.numberOfLeadingZeros(vertical * 2);
+                if (this.large == null) this.large = new BitSet();
+                else this.large.clear();
+            }
             this.z = z - reach;
             this.firstColumn = 1024;
             this.lastColumn = -1;

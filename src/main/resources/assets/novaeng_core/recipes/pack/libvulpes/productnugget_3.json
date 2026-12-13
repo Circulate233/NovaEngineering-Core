@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A  "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "ingotSilicon"
+    }
+  },
+  "result": {
+    "item": "libvulpes:productnugget",
+    "data": 3,
+    "count": 9
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "libvulpes:productnugget"
+    }
+  ]
+}

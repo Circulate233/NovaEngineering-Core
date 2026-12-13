@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "super_solar_panels:machines",
+      "data": 5
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "singularcore"
+    }
+  },
+  "result": {
+    "item": "super_solar_panels:machines",
+    "data": 6
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "super_solar_panels:machines"
+    }
+  ]
+}

@@ -26,15 +26,6 @@ public final class ECPUCluster extends CraftingCPUCluster implements IActionHost
     private ECalculatorThreadCore thread;
     private long extraBytes;
 
-    @Override
-    protected ECPUCraftingLogic createCraftingLogic() {
-        return new ECPUCraftingLogic(this);
-    }
-
-    public ECPUCraftingLogic getECOLogic() {
-        return (ECPUCraftingLogic) craftingLogic;
-    }
-
     public ECPUCluster(ECalculatorController controller) {
         super(controller.getPos(), controller.getPos());
         pool = controller;
@@ -45,6 +36,15 @@ public final class ECPUCluster extends CraftingCPUCluster implements IActionHost
         super(core.getPos(), core.getPos());
         thread = core;
         machineSrc = new MachineSource(this);
+    }
+
+    @Override
+    protected ECPUCraftingLogic createCraftingLogic() {
+        return new ECPUCraftingLogic(this);
+    }
+
+    public ECPUCraftingLogic getECOLogic() {
+        return (ECPUCraftingLogic) craftingLogic;
     }
 
     public void attach(ECalculatorThreadCore core, long bytes, long overhead) {

@@ -1,0 +1,5014 @@
+{
+  "id": "novaeng_core:crystal_injector/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 1
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 2
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 3
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 4
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 5
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 6
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 7
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:crystalmatrixforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 1
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 2
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 3
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 4
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 5
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 6
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 7
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 1
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 2
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 3
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 4
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 5
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 6
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 7
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:crystalmatrixforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 1
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 2
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 3
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 4
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 5
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 6
+        },
+        {
+          "blockId": "ebwizardry:crystal_block",
+          "meta": 7
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:block_casing",
+          "meta": 2
+        },
+        {
+          "blockId": "thermalfoundation:storage_alloy",
+          "meta": 6
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mana_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:glass_pane",
+      "meta": 0
+    }
+  ]
+}

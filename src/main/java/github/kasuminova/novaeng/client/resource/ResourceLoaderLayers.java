@@ -2,7 +2,9 @@ package github.kasuminova.novaeng.client.resource;
 
 import github.kasuminova.novaeng.mixin.minecraft.InvokerLocale;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
+import it.unimi.dsi.fastutil.objects.ObjectSets;
 import net.minecraft.client.resources.IResource;
 import net.minecraft.client.resources.IResourceManager;
 import net.minecraft.client.resources.IResourcePack;
@@ -13,7 +15,6 @@ import org.apache.logging.log4j.Logger;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.UncheckedIOException;
-import java.util.Collections;
 
 import java.util.List;
 import java.util.Set;
@@ -24,7 +25,7 @@ import java.util.Set;
 public final class ResourceLoaderLayers {
     private static final Logger LOGGER = LogManager.getLogger("NovaCore/ResourceLoader");
     // The initial vanilla reload can run before external resource packs have been attached.
-    private static volatile Layers active = new Layers(List.of(), Set.of());
+    private static volatile Layers active = new Layers(ObjectLists.emptyList(), ObjectSets.emptySet());
 
     private ResourceLoaderLayers() {
     }
@@ -39,17 +40,20 @@ public final class ResourceLoaderLayers {
             throw new IllegalStateException(message);
         }
         packs.remove(overridingIndex);
-        final int insertionIndex = packs.indexOf(normal);
+        final int insertionIndex = normalIndex - (overridingIndex < normalIndex ? 1 : 0);
         packs.add(insertionIndex + 1, overriding);
 
         // Minecraft may reuse or clear its mutable list after a failed reload.
         // This reload's language readers must retain a stable pack snapshot.
-        final List<IResourcePack> externalAndSelected = List.copyOf(packs.subList(insertionIndex, packs.size()));
-        final Set<String> names = new ObjectOpenHashSet<>();
-        for (final IResourcePack pack : externalAndSelected) {
+        final int count = packs.size() - insertionIndex;
+        final List<IResourcePack> externalAndSelected = new ObjectArrayList<>(count);
+        final Set<String> names = new ObjectOpenHashSet<>(count);
+        for (int index = insertionIndex; index < packs.size(); index++) {
+            final IResourcePack pack = packs.get(index);
+            externalAndSelected.add(pack);
             names.add(pack.getPackName());
         }
-        active = new Layers(externalAndSelected, Collections.unmodifiableSet(names));
+        active = new Layers(externalAndSelected, names);
     }
 
     public static Reload begin(final IResourceManager manager, final InvokerLocale reader) {
@@ -90,7 +94,7 @@ public final class ResourceLoaderLayers {
             if (!hasLateResource) {
                 return resources;
             }
-            final List<IResource> mods = new ObjectArrayList<>(resources.size());
+            final var mods = new ObjectArrayList<IResource>(resources.size());
             for (final IResource resource : resources) {
                 if (layers.packNames().contains(resource.getResourcePackName())) {
                     try {
@@ -102,7 +106,7 @@ public final class ResourceLoaderLayers {
                     mods.add(resource);
                 }
             }
-            return Collections.unmodifiableList(mods);
+            return ObjectLists.unmodifiable(mods);
         }
 
         public void finishLanguage() {

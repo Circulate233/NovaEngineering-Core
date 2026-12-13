@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "textures": {
+      "texture": "novaeng_core:blocks/neutronforcefieldcontrolblock",
+      "particle": "novaeng_core:blocks/neutronforcefieldcontrolblock"
+    },
+    "model": "novaeng_core:neutronforcefieldcontrolblock",
+    "uvlock": true,
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "novaeng_core:items/fragments_of_the_space_time_continuum"
+  }
+}

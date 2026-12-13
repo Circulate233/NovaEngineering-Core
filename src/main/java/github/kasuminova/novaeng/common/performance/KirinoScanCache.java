@@ -40,7 +40,7 @@ public final class KirinoScanCache {
     }
 
     static synchronized Map<String, ClassInfo> scanConfigured(final List<String> packages, final String annotation,
-                                                             final ClassGraph graph) {
+                                                              final ClassGraph graph) {
         if (pending != null && annotation.equals(pending.annotation()) && packages.equals(pending.key().packages())
             && Thread.currentThread().getContextClassLoader() == pending.key().context()) {
             final Key key = currentKey(packages, graph);

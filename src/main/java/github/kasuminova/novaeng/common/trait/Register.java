@@ -1,7 +1,6 @@
 package github.kasuminova.novaeng.common.trait;
 
-import github.kasuminova.novaeng.common.enchantment.MagicBreaking;
-import github.kasuminova.novaeng.common.item.ItemBasic;
+import github.kasuminova.novaeng.common.registry.RegistryExtended;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import slimeknights.tconstruct.library.modifiers.Modifier;
 import slimeknights.tconstruct.tools.AbstractToolPulse;
@@ -27,7 +26,7 @@ public final class Register extends AbstractToolPulse {
 
     public void registerModifiers() {
         final var trait = registerModifier(new TraitMagicBreaking());
-        trait.addItem(ItemBasic.getItem(MagicBreaking.MAGICBREAKING.getId() + "_stone"), 1, 1);
+        trait.addItem(RegistryExtended.MAGIC_BREAKING_STONE.item(), 1, 1);
         this.modifierTraitsF.add(trait);
     }
 }

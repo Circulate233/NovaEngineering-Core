@@ -7,7 +7,9 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.RandomAccess;
 
-/** Ordered read-only scan views used only by DE's guarded injector-scan expression patch. */
+/**
+ * Ordered read-only scan views used only by DE's guarded injector-scan expression patch.
+ */
 public final class FusionInjectorPositions {
     private FusionInjectorPositions() {
     }
@@ -19,14 +21,21 @@ public final class FusionInjectorPositions {
     public static List<BlockPos> view(final Iterable<BlockPos> positions) {
         // The original line-of-sight list is used only by foreach. Preserve immutable positions.
         return new AbstractList<>() {
-            @Override public Iterator<BlockPos> iterator() { return positions.iterator(); }
-            @Override public BlockPos get(final int index) {
+            @Override
+            public Iterator<BlockPos> iterator() {
+                return positions.iterator();
+            }
+
+            @Override
+            public BlockPos get(final int index) {
                 if (index < 0) throw new IndexOutOfBoundsException(index);
                 int i = 0;
                 for (final BlockPos position : positions) if (i++ == index) return position;
                 throw new IndexOutOfBoundsException(index);
             }
-            @Override public int size() {
+
+            @Override
+            public int size() {
                 int count = 0;
                 for (final BlockPos ignored : positions) count++;
                 return count;
@@ -53,9 +62,13 @@ public final class FusionInjectorPositions {
             Math.multiplyExact(sectionSize, 3);
         }
 
-        @Override public int size() { return sectionSize * 3; }
+        @Override
+        public int size() {
+            return sectionSize * 3;
+        }
 
-        @Override public BlockPos get(final int index) {
+        @Override
+        public BlockPos get(final int index) {
             if (index < 0 || index >= size()) throw new IndexOutOfBoundsException(index);
             final int axis = index / sectionSize;
             final int offset = index % sectionSize;

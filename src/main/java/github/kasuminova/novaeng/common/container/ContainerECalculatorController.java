@@ -1,24 +1,16 @@
 package github.kasuminova.novaeng.common.container;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
-import hellfirepvp.modularmachinery.common.container.ContainerBase;
-import lombok.Getter;
-import lombok.Setter;
 import net.minecraft.entity.player.EntityPlayer;
 
-public class ContainerECalculatorController extends ContainerBase<ECalculatorController> {
-
-    @Setter
-    @Getter
-    protected int tickExisted = 0;
-
-    public ContainerECalculatorController(final ECalculatorController owner, final EntityPlayer opening) {
-        super(owner, opening);
+public final class ContainerECalculatorController extends ContainerEcoController<ECalculatorController> {
+    public ContainerECalculatorController(ECalculatorController owner, EntityPlayer player) {
+        super(owner, player, UPDATE_INTERVAL);
     }
 
     @Override
-    protected void addPlayerSlots(final EntityPlayer opening) {
-        // No player slots
+    protected ClientboundPacket guiData() {
+        return owner.getGuiDataPacket();
     }
-
 }

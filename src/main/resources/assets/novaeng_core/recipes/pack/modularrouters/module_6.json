@@ -1,0 +1,26 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "modularrouters:module",
+      "data": 5,
+      "nbt": "{ModuleFilter: [], Flags: 13b}",
+      "type": "minecraft:item_nbt"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "pearlEnderEye"
+    }
+  ],
+  "result": {
+    "item": "modularrouters:module",
+    "data": 6,
+    "nbt": "{ModuleFilter: [], Flags: 13b}"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "modularrouters:module"
+    }
+  ]
+}

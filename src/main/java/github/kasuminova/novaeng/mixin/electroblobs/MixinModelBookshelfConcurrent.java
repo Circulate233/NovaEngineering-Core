@@ -20,7 +20,9 @@ import org.spongepowered.asm.mixin.Shadow;
 import java.util.List;
 import java.util.function.Function;
 
-/** Builds each Wizardry bookshelf variant off-thread and publishes only complete results. */
+/**
+ * Builds each Wizardry bookshelf variant off-thread and publishes only complete results.
+ */
 @Mixin(value = ModelBookshelf.class, remap = false)
 public abstract class MixinModelBookshelfConcurrent {
 
@@ -38,7 +40,7 @@ public abstract class MixinModelBookshelfConcurrent {
      */
     @Overwrite(remap = false)
     protected IBakedModel[][] getBakedBookModels(final VertexFormat format,
-                                                  final Function<ResourceLocation, TextureAtlasSprite> bakedTextureGetter) throws Exception {
+                                                 final Function<ResourceLocation, TextureAtlasSprite> bakedTextureGetter) throws Exception {
         final String key = this.variant == null ? "\u0000" : this.variant;
         final IBakedModel[][] cached = ModelBookshelfBakeCache.get(key);
         if (cached != null) {
@@ -52,8 +54,8 @@ public abstract class MixinModelBookshelfConcurrent {
                 "books", textures.get(i).toString());
             for (int j = 0; j < 12; ++j) {
                 final IModel bookModel = ModelLoaderRegistry.getModel(
-                    new ModelResourceLocation(bookModelLocations.get(j), this.variant))
-                    .retexture(retexturer);
+                                                                new ModelResourceLocation(bookModelLocations.get(j), this.variant))
+                                                            .retexture(retexturer);
                 built[i][j] = bookModel.bake(
                     bookModel.getDefaultState(), format, bakedTextureGetter);
             }

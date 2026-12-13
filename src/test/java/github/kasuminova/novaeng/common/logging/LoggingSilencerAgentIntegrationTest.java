@@ -22,26 +22,13 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-/** Forks real JVMs so Instrumentation never silences the test runner's own diagnostics. */
+/**
+ * Forks real JVMs so Instrumentation never silences the test runner's own diagnostics.
+ */
 class LoggingSilencerAgentIntegrationTest {
 
     @TempDir
     Path temporary;
-
-    @Test
-    void missingConfigurationLeavesExistingLoggingEnabled() throws Exception {
-        runProbe(false, true);
-    }
-
-    @Test
-    void enabledConfigurationSilencesAlreadyLoadedAndNewLoggerEntrypoints() throws Exception {
-        runProbe(true, true);
-    }
-
-    @Test
-    void enabledConfigurationSilencesLoggerClassesOnTheirFirstLoad() throws Exception {
-        runProbe(true, false);
-    }
 
     private static String classpath() throws Exception {
         final ObjectLinkedOpenHashSet<String> paths = new ObjectLinkedOpenHashSet<>();
@@ -86,6 +73,29 @@ class LoggingSilencerAgentIntegrationTest {
         return manifest;
     }
 
+    private static String quote(final String argument) {
+        return '"' + argument.replace("\\", "\\\\").replace("\"", "\\\"") + '"';
+    }
+
+    private static boolean isWindows() {
+        return File.separatorChar == '\\';
+    }
+
+    @Test
+    void missingConfigurationLeavesExistingLoggingEnabled() throws Exception {
+        runProbe(false, true);
+    }
+
+    @Test
+    void enabledConfigurationSilencesAlreadyLoadedAndNewLoggerEntrypoints() throws Exception {
+        runProbe(true, true);
+    }
+
+    @Test
+    void enabledConfigurationSilencesLoggerClassesOnTheirFirstLoad() throws Exception {
+        runProbe(true, false);
+    }
+
     private void runProbe(final boolean enabled, final boolean preload) throws Exception {
         if (enabled) {
             final Path config = temporary.resolve("config/novaeng_core.cfg");
@@ -122,13 +132,5 @@ class LoggingSilencerAgentIntegrationTest {
         assertEquals(0, process.exitValue(), result);
         assertTrue(result.contains("DIRECT_STDOUT_ALIVE"), result);
         assertTrue(result.contains("PROBE_OK suppressed=" + enabled), result);
-    }
-
-    private static String quote(final String argument) {
-        return '"' + argument.replace("\\", "\\\\").replace("\"", "\\\"") + '"';
-    }
-
-    private static boolean isWindows() {
-        return File.separatorChar == '\\';
     }
 }

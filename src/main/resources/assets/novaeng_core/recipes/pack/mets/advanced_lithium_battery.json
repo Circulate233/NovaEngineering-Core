@@ -1,0 +1,44 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "BDB"
+  ],
+  "key": {
+    "A": {
+      "item": "enderio:item_power_conduit",
+      "data": 2
+    },
+    "B": {
+      "item": "ic2:casing",
+      "data": 5
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "dustLithium"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "dustLead"
+    }
+  },
+  "result": {
+    "item": "mets:advanced_lithium_battery"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_power_conduit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:casing"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:advanced_lithium_battery"
+    }
+  ]
+}

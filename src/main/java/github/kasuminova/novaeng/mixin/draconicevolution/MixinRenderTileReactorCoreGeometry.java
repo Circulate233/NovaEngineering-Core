@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.mixin.draconicevolution;
 
+import codechicken.lib.render.CCModel;
 import codechicken.lib.render.CCRenderState;
 import codechicken.lib.render.RenderUtils;
 import codechicken.lib.render.pipeline.IVertexOperation;
@@ -30,7 +31,9 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 @Mixin(value = RenderTileReactorCore.class, remap = false)
 public abstract class MixinRenderTileReactorCoreGeometry {
 
-    /** The operation handed to the library becomes a no-op: the transform has already been moved to the GL matrix. */
+    /**
+     * The operation handed to the library becomes a no-op: the transform has already been moved to the GL matrix.
+     */
     @Unique
     private static final Matrix4 NOVA$IDENTITY = new Matrix4();
 
@@ -57,10 +60,10 @@ public abstract class MixinRenderTileReactorCoreGeometry {
             target = "Lcodechicken/lib/render/CCModel;render(Lcodechicken/lib/render/CCRenderState;[Lcodechicken/lib/render/pipeline/IVertexOperation;)V"),
         remap = false, require = 1
     )
-    private static void nova$replayOrCapture(final codechicken.lib.render.CCModel model, final CCRenderState state,
-                                              final IVertexOperation[] ops) {
+    private static void nova$replayOrCapture(final CCModel model, final CCRenderState state,
+                                             final IVertexOperation[] ops) {
         if (NovaEngCoreConfig.CLIENT.optimizeDraconicModelGeometry
-                && CclModelGeometryCache.replay(model, state, ops)) {
+            && CclModelGeometryCache.replay(model, state, ops)) {
             return;
         }
         model.render(state, ops);

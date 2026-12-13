@@ -1,0 +1,38 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "DEA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "enderpearl"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "pearlEnderEye"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "itemEnderCrystal"
+    },
+    "D": {
+      "item": "minecraft:ender_pearl"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "item": "enderio:block_enderman_skull"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:block_enderman_skull"
+    }
+  ]
+}

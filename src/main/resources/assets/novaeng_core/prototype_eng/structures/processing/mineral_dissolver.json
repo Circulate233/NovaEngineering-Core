@@ -1,0 +1,2068 @@
+{
+  "id": "novaeng_core:mineral_dissolver/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:fluid_sulfuric_acid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ic2:glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    }
+  ]
+}

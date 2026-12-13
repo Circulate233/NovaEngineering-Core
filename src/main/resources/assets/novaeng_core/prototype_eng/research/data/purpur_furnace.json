@@ -1,0 +1,9 @@
+{
+  "title": "Efficient Smelting",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:purpur_furance_controller"
+  }
+}

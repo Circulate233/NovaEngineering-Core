@@ -1,0 +1,38 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "BDB",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:redstone_block"
+    },
+    "B": {
+      "item": "mekanism:controlcircuit",
+      "data": 1
+    },
+    "C": {
+      "item": "minecraft:diamond_block"
+    },
+    "D": {
+      "item": "minecraft:lapis_block"
+    }
+  },
+  "result": {
+    "item": "ic2:lapotron_crystal",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:lapotron_crystal"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:controlcircuit"
+    }
+  ]
+}

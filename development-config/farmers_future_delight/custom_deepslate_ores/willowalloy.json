@@ -1,0 +1,17 @@
+{
+  "material": "willowalloy",
+  "ore": "block:novaeng_core:willowalloy_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 0,
+      "size": 1,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Willowalloy Ore",
+    "zh_cn": "深层柳钢矿石"
+  }
+}

@@ -16,11 +16,10 @@ import java.util.List;
 public abstract class MixinPreprocessorManager {
 
     @Shadow
+    public HashMap<String, List<IPreprocessor>> preprocessorActionsPerFile;
+    @Shadow
     // CraftTweaker declares concrete HashMap fields; Mixin requires the same descriptors.
     private HashMap<String, PreprocessorFactory<?>> registeredPreprocessorActions;
-
-    @Shadow
-    public HashMap<String, List<IPreprocessor>> preprocessorActionsPerFile;
 
     @Shadow
     private void addPreprocessorToFileMap(final String filename, final IPreprocessor preprocessor) {

@@ -1,9 +1,9 @@
 package github.kasuminova.novaeng.mixin.actinium;
 
+import com.dhj.actinium.render.entity.EntityGatherer;
 import github.kasuminova.novaeng.client.entity.LoadedEntityChunkIndexProvider;
 import it.unimi.dsi.fastutil.longs.Long2ObjectMap;
 import it.unimi.dsi.fastutil.objects.ObjectCollection;
-import com.dhj.actinium.render.entity.EntityGatherer;
 import net.minecraft.client.multiplayer.WorldClient;
 import net.minecraft.world.chunk.Chunk;
 import org.spongepowered.asm.mixin.Mixin;
@@ -24,7 +24,7 @@ public abstract class MixinEntityGatherer {
         require = 1
     )
     private ObjectCollection<Chunk> nova$getEntityBearingChunks(final Long2ObjectMap<Chunk> loadedChunks,
-                                                                 final WorldClient world) {
+                                                                final WorldClient world) {
         if (world instanceof LoadedEntityChunkIndexProvider provider) {
             return provider.nova$getLoadedEntityChunkIndex().values();
         }

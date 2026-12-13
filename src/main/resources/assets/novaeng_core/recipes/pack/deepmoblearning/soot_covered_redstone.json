@@ -1,0 +1,21 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "dustCoal"
+    }
+  ],
+  "result": {
+    "item": "deepmoblearning:soot_covered_redstone"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:soot_covered_redstone"
+    }
+  ]
+}

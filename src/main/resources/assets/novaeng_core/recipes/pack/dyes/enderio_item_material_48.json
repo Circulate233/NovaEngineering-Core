@@ -1,0 +1,24 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "enderio:item_material",
+      "data": 48
+    },
+    {
+      "item": "enderio:item_material",
+      "data": 48
+    }
+  ],
+  "result": {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_material"
+    }
+  ]
+}

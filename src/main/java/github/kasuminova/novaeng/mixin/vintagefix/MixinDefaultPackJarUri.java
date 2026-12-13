@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.mixin.vintagefix;
 
-import org.spongepowered.asm.mixin.Mixin;
 import org.embeddedt.vintagefix.dynamicresources.helpers.DefaultPackAdapter;
+import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 

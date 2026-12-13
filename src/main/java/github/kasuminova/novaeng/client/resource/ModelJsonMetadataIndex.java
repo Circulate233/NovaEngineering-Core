@@ -17,17 +17,18 @@ import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Supplier;
 
-/** Reload-scoped model metadata. The resource manager always selects the winning pack. */
+/**
+ * Reload-scoped model metadata. The resource manager always selects the winning pack.
+ */
 public final class ModelJsonMetadataIndex {
 
     private static final Metadata EMPTY = new Metadata(false);
     private static final ModelJsonMetadataIndex INSTANCE = new ModelJsonMetadataIndex();
-
+    private final ThreadLocal<Query> currentQuery = new ThreadLocal<>();
+    private final Supplier<IResourceManager> resources;
     private volatile Generation activeGeneration;
     private long nextGeneration;
     private int depth;
-    private final ThreadLocal<Query> currentQuery = new ThreadLocal<>();
-    private final Supplier<IResourceManager> resources;
 
     private ModelJsonMetadataIndex() {
         this(() -> Minecraft.getMinecraft().getResourceManager());
@@ -126,7 +127,9 @@ public final class ModelJsonMetadataIndex {
         return query != null && query.location == location && query.generation != null;
     }
 
-    /** Called only for a known archive after the real fallback manager selects its winning pack. */
+    /**
+     * Called only for a known archive after the real fallback manager selects its winning pack.
+     */
     public InputStream openArchive(final ResourceLocation location, final Object source, final StreamOpener open)
         throws IOException {
         final Query query = currentQuery.get();
@@ -179,11 +182,12 @@ public final class ModelJsonMetadataIndex {
         }
     }
 
-    private record Query(ResourceLocation location, Generation generation) { }
-
     @FunctionalInterface
     public interface StreamOpener {
         InputStream open() throws IOException;
+    }
+
+    private record Query(ResourceLocation location, Generation generation) {
     }
 
     private static final class Generation {

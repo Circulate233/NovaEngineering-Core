@@ -1,0 +1,51 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EBF"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:concurrent_processor_print"
+    },
+    "B": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    },
+    "C": {
+      "item": "novaeng_core:efabricator_vent"
+    },
+    "D": {
+      "item": "ae2:energy_cell"
+    },
+    "E": {
+      "item": "ae2:molecular_assembler"
+    },
+    "F": {
+      "item": "ae2additions:assembler_matrix_crafter"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:efabricator_worker",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:concurrent_processor_print"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:energy_cell"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:molecular_assembler"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2additions:assembler_matrix_crafter"
+    }
+  ]
+}

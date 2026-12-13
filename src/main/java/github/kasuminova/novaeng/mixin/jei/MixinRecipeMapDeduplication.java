@@ -32,7 +32,8 @@ public abstract class MixinRecipeMapDeduplication implements HeiRecipeIndexCompa
     @Final
     private Table<IRecipeCategory, String, List<IRecipeWrapper>> recipeWrapperTable;
 
-    @Shadow @Final
+    @Shadow
+    @Final
     private ListMultiMap<String, String> categoryUidMap;
 
     @Redirect(method = "<init>", at = @At(value = "NEW", target = "mezz/jei/collect/ListMultiMap"))

@@ -1,0 +1,51 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDE",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "blockGlass"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitBasic"
+    },
+    "C": {
+      "item": "mekanism:gastank",
+      "nbt": "{tier: 0}",
+      "type": "minecraft:item_nbt"
+    },
+    "D": {
+      "item": "mekanism:energytablet"
+    },
+    "E": {
+      "item": "thermalexpansion:tank"
+    }
+  },
+  "result": {
+    "item": "mekanism:machineblock2"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:energytablet"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:gastank"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:machineblock2"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "thermalexpansion:tank"
+    }
+  ]
+}

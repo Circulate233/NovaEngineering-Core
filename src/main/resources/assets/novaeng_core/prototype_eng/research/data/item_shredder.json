@@ -1,0 +1,9 @@
+{
+  "title": "Industrial Upgrade - Shredder",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:item_shredder_controller"
+  }
+}

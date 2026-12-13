@@ -34,6 +34,7 @@ public class ECalculatorInfoProvider implements IProbeInfoProvider {
     private static final int GLOBAL_CPU_USAGE_GREEN_THRESHOLD = 2000;
     private static final int GLOBAL_CPU_USAGE_YELLOW_THRESHOLD = 4000;
     private static final int GLOBAL_CPU_USAGE_RED_THRESHOLD = 6000;
+
     private ECalculatorInfoProvider() {
     }
 

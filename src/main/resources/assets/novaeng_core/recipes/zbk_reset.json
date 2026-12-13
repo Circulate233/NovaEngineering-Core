@@ -1,0 +1,11 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "novaeng_core:zbk"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:zbk"
+  }
+}

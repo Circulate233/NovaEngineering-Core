@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "ae2:memory_card"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "itemIlluminatedPanel"
+    }
+  ],
+  "result": {
+    "item": "ae2:advanced_memory_card"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:advanced_memory_card"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:memory_card"
+    }
+  ]
+}

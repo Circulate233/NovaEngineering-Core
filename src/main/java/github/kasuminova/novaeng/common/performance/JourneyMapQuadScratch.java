@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.common.performance;
 
-import net.minecraft.client.renderer.block.model.BakedQuad;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
+import net.minecraft.client.renderer.block.model.BakedQuad;
 
 /**
  * Reentrant, thread-owned scratch; no quad or texture is retained after addSprites returns.

@@ -1,0 +1,9 @@
+{
+  "title": "Soul Fabrication Ritual",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "bloodmagic:monster_soul"
+  }
+}

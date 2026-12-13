@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.common.performance;
 
-import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;

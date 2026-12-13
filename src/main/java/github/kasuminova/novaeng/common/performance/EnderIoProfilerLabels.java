@@ -4,7 +4,9 @@ import crazypants.enderio.util.Profiler;
 import github.kasuminova.novaeng.mixin.enderio.AccessorEnderIoProfiler;
 import net.minecraft.block.state.IBlockState;
 
-/** Keeps diagnostic labels lazy without caching names across language/resource changes. */
+/**
+ * Keeps diagnostic labels lazy without caching names across language/resource changes.
+ */
 public final class EnderIoProfilerLabels {
     private EnderIoProfilerLabels() {
     }

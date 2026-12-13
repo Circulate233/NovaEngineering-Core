@@ -1,0 +1,14 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "novaeng_core:chaotic_upgrade_device"
+    },
+    {
+      "item": "novaeng_core:draconic_conversion_device"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:chaotic_conversion_device"
+  }
+}

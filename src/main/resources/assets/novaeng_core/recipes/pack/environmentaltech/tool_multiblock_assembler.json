@@ -1,0 +1,28 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "  A",
+    " B ",
+    "B  "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "crystalLitherite"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "obsidian"
+    }
+  },
+  "result": {
+    "item": "environmentaltech:tool_multiblock_assembler"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "environmentaltech:tool_multiblock_assembler"
+    }
+  ]
+}

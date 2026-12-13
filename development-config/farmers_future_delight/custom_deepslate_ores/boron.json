@@ -1,0 +1,17 @@
+{
+  "material": "boron",
+  "ore": "block:nuclearcraft:ore@5",
+  "generation": [
+    {
+      "template": "common",
+      "count": 6,
+      "size": 4,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Boron Ore",
+    "zh_cn": "深层硼矿石"
+  }
+}

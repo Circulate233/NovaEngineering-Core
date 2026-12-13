@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.common.network.bandwidth;
 
-/** Immutable settings captured per connection; configuration changes cannot reset a live stream. */
+/**
+ * Immutable settings captured per connection; configuration changes cannot reset a live stream.
+ */
 public record BandwidthSettings(int payloadLimit, int windowLog, boolean reuseContext) {
     public static final int MIB = 1024 * 1024;
     public static final int MAX_PAYLOAD = 64 * MIB;

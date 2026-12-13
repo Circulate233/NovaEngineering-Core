@@ -1,0 +1,64 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "DED",
+    "ADF"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:gastank",
+      "nbt": "{tier: 3}",
+      "type": "minecraft:item_nbt"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitUltimate"
+    },
+    "C": {
+      "item": "mekanism:machineblock2",
+      "data": 11,
+      "nbt": "{tier: 3}",
+      "type": "minecraft:item_nbt"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "blockSteel"
+    },
+    "E": {
+      "item": "avaritiaddons:avaritiaddons_chest"
+    },
+    "F": {
+      "item": "mekanism:energycube",
+      "nbt": "{tier: 3}",
+      "type": "minecraft:item_nbt"
+    }
+  },
+  "result": {
+    "item": "mekanism:machineblock4",
+    "data": 10
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritiaddons:avaritiaddons_chest"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:energycube"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:gastank"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:machineblock2"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:machineblock4"
+    }
+  ]
+}

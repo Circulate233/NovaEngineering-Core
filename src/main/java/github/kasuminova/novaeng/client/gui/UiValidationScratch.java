@@ -46,7 +46,9 @@ public final class UiValidationScratch {
         frame.largeChildren = false;
     }
 
-    /** The dependency's validation order and failures, using reusable flat sets instead of HashMap nodes. */
+    /**
+     * The dependency's validation order and failures, using reusable flat sets instead of HashMap nodes.
+     */
     public static void validate(final UiTreeSnapshot tree) {
         begin();
         try {
@@ -61,22 +63,27 @@ public final class UiValidationScratch {
             for (final UiNode node : tree.nodes()) {
                 if (node.parentId() != null) {
                     final UiNode parent = require(tree, node.parentId(), "missing parent ");
-                    if (!parent.children().contains(node.id())) throw new IllegalArgumentException("parent does not reference child " + node.id());
+                    if (!parent.children().contains(node.id()))
+                        throw new IllegalArgumentException("parent does not reference child " + node.id());
                 } else if (!tree.roots().contains(node.id())) {
                     throw new IllegalArgumentException("detached root " + node.id());
                 }
                 final Set<UiNodeId> children = nextSet();
                 for (final UiNodeId childId : node.children()) {
-                    if (!children.add(childId)) throw new IllegalArgumentException("duplicate child " + childId + " in " + node.id());
+                    if (!children.add(childId))
+                        throw new IllegalArgumentException("duplicate child " + childId + " in " + node.id());
                     final UiNode child = require(tree, childId, "missing child ");
-                    if (!node.id().equals(child.parentId())) throw new IllegalArgumentException("child parent mismatch " + childId);
+                    if (!node.id().equals(child.parentId()))
+                        throw new IllegalArgumentException("child parent mismatch " + childId);
                 }
-                for (final UiNodeId neighbor : node.navigation().explicitNeighbors().values()) require(tree, neighbor, "missing explicit neighbor ");
+                for (final UiNodeId neighbor : node.navigation().explicitNeighbors().values())
+                    require(tree, neighbor, "missing explicit neighbor ");
             }
             if (tree.activeScopeId() != null) require(tree, tree.activeScopeId(), "missing active scope ");
             if (tree.focusedNodeId() != null) {
                 final UiNode focus = require(tree, tree.focusedNodeId(), "missing focused node ");
-                if (!focus.focusable()) throw new IllegalArgumentException("focused node is not focusable " + focus.id());
+                if (!focus.focusable())
+                    throw new IllegalArgumentException("focused node is not focusable " + focus.id());
             }
         } finally {
             end();

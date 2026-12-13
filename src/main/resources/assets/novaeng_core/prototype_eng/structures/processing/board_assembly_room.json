@@ -1,0 +1,1771 @@
+{
+  "id": "novaeng_core:board_assembly_room/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:ae2:smooth_sky_stone_block)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:ae2:smooth_sky_stone_block)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:ae2:smooth_sky_stone_block)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:ae2:smooth_sky_stone_block)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate|prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate|prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ic2:resource",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    }
+  ]
+}

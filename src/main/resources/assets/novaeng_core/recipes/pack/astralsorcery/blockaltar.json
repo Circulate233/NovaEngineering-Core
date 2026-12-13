@@ -1,0 +1,17 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "astralsorcery:blockaltar"
+    }
+  ],
+  "result": {
+    "item": "astralsorcery:blockaltar"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "astralsorcery:blockaltar"
+    }
+  ]
+}

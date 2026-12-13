@@ -1,0 +1,76 @@
+{
+  "id": "novaeng_core:extendable_fabricator_subsystem_l9/extension",
+  "type": "slice",
+  "hideWorldBlocks": false,
+  "pattern": [
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:efabricator_pattern_bus",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:efabricator_parallel_proc_l9",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "novaeng_core:efabricator_worker",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "novaeng_core:efabricator_vent",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:efabricator_pattern_bus",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:efabricator_parallel_proc_l9",
+      "meta": 2
+    }
+  ],
+  "offset": {
+    "x": -2,
+    "y": 0,
+    "z": 0
+  },
+  "children": [
+    "novaeng_core:extendable_fabricator_subsystem_l9/end"
+  ],
+  "minCount": 1,
+  "maxCount": 12,
+  "sliceOffset": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+  }
+}

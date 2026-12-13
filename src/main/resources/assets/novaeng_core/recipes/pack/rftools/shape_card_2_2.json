@@ -1,0 +1,21 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "rftools:shape_card"
+    },
+    {
+      "item": "novaeng_core:void_miner_controller"
+    }
+  ],
+  "result": {
+    "item": "rftools:shape_card",
+    "data": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "rftools:shape_card"
+    }
+  ]
+}

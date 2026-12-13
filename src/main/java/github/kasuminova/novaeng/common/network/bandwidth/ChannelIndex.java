@@ -3,13 +3,15 @@ package github.kasuminova.novaeng.common.network.bandwidth;
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.ByteBufAllocator;
 import io.netty.handler.codec.DecoderException;
-
-import java.nio.charset.StandardCharsets;
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectList;
 
-/** Separate instances are used for sending and receiving. Definitions precede every reference when enabled. */
+import java.nio.charset.StandardCharsets;
+
+/**
+ * Separate instances are used for sending and receiving. Definitions precede every reference when enabled.
+ */
 public final class ChannelIndex {
     public static final int MAX_CHANNELS = 4096;
     private final Object2IntOpenHashMap<String> outbound = new Object2IntOpenHashMap<>();

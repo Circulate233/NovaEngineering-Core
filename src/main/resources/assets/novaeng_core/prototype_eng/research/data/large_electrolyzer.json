@@ -1,0 +1,10 @@
+{
+  "title": "Large Electrolyzer",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "mekanism:machineblock2",
+    "meta": 4
+  }
+}

@@ -1,22 +1,29 @@
 package github.kasuminova.novaeng.common.tile.ecotech;
 
 import ae2.api.orientation.BlockOrientation;
+import ae2.api.orientation.RelativeSide;
 import com.circulation.prototype_eng.api.machine.MachineType;
-import github.kasuminova.novaeng.common.integration.prototype.ECOMachines;
 import com.circulation.prototype_eng.api.structure.StructureMatch;
 import com.circulation.prototype_eng.machine.ControllerData;
 import com.circulation.prototype_eng.machine.MachineControllerBlockEntity;
+import github.kasuminova.novaeng.common.integration.prototype.ECOMachines;
 import github.kasuminova.novaeng.common.util.EPartMap;
 import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import net.minecraft.block.Block;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.ResourceLocation;
+import net.minecraft.world.WorldServer;
+import net.minecraft.world.chunk.Chunk;
+
+import java.util.function.UnaryOperator;
 
 public abstract class EPartController<P extends EPart<?>> extends MachineControllerBlockEntity {
     protected final EPartMap<P> parts = new EPartMap<>();
     protected boolean assembled;
     private StructureMatch acceptedMatch;
+    private boolean neighborsChanged = true;
+    private boolean shared;
 
     protected EPartController() {
     }
@@ -26,15 +33,16 @@ public abstract class EPartController<P extends EPart<?>> extends MachineControl
     }
 
     @Override
-    public void transformOrientation(java.util.function.UnaryOperator<BlockOrientation> transformation) {
+    public void transformOrientation(UnaryOperator<BlockOrientation> transformation) {
         super.transformOrientation(current -> {
             var next = transformation.apply(current);
-            return next.getSide(ae2.api.orientation.RelativeSide.TOP) == EnumFacing.UP
-                && next.getSide(ae2.api.orientation.RelativeSide.FRONT).getAxis().isHorizontal() ? next : current;
+            return next.getSide(RelativeSide.TOP) == EnumFacing.UP
+                && next.getSide(RelativeSide.FRONT).getAxis().isHorizontal() ? next : current;
         });
     }
 
     public final void structureUpdated() {
+        neighborsChanged = true;
         var current = machine();
         var match = current == null ? null : current.lifecycle().structureMatch();
         if (!formed() || match == null || checkControllerShared()) {
@@ -49,22 +57,47 @@ public abstract class EPartController<P extends EPart<?>> extends MachineControl
         }
     }
 
-    public final void tickECO() {
+    /**
+     * Returns true when the fabricator has a cooling batch ready to run.
+     */
+    public final boolean tickECO() {
         if (!formed() || checkControllerShared()) {
-            disassemble();
-            return;
+            if (assembled) disassemble();
+            return false;
         }
         if (!assembled) structureUpdated();
-        if (assembled) onSyncTick();
+        return assembled && onSyncTick();
     }
 
-    public boolean checkControllerShared() {
-        for (int offset : new int[]{-2, 2}) {
-            var neighbor = pos.add(0, offset, 0);
-            if (world.isBlockLoaded(neighbor) && world.getTileEntity(neighbor) instanceof EPartController<?> controller
-                && controller.getControllerBlock() == getControllerBlock()) return true;
+    @Override
+    public void onLoad() {
+        super.onLoad();
+        neighborsChanged = true;
+        invalidateNeighbors();
+    }
+
+    // Both positions are in this controller's chunk. Placement and removal invalidate both ends.
+    private void invalidateNeighbors() {
+        if (!(world instanceof WorldServer server)) return;
+        var chunk = server.getChunkProvider().getLoadedChunk(pos.getX() >> 4, pos.getZ() >> 4);
+        if (chunk == null) return;
+        for (int offset = -2; offset <= 2; offset += 4) {
+            if (chunk.getTileEntity(pos.add(0, offset, 0), Chunk.EnumCreateEntityType.CHECK) instanceof EPartController<?> other)
+                other.neighborsChanged = true;
         }
-        return false;
+    }
+
+    private boolean checkControllerShared() {
+        if (neighborsChanged) {
+            shared = sharesController(-2) || sharesController(2);
+            neighborsChanged = false;
+        }
+        return shared;
+    }
+
+    private boolean sharesController(int offset) {
+        return world.getTileEntity(pos.add(0, offset, 0)) instanceof EPartController<?> other
+            && other.getControllerBlock() == getControllerBlock();
     }
 
     protected abstract boolean onSyncTick();
@@ -75,7 +108,8 @@ public abstract class EPartController<P extends EPart<?>> extends MachineControl
         clearParts();
         for (var position : acceptedMatch.allBlocks()) {
             if (!world.isBlockLoaded(position)) continue;
-            if (!(world.getTileEntity(position) instanceof AbstractEPart<?> candidate) || !acceptsPart(candidate)) continue;
+            if (!(world.getTileEntity(position) instanceof AbstractEPart<?> candidate) || !acceptsPart(candidate))
+                continue;
             @SuppressWarnings("unchecked") P part = (P) candidate;
             if (part.getController() != null && part.getController() != this) {
                 part.getController().disassemble();
@@ -110,8 +144,10 @@ public abstract class EPartController<P extends EPart<?>> extends MachineControl
 
     public int extensionLength() {
         if (acceptedMatch == null) return 0;
-        return acceptedMatch.children().stream().filter(match -> match.structure().id().getPath().endsWith("/extension"))
-            .mapToInt(StructureMatch::repetitions).findFirst().orElse(0);
+        for (var child : acceptedMatch.children()) {
+            if (child.structure().id().getPath().endsWith("/extension")) return child.repetitions();
+        }
+        return 0;
     }
 
     public EPartMap<P> getParts() {
@@ -136,6 +172,7 @@ public abstract class EPartController<P extends EPart<?>> extends MachineControl
 
     @Override
     protected void setRemoved() {
+        invalidateNeighbors();
         disassemble();
         super.setRemoved();
     }

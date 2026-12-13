@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "megacells:mega_crafting_accelerator"
+    },
+    "B": {
+      "item": "novaeng_core:field_generator_v1"
+    },
+    "C": {
+      "item": "novaeng_core:ecalculator_parallel_proc_l4"
+    },
+    "D": {
+      "item": "novaeng_core:industrial_circuit_v2"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_parallel_proc_l6",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "megacells:mega_crafting_accelerator"
+    }
+  ]
+}

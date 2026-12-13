@@ -14,7 +14,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import java.util.HashMap;
 import java.util.List;
 
-/** Replaces IE smart OBJ's shared bake map with a lock-free map. */
+/**
+ * Replaces IE smart OBJ's shared bake map with a lock-free map.
+ */
 @Mixin(value = IESmartObjModel.class, remap = false)
 public abstract class MixinIESmartObjModelConcurrent {
 

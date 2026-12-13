@@ -1,0 +1,8926 @@
+{
+  "id": "novaeng_core:computation_center_t3/shape",
+  "type": "template",
+  "hideWorldBlocks": false,
+  "pattern": [
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 11,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 13,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 16,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 16,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 12,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 14,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 11,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 13
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 9,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 9
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 9
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 12,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 11,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 13,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 14
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 12,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 9,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 11,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "jaopca:block_wallcoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "enderio:block_reinforced_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 13,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 14,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 14,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 13,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 14,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 14,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 15,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 16,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "novaeng_core:reinforced_vent",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 16,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 15,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 12,
+        "z": 9
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "jaopca:block_fencecoal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "actuallyadditions:block_misc",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    }
+  ]
+}

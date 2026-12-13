@@ -1,0 +1,43 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "ingotSteel"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "battery"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "alloyUltimate"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "ingotRefinedObsidian"
+    },
+    "E": {
+      "item": "avaritiaddons:avaritiaddons_chest"
+    }
+  },
+  "result": {
+    "item": "mekanism:robit"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritiaddons:avaritiaddons_chest"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:robit"
+    }
+  ]
+}

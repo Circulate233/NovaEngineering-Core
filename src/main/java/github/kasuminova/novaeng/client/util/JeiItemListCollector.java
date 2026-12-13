@@ -55,6 +55,9 @@ public final class JeiItemListCollector {
         }
     };
 
+    private JeiItemListCollector() {
+    }
+
     public static List<CreativeTabs> displayedTabs(final CreativeTabs[] tabs) {
         final ObjectArrayList<CreativeTabs> displayed = new ObjectArrayList<>(tabs.length);
         for (final CreativeTabs tab : tabs) {
@@ -73,7 +76,7 @@ public final class JeiItemListCollector {
         final ForkJoinPool pool = new ForkJoinPool(parallelism);
         try {
             return pool.submit(() -> tabs.parallelStream()
-                                          .map(tab -> collectTab(tab, candidates.get(tab)))
+                                         .map(tab -> collectTab(tab, candidates.get(tab)))
                                          .collect(Collectors.toCollection(ObjectArrayList::new)))
                        .get();
         } catch (final InterruptedException interrupted) {
@@ -87,7 +90,7 @@ public final class JeiItemListCollector {
     }
 
     private static List<NonNullList<ItemStack>> collectSerial(final List<CreativeTabs> tabs,
-                                                            final Map<CreativeTabs, List<Item>> candidates) {
+                                                              final Map<CreativeTabs, List<Item>> candidates) {
         final ObjectArrayList<NonNullList<ItemStack>> result = new ObjectArrayList<>(tabs.size());
         for (final CreativeTabs tab : tabs) result.add(collectTab(tab, candidates.get(tab)));
         return result;
@@ -135,7 +138,7 @@ public final class JeiItemListCollector {
                 }
             } else {
                 // getSubItems may ignore getCreativeTabs, so membership alone cannot filter custom callbacks.
-        for (final List<Item> items : result.values()) {
+                for (final List<Item> items : result.values()) {
                     items.add(item);
                 }
             }
@@ -155,8 +158,5 @@ public final class JeiItemListCollector {
             return true;
         }
         return false;
-    }
-
-    private JeiItemListCollector() {
     }
 }

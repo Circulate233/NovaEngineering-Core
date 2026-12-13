@@ -1,0 +1,17 @@
+{
+  "material": "crystalsilver",
+  "ore": "block:ancientspellcraft:crystal_silver_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 4,
+      "size": 3,
+      "minY": -59,
+      "maxY": -45
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Crystal Silver Ore",
+    "zh_cn": "深层魔晶银矿石"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    },
+    {
+      "item": "actuallyadditions:item_misc",
+      "data": 20
+    }
+  ],
+  "result": {
+    "item": "enderio:item_broken_spawner"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "actuallyadditions:item_misc"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_broken_spawner"
+    }
+  ]
+}

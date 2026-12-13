@@ -5,8 +5,8 @@ import com.google.common.collect.ImmutableMap;
 import github.kasuminova.novaeng.mixin.geometry.actinium.MixinGeometryDisplayLists;
 import github.kasuminova.novaeng.mixin.geometry.item.MixinItemLayerModel;
 import github.kasuminova.novaeng.testutil.ForgeReflectionEnvironment;
-import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.block.model.IBakedModel;
 import net.minecraft.client.renderer.block.model.ItemCameraTransforms.TransformType;
@@ -25,7 +25,9 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+import javax.vecmath.Vector3f;
 import java.lang.reflect.Modifier;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
@@ -282,8 +284,8 @@ class CompactItemModelTest {
         final ItemContour contour = ItemContour.create(1, 1, pixels);
         final ItemContour[] contours = new ItemContour[128];
         final TextureAtlasSprite[] sprites = new TextureAtlasSprite[contours.length];
-        java.util.Arrays.fill(contours, contour);
-        java.util.Arrays.fill(sprites, sprite);
+        Arrays.fill(contours, contour);
+        Arrays.fill(sprites, sprite);
         final CompactItemModel defensive = new CompactItemModel(contours, sprites, sprite, ImmutableMap.of(), ItemOverrideList.NONE);
         contours[0] = null;
         sprites[0] = null;
@@ -308,12 +310,25 @@ class CompactItemModelTest {
         final int[] packed = cursor.getVertexData().clone();
         final List<float[]> retained = new ObjectArrayList<>();
         cursor.pipe(new IVertexConsumer() {
-            public VertexFormat getVertexFormat() {return DefaultVertexFormats.ITEM;}
-            public void setQuadTint(int tint) { }
-            public void setQuadOrientation(EnumFacing face) { }
-            public void setApplyDiffuseLighting(boolean diffuse) { }
-            public void setTexture(TextureAtlasSprite texture) { }
-            public void put(int element, float... values) {retained.add(values);}
+            public VertexFormat getVertexFormat() {
+                return DefaultVertexFormats.ITEM;
+            }
+
+            public void setQuadTint(int tint) {
+            }
+
+            public void setQuadOrientation(EnumFacing face) {
+            }
+
+            public void setApplyDiffuseLighting(boolean diffuse) {
+            }
+
+            public void setTexture(TextureAtlasSprite texture) {
+            }
+
+            public void put(int element, float... values) {
+                retained.add(values);
+            }
         });
         final int stride = DefaultVertexFormats.ITEM.getElementCount();
         assertNotSame(retained.get(0), retained.get(stride));
@@ -345,7 +360,7 @@ class CompactItemModelTest {
                         sprite.setFramesTextureData(releasedFrames ? Collections.emptyList()
                             : Collections.singletonList(new int[][]{{-1, 0, -1, -1}}));
                         final Optional<TRSRTransformation> rootTransform = transformed
-                            ? Optional.of(new TRSRTransformation(new javax.vecmath.Vector3f(.125F, 0, 0), null, null, null)) : Optional.empty();
+                            ? Optional.of(new TRSRTransformation(new Vector3f(.125F, 0, 0), null, null, null)) : Optional.empty();
                         final List<String> calls = new ObjectArrayList<>();
                         final IModelState state = part -> {
                             calls.add(part.isPresent() ? part.get().toString() : "root");
@@ -363,7 +378,7 @@ class CompactItemModelTest {
                         final var overridesField = MixinItemLayerModel.class.getDeclaredField("overrides");
                         overridesField.setAccessible(true);
                         overridesField.set(hook, ItemOverrideList.NONE);
-                    final IBakedModel result = hook.bake(state, format, getter);
+                        final IBakedModel result = hook.bake(state, format, getter);
                         assertEquals(sprite != custom && !transformed, result instanceof CompactItemModel);
                         final List<String> observed = Collections.unmodifiableList(new ObjectArrayList<>(calls));
                         calls.clear();
@@ -395,8 +410,14 @@ class CompactItemModelTest {
             ImmutableList.of(new ResourceLocation("test:layer")))) {
             for (final VertexFormat format : List.of(DefaultVertexFormats.POSITION, new VertexFormat())) {
                 final List<String> calls = new ObjectArrayList<>();
-                final IModelState state = part -> { calls.add(part.isEmpty() ? "root" : part.get().toString()); return Optional.empty(); };
-                final Function<ResourceLocation, TextureAtlasSprite> getter = location -> { calls.add(location.toString()); return sprite; };
+                final IModelState state = part -> {
+                    calls.add(part.isEmpty() ? "root" : part.get().toString());
+                    return Optional.empty();
+                };
+                final Function<ResourceLocation, TextureAtlasSprite> getter = location -> {
+                    calls.add(location.toString());
+                    return sprite;
+                };
                 final BakeHook hook = new BakeHook();
                 final var textureField = MixinItemLayerModel.class.getDeclaredField("textures");
                 textureField.setAccessible(true);
@@ -406,8 +427,11 @@ class CompactItemModelTest {
                 overridesField.set(hook, ItemOverrideList.NONE);
                 IBakedModel actual = null;
                 RuntimeException failure = null;
-                try { actual = hook.bake(state, format, getter); }
-                catch (final RuntimeException exception) { failure = exception; }
+                try {
+                    actual = hook.bake(state, format, getter);
+                } catch (final RuntimeException exception) {
+                    failure = exception;
+                }
                 final List<String> observed = Collections.unmodifiableList(new ObjectArrayList<>(calls));
                 calls.clear();
                 if (failure != null) {

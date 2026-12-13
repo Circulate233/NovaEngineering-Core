@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "textures": {
+      "texture": "novaeng_core:blocks/nickel_coil",
+      "particle": "novaeng_core:blocks/nickel_coil"
+    },
+    "model": "novaeng_core:nickel_coil",
+    "uvlock": true,
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}]
+  }
+}

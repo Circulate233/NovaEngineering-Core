@@ -1,0 +1,45 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "eternalLifeEssence"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:iridescence",
+    "count": 8
+  }
+}

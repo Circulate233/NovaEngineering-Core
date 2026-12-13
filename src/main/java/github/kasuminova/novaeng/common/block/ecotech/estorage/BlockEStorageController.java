@@ -1,12 +1,12 @@
 package github.kasuminova.novaeng.common.block.ecotech.estorage;
 
-import ae2.block.AEBaseBlockItem;
 import ae2.api.orientation.BlockOrientation;
+import ae2.block.AEBaseBlockItem;
+import com.circulation.prototype_eng.item.ControllerOrientationTool;
+import github.kasuminova.novaeng.common.CommonProxy;
 import github.kasuminova.novaeng.common.block.ecotech.BlockECOController;
 import github.kasuminova.novaeng.common.integration.prototype.ECOMachines;
 import github.kasuminova.novaeng.common.item.estorage.ItemEStorageController;
-
-import github.kasuminova.novaeng.common.CommonProxy;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import it.unimi.dsi.fastutil.objects.Object2ObjectArrayMap;
@@ -57,8 +57,9 @@ public class BlockEStorageController extends BlockECOController<EStorageControll
 
     @Override
     public boolean onBlockActivated(final World worldIn, @Nonnull final BlockPos pos, @Nonnull final IBlockState state, @Nonnull final EntityPlayer playerIn, @Nonnull final EnumHand hand, @Nonnull final EnumFacing facing, final float hitX, final float hitY, final float hitZ) {
-        if (playerIn.isSneaking() || playerIn.getHeldItem(hand).getItem() instanceof com.circulation.prototype_eng.item.ControllerOrientationTool
-            || com.circulation.prototype_eng.item.ControllerOrientationTool.rotating(playerIn.getHeldItemOffhand())) return false;
+        if (playerIn.isSneaking() || playerIn.getHeldItem(hand).getItem() instanceof ControllerOrientationTool
+            || ControllerOrientationTool.rotating(playerIn.getHeldItemOffhand()))
+            return false;
         if (!worldIn.isRemote) {
             TileEntity te = worldIn.getTileEntity(pos);
             if (te instanceof EStorageController) {

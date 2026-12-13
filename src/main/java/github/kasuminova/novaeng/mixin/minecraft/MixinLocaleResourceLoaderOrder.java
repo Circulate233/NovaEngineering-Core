@@ -39,7 +39,7 @@ public abstract class MixinLocaleResourceLoaderOrder {
     @WrapOperation(method = "loadLocaleDataFiles", at = @At(value = "INVOKE",
         target = "Lnet/minecraft/client/resources/IResourceManager;getAllResources(Lnet/minecraft/util/ResourceLocation;)Ljava/util/List;"), require = 1)
     private List<IResource> nova$loadModsFirst(final IResourceManager manager, final ResourceLocation location,
-                                              final Operation<List<IResource>> original) {
+                                               final Operation<List<IResource>> original) {
         try {
             return nova$reload.modResources(original.call(manager, location));
         } catch (final Exception failure) {

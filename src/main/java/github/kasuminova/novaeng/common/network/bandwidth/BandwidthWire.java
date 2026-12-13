@@ -7,7 +7,9 @@ import io.netty.handler.codec.EncoderException;
 import java.nio.charset.StandardCharsets;
 import java.util.List;
 
-/** Versioned envelopes use an ordinary 1.12.2 CustomPayload channel. */
+/**
+ * Versioned envelopes use an ordinary 1.12.2 CustomPayload channel.
+ */
 public final class BandwidthWire {
     public static final String CHANNEL = "novaeng|bw";
     public static final int VERSION = 3;
@@ -52,7 +54,9 @@ public final class BandwidthWire {
         return size;
     }
 
-    /** Returns a non-owning view positioned after the channel, or null for a different packet. */
+    /**
+     * Returns a non-owning view positioned after the channel, or null for a different packet.
+     */
     public static ByteBuf envelope(ByteBuf packet, int customPayloadId) {
         ByteBuf view = packet.duplicate();
         if (readVarInt(view) != customPayloadId || readVarInt(view) != CHANNEL_BYTES.length) {
@@ -122,7 +126,9 @@ public final class BandwidthWire {
         }
     }
 
-    /** Decode at most one frame; preserve the cursor until a complete frame is available. */
+    /**
+     * Decode at most one frame; preserve the cursor until a complete frame is available.
+     */
     public static void decodeFrame(ByteBuf in, List<Object> out, int limit) {
         int start = in.readerIndex();
         int length = 0;

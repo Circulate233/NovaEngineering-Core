@@ -17,7 +17,8 @@ import java.util.List;
 @Mixin(TextureAtlasSprite.class)
 public abstract class MixinAnimationFrameStorage {
     // The config plugin guards updateAnimation's final body after all mixin injectors have run.
-    @Shadow public List<int[][]> framesTextureData;
+    @Shadow
+    public List<int[][]> framesTextureData;
 
     @Inject(method = "<init>", at = @At("RETURN"))
     private void nova$rememberPrivateList(final String name, final CallbackInfo ci) {

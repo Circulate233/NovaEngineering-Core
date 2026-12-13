@@ -1,0 +1,48 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "B": {
+      "item": "mekanism:controlcircuit"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "battery"
+    },
+    "D": {
+      "item": "ic2:crafting",
+      "data": 5
+    },
+    "E": {
+      "type": "forge:ore_dict",
+      "ore": "circuitBasic"
+    }
+  },
+  "result": {
+    "item": "ic2:te",
+    "data": 77
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:crafting"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:te"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:controlcircuit"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "textures": {
+      "texture": "novaeng_core:blocks/universalforcefieldcontrolblock",
+      "particle": "novaeng_core:blocks/universalforcefieldcontrolblock"
+    },
+    "model": "novaeng_core:universalforcefieldcontrolblock",
+    "uvlock": true,
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}]
+  }
+}

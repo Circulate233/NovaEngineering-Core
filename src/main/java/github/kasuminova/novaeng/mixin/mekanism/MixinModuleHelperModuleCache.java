@@ -40,8 +40,17 @@ public abstract class MixinModuleHelperModuleCache {
     @Unique
     private List<Module<?>> nova$cachedModules;
 
+    @Unique
+    private static int nova$tagHash(final ItemStack stack) {
+        if (stack == null || stack.isEmpty()) {
+            return 0;
+        }
+        final NBTTagCompound tag = stack.getTagCompound();
+        return tag == null ? 0 : tag.hashCode();
+    }
+
     @Inject(method = "loadAll(Lnet/minecraft/item/ItemStack;)Ljava/util/List;", at = @At("HEAD"),
-            cancellable = true, remap = false, require = 1)
+        cancellable = true, remap = false, require = 1)
     private void nova$reuseModules(final ItemStack stack, final CallbackInfoReturnable<List<Module<?>>> cir) {
         if (!NovaEngCoreConfig.CLIENT.optimizeMekanismModuleLookup) {
             return;
@@ -52,14 +61,14 @@ public abstract class MixinModuleHelperModuleCache {
         }
         final ItemStack cachedStack = this.nova$cachedStack;
         if (cachedStack != null && this.nova$cachedTagHash == tagHash
-                && cachedStack.getItem() == stack.getItem()
-                && cachedStack.getMetadata() == stack.getMetadata()) {
+            && cachedStack.getItem() == stack.getItem()
+            && cachedStack.getMetadata() == stack.getMetadata()) {
             cir.setReturnValue(this.nova$cachedModules);
         }
     }
 
     @Inject(method = "loadAll(Lnet/minecraft/item/ItemStack;)Ljava/util/List;", at = @At("RETURN"),
-            remap = false, require = 1)
+        remap = false, require = 1)
     private void nova$rememberModules(final ItemStack stack, final CallbackInfoReturnable<List<Module<?>>> cir) {
         if (!NovaEngCoreConfig.CLIENT.optimizeMekanismModuleLookup) {
             return;
@@ -71,14 +80,5 @@ public abstract class MixinModuleHelperModuleCache {
         this.nova$cachedStack = stack;
         this.nova$cachedTagHash = tagHash;
         this.nova$cachedModules = cir.getReturnValue();
-    }
-
-    @Unique
-    private static int nova$tagHash(final ItemStack stack) {
-        if (stack == null || stack.isEmpty()) {
-            return 0;
-        }
-        final NBTTagCompound tag = stack.getTagCompound();
-        return tag == null ? 0 : tag.hashCode();
     }
 }

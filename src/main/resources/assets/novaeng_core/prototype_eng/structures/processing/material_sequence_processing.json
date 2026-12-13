@@ -1,0 +1,11208 @@
+{
+  "id": "novaeng_core:material_sequence_processing/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 16
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": -2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 2,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 1,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 4,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 3,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:glasspanedyedblue",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 16
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": -2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:glasspanedyedblue",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "chisel:technical",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:parallel_controller_normal|prototype_eng:parallel_controller_reinforced|prototype_eng:parallel_controller_elite|prototype_eng:parallel_controller_super|prototype_eng:parallel_controller_ultimate)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 17
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "ae2:smooth_sky_stone_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "chisel:concrete_lime1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "chisel:glasspanedyedblue",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:technical",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "techguns:metalpanel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "chisel:concrete_gray1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "ae2:quartz_vibrant_glass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "chisel:glasspane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration1",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:laboratory",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 7
+    }
+  ],
+  "children": [
+    "novaeng_core:material_sequence_processing/compartment_right1",
+    "novaeng_core:material_sequence_processing/compartment_right3",
+    "novaeng_core:material_sequence_processing/compartment_left2",
+    "novaeng_core:material_sequence_processing/compartment_left3",
+    "novaeng_core:material_sequence_processing/compartment_left1",
+    "novaeng_core:material_sequence_processing/compartment_right2"
+  ]
+}

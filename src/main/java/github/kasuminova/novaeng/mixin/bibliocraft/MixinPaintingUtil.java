@@ -8,7 +8,9 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/** Reuses only BiblioCraft's jar painting scan within one resource generation. */
+/**
+ * Reuses only BiblioCraft's jar painting scan within one resource generation.
+ */
 @Mixin(value = PaintingUtil.class, remap = false)
 public abstract class MixinPaintingUtil {
 

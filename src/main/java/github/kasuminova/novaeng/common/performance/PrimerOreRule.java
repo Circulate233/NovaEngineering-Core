@@ -5,8 +5,11 @@ import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.chunk.ChunkPrimer;
+import net.minecraft.world.chunk.storage.ExtendedBlockStorage;
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
 
 import java.util.Arrays;
+import java.util.Map;
 
 public final class PrimerOreRule {
     private static final int HEIGHT_CACHE_RADIUS = 8;
@@ -69,6 +72,31 @@ public final class PrimerOreRule {
         return value ^ value >>> 31;
     }
 
+    boolean emitsLight() {
+        if (singleOutput != null) return singleOutput.getLightValue() != 0;
+        for (var output : outputs) {
+            if (output.getLightValue() != 0) return true;
+        }
+        return false;
+    }
+
+    // Reuse the source distribution, including mixed outputs and rarity, relative to the new floor.
+    PrimerOreRule deepslate(ReferenceSet<IBlockState> deepHosts, Map<IBlockState, IBlockState> variants) {
+        if (triangular || minY < 0 || maxY > 64) return null;
+        if (singleOutput != null) {
+            var deep = variants.get(singleOutput);
+            return deep == null ? null : new PrimerOreRule(name, count, size, minY - 64, maxY - 64,
+                false, rarity, deep, deepHosts, fingerprint);
+        }
+        var deep = new IBlockState[outputs.length];
+        for (int i = 0; i < deep.length; i++) {
+            deep[i] = variants.get(outputs[i]);
+            if (deep[i] == null) return null;
+        }
+        return new PrimerOreRule(name, count, size, minY - 64, maxY - 64,
+            false, rarity, deep, weights, deepHosts, fingerprint);
+    }
+
     public IBlockState output(final int index) {
         return this.outputs == null ? this.singleOutput : this.outputs[index];
     }
@@ -96,7 +124,7 @@ public final class PrimerOreRule {
                 scratch.veinSeed = source.nextLong();
                 if (x + reach < 0 || x - reach > 15 || z + reach < 0 || z - reach > 15) continue;
                 scratch.geometry.setSeed(scratch.veinSeed);
-                scratch.prepareHeight(y);
+                if (scratch.sections == null) scratch.prepareHeight(y);
                 OreVeinGenerator.generate(x, y, z, this.size, true, scratch.geometry, scratch, scratch.scan);
             }
         } finally {
@@ -112,6 +140,7 @@ public final class PrimerOreRule {
         private final OreVeinGenerator.Scratch scan = new OreVeinGenerator.Scratch();
         private final BlockPos.MutableBlockPos position = new BlockPos.MutableBlockPos();
         private final byte[] heightCache = new byte[HEIGHT_CACHE_CAPACITY];
+        ExtendedBlockStorage[] sections;
         private World world;
         private ChunkPrimer primer;
         private PrimerOreRule rule;
@@ -158,7 +187,7 @@ public final class PrimerOreRule {
 
         @Override
         public boolean place(final int x, final int y, final int z) {
-            if (this.heightCheckRequired) {
+            if (this.sections == null && this.heightCheckRequired) {
                 final long offset = (long) y - this.heightCacheMinY;
                 if (offset >= 0 && offset < this.heightCacheLength) {
                     byte result = this.heightCache[(int) offset];
@@ -173,7 +202,14 @@ public final class PrimerOreRule {
                     return false;
                 }
             }
-            if (!this.rule.hosts.contains(this.primer.getBlockState(x, y, z))) return false;
+            ExtendedBlockStorage section = null;
+            if (this.sections != null) {
+                if (y < FFDHeightHooks.MIN_Y || y >= FFDHeightHooks.MAX_Y_EXCLUSIVE) return false;
+                section = this.sections[FFDHeightHooks.storageIndex(y, this.world)];
+                if (section == null || !this.rule.hosts.contains(section.get(x, y & 15, z))) return false;
+            } else if (y < 0 || y >= 256 || !this.rule.hosts.contains(this.primer.getBlockState(x, y, z))) {
+                return false;
+            }
             int selected = 0;
             final int[] weights = this.rule.weights;
             if (weights != null) {
@@ -182,7 +218,8 @@ public final class PrimerOreRule {
                     ^ y * 0x165667B19E3779F9L), this.rule.totalWeight);
                 while ((weight -= weights[selected]) >= 0) selected++;
             }
-            this.primer.setBlockState(x, y, z, this.rule.output(selected));
+            if (section == null) this.primer.setBlockState(x, y, z, this.rule.output(selected));
+            else section.set(x, y & 15, z, this.rule.output(selected));
             return true;
         }
     }

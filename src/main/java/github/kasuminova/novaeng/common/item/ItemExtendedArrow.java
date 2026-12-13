@@ -2,13 +2,11 @@ package github.kasuminova.novaeng.common.item;
 
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import github.kasuminova.novaeng.common.entity.EntityExtendedArrow;
-import github.kasuminova.novaeng.novaeng_core.Tags;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.projectile.EntityArrow;
 import net.minecraft.item.ItemArrow;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.World;
 import org.jetbrains.annotations.NotNull;
 
@@ -19,8 +17,7 @@ public class ItemExtendedArrow extends ItemArrow {
 
     public ItemExtendedArrow() {
         this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
-        this.setRegistryName(new ResourceLocation(Tags.MOD_ID, "fallen_star_arrow"));
-        this.setTranslationKey(Tags.MOD_ID + ".fallen_star_arrow");
+
     }
 
     @Override

@@ -1,0 +1,403 @@
+{
+  "id": "novaeng_core:energy_releaser/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A  ",
+    " B ",
+    "  B"
+  ],
+  "key": {
+    "A": {
+      "item": "enderutilities:enderpart",
+      "data": 15
+    },
+    "B": {
+      "item": "enderutilities:enderpart"
+    }
+  },
+  "result": {
+    "item": "enderutilities:builderswand"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderutilities:builderswand"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderutilities:enderpart"
+    }
+  ]
+}

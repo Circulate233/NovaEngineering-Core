@@ -4,12 +4,12 @@
         "type": "CTM",
         "layer": "SOLID",
         "textures": [
-            "contenttweaker:blocks/storage_array_housing-ctm"
+            "novaeng_core:blocks/storage_array_housing-ctm"
         ],
         "extra": {
             "connect_to": [
                 {
-                    "block": "contenttweaker:storage_array_housing"
+                    "block": "novaeng_core:storage_array_housing"
                 }
             ]
         }

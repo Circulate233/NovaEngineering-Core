@@ -20,17 +20,17 @@ import java.util.Arrays;
  */
 @Mixin(value = VintageChunkBuildContext.class, remap = false)
 public abstract class MixinVintageScratchMemory implements FallbackScratchAccess {
+    @Unique
+    private final ScratchRetention[] nova$retention =
+        new ScratchRetention[VintageChunkBuildContext.LAYERS.length];
+    @Unique
+    private final int[] nova$usedBytes = new int[VintageChunkBuildContext.LAYERS.length];
     @Shadow
     @Final
     private BufferBuilder[] worldRenderers;
     @Shadow
     @Final
     private boolean[] usedWorldRenderers;
-    @Unique
-    private final ScratchRetention[] nova$retention =
-        new ScratchRetention[VintageChunkBuildContext.LAYERS.length];
-    @Unique
-    private final int[] nova$usedBytes = new int[VintageChunkBuildContext.LAYERS.length];
 
     @Redirect(method = "convertVanillaDataToCeleritasData", at = @At(value = "INVOKE",
         target = "Lnet/minecraft/client/renderer/BufferBuilder;getByteBuffer()Ljava/nio/ByteBuffer;", remap = true), require = 1)

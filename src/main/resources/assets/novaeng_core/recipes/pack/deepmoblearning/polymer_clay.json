@@ -1,0 +1,55 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AB ",
+    "CDE",
+    " CF"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "itemClayedGlowstone"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "dustSkyStone"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "dustEnergium"
+    },
+    "D": {
+      "item": "tconevo:material"
+    },
+    "E": {
+      "item": "ae2:sky_dust"
+    },
+    "F": {
+      "item": "enderio:item_material",
+      "data": 76
+    }
+  },
+  "result": {
+    "item": "deepmoblearning:polymer_clay",
+    "count": 64
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:sky_dust"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "deepmoblearning:polymer_clay"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_material"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "tconevo:material"
+    }
+  ]
+}

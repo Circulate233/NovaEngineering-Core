@@ -112,11 +112,6 @@ public final class SpawnChunkCandidates {
         return entry != null && entry.isSentToPlayers();
     }
 
-    @FunctionalInterface
-    interface ChunkFilter {
-        boolean test(int x, int z);
-    }
-
     public int capChunkCount() {
         return this.capChunkCount;
     }
@@ -138,5 +133,10 @@ public final class SpawnChunkCandidates {
             keys[other] = key;
         }
         return keys;
+    }
+
+    @FunctionalInterface
+    interface ChunkFilter {
+        boolean test(int x, int z);
     }
 }

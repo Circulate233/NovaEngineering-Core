@@ -1,0 +1,10 @@
+{
+  "title": "The Original Essence",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "ic2:misc_resource",
+    "meta": 3
+  }
+}

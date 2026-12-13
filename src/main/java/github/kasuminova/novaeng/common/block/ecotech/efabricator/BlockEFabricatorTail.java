@@ -1,10 +1,10 @@
 package github.kasuminova.novaeng.common.block.ecotech.efabricator;
 
+import com.circulation.prototype_eng.block.MachineControllerBlock;
 import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorTail;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import com.circulation.prototype_eng.block.MachineControllerBlock;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.BlockStateContainer;

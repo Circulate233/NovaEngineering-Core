@@ -1,0 +1,3532 @@
+{
+  "id": "novaeng_core:neutron_accretion_plate/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": -1
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 8,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 8,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 15,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 14,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 14,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 15,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": -5
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 8,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 8,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": -1
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 11,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 11,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 7,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 12,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 14,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 14,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 7,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 12,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 8,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 8,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 8,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 8,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": -5
+      },
+      "blockId": "chisel:blockaluminum",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": -5
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 13,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:blockiron",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": -4
+      },
+      "blockId": "nuclearcraft:ingot_block",
+      "meta": 9
+    }
+  ]
+}

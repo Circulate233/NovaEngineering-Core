@@ -1,0 +1,37 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "DE ",
+    "ABC"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:ecalculator_casing"
+    },
+    "B": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    },
+    "C": {
+      "item": "gravisuite:crafting",
+      "data": 1
+    },
+    "D": {
+      "item": "gravisuite:crafting",
+      "data": 2
+    },
+    "E": {
+      "item": "novaeng_core:sensor_v1"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_cell_drive"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "gravisuite:crafting"
+    }
+  ]
+}

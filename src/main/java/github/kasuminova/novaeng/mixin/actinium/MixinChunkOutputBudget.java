@@ -8,12 +8,16 @@ import org.spongepowered.asm.mixin.Unique;
 
 @Mixin(value = ChunkTaskOutput.class, remap = false)
 public abstract class MixinChunkOutputBudget implements BudgetOutputAccess {
-    @Unique private BuildByteBudget nova$budget;
-    @Unique private long nova$budgetBytes;
+    @Unique
+    private BuildByteBudget nova$budget;
+    @Unique
+    private long nova$budgetBytes;
 
     @Override
     public synchronized void nova$attachOutputBudget(final BuildByteBudget budget, final long bytes) {
-        if (nova$budget != null) { throw new IllegalStateException("Chunk output already owns a budget"); }
+        if (nova$budget != null) {
+            throw new IllegalStateException("Chunk output already owns a budget");
+        }
         nova$budget = budget;
         nova$budgetBytes = bytes;
     }

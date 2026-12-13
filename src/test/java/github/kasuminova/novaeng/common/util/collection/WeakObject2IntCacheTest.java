@@ -9,6 +9,7 @@ import java.lang.reflect.Field;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class WeakObject2IntCacheTest {
@@ -109,9 +110,6 @@ class WeakObject2IntCacheTest {
         assertEquals(after, capacity(map));
     }
 
-    private record Value(int id) {
-    }
-
     @Test
     void updatesEqualKeyInPlaceWithoutReplacingItsWeakReference() throws Exception {
         final WeakObject2IntCache<Value> cache = new WeakObject2IntCache<>();
@@ -122,7 +120,10 @@ class WeakObject2IntCacheTest {
             cache.put(new Value(17), value);
             assertEquals(value, cache.getCached(key));
             assertEquals(1, map(cache).size());
-            assertTrue(reference == map(cache).iterator().next());
+            assertSame(reference, map(cache).iterator().next());
         }
+    }
+
+    private record Value(int id) {
     }
 }

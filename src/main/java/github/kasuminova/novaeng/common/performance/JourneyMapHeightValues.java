@@ -2,7 +2,9 @@ package github.kasuminova.novaeng.common.performance;
 
 import java.util.concurrent.atomic.AtomicReferenceArray;
 
-/** A bounded, lazy cache for JourneyMap's boxed scan heights, including extended/negative worlds. */
+/**
+ * A bounded, lazy cache for JourneyMap's boxed scan heights, including extended/negative worlds.
+ */
 public final class JourneyMapHeightValues {
     private static final int MIN = -4096;
     private static final int MAX = 4095;

@@ -1,0 +1,47 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "BCB",
+    "DBD"
+  ],
+  "key": {
+    "A": {
+      "item": "ic2:resource",
+      "data": 11
+    },
+    "B": {
+      "item": "ic2:crystal_memory"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "circuitAdvanced"
+    },
+    "D": {
+      "item": "ae2:cell_component_64k"
+    }
+  },
+  "result": {
+    "item": "ic2:te",
+    "data": 62
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:cell_component_64k"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:crystal_memory"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:resource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:te"
+    }
+  ]
+}

@@ -1,32 +1,17 @@
 package github.kasuminova.novaeng.common.container;
 
+import ae2.core.network.ClientboundPacket;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
-import hellfirepvp.modularmachinery.common.container.ContainerBase;
-import lombok.Getter;
-import lombok.Setter;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.inventory.Slot;
 
-public class ContainerEFabricatorController extends ContainerBase<EFabricatorController> {
-
-    @Setter
-    @Getter
-    protected int tickExisted = 0;
-
-    public ContainerEFabricatorController(final EFabricatorController owner, final EntityPlayer opening) {
-        super(owner, opening);
+public final class ContainerEFabricatorController extends ContainerEcoController<EFabricatorController> {
+    public ContainerEFabricatorController(EFabricatorController owner, EntityPlayer player) {
+        super(owner, player, UPDATE_INTERVAL);
+        addPlayerInventorySlots(18, 119);
     }
 
     @Override
-    protected void addPlayerSlots(EntityPlayer opening) {
-        for (int i = 0; i < 3; i++) {
-            for (int j = 0; j < 9; j++) {
-                addSlotToContainer(new Slot(opening.inventory, j + i * 9 + 9, 18 + j * 18, 119 + i * 18));
-            }
-        }
-        for (int i = 0; i < 9; i++) {
-            addSlotToContainer(new Slot(opening.inventory, i, 18 + i * 18, 177));
-        }
+    protected ClientboundPacket guiData() {
+        return owner.getGuiDataPacket();
     }
-
 }

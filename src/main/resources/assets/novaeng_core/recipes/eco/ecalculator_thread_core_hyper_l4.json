@@ -1,0 +1,41 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:concurrent_processor_print"
+    },
+    "B": {
+      "item": "gravisuite:crafting",
+      "data": 2
+    },
+    "C": {
+      "item": "gravisuite:crafting",
+      "data": 1
+    },
+    "D": {
+      "item": "novaeng_core:ecalculator_casing"
+    },
+    "E": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_thread_core_hyper_l4"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:concurrent_processor_print"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "gravisuite:crafting"
+    }
+  ]
+}

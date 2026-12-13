@@ -1,0 +1,3889 @@
+{
+  "id": "novaeng_core:pelotrio_ritual/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -7,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -7,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -7,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:cfm:candle)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -7,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -7,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -7,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -7,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockritualpedestal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -7,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -7,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -7,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -7,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -2,
+        "z": -2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:farmers_future_delight:soul_lantern)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": -5
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -3,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -6,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -7,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -7,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -7,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -7,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -7,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "minecraft:nether_brick_fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "minecraft:nether_brick_fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": -8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:farmers_future_delight:lantern)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockcelestialcollectorcrystal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -7,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -7,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": -6
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -7,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": -5
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -3,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:farmers_future_delight:soul_lantern)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:birch_fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:birch_fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "minecraft:mossy_cobblestone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:dragon_egg",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "minecraft:mossy_cobblestone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "minecraft:nether_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "minecraft:nether_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -3,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -3,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -3,
+        "z": -6
+      },
+      "blockId": "minecraft:mossy_cobblestone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -4
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -6
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -5
+      },
+      "blockId": "minecraft:soul_sand",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -6,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -7,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -7,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:birch_fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:birch_fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 3,
+        "z": -6
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:farmers_future_delight:lantern)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -3,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -3,
+        "z": -7
+      },
+      "blockId": "minecraft:mossy_cobblestone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -3,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "astralsorcery:blockrituallink",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:end_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockblackmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "minecraft:netherrack",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": -6
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": -7
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": -8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": -4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -6,
+        "z": -5
+      },
+      "blockId": "minecraft:dirt",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    }
+  ]
+}

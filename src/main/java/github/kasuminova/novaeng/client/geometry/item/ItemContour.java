@@ -35,7 +35,9 @@ public final class ItemContour {
         return create(width, height, frames.length, frames, null);
     }
 
-    /** Consumes each borrowed mipmap frame completely before asking for the next one. */
+    /**
+     * Consumes each borrowed mipmap frame completely before asking for the next one.
+     */
     public static ItemContour createFromMipmaps(final int width, final int height, final List<int[][]> frames) {
         return createFromMipmaps(width, height, frames.size(), frames);
     }

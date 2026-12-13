@@ -1,0 +1,20 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "draconicadditions:chaotic_boots",
+      "nbt": "{DEUpgrades: {shieldRec: 4b, shieldCap: 4b, rfCap: 4b, jumpBoost: 4b}, Energy: 1920000000, isStable: 1b}",
+      "type": "minecraft:item_nbt"
+    }
+  ],
+  "result": {
+    "item": "draconicadditions:chaotic_boots",
+    "nbt": "{DEUpgrades: {shieldRec: 4b, shieldCap: 4b, rfCap: 4b, jumpBoost: 4b}, Energy: 1920000000, isStable: 1b}"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "draconicadditions:chaotic_boots"
+    }
+  ]
+}

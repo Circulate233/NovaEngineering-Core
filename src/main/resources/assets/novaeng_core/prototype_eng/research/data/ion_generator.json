@@ -1,0 +1,10 @@
+{
+  "title": "Alchemist of the New Century",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "super_solar_panels:machines",
+    "meta": 25
+  }
+}

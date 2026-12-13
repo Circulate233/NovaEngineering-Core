@@ -1,0 +1,10 @@
+{
+  "title": "The Heaviest Material: Neutronium",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "avaritia:resource",
+    "meta": 4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "material": "niobium",
+  "ore": "block:mets:niobium_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 15,
+      "size": 3,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Niobium Ore",
+    "zh_cn": "深层铌矿石"
+  }
+}

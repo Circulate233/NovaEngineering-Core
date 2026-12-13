@@ -73,7 +73,7 @@ public abstract class MixinItemStackListFactory {
                 }
                 if (stack.getMetadata() == 32767) {
                     Log.get().error("Found an itemStack with wildcard metadata from creative tab: {}. {}",
-                                    tab, ErrorUtil.getItemStackInfo(stack));
+                        tab, ErrorUtil.getItemStackInfo(stack));
                     continue;
                 }
                 this.addItemStack(stackHelper, stack, itemStacks, seen);

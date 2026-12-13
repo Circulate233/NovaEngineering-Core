@@ -1,0 +1,10 @@
+{
+  "title": "Industrial Upgrade - Seawater Processing",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "mekanism:basicblock",
+    "meta": 14
+  }
+}

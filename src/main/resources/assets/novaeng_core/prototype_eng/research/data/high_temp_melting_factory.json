@@ -1,0 +1,9 @@
+{
+  "title": "Industrial Upgrade - Industrial Furnace",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "nuclearcraft:melter"
+  }
+}

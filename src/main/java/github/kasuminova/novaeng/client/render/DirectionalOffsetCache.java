@@ -7,7 +7,7 @@ import net.minecraft.util.math.Vec3i;
 public final class DirectionalOffsetCache {
 
     private static final ThreadLocal<DirectionalOffsetCache> MEMO =
-            ThreadLocal.withInitial(DirectionalOffsetCache::new);
+        ThreadLocal.withInitial(DirectionalOffsetCache::new);
 
     // CTM alternates positions and directions. Intern the resulting coordinate, rather than
     // keeping only the previous input identity. Never retain a caller's mutable position.
@@ -19,6 +19,23 @@ public final class DirectionalOffsetCache {
 
     public static DirectionalOffsetCache current() {
         return MEMO.get();
+    }
+
+    private static boolean isVanillaPosition(final BlockPos position) {
+        final Class<?> type = position.getClass();
+        return type == BlockPos.class || type == BlockPos.MutableBlockPos.class
+            || type == BlockPos.PooledMutableBlockPos.class;
+    }
+
+    private static int slot(final int x, final int y, final int z) {
+        // Keep all 32 bits of each coordinate; BlockPos.toLong truncates large coordinates.
+        int hash = x * 73428767 ^ y * 912931 ^ z * 438289;
+        hash ^= hash >>> 16;
+        return hash & (CAPACITY - 1);
+    }
+
+    private static boolean matches(final BlockPos cached, final int x, final int y, final int z) {
+        return cached != null && cached.getX() == x && cached.getY() == y && cached.getZ() == z;
     }
 
     public BlockPos add(final BlockPos position, final Vec3i offset) {
@@ -45,23 +62,6 @@ public final class DirectionalOffsetCache {
         final BlockPos cached = results[slot];
         if (matches(cached, x, y, z)) return cached;
         return remember(slot, position.offset(facing));
-    }
-
-    private static boolean isVanillaPosition(final BlockPos position) {
-        final Class<?> type = position.getClass();
-        return type == BlockPos.class || type == BlockPos.MutableBlockPos.class
-            || type == BlockPos.PooledMutableBlockPos.class;
-    }
-
-    private static int slot(final int x, final int y, final int z) {
-        // Keep all 32 bits of each coordinate; BlockPos.toLong truncates large coordinates.
-        int hash = x * 73428767 ^ y * 912931 ^ z * 438289;
-        hash ^= hash >>> 16;
-        return hash & (CAPACITY - 1);
-    }
-
-    private static boolean matches(final BlockPos cached, final int x, final int y, final int z) {
-        return cached != null && cached.getX() == x && cached.getY() == y && cached.getZ() == z;
     }
 
     private BlockPos remember(final int slot, final BlockPos result) {

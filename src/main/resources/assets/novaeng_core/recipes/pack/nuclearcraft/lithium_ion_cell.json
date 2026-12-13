@@ -1,0 +1,45 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "A": {
+      "item": "nuclearcraft:alloy",
+      "data": 2
+    },
+    "B": {
+      "item": "nuclearcraft:alloy",
+      "data": 6
+    },
+    "C": {
+      "item": "nuclearcraft:ingot",
+      "data": 6
+    },
+    "D": {
+      "item": "nuclearcraft:alloy",
+      "data": 4
+    }
+  },
+  "result": {
+    "item": "nuclearcraft:lithium_ion_cell",
+    "nbt": "{energyStorage: {energy: 0L, capacity: 8000000L}}"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:alloy"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:ingot"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:lithium_ion_cell"
+    }
+  ]
+}

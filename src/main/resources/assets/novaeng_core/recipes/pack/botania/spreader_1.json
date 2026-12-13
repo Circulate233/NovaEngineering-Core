@@ -1,0 +1,37 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "BCD",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "livingwood"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "ingotGold"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "petal"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    }
+  },
+  "result": {
+    "item": "botania:spreader",
+    "data": 1
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:spreader"
+    }
+  ]
+}

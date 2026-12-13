@@ -7,7 +7,9 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-/** The supported model has fixed geometry and its render/rotation methods write no model state. */
+/**
+ * The supported model has fixed geometry and its render/rotation methods write no model state.
+ */
 @Mixin(value = CosmeticItemRenderLayer.class, remap = false)
 public abstract class MixinCosmeticItemRenderLayerModels {
     @Unique

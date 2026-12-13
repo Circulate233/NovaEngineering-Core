@@ -47,7 +47,14 @@ public abstract class MixinTilePoolManaBatch extends TileMod implements IManaPoo
 
     @Unique
     private static final int BATCH_INTERVAL = 20;
-
+    @Unique
+    private final BlockPos.MutableBlockPos nova$recipeBelow = new BlockPos.MutableBlockPos();
+    @Shadow
+    public int manaCap;
+    @Shadow
+    boolean isDoingTransfer;
+    @Shadow
+    int ticksDoingTransfer;
     @Shadow
     private boolean outputting;
     @Shadow
@@ -57,18 +64,9 @@ public abstract class MixinTilePoolManaBatch extends TileMod implements IManaPoo
     @Shadow
     private boolean canSpare;
     @Shadow
-    boolean isDoingTransfer;
-    @Shadow
-    int ticksDoingTransfer;
-    @Shadow
     private int ticks;
     @Shadow
     private boolean sendPacket;
-    @Shadow
-    public int manaCap;
-
-    @Unique
-    private final BlockPos.MutableBlockPos nova$recipeBelow = new BlockPos.MutableBlockPos();
     @Unique
     private AxisAlignedBB nova$batchBounds;
     @Unique
@@ -77,6 +75,8 @@ public abstract class MixinTilePoolManaBatch extends TileMod implements IManaPoo
     private int nova$batchBoundsY = Integer.MIN_VALUE;
     @Unique
     private int nova$batchBoundsZ = Integer.MIN_VALUE;
+    @Unique
+    private boolean novaeng$processingBatch;
 
     @Shadow
     public abstract int getCurrentMana();
@@ -177,9 +177,6 @@ public abstract class MixinTilePoolManaBatch extends TileMod implements IManaPoo
 
         this.ticks++;
     }
-
-    @Unique
-    private boolean novaeng$processingBatch;
 
     /**
      * @author Circulation

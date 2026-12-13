@@ -1,0 +1,10 @@
+{
+  "title": "§9Morning Tide, Evening Ebb",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "astralsorcery:itemcraftingcomponent",
+    "meta": 4
+  }
+}

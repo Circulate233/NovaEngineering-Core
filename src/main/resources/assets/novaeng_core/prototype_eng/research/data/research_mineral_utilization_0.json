@@ -1,0 +1,9 @@
+{
+  "title": "§fPrecise Mineral Identification",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:small_ore_drill_controller"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "material": "quartzblack",
+  "ore": "block:actuallyadditions:block_misc@3",
+  "generation": [
+    {
+      "template": "common",
+      "count": 10,
+      "size": 6,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Black Quartz Ore",
+    "zh_cn": "深层焦黑石英矿石"
+  }
+}

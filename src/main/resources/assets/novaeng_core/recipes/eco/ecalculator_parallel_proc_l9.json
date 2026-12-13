@@ -1,0 +1,27 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:exponential_level_processor"
+    },
+    "B": {
+      "item": "novaeng_core:field_generator_v2"
+    },
+    "C": {
+      "item": "novaeng_core:ecalculator_parallel_proc_l6"
+    },
+    "D": {
+      "item": "novaeng_core:industrial_circuit_v3"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_parallel_proc_l9",
+    "count": 2
+  }
+}

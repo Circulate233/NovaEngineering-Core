@@ -7,7 +7,9 @@ public final class SpriteFrameReads {
     private SpriteFrameReads() {
     }
 
-    /** Read outside the sprite's redirected pixel-access sites to obtain the actual owning list. */
+    /**
+     * Read outside the sprite's redirected pixel-access sites to obtain the actual owning list.
+     */
     public static Object animationReadLock(final TextureAtlasSprite sprite) {
         return sprite.framesTextureData instanceof OwnedAnimationFrames owned && !owned.isEmpty() ? owned.readLock() : null;
     }

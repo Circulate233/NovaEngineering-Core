@@ -20,18 +20,15 @@ public abstract class MixinFaceTextureAverage {
 
     @Shadow
     public TextureCoordinate[] textureCoordinates;
+    @Unique
+    private TextureCoordinate[] nova$averagedCoordinates;
+    @Unique
+    private float nova$averageU;
+    @Unique
+    private float nova$averageV;
 
     @Shadow
     public abstract Vertex calculateFaceNormal();
-
-    @Unique
-    private TextureCoordinate[] nova$averagedCoordinates;
-
-    @Unique
-    private float nova$averageU;
-
-    @Unique
-    private float nova$averageV;
 
     /**
      * @author circulation
@@ -74,13 +71,13 @@ public abstract class MixinFaceTextureAverage {
                     offsetV = -textureOffset;
                 }
                 tessellator.pos(vertex.x, vertex.y, vertex.z)
-                        .tex(coordinate.u + offsetU, coordinate.v + offsetV)
-                        .normal(this.faceNormal.x, this.faceNormal.y, this.faceNormal.z)
-                        .endVertex();
+                           .tex(coordinate.u + offsetU, coordinate.v + offsetV)
+                           .normal(this.faceNormal.x, this.faceNormal.y, this.faceNormal.z)
+                           .endVertex();
             } else {
                 tessellator.pos(vertex.x, vertex.y, vertex.z)
-                        .normal(this.faceNormal.x, this.faceNormal.y, this.faceNormal.z)
-                        .endVertex();
+                           .normal(this.faceNormal.x, this.faceNormal.y, this.faceNormal.z)
+                           .endVertex();
             }
         }
     }

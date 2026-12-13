@@ -1,0 +1,32 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AB",
+    "AC",
+    "AB"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:bucket"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "chest"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "workbench"
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 5
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    }
+  ]
+}

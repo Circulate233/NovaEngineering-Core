@@ -26,6 +26,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
 
 import java.util.List;
 import java.util.Random;
@@ -62,8 +63,9 @@ public abstract class MixinWorldEntitySpawner {
         final int x = chunkX * 16 + world.rand.nextInt(16);
         final int z = chunkZ * 16 + world.rand.nextInt(16);
         pos.setPos(x, 0, z);
-        final int height = MathHelper.roundUp(chunk.getHeight(pos) + 1, 16);
-        final int y = world.rand.nextInt(height > 0 ? height : chunk.getTopFilledSegment() + 16 - 1);
+        final int floor = FFDHeightHooks.minY(world);
+        final int height = MathHelper.roundUp(chunk.getHeight(pos) + 1 - floor, 16);
+        final int y = floor + world.rand.nextInt(height > 0 ? height : chunk.getTopFilledSegment() + 15 - floor);
         pos.setPos(x, y, z);
     }
 

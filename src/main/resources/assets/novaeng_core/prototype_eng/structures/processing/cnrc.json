@@ -1,0 +1,6178 @@
+{
+  "id": "novaeng_core:cnrc/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:pylon",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:pylon",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:pylon",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": -6
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": -6
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": -7
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -8
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -8
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": -7
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": -5
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": -5
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": -4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": -6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": -6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": -5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": -5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": -4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": -6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": -5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": -4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": -5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": -3
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": -5
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": -5
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": -3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": -3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": -4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": -2
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": -4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:redstone_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": -4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": -3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": -2
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": -3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": -2
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": -3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": -3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": -3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": -1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": -3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": -1
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:lapis_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    }
+  ]
+}

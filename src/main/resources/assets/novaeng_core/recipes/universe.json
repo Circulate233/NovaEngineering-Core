@@ -1,0 +1,45 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "eternalLifeEssence"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeWaterB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeFireB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeEarthB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeAirB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeSpringB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeSummerB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeAutumnB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeWinterB"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:universe",
+    "count": 8
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Advanced Mechanical Assembly",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:robot_arm_v2"
+  }
+}

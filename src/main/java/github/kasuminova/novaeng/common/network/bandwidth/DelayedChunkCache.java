@@ -4,9 +4,12 @@ import it.unimi.dsi.fastutil.longs.Long2LongLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.longs.Long2LongMap;
 import it.unimi.dsi.fastutil.longs.Long2LongMaps;
 import it.unimi.dsi.fastutil.longs.LongIterator;
+
 import java.util.function.LongConsumer;
 
-/** Server-thread policy for one player's retained chunk watches. */
+/**
+ * Server-thread policy for one player's retained chunk watches.
+ */
 public final class DelayedChunkCache {
     private final Long2LongLinkedOpenHashMap retained = new Long2LongLinkedOpenHashMap();
 
@@ -20,6 +23,10 @@ public final class DelayedChunkCache {
 
     public static int z(long key) {
         return (int) key;
+    }
+
+    private static boolean outside(int x, int z, int centerX, int centerZ, int radius) {
+        return Math.max(Math.abs((long) x - centerX), Math.abs((long) z - centerZ)) > radius;
     }
 
     public boolean retain(int x, int z, int centerX, int centerZ, int viewRadius, int extraDistance,
@@ -77,9 +84,5 @@ public final class DelayedChunkCache {
 
     public boolean isEmpty() {
         return retained.isEmpty();
-    }
-
-    private static boolean outside(int x, int z, int centerX, int centerZ, int radius) {
-        return Math.max(Math.abs((long) x - centerX), Math.abs((long) z - centerZ)) > radius;
     }
 }

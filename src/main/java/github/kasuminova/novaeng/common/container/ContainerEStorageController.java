@@ -1,32 +1,18 @@
 package github.kasuminova.novaeng.common.container;
 
+import ae2.core.network.ClientboundPacket;
+import github.kasuminova.novaeng.common.network.PktEStorageGUIData;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
-import hellfirepvp.modularmachinery.common.container.ContainerBase;
-import lombok.Getter;
-import lombok.Setter;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.inventory.Slot;
 
-public class ContainerEStorageController extends ContainerBase<EStorageController> {
-
-    @Setter
-    @Getter
-    protected int tickExisted = 0;
-
-    public ContainerEStorageController(final EStorageController owner, final EntityPlayer opening) {
-        super(owner, opening);
+public final class ContainerEStorageController extends ContainerEcoController<EStorageController> {
+    public ContainerEStorageController(EStorageController owner, EntityPlayer player) {
+        super(owner, player, 20);
+        addPlayerInventorySlots(8, 125);
     }
 
     @Override
-    protected void addPlayerSlots(EntityPlayer opening) {
-        for (int i = 0; i < 3; i++) {
-            for (int j = 0; j < 9; j++) {
-                addSlotToContainer(new Slot(opening.inventory, j + i * 9 + 9, 8 + j * 18, 125 + i * 18));
-            }
-        }
-        for (int i = 0; i < 9; i++) {
-            addSlotToContainer(new Slot(opening.inventory, i, 8 + i * 18, 183));
-        }
+    protected ClientboundPacket guiData() {
+        return new PktEStorageGUIData(owner);
     }
-
 }

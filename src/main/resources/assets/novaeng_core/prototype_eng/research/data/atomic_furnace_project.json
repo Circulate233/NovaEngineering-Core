@@ -1,0 +1,9 @@
+{
+  "title": "Atomic Furnace Project Archives",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "minecraft:furnace"
+  }
+}

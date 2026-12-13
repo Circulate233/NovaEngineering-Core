@@ -467,3 +467,24 @@ reobfTask.actions[copyActionIndex] = { task ->
         logStream?.close()
     }
 } as Action
+
+tasks.register('copyDevelopmentConfigs', Copy) {
+    from(layout.projectDirectory.dir('development-config'))
+    into(layout.projectDirectory.dir('run/config'))
+}
+
+tasks.named('runServer').configure {
+    dependsOn tasks.named('copyDevelopmentConfigs')
+}
+
+tasks.named('runClient').configure {
+    dependsOn tasks.named('copyDevelopmentConfigs')
+    // Temporary Foundation diagnostics for the development client.
+    doFirst {
+        def clientLogConfig = layout.buildDirectory.file('moddev/clientLog4j2.xml').get().asFile
+        def logging = clientLogConfig.getText('UTF-8')
+        if (!logging.contains('name="Foundation"')) {
+            clientLogConfig.setText(logging.replace('<Loggers>', '<Loggers>\n        <Logger name="Foundation" level="debug"/>'), 'UTF-8')
+        }
+    }
+}

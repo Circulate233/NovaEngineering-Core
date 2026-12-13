@@ -1,0 +1,20 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A A",
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:infinity_wire"
+    },
+    "B": {
+      "item": "novaeng_core:neutron_coil_discs"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:infinite_coil"
+  }
+}

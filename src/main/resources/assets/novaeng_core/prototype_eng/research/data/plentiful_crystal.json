@@ -1,0 +1,9 @@
+{
+  "title": "Always at Full Capacity",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:charging_crystal"
+  }
+}

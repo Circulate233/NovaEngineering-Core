@@ -3,10 +3,12 @@ package github.kasuminova.novaeng.client.geometry;
 import dhj.embeddedt.embeddium.impl.model.quad.BakedQuadView;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 
-/** Keeps Actinium's types out of the vanilla quad path. */
+/**
+ * Keeps Actinium's types out of the vanilla quad path.
+ */
 public final class ActiniumQuadFlags {
     private static final boolean AVAILABLE = ActiniumQuadFlags.class.getClassLoader()
-        .getResource("dhj/embeddedt/embeddium/impl/model/quad/BakedQuadView.class") != null;
+                                                                    .getResource("dhj/embeddedt/embeddium/impl/model/quad/BakedQuadView.class") != null;
 
     private ActiniumQuadFlags() {
     }

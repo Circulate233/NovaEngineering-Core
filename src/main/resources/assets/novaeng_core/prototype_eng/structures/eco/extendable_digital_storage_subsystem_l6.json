@@ -1,0 +1,109 @@
+{
+  "id": "novaeng_core:extendable_digital_storage_subsystem_l6/shape",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "novaeng_core:estorage_me_channel",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:estorage_casing",
+      "meta": 0
+    }
+  ],
+  "children": [
+    "novaeng_core:extendable_digital_storage_subsystem_l6/extension"
+  ]
+}

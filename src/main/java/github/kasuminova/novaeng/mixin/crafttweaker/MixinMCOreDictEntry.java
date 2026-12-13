@@ -36,6 +36,17 @@ import java.util.Map;
 public class MixinMCOreDictEntry {
 
     @Unique
+    private static volatile Map<NonNullList<ItemStack>, String> nova$namesByOres;
+    @Unique
+    private static volatile int nova$indexedNameCount = -1;
+    @Unique
+    private static volatile Field nova$oresField;
+    @Unique
+    private static volatile List<?> nova$idToName;
+    @Unique
+    private static volatile boolean nova$reflectionResolved;
+
+    @Unique
     private static Map<NonNullList<ItemStack>, String> nova$buildIndex() {
         final String[] names = OreDictionary.getOreNames();
         final Map<NonNullList<ItemStack>, String> index = new Reference2ObjectOpenHashMap<>(names.length);
@@ -47,26 +58,10 @@ public class MixinMCOreDictEntry {
         return index;
     }
 
-    @Shadow
-    public String getName() {
-        throw new AssertionError();
-    }
-
-    @Unique
-    private static volatile Map<NonNullList<ItemStack>, String> nova$namesByOres;
-    @Unique
-    private static volatile int nova$indexedNameCount = -1;
-    @Unique
-    private static volatile Field nova$oresField;
-    @Unique
-    private static volatile List<?> nova$idToName;
-    @Unique
-    private static volatile boolean nova$reflectionResolved;
-
     /**
      * @author circulation
      * @reason resolve the captured ore list to its dictionary name through an identity index, preserving the
-     *         original reference comparison and first-match ordering while removing the per-call full scan
+     * original reference comparison and first-match ordering while removing the per-call full scan
      */
     @SuppressWarnings("unchecked")
     @Overwrite(remap = false)
@@ -114,20 +109,6 @@ public class MixinMCOreDictEntry {
         return null;
     }
 
-    /**
-     * @author NovaEngineering
-     * @reason Avoid stream stages and list growth while retaining fresh wildcard-size wrappers on every call.
-     */
-    @Overwrite(remap = false)
-    public List<IItemStack> getItems() {
-        final List<ItemStack> ores = OreDictionary.getOres(getName());
-        final List<IItemStack> items = new ObjectArrayList<>(ores.size());
-        for (final ItemStack ore : ores) {
-            items.add(CraftTweakerMC.getIItemStackWildcardSize(ore));
-        }
-        return items;
-    }
-
     @Unique
     private static Field nova$resolveReflection() {
         if (!nova$reflectionResolved) {
@@ -148,5 +129,24 @@ public class MixinMCOreDictEntry {
             nova$reflectionResolved = true;
         }
         return nova$oresField;
+    }
+
+    @Shadow
+    public String getName() {
+        throw new AssertionError();
+    }
+
+    /**
+     * @author NovaEngineering
+     * @reason Avoid stream stages and list growth while retaining fresh wildcard-size wrappers on every call.
+     */
+    @Overwrite(remap = false)
+    public List<IItemStack> getItems() {
+        final List<ItemStack> ores = OreDictionary.getOres(getName());
+        final List<IItemStack> items = new ObjectArrayList<>(ores.size());
+        for (final ItemStack ore : ores) {
+            items.add(CraftTweakerMC.getIItemStackWildcardSize(ore));
+        }
+        return items;
     }
 }

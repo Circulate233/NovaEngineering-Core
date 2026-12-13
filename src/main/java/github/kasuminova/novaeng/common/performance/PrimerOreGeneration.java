@@ -3,6 +3,7 @@ package github.kasuminova.novaeng.common.performance;
 import github.kasuminova.novaeng.NovaEngCoreConfig;
 import it.unimi.dsi.fastutil.longs.LongArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.Reference2ReferenceOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import it.unimi.dsi.fastutil.objects.ReferenceSet;
 import it.unimi.dsi.fastutil.objects.ReferenceSets;
@@ -19,8 +20,12 @@ import net.minecraft.world.gen.feature.WorldGenMinable;
 import net.minecraftforge.event.terraingen.OreGenEvent.GenerateMinable.EventType;
 import net.minecraftforge.event.terraingen.TerrainGen;
 import net.minecraftforge.fml.common.Loader;
+import xy177.farmersfuturedelight.common.registry.FFDBlocks;
+import xy177.farmersfuturedelight.common.registry.FFDDeepslateOreCompat;
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
 
 import java.util.Arrays;
+import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.WeakHashMap;
@@ -33,14 +38,27 @@ public final class PrimerOreGeneration {
     }
 
     public static long[] generate(final World world, final ChunkPrimer primer, final int x, final int z) {
-        if (world.isRemote || !NovaEngCoreConfig.SERVER.generateOresInTerrain
+        if (world.isRemote || FFDHeightHooks.isExtended(world) || !NovaEngCoreConfig.SERVER.generateOresInTerrain
             || world.getWorldType() == WorldType.DEBUG_ALL_BLOCK_STATES
             || !(world.getChunkProvider() instanceof ChunkProviderServer provider)
             || !(provider.chunkGenerator instanceof PrimerOreSettings settings)) return null;
+        return generate(world, primer, null, x, z, settings);
+    }
+
+    public static void generateModern(Chunk chunk) {
+        var world = chunk.getWorld();
+        if (!FFDHeightHooks.isExtended(world) || !Loader.isModLoaded("cofhworld")) return;
+        CofhPrimerOreCompiler.flattenFloor(chunk);
+        var marks = generate(world, null, chunk, chunk.x, chunk.z, null);
+        ((PrimerOreChunk) chunk).nova$setPrimerOreRules(marks);
+    }
+
+    private static long[] generate(World world, ChunkPrimer primer, Chunk chunk, int x, int z, PrimerOreSettings settings) {
         final Context context = CONTEXT.get();
         if (context.active) return null;
         context.active = true;
         try {
+            if (chunk != null) context.scratch.sections = chunk.getBlockStorageArray();
             final Plan plan = plan(world, settings);
             if (plan.rules.length == 0) return null;
             final LongArrayList completed = context.completed;
@@ -62,6 +80,7 @@ public final class PrimerOreGeneration {
             Arrays.sort(result);
             return result;
         } finally {
+            context.scratch.sections = null;
             context.active = false;
         }
     }
@@ -83,19 +102,41 @@ public final class PrimerOreGeneration {
         Plan plan = PLANS.get(world);
         if (plan != null) return plan;
         final ObjectArrayList<Entry> rules = new ObjectArrayList<>();
-        for (final PrimerOreRule rule : settings.nova$getVanillaPrimerRules(world)) {
-            if (rule == null) continue;
-            final EventType type = EventType.valueOf(rule.name);
-            rules.add(new Entry(rule, identifier("vanilla", rule.name), type, new WorldGenMinable(rule.output(0), rule.size)));
+        if (settings != null) {
+            for (final PrimerOreRule rule : settings.nova$getVanillaPrimerRules(world)) {
+                if (rule == null) continue;
+                final EventType type = EventType.valueOf(rule.name);
+                rules.add(new Entry(rule, identifier("vanilla", rule.name), type, new WorldGenMinable(rule.output(0), rule.size)));
+            }
         }
         if (Loader.isModLoaded("cofhworld")) {
-            for (final PrimerOreRule rule : CofhPrimerOreCompiler.compileRules(world)) {
-                rules.add(new Entry(rule, identifier("cofh", rule.name), null, null));
+            var cofh = CofhPrimerOreCompiler.compileRules(world);
+            if (NovaEngCoreConfig.SERVER.generateOresInTerrain) {
+                // Leave luminous originals to CoFH, but keep their distributions for deep variants.
+                for (var rule : cofh) {
+                    if (!rule.emitsLight()) rules.add(new Entry(rule, identifier("cofh", rule.name), null, null));
+                }
             }
+            if (settings == null) addDeepRules(cofh, rules);
         }
         plan = new Plan(rules.toArray(new Entry[0]));
         PLANS.put(world, plan);
         return plan;
+    }
+
+    private static void addDeepRules(List<PrimerOreRule> source, ObjectArrayList<Entry> rules) {
+        var variants = new Reference2ReferenceOpenHashMap<IBlockState, IBlockState>();
+        for (var block : FFDDeepslateOreCompat.blocks()) {
+            switch (block.material()) {
+                case "tin", "lead", "silver", "nickel", "platinum", "iridium", "willowalloy" ->
+                    variants.put(block.sourceState(), block.getDefaultState());
+            }
+        }
+        var hosts = new ReferenceOpenHashSet<>(FFDBlocks.DEEPSLATE.getBlockState().getValidStates());
+        for (var rule : source) {
+            var deep = rule.deepslate(hosts, variants);
+            if (deep != null) rules.add(new Entry(deep, identifier("deepslate", rule.name), null, null));
+        }
     }
 
     public static boolean isGenerating() {

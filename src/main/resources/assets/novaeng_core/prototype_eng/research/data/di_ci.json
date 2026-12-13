@@ -1,0 +1,9 @@
+{
+  "title": "Electricity from Magnetism",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:sensor_v2"
+  }
+}

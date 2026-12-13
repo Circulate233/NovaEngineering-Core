@@ -6,7 +6,7 @@ import mcjty.rftools.blocks.builder.BuilderTileEntity;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.text.TextComponentString;
+import net.minecraft.util.text.TextComponentTranslation;
 import net.minecraft.world.WorldServer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -32,7 +32,7 @@ public abstract class MixinBuilderTileEntity extends GenericEnergyReceiverTileEn
                     var playerList = server.getPlayerList();
                     var players = playerList.getPlayers();
                     for (EntityPlayerMP player : players) {
-                        player.sendMessage(new TextComponentString("位于world:" + w.provider.getDimension() + n$getPosName(this.pos) + "的属于玩家" + this.getOwnerName() + "[" + this.getOwnerUUID() + "]的建造机正常工作"));
+                        player.sendMessage(new TextComponentTranslation("text.novaeng_core.builder.working", w.provider.getDimension(), n$getPosName(this.pos), this.getOwnerName(), String.valueOf(this.getOwnerUUID())));
                     }
                 }
             }
@@ -48,7 +48,7 @@ public abstract class MixinBuilderTileEntity extends GenericEnergyReceiverTileEn
                     var playerList = server.getPlayerList();
                     var players = playerList.getPlayers();
                     for (EntityPlayerMP player : players) {
-                        player.sendMessage(new TextComponentString("位于world:" + w.provider.getDimension() + n$getPosName(this.pos) + "的属于玩家" + this.getOwnerName() + "[" + this.getOwnerUUID() + "]的建造机挖掘了位于" + n$getPosName(srcPos) + "的方块"));
+                        player.sendMessage(new TextComponentTranslation("text.novaeng_core.builder.quarry", w.provider.getDimension(), n$getPosName(this.pos), this.getOwnerName(), String.valueOf(this.getOwnerUUID()), n$getPosName(srcPos)));
                     }
                 }
             }

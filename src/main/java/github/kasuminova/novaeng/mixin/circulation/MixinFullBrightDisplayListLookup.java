@@ -23,7 +23,8 @@ import java.util.Map;
 @Pseudo
 @Mixin(targets = "com.circulation.circulation_networks.client.render.RotatingModelRenderHelper", remap = false)
 public abstract class MixinFullBrightDisplayListLookup {
-    @Shadow @Final
+    @Shadow
+    @Final
     private static Map<ResourceLocation, Integer> FULL_BRIGHT_DISPLAY_LISTS;
 
     @Inject(method = "renderFullBrightDisplayList", at = @At("HEAD"), cancellable = true, require = 1)

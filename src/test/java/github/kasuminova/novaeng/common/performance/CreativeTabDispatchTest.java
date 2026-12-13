@@ -17,8 +17,6 @@ class CreativeTabDispatchTest {
         ForgeReflectionEnvironment.initialize();
     }
 
-    static class OrdinaryItem extends Item { }
-
     @Test
     void everyCustomMembershipOrCallbackRetainsFallback() throws Exception {
         final var itemsField = JeiItemListCollector.class.getDeclaredField("DEFAULT_ITEM");
@@ -40,13 +38,23 @@ class CreativeTabDispatchTest {
         assertEquals(false, tabs.get(InheritedCustomTab.class));
     }
 
+    static class OrdinaryItem extends Item {
+    }
+
     static class OrdinaryGrandchild extends OrdinaryItem {
     }
+
     static class CustomSubtypes extends Item {
-        @Override public void getSubItems(CreativeTabs tab, NonNullList<ItemStack> items) { }
+        @Override
+        public void getSubItems(CreativeTabs tab, NonNullList<ItemStack> items) {
+        }
     }
+
     static class CustomMembership extends Item {
-        @Override protected boolean isInCreativeTab(CreativeTabs tab) { return true; }
+        @Override
+        protected boolean isInCreativeTab(CreativeTabs tab) {
+            return true;
+        }
     }
 
     static class OverloadedCallbacks extends Item {
@@ -61,17 +69,31 @@ class CreativeTabDispatchTest {
             return null;
         }
     }
+
     static class CustomTabs extends Item {
-        @Override public CreativeTabs[] getCreativeTabs() { return new CreativeTabs[0]; }
+        @Override
+        public CreativeTabs[] getCreativeTabs() {
+            return new CreativeTabs[0];
+        }
     }
+
     static class CustomPrimaryTab extends Item {
-        @Override public CreativeTabs getCreativeTab() { return null; }
+        @Override
+        public CreativeTabs getCreativeTab() {
+            return null;
+        }
     }
+
     abstract static class OrdinaryTab extends CreativeTabs {
-        OrdinaryTab() { super("test"); }
+        OrdinaryTab() {
+            super("test");
+        }
     }
+
     abstract static class CustomTab extends OrdinaryTab {
-        @Override public void displayAllRelevantItems(NonNullList<ItemStack> items) { }
+        @Override
+        public void displayAllRelevantItems(NonNullList<ItemStack> items) {
+        }
     }
 
     static class InheritedCustomMembership extends CustomMembership {

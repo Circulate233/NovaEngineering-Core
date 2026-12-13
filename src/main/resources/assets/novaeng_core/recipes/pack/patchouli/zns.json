@@ -1,0 +1,18 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "result": {
+    "item": "patchouli:guide_book",
+    "nbt": "{\"patchouli:book\": \"patchouli:nova_guide_book\"}"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "patchouli:guide_book"
+    }
+  ]
+}

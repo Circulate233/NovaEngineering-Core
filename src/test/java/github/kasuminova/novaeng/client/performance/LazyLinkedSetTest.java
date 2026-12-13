@@ -4,12 +4,32 @@ import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.ObjectLinkedOpenHashSet;
 import org.junit.jupiter.api.Test;
 
-import java.io.*;
-import java.util.*;
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.ObjectInputStream;
+import java.io.ObjectOutputStream;
+import java.util.Arrays;
+import java.util.ConcurrentModificationException;
+import java.util.Iterator;
+import java.util.List;
+import java.util.NoSuchElementException;
+import java.util.Set;
+import java.util.Spliterator;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class LazyLinkedSetTest {
+    private static void assertState(final Set<?> expected, final Set<?> actual) {
+        assertEquals(expected, actual);
+        assertEquals(actual, expected);
+        assertEquals(expected.hashCode(), actual.hashCode());
+        assertArrayEquals(expected.toArray(), actual.toArray());
+    }
+
     @Test
     void matchesInsertionOrderNullDuplicatesAndAllMutations() {
         final Set<String> expected = new ObjectLinkedOpenHashSet<>();
@@ -65,7 +85,9 @@ class LazyLinkedSetTest {
         iterator.forEachRemaining(copied::add);
         assertEquals(Arrays.asList("b", null, "a"), copied);
         final ByteArrayOutputStream bytes = new ByteArrayOutputStream();
-        try (final ObjectOutputStream output = new ObjectOutputStream(bytes)) { output.writeObject(set); }
+        try (final ObjectOutputStream output = new ObjectOutputStream(bytes)) {
+            output.writeObject(set);
+        }
         final Set<?> roundTrip;
         try (final ObjectInputStream input = new ObjectInputStream(new ByteArrayInputStream(bytes.toByteArray()))) {
             roundTrip = (Set<?>) input.readObject();
@@ -73,12 +95,5 @@ class LazyLinkedSetTest {
         assertState(set, roundTrip);
         set.clear();
         assertEquals(3, roundTrip.size());
-    }
-
-    private static void assertState(final Set<?> expected, final Set<?> actual) {
-        assertEquals(expected, actual);
-        assertEquals(actual, expected);
-        assertEquals(expected.hashCode(), actual.hashCode());
-        assertArrayEquals(expected.toArray(), actual.toArray());
     }
 }

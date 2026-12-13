@@ -5,9 +5,19 @@ import org.junit.jupiter.api.Test;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.ClassWriter;
 import org.objectweb.asm.Opcodes;
-import org.objectweb.asm.tree.*;
+import org.objectweb.asm.tree.ClassNode;
+import org.objectweb.asm.tree.FieldInsnNode;
+import org.objectweb.asm.tree.FieldNode;
+import org.objectweb.asm.tree.MethodInsnNode;
+import org.objectweb.asm.tree.MethodNode;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertInstanceOf;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class SmallClientAllocationTargetsTest {
     private static ClassNode read(final String type) throws Exception {
@@ -19,16 +29,23 @@ class SmallClientAllocationTargetsTest {
         }
     }
 
+    private static byte[] bytes(final ClassNode type) {
+        final ClassWriter writer = new ClassWriter(0);
+        type.accept(writer);
+        return writer.toByteArray();
+    }
+
     @Test
     void constructorPatchMatchesActualSetFieldAndIsIdempotent() throws Exception {
         final ClassNode event = read("xyz/phanta/tconevo/client/event/ItemStackBarEvent");
         assertTrue(RuntimeEventAllocationTransform.apply(event));
         assertFalse(RuntimeEventAllocationTransform.apply(event));
         int factories = 0;
-        for (final MethodNode method : event.methods) for (final var instruction : method.instructions) {
-            if (instruction instanceof MethodInsnNode call && call.owner.endsWith("/LazyLinkedSet")
-                && call.name.equals("create")) factories++;
-        }
+        for (final MethodNode method : event.methods)
+            for (final var instruction : method.instructions) {
+                if (instruction instanceof MethodInsnNode call && call.owner.endsWith("/LazyLinkedSet")
+                    && call.name.equals("create")) factories++;
+            }
         assertEquals(1, factories);
         assertTrue(event.fields.stream().anyMatch(field -> field.name.equals("bars")
             && field.desc.equals("Ljava/util/Set;")));
@@ -36,7 +53,7 @@ class SmallClientAllocationTargetsTest {
         // Load the actual patched constructor in a tiny probe: the Event super call and ItemStack
         // parameter are substituted only to avoid starting Forge/Minecraft during this verifier test.
         final MethodNode constructor = event.methods.stream().filter(method -> method.name.equals("<init>"))
-            .findFirst().orElseThrow();
+                                                    .findFirst().orElseThrow();
         final String probeName = "github/kasuminova/novaeng/client/performance/PatchedBarEventProbe";
         final ClassNode probe = new ClassNode();
         probe.version = event.version;
@@ -57,7 +74,9 @@ class SmallClientAllocationTargetsTest {
         probe.methods.add(constructor);
         final byte[] code = bytes(probe);
         final Class<?> loaded = new ClassLoader(getClass().getClassLoader()) {
-            Class<?> define() { return defineClass(null, code, 0, code.length); }
+            Class<?> define() {
+                return defineClass(null, code, 0, code.length);
+            }
         }.define();
         final Object stack = new Object();
         final Object instance = loaded.getConstructor(Object.class).newInstance(stack);
@@ -73,11 +92,5 @@ class SmallClientAllocationTargetsTest {
         final byte[] before = bytes(event);
         assertFalse(RuntimeEventAllocationTransform.apply(event));
         assertArrayEquals(before, bytes(event));
-    }
-
-    private static byte[] bytes(final ClassNode type) {
-        final ClassWriter writer = new ClassWriter(0);
-        type.accept(writer);
-        return writer.toByteArray();
     }
 }

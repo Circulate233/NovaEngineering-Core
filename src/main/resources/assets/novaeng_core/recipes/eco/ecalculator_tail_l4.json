@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABB",
+    "CDD",
+    "ABB"
+  ],
+  "key": {
+    "A": {
+      "item": "gravisuite:crafting",
+      "data": 2
+    },
+    "B": {
+      "item": "novaeng_core:ecalculator_casing"
+    },
+    "C": {
+      "item": "novaeng_core:electric_motor_v2"
+    },
+    "D": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_tail_l4"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "gravisuite:crafting"
+    }
+  ]
+}

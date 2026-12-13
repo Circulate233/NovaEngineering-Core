@@ -17,7 +17,9 @@ public final class BiblioCraftPaintingCache {
     private BiblioCraftPaintingCache() {
     }
 
-    /** Starts a fresh cache generation for the current reload call. */
+    /**
+     * Starts a fresh cache generation for the current reload call.
+     */
     public static void beginGeneration() {
         ObjectArrayList<Generation> generations = GENERATIONS.get();
         if (generations == null) {
@@ -27,7 +29,9 @@ public final class BiblioCraftPaintingCache {
         generations.add(new Generation());
     }
 
-    /** Ends the current cache generation and restores an enclosing one, if present. */
+    /**
+     * Ends the current cache generation and restores an enclosing one, if present.
+     */
     public static void endGeneration() {
         final ObjectArrayList<Generation> generations = GENERATIONS.get();
         if (generations == null || generations.isEmpty()) {

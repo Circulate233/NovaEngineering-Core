@@ -2,10 +2,11 @@ package github.kasuminova.novaeng.common.integration.ae2;
 
 import ae2.core.definitions.AEItems;
 import appbot.common.ABItems;
-import com.gripe.megacells.definition.MEGAItems;
 import com.circulation.universa_cell.items.CellItems;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import com.gripe.megacells.definition.MEGAItems;
+import github.kasuminova.novaeng.common.integration.recipes.PackCraftingEdits;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectList;
 import me.ramidzkh.mekae2.item.AMItems;
 import net.minecraft.item.Item;
 import net.minecraft.item.crafting.IRecipe;
@@ -14,14 +15,12 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Optional;
 import net.minecraftforge.registries.ForgeRegistry;
-import net.minecraftforge.registries.GameData;
-import net.minecraftforge.registries.RegistryManager;
 
 import java.util.Collections;
 import java.util.List;
 
 public final class NonUniversalStorageCells {
-    private static final List<ResourceLocation> DISABLED_RECIPES = List.of(
+    private static final ObjectList<ResourceLocation> DISABLED_RECIPES = ObjectList.of(
         new ResourceLocation("ae2:network/cells/fluid_cell_housing"),
         new ResourceLocation("ae2:network/cells/fluid_storage_cell_16k"),
         new ResourceLocation("ae2:network/cells/fluid_storage_cell_16k_storage"),
@@ -281,31 +280,11 @@ public final class NonUniversalStorageCells {
     }
 
     public static void removeRecipes() {
-        final ForgeRegistry<IRecipe> registry = RegistryManager.ACTIVE.getRegistry(GameData.RECIPES);
-        int removed = 0;
-        replaceHousingIngredient(registry, new ResourceLocation("ae2", "network/cells/view_cell_storage"), 0);
-        replaceHousingIngredient(registry, new ResourceLocation("ae2", "network/parts/terminals_cell"), 1);
-
-        final boolean locked = registry.isLocked();
-        if (locked) {
-            registry.unfreeze();
-        }
-        try {
-            for (final ResourceLocation name : DISABLED_RECIPES) {
-                if (registry.containsKey(name)) {
-                    registry.remove(name);
-                    removed++;
-                }
-            }
-        } catch (RuntimeException failure) {
-            NovaEngineeringCore.log.error("Failed to remove non-universal storage cell and housing recipes", failure);
-            throw failure;
-        } finally {
-            if (locked) {
-                registry.freeze();
-            }
-        }
-        NovaEngineeringCore.log.info("Removed {} non-universal storage cell (1k through 256m) and housing recipes", removed);
+        PackCraftingEdits.lateRecipeRegistry(registry -> {
+            replaceHousingIngredient(registry, new ResourceLocation("ae2", "network/cells/view_cell_storage"), 0);
+            replaceHousingIngredient(registry, new ResourceLocation("ae2", "network/parts/terminals_cell"), 1);
+            for (var id : DISABLED_RECIPES) registry.remove(id);
+        });
     }
 
     private static void replaceHousingIngredient(final ForgeRegistry<IRecipe> registry, final ResourceLocation name,

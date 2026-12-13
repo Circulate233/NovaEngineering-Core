@@ -1,8 +1,15 @@
 package github.kasuminova.novaeng.client.memory;
 
 import org.junit.jupiter.api.Test;
+
 import java.util.List;
-import static org.junit.jupiter.api.Assertions.*;
+
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class ScopedAnimationEditTest {
     @Test
@@ -38,7 +45,10 @@ class ScopedAnimationEditTest {
         frames.internalView().add(new int[][]{null});
         int[] replacement = {30};
         exposed[0] = replacement;
-        assertEquals(2, frames.editBaseLevels(0, (n, pixels) -> { pixels[0]++; return n + 1; }).intValue());
+        assertEquals(2, frames.editBaseLevels(0, (n, pixels) -> {
+            pixels[0]++;
+            return n + 1;
+        }).intValue());
         assertSame(exposed, frames.get(0));
         assertSame(replacement, frames.get(0)[0]);
         assertArrayEquals(new int[]{31}, replacement);
@@ -49,7 +59,7 @@ class ScopedAnimationEditTest {
     @Test
     void releasesDeferredPackWhenEditorThrowsAndKeepsDataPrivate() throws Exception {
         OwnedAnimationFrames frames = new OwnedAnimationFrames();
-        for (int n=0; n<4; n++) frames.internalView().add(new int[][]{new int[4096]});
+        for (int n = 0; n < 4; n++) frames.internalView().add(new int[][]{new int[4096]});
         assertThrows(IllegalArgumentException.class, () -> frames.editBaseLevels(0, (state, data) -> {
             data[11] = 381;
             frames.pack();

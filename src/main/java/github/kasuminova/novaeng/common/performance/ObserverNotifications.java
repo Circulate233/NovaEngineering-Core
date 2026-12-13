@@ -17,6 +17,7 @@ import net.minecraft.world.chunk.BlockStatePaletteLinear;
 import net.minecraft.world.chunk.Chunk;
 import net.minecraft.world.chunk.IBlockStatePalette;
 import net.minecraft.world.chunk.storage.ExtendedBlockStorage;
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
 
 public final class ObserverNotifications {
     private ObserverNotifications() {
@@ -36,7 +37,7 @@ public final class ObserverNotifications {
                 // Keep residency/creation and unload cancellation before considering the summary.
                 final Chunk chunk = world.getChunk(pos);
                 if (chunk.getClass() == Chunk.class) {
-                    final ExtendedBlockStorage section = chunk.getBlockStorageArray()[pos.getY() >> 4];
+                    final ExtendedBlockStorage section = chunk.getBlockStorageArray()[FFDHeightHooks.storageIndex(pos.getY(), world)];
                     if (section == Chunk.NULL_BLOCK_STORAGE) {
                         if (ObserverBlockMethods.isEmpty(Blocks.AIR.getDefaultState())) return;
                     } else if (section.getClass() == ExtendedBlockStorage.class) {

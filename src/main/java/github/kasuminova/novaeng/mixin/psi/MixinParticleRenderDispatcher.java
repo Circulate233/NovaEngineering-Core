@@ -5,9 +5,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import vazkii.psi.client.fx.ParticleRenderDispatcher;
 import vazkii.psi.client.fx.FXSparkle;
 import vazkii.psi.client.fx.FXWisp;
+import vazkii.psi.client.fx.ParticleRenderDispatcher;
 
 @Mixin(value = ParticleRenderDispatcher.class, remap = false)
 public class MixinParticleRenderDispatcher {

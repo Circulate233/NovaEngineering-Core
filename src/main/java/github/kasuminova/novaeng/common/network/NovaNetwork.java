@@ -3,8 +3,6 @@ package github.kasuminova.novaeng.common.network;
 import ae2.core.network.AppEngPayloadHandler;
 import ae2.core.network.ClientboundPacket;
 import ae2.core.network.ServerboundPacket;
-import github.kasuminova.novaeng.common.network.packetprofiler.PktCProfilerReply;
-import github.kasuminova.novaeng.common.network.packetprofiler.PktCProfilerRequest;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.tileentity.TileEntity;
@@ -16,27 +14,24 @@ import net.minecraftforge.fml.relauncher.Side;
 public final class NovaNetwork {
 
     private static final SimpleNetworkWrapper CHANNEL = NetworkRegistry.INSTANCE.newSimpleChannel(Tags.MOD_ID);
-    private static int nextPacketId;
+    // IDs 0 and 1 were used by removed packets. Keep subsequent IDs stable.
+    private static int nextPacketId = 2;
 
     private NovaNetwork() {
     }
 
     public static void init() {
-        registerClientbound(PktHyperNetStatus.class);
-        registerClientbound(PktResearchTaskComplete.class);
         registerClientbound(PktCellDriveStatusUpdate.class);
         registerClientbound(PktEStorageGUIData.class);
         registerClientbound(PktEFabricatorWorkerStatusUpdate.class);
         registerClientbound(PktEFabricatorGUIData.class);
         registerClientbound(PktEFabricatorPatternSearchGUIUpdate.class);
-        registerClientbound(PktCProfilerRequest.class);
+        nextPacketId++; // Keep ID 7 reserved for the removed profiler request.
         registerClientbound(PktECalculatorGUIData.class);
         registerClientbound(PktMouseItemUpdate.class);
         registerServerbound(PktItemDisplay.class);
         registerServerbound(PktEFabricatorGUIAction.class);
         registerServerbound(PktEFabricatorPatternSearchGUIAction.class);
-        registerServerbound(PktCProfilerReply.class);
-        registerServerbound(PktGeocentricDrillControl.class);
     }
 
     private static <T extends ClientboundPacket> void registerClientbound(Class<T> type) {

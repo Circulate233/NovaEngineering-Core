@@ -1,0 +1,10 @@
+{
+  "title": "Mana Condensation",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:manaresource",
+    "meta": 1
+  }
+}

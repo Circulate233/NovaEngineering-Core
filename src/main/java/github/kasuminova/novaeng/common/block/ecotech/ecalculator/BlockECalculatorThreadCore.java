@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.block.ecotech.ecalculator;
 
-import net.minecraftforge.fml.common.FMLCommonHandler;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.Levels;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.ThreadCoreStatus;
@@ -24,6 +23,7 @@ import net.minecraft.util.Rotation;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
+import net.minecraftforge.fml.common.FMLCommonHandler;
 import org.jetbrains.annotations.Nullable;
 
 import javax.annotation.Nonnull;

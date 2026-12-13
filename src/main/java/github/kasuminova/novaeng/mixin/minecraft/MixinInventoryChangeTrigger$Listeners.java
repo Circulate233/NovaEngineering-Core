@@ -52,27 +52,26 @@ import java.util.Set;
 @Mixin(targets = "net.minecraft.advancements.critereon.InventoryChangeTrigger$Listeners")
 public abstract class MixinInventoryChangeTrigger$Listeners {
 
-    @Shadow
-    @Final
-    private PlayerAdvancements playerAdvancements;
-
-    /** The registered listeners, kept as the source of truth for the snapshot below. */
-    @Shadow
-    @Final
-    private Set<ICriterionTrigger.Listener<InventoryChangeTrigger.Instance>> listeners;
-
     @Unique
     private final ListenerInstanceSnapshot<ICriterionTrigger.Listener<InventoryChangeTrigger.Instance>,
         InventoryChangeTrigger.Instance> nova$snapshot = new ListenerInstanceSnapshot<>();
-
     @Unique
     private final InventoryEvaluation nova$inventoryView = new InventoryEvaluation();
+    @Shadow
+    @Final
+    private PlayerAdvancements playerAdvancements;
+    /**
+     * The registered listeners, kept as the source of truth for the snapshot below.
+     */
+    @Shadow
+    @Final
+    private Set<ICriterionTrigger.Listener<InventoryChangeTrigger.Instance>> listeners;
 
     /**
      * Drops the snapshot so the next trigger rebuilds it from the set the listener was just added to.
      *
      * @param listener the listener being registered
-     * @param ci the injection callback
+     * @param ci       the injection callback
      */
     @Inject(method = "add", at = @At("TAIL"), require = 1)
     private void nova$invalidateOnAdd(final ICriterionTrigger.Listener<InventoryChangeTrigger.Instance> listener,
@@ -84,7 +83,7 @@ public abstract class MixinInventoryChangeTrigger$Listeners {
      * Drops the snapshot so the next trigger rebuilds it without the listener that was just removed.
      *
      * @param listener the listener being unregistered
-     * @param ci the injection callback
+     * @param ci       the injection callback
      */
     @Inject(method = "remove", at = @At("TAIL"), require = 1)
     private void nova$invalidateOnRemove(final ICriterionTrigger.Listener<InventoryChangeTrigger.Instance> listener,

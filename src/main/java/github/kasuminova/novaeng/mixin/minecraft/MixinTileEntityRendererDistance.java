@@ -28,7 +28,7 @@ public abstract class MixinTileEntityRendererDistance {
 
     @Inject(method = "render(Lnet/minecraft/tileentity/TileEntity;FI)V", at = @At("TAIL"), require = 1)
     private void nova$clear(final TileEntity tileentityIn, final float partialTicks,
-                                          final int destroyStage, final CallbackInfo ci) {
+                            final int destroyStage, final CallbackInfo ci) {
         TileEntityRenderCulling.clearRenderer();
     }
 

@@ -14,8 +14,8 @@ public final class SourcedResourceInputStream extends FilterInputStream implemen
     /**
      * Wraps a resource stream without altering reads, marks, skips, or close behavior.
      *
-     * @param delegate original resource stream
-     * @param sourceIdentity concrete winning resource pack
+     * @param delegate        original resource stream
+     * @param sourceIdentity  concrete winning resource pack
      * @param cacheableSource whether that pack is static for the current reload
      */
     public SourcedResourceInputStream(final InputStream delegate,

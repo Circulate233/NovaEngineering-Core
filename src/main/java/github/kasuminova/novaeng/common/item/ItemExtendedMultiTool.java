@@ -3,7 +3,6 @@ package github.kasuminova.novaeng.common.item;
 import com.google.common.collect.HashMultimap;
 import com.google.common.collect.Multimap;
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
-import github.kasuminova.novaeng.novaeng_core.Tags;
 import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.SharedMonsterAttributes;
@@ -12,7 +11,6 @@ import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.ItemTool;
-import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.common.util.EnumHelper;
 import net.minecraftforge.oredict.OreDictionary;
 import org.jetbrains.annotations.NotNull;
@@ -48,8 +46,7 @@ public class ItemExtendedMultiTool extends ItemTool {
         super(MATERIAL, Collections.emptySet());
         this.setMaxStackSize(1);
         this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
-        this.setRegistryName(new ResourceLocation(Tags.MOD_ID, "expert_tools"));
-        this.setTranslationKey(Tags.MOD_ID + ".expert_tools");
+
 
         for (final String toolClass : TOOL_CLASSES) {
             this.setHarvestLevel(toolClass, 7);

@@ -12,7 +12,7 @@ public interface SlotCapacityFrontier {
     /**
      * Tests whether at least one free leaf can contain the supplied dimensions.
      *
-     * @param width required holder width in its current rotation
+     * @param width  required holder width in its current rotation
      * @param height required holder height in its current rotation
      * @return {@code true} when the original recursive search may find a fitting leaf
      */

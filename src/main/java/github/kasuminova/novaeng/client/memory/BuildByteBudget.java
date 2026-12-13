@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.client.memory;
 
-/** Byte backpressure accounts for queued/running reservations and completed outputs separately. */
+/**
+ * Byte backpressure accounts for queued/running reservations and completed outputs separately.
+ */
 public final class BuildByteBudget {
     private long reserved;
     private long completed;
@@ -13,7 +15,9 @@ public final class BuildByteBudget {
         return total == 0 || estimate <= limit - total;
     }
 
-    /** Admission is tested before snapshot creation. Urgent work is allowed to exceed the soft limit. */
+    /**
+     * Admission is tested before snapshot creation. Urgent work is allowed to exceed the soft limit.
+     */
     public synchronized long reserve() {
         final long amount = estimate;
         reserved = Math.addExact(reserved, amount);
@@ -45,5 +49,6 @@ public final class BuildByteBudget {
         return new Snapshot(reserved, completed, inFlight, estimate);
     }
 
-    public record Snapshot(long reservedBytes, long completedBytes, int inFlight, long estimatedJobBytes) { }
+    public record Snapshot(long reservedBytes, long completedBytes, int inFlight, long estimatedJobBytes) {
+    }
 }

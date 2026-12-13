@@ -6,7 +6,9 @@ public final class InitializationWait {
     private InitializationWait() {
     }
 
-    /** Like the original sleep, an interrupt ends this interval; spurious notifications do not shorten it. */
+    /**
+     * Like the original sleep, an interrupt ends this interval; spurious notifications do not shorten it.
+     */
     public static void await(final Object monitor, final BooleanSupplier ready, final long millis) {
         final long deadline = System.nanoTime() + millis * 1_000_000L;
         synchronized (monitor) {

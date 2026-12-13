@@ -1,6 +1,9 @@
 package github.kasuminova.novaeng.common.registry;
 
+import ae2.core.definitions.AEBlocks;
+import ae2.core.definitions.ItemDefinition;
 import github.kasuminova.novaeng.NovaEngineeringCore;
+import github.kasuminova.novaeng.common.block.BlockAngel;
 import github.kasuminova.novaeng.common.block.BlockExtendedFacing;
 import github.kasuminova.novaeng.common.block.BlockExtendedOre;
 import github.kasuminova.novaeng.common.block.BlockExtendedSubstrate;
@@ -12,15 +15,22 @@ import github.kasuminova.novaeng.common.item.ItemExtendedArrow;
 import github.kasuminova.novaeng.common.item.ItemExtendedFood;
 import github.kasuminova.novaeng.common.item.ItemExtendedMultiTool;
 import github.kasuminova.novaeng.novaeng_core.Tags;
+import it.unimi.dsi.fastutil.objects.ObjectList;
+import morph.avaritia.init.ModItems;
 import net.minecraft.block.Block;
+import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.ResourceLocation;
+import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.registry.EntityRegistry;
 import net.minecraftforge.oredict.OreDictionary;
+import singulariteam.eternalsingularity.item.EternalSingularityItem;
+import vazkii.botania.common.lib.LibOreDict;
 
-import java.util.List;
 import java.util.UUID;
+
+import static github.kasuminova.novaeng.common.registry.RegistryItems.define;
 
 /**
  * 原 Additions 模组 `novaextended` 与 `pie` 两个扩展包内容的注册入口。
@@ -30,16 +40,47 @@ import java.util.UUID;
  */
 public final class RegistryExtended {
 
-    private RegistryExtended() {
-    }
-
+    public static final ItemDefinition<ItemBasic> MAGIC_BREAKING_STONE = define("magic_breaking_stone", new ItemBasic());
+    public static final ItemDefinition<ItemBasic> INGOT_ARK = define("ingot_ark", new ItemBasic(64, true, false));
+    public static final ItemDefinition<ItemBasic> INGOT_BLUE_ALLOY = define("ingot_blue_alloy", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> INGOT_TERRA_ALLOY = define("ingot_terra_alloy", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> INGOT_PSI_ALLOY = define("ingot_psi_alloy", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> INGOT_MODULARIUM = define("ingot_modularium", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> INGOT_MACHALLOY = define("ingot_machalloy", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> INGOT_WILLOWALLOY = define("ingot_willowalloy", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> INGOT_FALLEN_STAR_ALLOY = define("ingot_fallen_star_alloy", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> CIRCUIT_ARK = define("circuit_ark", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> CIRCUIT_EXTREME = define("circuit_extreme", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> GEM_CRYSTAL_RGP = define("gem_crystal_rgp", new ItemBasic(64, true, false));
+    public static final ItemDefinition<ItemBasic> CRYSTAL_LIFE_ESSENCE = define("crystal_life_essence", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> PHOTON_CORE_VARIANT = define("photon_core_variant", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> SEED_OMNIPOTENT = define("seed_omnipotent", new ItemBasic(64, false, false));
+    public static final ItemDefinition<ItemBasic> MEDAL_RADIANT = define("medal_radiant", new ItemBasic(64, false, true));
+    public static final ItemDefinition<ItemBasic> MEDAL_RADIANT_AURIGA = define("medal_radiant_auriga", new ItemBasic(1, true, true));
+    public static final ItemDefinition<ItemBasic> MEDAL_RADIANT_HOROLOGIUM = define("medal_radiant_horologium", new ItemBasic(64, true, true));
+    public static final ItemDefinition<ItemBasic> MEDAL_RADIANT_CHAMAELEON = define("medal_radiant_chamaeleon", new ItemBasic(64, true, true));
+    public static final ItemDefinition<ItemBasic> MEDAL_RADIANT_BOOTES = define("medal_radiant_bootes", new ItemBasic(64, true, false));
+    public static final ItemDefinition<ItemBasic> MEDAL_RADIANT_VIVID = define("medal_radiant_vivid", new ItemBasic(64, true, false));
+    public static final ItemDefinition<ItemBasic> MEDAL_CHAOTIC_DEVOUR = define("medal_chaotic_devour", new ItemBasic(1, true, false));
+    public static final ItemDefinition<ItemBasic> MEDAL_CHAOTIC_INVERT = define("medal_chaotic_invert", new ItemBasic(1, true, false));
+    public static final ItemDefinition<ItemExtendedMultiTool> MULTI_TOOL = define("expert_tools", new ItemExtendedMultiTool());
+    public static final ItemDefinition<ItemExtendedArrow> ARROW_ITEM = define("fallen_star_arrow", new ItemExtendedArrow());
+    public static final ItemDefinition<ItemExtendedFood> PIE_APPLE = define("pie_apple",
+        new ItemExtendedFood(12, 0.3F, 32, ObjectList.of(ItemExtendedFood.speed(30, 2))));
+    public static final ItemDefinition<ItemExtendedFood> PIE_CHOCOLATE = define("pie_chocolate",
+        new ItemExtendedFood(12, 0.3F, 32, ObjectList.of(ItemExtendedFood.speed(600, 2))));
+    public static final ItemDefinition<ItemExtendedFood> PIE_SHEPHERDS = define("pie_shepherds",
+        new ItemExtendedFood(14, 5.0F / 7.0F, 40, ObjectList.of(
+            ItemExtendedFood.regeneration(6000, 1), ItemExtendedFood.absorption(6000, 4, 0.5F), ItemExtendedFood.resistance(6000, 2))));
+    public static final ItemDefinition<ItemExtendedFood> PIE_SWEET_BERRY_CHEESECAKE = define("pie_sweet_berry_cheesecake",
+        new ItemExtendedFood(12, 0.3F, 32, ObjectList.of(ItemExtendedFood.strength(1200, 1))));
     public static BlockExtendedOre WILLOWALLOY_ORE;
     public static BlockExtendedOre INFINITY_ORE;
     public static BlockExtendedFacing POTATO_SERVER;
     public static BlockExtendedSubstrate WILLOWALLOY_SUBSTRATE;
     public static BlockExtendedSubstrate SERVER_TIER_1;
-    public static ItemExtendedMultiTool MULTI_TOOL;
-    public static ItemExtendedArrow ARROW_ITEM;
+    private RegistryExtended() {
+    }
 
     public static void registerBlocks() {
         WILLOWALLOY_ORE = RegistryBlocks.registerBlock(
@@ -63,46 +104,7 @@ public final class RegistryExtended {
             UUID.fromString("b6bde9af-07c2-40d1-a15f-71cf858447cd"), "Block modifier", -0.05D));
     }
 
-    /**
-     * 声明由 {@link ItemBasic} 承载的材料与勋章，必须在物品注册事件之前调用。
-     *
-     * <p>参数依次为 注册名、堆叠数、附魔光效、能否用于信标。
-     */
-    public static void declareBasicItems() {
-        declare("ingot_ark", 64, true, false);
-        declare("ingot_blue_alloy", 64, false, false);
-        declare("ingot_terra_alloy", 64, false, false);
-        declare("ingot_psi_alloy", 64, false, false);
-        declare("ingot_machalloy", 64, false, false);
-        declare("ingot_willowalloy", 64, false, false);
-        declare("ingot_fallen_star_alloy", 64, false, false);
-        declare("circuit_ark", 64, false, false);
-        declare("circuit_extreme", 64, false, false);
-        declare("gem_crystal_rgp", 64, true, false);
-        declare("crystal_life_essence", 64, false, false);
-        declare("photon_core_variant", 64, false, false);
-        declare("seed_omnipotent", 64, false, false);
-
-        declare("medal_radiant", 64, false, true);
-        declare("medal_radiant_auriga", 1, true, true);
-        declare("medal_radiant_horologium", 64, true, true);
-        declare("medal_radiant_chamaeleon", 64, true, true);
-        declare("medal_radiant_bootes", 64, true, false);
-        declare("medal_radiant_vivid", 64, true, false);
-        declare("medal_chaotic_devour", 1, true, false);
-        declare("medal_chaotic_invert", 1, true, false);
-    }
-
-    private static void declare(final String name, final int maxStack,
-                                final boolean glint, final boolean beaconPayment) {
-        ItemBasic.declare(
-            name, maxStack, glint, beaconPayment);
-    }
-
     public static void registerItems() {
-        MULTI_TOOL = RegistryItems.registerItem(new ItemExtendedMultiTool());
-        ARROW_ITEM = RegistryItems.registerItem(new ItemExtendedArrow());
-
         EntityRegistry.registerModEntity(
             new ResourceLocation(
                 Tags.MOD_ID, "extended_arrow"),
@@ -115,53 +117,103 @@ public final class RegistryExtended {
             EntityManaPoolOutputItem.class,
             "mana_pool_output_item", 65, NovaEngineeringCore.instance, 1, 1, true);
 
-        RegistryItems.registerItem(new ItemExtendedFood("pie_apple",
-            12, 0.3F, 32, List.of(ItemExtendedFood.speed(30, 2))));
-        RegistryItems.registerItem(new ItemExtendedFood("pie_chocolate",
-            12, 0.3F, 32, List.of(ItemExtendedFood.speed(600, 2))));
-        RegistryItems.registerItem(new ItemExtendedFood("pie_shepherds",
-            14, 5.0F / 7.0F, 40, List.of(
-            ItemExtendedFood.regeneration(6000, 1),
-            ItemExtendedFood.absorption(6000, 4, 0.5F),
-            ItemExtendedFood.resistance(6000, 2))));
-        RegistryItems.registerItem(new ItemExtendedFood("pie_sweet_berry_cheesecake",
-            12, 0.3F, 32, List.of(ItemExtendedFood.strength(1200, 1))));
     }
 
-    /**
-     * 注册数据包中声明的矿物词典名，脚本依据这些名称引用材料。
-     *
-     * <p>必须在物品注册表填充完成后调用，避免把尚未入册的实例写进矿物词典。
-     */
     public static void registerOreDict() {
+        oreDict("blockMagma", Blocks.MAGMA);
         oreDict("oreWillowalloy", WILLOWALLOY_ORE);
         oreDict("oreInfinitySplinter", INFINITY_ORE);
 
-        oreDict("ingotArk", "ingot_ark");
-        oreDict("ingotBlueAlloy", "ingot_blue_alloy");
-        oreDict("ingotTerraAlloy", "ingot_terra_alloy");
-        oreDict("ingotPsiAlloy", "ingot_psi_alloy");
-        oreDict("ingotMachalloy", "ingot_machalloy");
-        oreDict("ingotWillowalloy", "ingot_willowalloy");
-        oreDict("ingotFallenStarAlloy", "ingot_fallen_star_alloy");
-        oreDict("circuitArk", "circuit_ark");
-        oreDict("circuitExtreme", "circuit_extreme");
-        oreDict("gemCrystalRGP", "gem_crystal_rgp");
-        oreDict("crystalLifeessence", "crystal_life_essence");
+        oreDict("ingotArk", INGOT_ARK.item());
+        oreDict("ingotBlueAlloy", INGOT_BLUE_ALLOY.item());
+        oreDict("ingotTerraAlloy", INGOT_TERRA_ALLOY.item());
+        oreDict("ingotPsiAlloy", INGOT_PSI_ALLOY.item());
+        oreDict("ingotModularium", INGOT_MODULARIUM.item());
+        oreDict("ingotMachalloy", INGOT_MACHALLOY.item());
+        oreDict("ingotWillowalloy", INGOT_WILLOWALLOY.item());
+        oreDict("ingotFallenStarAlloy", INGOT_FALLEN_STAR_ALLOY.item());
+        oreDict("circuitArk", CIRCUIT_ARK.item());
+        oreDict("circuitExtreme", CIRCUIT_EXTREME.item());
+        oreDict("gemCrystalRGP", GEM_CRYSTAL_RGP.item());
+        oreDict("crystalLifeessence", CRYSTAL_LIFE_ESSENCE.item());
+        oreDict("ingotAlloyT1", RegistryPackItems.UNIVERSALALLOYT1.item());
+        oreDict("ingotAlloyT2", RegistryPackItems.UNIVERSALALLOYT2.item());
+        oreDict("ingotAlloyT3", RegistryPackItems.UNIVERSALALLOYT3.item());
+        oreDict("gemCrystalRed", RegistryPackItems.CRYSTALRED.item());
+        oreDict("gemCrystalPurple", RegistryPackItems.CRYSTALPURPLE.item());
+        oreDict("gemCrystalGreen", RegistryPackItems.CRYSTALGREEN.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_0.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_A.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_B.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_C.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_D.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_E.item());
+        oreDict("programmingCircuit", RegistryPackItems.PROGRAMMING_CIRCUIT_F.item());
+    }
+
+    public static void registerSingularityOreDict() {
+        final Item singularity = ModItems.singularity;
+        for (int metadata = 0; metadata <= 15; metadata++) {
+            OreDictionary.registerOre("singularity", new ItemStack(singularity, 1, metadata));
+        }
+        oreDict("singularity", EternalSingularityItem.instance);
+        oreDict("singularityIron", singularity, 0);
+        oreDict("singularityGold", singularity, 1);
+        oreDict("singularityLapis", singularity, 2);
+        oreDict("singularityRedstone", singularity, 3);
+        oreDict("singularityQuartz", singularity, 4);
+        oreDict("singularityCopper", singularity, 5);
+        oreDict("singularityTin", singularity, 6);
+        oreDict("singularityLead", singularity, 7);
+        oreDict("singularitySilver", singularity, 8);
+        oreDict("singularityNickel", singularity, 9);
+        oreDict("singularityDiamond", singularity, 10);
+        oreDict("singularityEmerald", singularity, 11);
+        oreDict("singularityElectrumFlux", singularity, 12);
+        oreDict("singularityPlatinum", singularity, 13);
+        oreDict("singularityIridium", singularity, 14);
+    }
+
+    public static void registerMigratedRecipeOreDict() {
+        oreDict("blockSkyStone", AEBlocks.SKY_STONE_BLOCK.asItem());
+        oreDict("angel", BlockAngel.INSTANCE);
+        oreDict("reBattery", RegistryPackItems.ENGINEERING_BATTERY_V1.item());
+        registerBotaniaMaterials();
+        for (ItemStack stack : OreDictionary.getOres("dustNetherQuartz")) {
+            OreDictionary.registerOre("dustQuartz", stack);
+        }
+        if (Loader.isModLoaded("super_solar_panels")) {
+            oreDict("plateDenseIridium", Item.getByNameOrId("super_solar_panels:crafting"), 41);
+        }
+    }
+
+    private static void registerBotaniaMaterials() {
+        var iridescence = RegistryPackItems.IRIDESCENCE.item();
+        var universe = RegistryPackItems.UNIVERSE.item();
+        var guilt = RegistryPackItems.GUILT.item();
+        var petal = vazkii.botania.common.item.ModItems.petal;
+        oreDict("petal", iridescence);
+        oreDict("runeUniverseB", universe);
+        oreDict("runeGuiltB", guilt);
+        var colors = LibOreDict.PETAL;
+        for (int color = 0; color < colors.length; color++) {
+            oreDict(colors[color], iridescence);
+            oreDict("petal", petal, color);
+        }
+        var runes = LibOreDict.RUNE;
+        for (int rune = 0; rune < runes.length; rune++) oreDict(runes[rune], rune < 8 ? universe : guilt);
     }
 
     private static void oreDict(final String oreName, final Block block) {
-        final Item item = Item.getItemFromBlock(block);
-        if (item != null) {
-            OreDictionary.registerOre(oreName, new ItemStack(item));
-        }
+        OreDictionary.registerOre(oreName, new ItemStack(block));
     }
 
-    private static void oreDict(final String oreName, final String itemPath) {
-        final Item item = ItemBasic.getItem(itemPath);
-        if (item != null) {
-            OreDictionary.registerOre(oreName, new ItemStack(item));
-        }
+    private static void oreDict(final String oreName, final Item item) {
+        OreDictionary.registerOre(oreName, new ItemStack(item));
+    }
+
+    private static void oreDict(final String oreName, final Item item, final int metadata) {
+        OreDictionary.registerOre(oreName, new ItemStack(item, 1, metadata));
     }
 
 }

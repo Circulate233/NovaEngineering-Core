@@ -1,0 +1,31 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "alloyBasic"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "dustGlowstone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "dustGlowstone"
+    }
+  ],
+  "result": {
+    "item": "nuclearcraft:compound",
+    "data": 2,
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:compound"
+    }
+  ]
+}

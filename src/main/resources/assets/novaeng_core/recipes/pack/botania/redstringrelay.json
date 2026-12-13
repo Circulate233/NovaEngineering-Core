@@ -1,0 +1,40 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "ABC",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "livingrock"
+    },
+    "B": {
+      "item": "botania:spreader",
+      "data": 1
+    },
+    "C": {
+      "item": "botania:manaresource",
+      "data": 12
+    }
+  },
+  "result": {
+    "item": "botania:redstringrelay"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:manaresource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:redstringrelay"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:spreader"
+    }
+  ]
+}

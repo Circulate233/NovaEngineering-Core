@@ -7,7 +7,6 @@ import github.kasuminova.novaeng.novaeng_core.Tags;
 import it.unimi.dsi.fastutil.objects.Object2ReferenceMap;
 import it.unimi.dsi.fastutil.objects.Object2ReferenceOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
-import it.unimi.dsi.fastutil.objects.ObjectSet;
 import it.unimi.dsi.fastutil.objects.ReferenceCollection;
 import lombok.Getter;
 import net.minecraft.block.Block;
@@ -22,9 +21,8 @@ import net.minecraftforge.oredict.OreDictionary;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
-import java.util.Map;
 
-import static github.kasuminova.novaeng.common.registry.RegistryItems.ITEMS_TO_REGISTER;
+import static github.kasuminova.novaeng.common.registry.RegistryItems.define;
 
 public final class ItemRawOre extends Item {
 
@@ -59,13 +57,12 @@ public final class ItemRawOre extends Item {
     @Getter
     private final Type type;
 
-    public ItemRawOre(String name, Type type) {
+    private ItemRawOre(String name, Type type) {
         if (type == Type.BLOCK) throw new RuntimeException("Directly registering BlockRawOre is not allowed");
         this.name = StringUtils.camelToSnake(name);
         this.type = type;
         this.setCreativeTab(rawOreTab);
         var key = type.getName() + "_" + this.name;
-        this.setRegistryName(NovaEngineeringCore.getRL(key));
         this.setTranslationKey(Tags.MOD_ID + '.' + key);
         this.rawOD = type.getOdName(name);
         this.oreOD = "ore" + name;
@@ -91,10 +88,6 @@ public final class ItemRawOre extends Item {
         return allItemRawOre.values();
     }
 
-    public static ObjectSet<Map.Entry<String, ItemRawOre>> getRawOreAndName() {
-        return allItemRawOre.entrySet();
-    }
-
     public static ReferenceCollection<BlockRawOre> getRawBlocks() {
         return allItemRawBlock.values();
     }
@@ -105,27 +98,28 @@ public final class ItemRawOre extends Item {
 
     public static void rawOreRegister(String name, int color) {
         var item = new ItemRawOre(name, Type.INGOT);
-        ITEMS_TO_REGISTER.add(item);
+        define(item.type.getName() + "_" + item.name, item);
         NovaEngineeringCore.proxy.setColor(item.partOD, color);
     }
 
     public static void rawOreRegister(String name, Type type) {
-        ITEMS_TO_REGISTER.add(new ItemRawOre(name, type));
+        var item = new ItemRawOre(name, type);
+        define(item.type.getName() + "_" + item.name, item);
     }
 
     public static void rawOreRegister(String name, Type type, int color) {
         var item = new ItemRawOre(name, type);
-        ITEMS_TO_REGISTER.add(item);
+        define(item.type.getName() + "_" + item.name, item);
         NovaEngineeringCore.proxy.setColor(item.partOD, color);
     }
 
     public static void rawOreGemRegister(String name) {
-        ITEMS_TO_REGISTER.add(new ItemRawOre(name, Type.GEM));
+        rawOreRegister(name, Type.GEM);
     }
 
     public static void rawOreGemRegister(String name, int color) {
         var item = new ItemRawOre(name, Type.GEM);
-        ITEMS_TO_REGISTER.add(item);
+        define(item.type.getName() + "_" + item.name, item);
         NovaEngineeringCore.proxy.setColor(item.partOD, color);
     }
 

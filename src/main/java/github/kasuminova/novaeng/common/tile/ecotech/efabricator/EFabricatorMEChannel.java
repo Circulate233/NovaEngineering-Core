@@ -41,6 +41,14 @@ public final class EFabricatorMEChannel extends EFabricatorPart implements IGrid
         node.addService(ICraftingProvider.class, this));
     private final IActionSource source = new MachineSource(this);
 
+    private static boolean hasPattern(final EFabricatorController controller, final IAssemblerPattern pattern) {
+        final var buses = controller.getPatternBuses();
+        for (int index = 0; index < buses.size(); index++) {
+            if (buses.get(index).getDetails().contains(pattern)) return true;
+        }
+        return false;
+    }
+
     public IActionSource getSource() {
         return source;
     }
@@ -129,14 +137,6 @@ public final class EFabricatorMEChannel extends EFabricatorPart implements IGrid
             for (int patternIndex = 0; patternIndex < details.size(); patternIndex++) {
                 if (details.get(patternIndex).getDefinition().equals(pattern)) return true;
             }
-        }
-        return false;
-    }
-
-    private static boolean hasPattern(final EFabricatorController controller, final IAssemblerPattern pattern) {
-        final var buses = controller.getPatternBuses();
-        for (int index = 0; index < buses.size(); index++) {
-            if (buses.get(index).getDetails().contains(pattern)) return true;
         }
         return false;
     }

@@ -1,0 +1,14 @@
+{
+    "ctm":{
+        "ctm_version": 1,
+        "type":"CTM",
+        "textures":[
+            "novaeng_core:blocks/reinforced_vent_ctm"
+        ],
+        "extra": {
+			"connect_to": [
+				{ "block": "novaeng_core:reinforced_vent" }
+			]
+		}
+    }
+}

@@ -20,6 +20,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
 
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
+
 import java.util.Random;
 
 @Mixin(value = AAWorldGen.class, remap = false)
@@ -42,11 +44,13 @@ public abstract class MixinLushCaveAllocation {
         }
         if (ConfigBoolValues.GEN_LUSH_CAVES.isEnabled()) {
             int randConst = -1768102243;
-            Random chunkRand = new Random((long) randConst ^ world.getSeed() ^ (long) (x * 29L + z * 31L));
+            Random chunkRand = new Random((long) randConst ^ world.getSeed() ^ (x * 29L + z * 31L));
             if (chunkRand.nextInt(ConfigIntValues.LUSH_CAVE_CHANCE.getValue()) <= 0) {
-                StructureBoundingBox box = new StructureBoundingBox(x * 16 + 8, 0, z * 16 + 8, x * 16 + 8 + 15, 255, z * 16 + 8 + 15);
+                int floor = FFDHeightHooks.minY(world);
+                StructureBoundingBox box = new StructureBoundingBox(x * 16 + 8, floor, z * 16 + 8,
+                    x * 16 + 23, FFDHeightHooks.maxYExclusive(world) - 1, z * 16 + 23);
                 BlockPos randPos = world.getTopSolidOrLiquidBlock(new BlockPos(x * 16 + MathHelper.getInt(random, 6, 10), 0, z * 16 + MathHelper.getInt(random, 6, 10)));
-                BlockPos pos = randPos.down(MathHelper.getInt(chunkRand, 15, randPos.getY() - 15));
+                BlockPos pos = randPos.down(MathHelper.getInt(chunkRand, 15, randPos.getY() - floor - 15));
                 this.caveGen.generate(world, chunkRand, pos, box);
             }
         }

@@ -5,7 +5,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-/** Defers Astral Sorcery texture allocation until the resource is actually bound. */
+/**
+ * Defers Astral Sorcery texture allocation until the resource is actually bound.
+ */
 @Mixin(value = BindableResource.class, remap = false)
 public abstract class MixinBindableResourceLazyAllocation {
 

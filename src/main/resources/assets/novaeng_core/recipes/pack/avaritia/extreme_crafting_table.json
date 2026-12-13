@@ -1,0 +1,47 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "BDB",
+    "ABC"
+  ],
+  "key": {
+    "A": {
+      "item": "avaritia:resource",
+      "data": 1
+    },
+    "B": {
+      "item": "extendedcrafting:material",
+      "data": 10
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "ingotCrystalMatrix"
+    },
+    "D": {
+      "item": "avaritia:double_compressed_crafting_table"
+    }
+  },
+  "result": {
+    "item": "avaritia:extreme_crafting_table"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritia:double_compressed_crafting_table"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritia:extreme_crafting_table"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritia:resource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "extendedcrafting:material"
+    }
+  ]
+}

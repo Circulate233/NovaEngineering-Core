@@ -1,0 +1,4626 @@
+{
+  "id": "novaeng_core:stellargenerator/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 11
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "avaritia:block_resource",
+          "meta": 2
+        },
+        {
+          "blockId": "tconevo:metal_block",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "minecraft:quartz_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Infinite Amplification",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:lightrelay",
+    "meta": 3
+  }
+}

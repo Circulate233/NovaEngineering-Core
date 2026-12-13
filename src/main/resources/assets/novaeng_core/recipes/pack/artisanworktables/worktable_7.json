@@ -1,0 +1,32 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A",
+    "B",
+    " "
+  ],
+  "key": {
+    "A": {
+      "item": "botania:storage"
+    },
+    "B": {
+      "item": "artisanworktables:worktable",
+      "data": 5
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 7
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:storage"
+    }
+  ]
+}

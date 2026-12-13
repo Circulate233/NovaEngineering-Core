@@ -25,15 +25,14 @@ public abstract class MixinConditionPropertyValueCanonicalization {
     @Shadow
     @Final
     private static Splitter SPLITTER;
+    @Unique
+    private final BlockStatePredicateCache nova$predicateCache = new BlockStatePredicateCache();
     @Shadow
     @Final
     private String key;
     @Shadow
     @Final
     private String value;
-
-    @Unique
-    private final BlockStatePredicateCache nova$predicateCache = new BlockStatePredicateCache();
 
     /**
      * @author circulation

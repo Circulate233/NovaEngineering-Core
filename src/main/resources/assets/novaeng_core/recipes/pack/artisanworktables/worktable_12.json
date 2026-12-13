@@ -1,0 +1,31 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:paper"
+    },
+    "B": {
+      "item": "minecraft:dye",
+      "data": 4
+    },
+    "C": {
+      "item": "artisanworktables:worktable",
+      "data": 5
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 12
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    }
+  ]
+}

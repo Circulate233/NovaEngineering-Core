@@ -1,0 +1,9 @@
+{
+  "title": "The First Clean Energy Source: Air",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:gas_generator_controller"
+  }
+}

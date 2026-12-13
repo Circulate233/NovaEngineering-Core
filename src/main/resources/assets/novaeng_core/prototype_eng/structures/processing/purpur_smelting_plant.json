@@ -1,0 +1,4447 @@
+{
+  "id": "novaeng_core:purpur_smelting_plant/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "immersiveengineering:metal_decoration0",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -3
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -8
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": -5
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": -4
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": -3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "novaeng_core:nickel_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": -5
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": -4
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": -3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -3,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:purpur1",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:purpur2",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": -2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:gold_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "chisel:endstone2",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "chisel:endstone1",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "ae2:sky_stone_small_brick_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "enderio:block_end_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "enderio:block_end_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:purpur2",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:purpur2",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:technical",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:end_stone_brick_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:purpur_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "minecraft:purpur_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    }
+  ]
+}

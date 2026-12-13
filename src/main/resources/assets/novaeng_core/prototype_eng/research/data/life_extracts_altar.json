@@ -1,0 +1,9 @@
+{
+  "title": "Life Essence Extraction",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "bloodmagic:altar"
+  }
+}

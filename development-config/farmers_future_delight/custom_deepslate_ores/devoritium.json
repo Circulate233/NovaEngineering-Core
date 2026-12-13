@@ -1,0 +1,17 @@
+{
+  "material": "devoritium",
+  "ore": "block:ancientspellcraft:devoritium_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 4,
+      "size": 3,
+      "minY": -59,
+      "maxY": -35
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Devoritium Ore",
+    "zh_cn": "深层噬法矿石"
+  }
+}

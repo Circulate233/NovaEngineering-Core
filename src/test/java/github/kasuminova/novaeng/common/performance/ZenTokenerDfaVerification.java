@@ -62,7 +62,7 @@ public final class ZenTokenerDfaVerification {
         parserData.readUTF();
         changedParser[changedParser.length - parserData.available()] ^= 1;
         final byte[] checksum = MessageDigest.getInstance("SHA-256")
-                                                           .digest(Arrays.copyOf(changedParser, changedParser.length - 32));
+                                             .digest(Arrays.copyOf(changedParser, changedParser.length - 32));
         System.arraycopy(checksum, 0, changedParser, changedParser.length - 32, 32);
         check(ZenTokenerDfa.read(new ByteArrayInputStream(changedParser), regexps, finals) == null, "changed parser fingerprint accepted");
         resource[resource.length / 2] ^= 1;

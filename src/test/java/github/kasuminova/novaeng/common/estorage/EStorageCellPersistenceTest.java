@@ -11,8 +11,8 @@ import net.minecraft.item.ItemStack;
 import net.minecraftforge.fluids.FluidRegistry;
 import org.junit.jupiter.api.Test;
 
-import java.util.Objects;
 import java.util.List;
+import java.util.Objects;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -40,6 +40,7 @@ class EStorageCellPersistenceTest {
         assertEquals(9, reopened.extract(iron, Long.MAX_VALUE, Actionable.MODULATE, source));
         assertEquals(6, changes[0]);
     }
+
     @Test
     void fullBudgetSimulationMatchesInsertionAndCanBeReusedAfterDraining() {
         AETestEnvironment.initialize();

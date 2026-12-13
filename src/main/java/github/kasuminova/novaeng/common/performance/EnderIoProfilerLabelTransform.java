@@ -14,7 +14,9 @@ import org.objectweb.asm.tree.VarInsnNode;
 
 import java.util.List;
 
-/** Exact getQuads diagnostic expression only; unexpected bytecode is left untouched. */
+/**
+ * Exact getQuads diagnostic expression only; unexpected bytecode is left untouched.
+ */
 public final class EnderIoProfilerLabelTransform {
     private static final String MODEL = "crazypants/enderio/base/render/model/RelayingBakedModel";
     private static final String PROFILER = "crazypants/enderio/util/Profiler";
@@ -79,9 +81,9 @@ public final class EnderIoProfilerLabelTransform {
             && call(c.get(i + 4), BUILDER, "<init>", "()V")
             && variable(c.get(i + 5), Opcodes.ALOAD, 1)
             && (call(c.get(i + 6), STATE, "getBlock", "()Lnet/minecraft/block/Block;")
-                || call(c.get(i + 6), STATE, "func_177230_c", "()Lnet/minecraft/block/Block;"))
+            || call(c.get(i + 6), STATE, "func_177230_c", "()Lnet/minecraft/block/Block;"))
             && (call(c.get(i + 7), "net/minecraft/block/Block", "getLocalizedName", "()Ljava/lang/String;")
-                || call(c.get(i + 7), "net/minecraft/block/Block", "func_149732_F", "()Ljava/lang/String;"))
+            || call(c.get(i + 7), "net/minecraft/block/Block", "func_149732_F", "()Ljava/lang/String;"))
             && call(c.get(i + 8), BUILDER, "append", "(Ljava/lang/String;)Ljava/lang/StringBuilder;")
             && c.get(i + 9) instanceof LdcInsnNode suffix && " (relayed)".equals(suffix.cst)
             && call(c.get(i + 10), BUILDER, "append", "(Ljava/lang/String;)Ljava/lang/StringBuilder;")
@@ -103,6 +105,6 @@ public final class EnderIoProfilerLabelTransform {
         return node instanceof MethodInsnNode method && owner.equals(method.owner)
             && name.equals(method.name) && descriptor.equals(method.desc)
             && method.getOpcode() == ("<init>".equals(name) ? Opcodes.INVOKESPECIAL
-                : STATE.equals(owner) ? Opcodes.INVOKEINTERFACE : Opcodes.INVOKEVIRTUAL);
+            : STATE.equals(owner) ? Opcodes.INVOKEINTERFACE : Opcodes.INVOKEVIRTUAL);
     }
 }

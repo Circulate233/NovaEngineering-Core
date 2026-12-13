@@ -1,0 +1,6325 @@
+{
+  "id": "novaeng_core:star_collapser/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "draconicevolution:crafting_injector",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -7,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -7,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "draconicevolution:crafting_injector",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -3,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -3,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "draconicevolution:crafting_injector",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 12
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "draconicevolution:fusion_crafting_core",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "draconicevolution:crafting_injector",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -7,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -7,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -7,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -6,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "draconicevolution:crafting_injector",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "draconicevolution:crafting_injector",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "draconicevolution:infused_obsidian",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -6,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 15
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -7,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 0
+    }
+  ]
+}

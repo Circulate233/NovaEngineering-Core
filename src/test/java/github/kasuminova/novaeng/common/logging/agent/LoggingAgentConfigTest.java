@@ -31,7 +31,7 @@ class LoggingAgentConfigTest {
     @Test
     void customAbsolutePathPreservesSpacesAndEqualsSigns() throws Exception {
         final Path file = Files.createDirectories(directory.resolve("test directory"))
-            .resolve("custom=profile.cfg");
+                               .resolve("custom=profile.cfg");
         Files.writeString(file, "general {\n performance {\n B:DisableLogOutput=true\n }\n}\n");
         assertEquals(file, LoggingAgentConfig.configurationPath("config=" + file));
         assertTrue(LoggingAgentConfig.isEnabled("config=" + file));

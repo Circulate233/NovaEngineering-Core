@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "  A"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "ingotSilicon"
+    }
+  },
+  "result": {
+    "item": "nuclearcraft:gem",
+    "data": 6
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:gem"
+    }
+  ]
+}

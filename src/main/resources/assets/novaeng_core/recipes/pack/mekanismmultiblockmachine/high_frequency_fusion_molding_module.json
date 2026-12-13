@@ -1,0 +1,49 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:atomicalloy"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitUltimate"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "sheetHDPE"
+    },
+    "D": {
+      "item": "novaeng_core:electric_motor_v3"
+    },
+    "E": {
+      "type": "forge:ore_dict",
+      "ore": "stickHDPE"
+    },
+    "F": {
+      "item": "mekanism:cosmicmatter"
+    }
+  },
+  "result": {
+    "item": "mekanismmultiblockmachine:high_frequency_fusion_molding_module"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:atomicalloy"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:cosmicmatter"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanismmultiblockmachine:high_frequency_fusion_molding_module"
+    }
+  ]
+}

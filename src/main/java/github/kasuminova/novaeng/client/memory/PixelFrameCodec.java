@@ -3,24 +3,33 @@ package github.kasuminova.novaeng.client.memory;
 import java.io.ByteArrayOutputStream;
 import java.util.Arrays;
 
-/** Lossless LZ4 block coding of little-endian pixel words, without native storage or decode temporaries. */
+/**
+ * Lossless LZ4 block coding of little-endian pixel words, without native storage or decode temporaries.
+ */
 public final class PixelFrameCodec {
-    private PixelFrameCodec() { }
+    private PixelFrameCodec() {
+    }
 
     private static int octet(final int[] words, final int offset) {
         return words[offset >>> 2] >>> ((offset & 3) * 8) & 255;
     }
+
     private static int word(final int[] words, final int offset) {
         final int shift = (offset & 3) * 8;
         final int first = words[offset >>> 2] >>> shift;
         return shift == 0 ? first : first | words[(offset >>> 2) + 1] << (32 - shift);
     }
+
     private static void octet(final int[] words, final int offset, final int value) {
         final int shift = (offset & 3) * 8;
         words[offset >>> 2] = words[offset >>> 2] & ~(255 << shift) | value << shift;
     }
+
     private static void length(final ByteArrayOutputStream out, int value) {
-        while (value >= 255) { out.write(255); value -= 255; }
+        while (value >= 255) {
+            out.write(255);
+            value -= 255;
+        }
         out.write(value);
     }
 
@@ -42,7 +51,10 @@ public final class PixelFrameCodec {
             final int hash = value * -1640531535 >>> 18;
             final int match = dictionary[hash];
             dictionary[hash] = cursor;
-            if (match < 0 || cursor - match > 65535 || word(pixels, match) != value) { cursor++; continue; }
+            if (match < 0 || cursor - match > 65535 || word(pixels, match) != value) {
+                cursor++;
+                continue;
+            }
             int end = cursor + 4;
             // Leave five final literals, as required by the LZ4 block format.
             while (end < size - 5 && octet(pixels, end) == octet(pixels, match + end - cursor)) end++;
@@ -69,18 +81,6 @@ public final class PixelFrameCodec {
         return true;
     }
 
-    /** One scratch buffer per packing pass; only useful payloads get their own retained byte array. */
-    public static final class Encoder {
-        private final int[] dictionary = new int[16384];
-        private final ByteArrayOutputStream output = new ByteArrayOutputStream(8192);
-
-        public byte[] encodeIfSmaller(final int[] pixels) {
-            if (pixels.length <= 8) return null;
-            final int limit = Math.multiplyExact(pixels.length, 4) - 33;
-            return encode(pixels, dictionary, output, limit) ? output.toByteArray() : null;
-        }
-    }
-
     public static void decode(final byte[] input, final int[] pixels) {
         final int size = Math.multiplyExact(pixels.length, 4);
         int cursor = 0;
@@ -96,7 +96,8 @@ public final class PixelFrameCodec {
                     literals = Math.addExact(literals, extra);
                 } while (extra == 255);
             }
-            if (literals > input.length - cursor || literals > size - output) throw new IllegalArgumentException("literal overrun");
+            if (literals > input.length - cursor || literals > size - output)
+                throw new IllegalArgumentException("literal overrun");
             final int literalEnd = output + literals;
             while ((output & 3) != 0 && output < literalEnd) octet(pixels, output++, input[cursor++] & 255);
             while (literalEnd - output >= 4) {
@@ -122,7 +123,10 @@ public final class PixelFrameCodec {
             }
             if (count > size - output) throw new IllegalArgumentException("match overrun");
             final int matchEnd = output + count;
-            while ((output & 3) != 0 && output < matchEnd) { octet(pixels, output, octet(pixels, output - distance)); output++; }
+            while ((output & 3) != 0 && output < matchEnd) {
+                octet(pixels, output, octet(pixels, output - distance));
+                output++;
+            }
             if (distance >= 4) {
                 if ((distance & 3) == 0) {
                     // Copy only initialized words. Doubling the available run preserves LZ4 overlap semantics.
@@ -139,8 +143,25 @@ public final class PixelFrameCodec {
                     }
                 }
             }
-            while (output < matchEnd) { octet(pixels, output, octet(pixels, output - distance)); output++; }
+            while (output < matchEnd) {
+                octet(pixels, output, octet(pixels, output - distance));
+                output++;
+            }
         }
         if (output != size) throw new IllegalArgumentException("incomplete pixel block");
+    }
+
+    /**
+     * One scratch buffer per packing pass; only useful payloads get their own retained byte array.
+     */
+    public static final class Encoder {
+        private final int[] dictionary = new int[16384];
+        private final ByteArrayOutputStream output = new ByteArrayOutputStream(8192);
+
+        public byte[] encodeIfSmaller(final int[] pixels) {
+            if (pixels.length <= 8) return null;
+            final int limit = Math.multiplyExact(pixels.length, 4) - 33;
+            return encode(pixels, dictionary, output, limit) ? output.toByteArray() : null;
+        }
     }
 }

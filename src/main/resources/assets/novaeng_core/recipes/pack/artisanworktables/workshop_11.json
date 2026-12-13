@@ -1,0 +1,46 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "C C",
+    "ADA"
+  ],
+  "key": {
+    "A": {
+      "item": "artisanworktables:workstation",
+      "data": 11
+    },
+    "B": {
+      "item": "ic2:tool_box"
+    },
+    "C": {
+      "item": "enderio:block_tank"
+    },
+    "D": {
+      "item": "minecraft:chest"
+    }
+  },
+  "result": {
+    "item": "artisanworktables:workshop",
+    "data": 11
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:workshop"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:workstation"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:block_tank"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:tool_box"
+    }
+  ]
+}

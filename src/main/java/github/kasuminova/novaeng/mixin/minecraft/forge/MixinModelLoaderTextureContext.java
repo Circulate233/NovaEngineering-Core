@@ -14,7 +14,9 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 
 import java.util.function.Function;
 
-/** Publishes the current bake texture getter to repaired asynchronous model implementations. */
+/**
+ * Publishes the current bake texture getter to repaired asynchronous model implementations.
+ */
 @Mixin(value = ModelLoader.class, remap = false)
 public abstract class MixinModelLoaderTextureContext {
 
@@ -26,8 +28,8 @@ public abstract class MixinModelLoaderTextureContext {
             remap = false),
         require = 0)
     private IBakedModel nova$withTextureGetter(final IModel model,
-                                                final IModelState state,
-                                                final VertexFormat format,
+                                               final IModelState state,
+                                               final VertexFormat format,
                                                final Function<ResourceLocation, TextureAtlasSprite> getter) {
         return ModelTextureGetterContext.with(getter,
             () -> model.bake(state, format, getter));

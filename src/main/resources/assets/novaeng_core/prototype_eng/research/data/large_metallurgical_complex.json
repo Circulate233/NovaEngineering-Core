@@ -1,0 +1,10 @@
+{
+  "title": "Industrial Upgrade - Metallurgy",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "thermalexpansion:machine",
+    "meta": 3
+  }
+}

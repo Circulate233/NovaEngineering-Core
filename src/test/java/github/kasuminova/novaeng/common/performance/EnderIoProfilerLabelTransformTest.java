@@ -69,7 +69,8 @@ class EnderIoProfilerLabelTransformTest {
             for (final var method : node.methods) {
                 for (final var instruction : method.instructions) {
                     if (instruction instanceof MethodInsnNode call
-                        && call.owner.equals("github/kasuminova/novaeng/common/performance/EnderIoProfilerLabels")) helpers++;
+                        && call.owner.equals("github/kasuminova/novaeng/common/performance/EnderIoProfilerLabels"))
+                        helpers++;
                 }
             }
             assertEquals(1, helpers);
@@ -95,7 +96,8 @@ class EnderIoProfilerLabelTransformTest {
         for (final var method : getterChanged.methods) {
             for (final var instruction : method.instructions) {
                 if (instruction instanceof MethodInsnNode call && call.owner.equals("net/minecraft/block/Block")
-                    && (call.name.equals("getLocalizedName") || call.name.equals("func_149732_F"))) call.name = "differentName";
+                    && (call.name.equals("getLocalizedName") || call.name.equals("func_149732_F")))
+                    call.name = "differentName";
             }
         }
         final byte[] getterBefore = bytes(getterChanged);

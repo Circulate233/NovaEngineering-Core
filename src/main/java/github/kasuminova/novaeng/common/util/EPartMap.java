@@ -3,17 +3,17 @@ package github.kasuminova.novaeng.common.util;
 import github.kasuminova.novaeng.common.tile.ecotech.EPart;
 import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 
-import it.unimi.dsi.fastutil.objects.ObjectLists;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Consumer;
 
 public class EPartMap<P extends EPart<?>> {
 
-    private final ObjectArrayList<P> members = new ObjectArrayList<>();
     protected final Map<Class<?>, List<P>> parts = new Reference2ObjectOpenHashMap<>();
+    private final ObjectArrayList<P> members = new ObjectArrayList<>();
 
     public void addPart(final P part) {
         members.add(part);

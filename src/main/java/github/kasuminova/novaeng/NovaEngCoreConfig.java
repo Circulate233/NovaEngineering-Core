@@ -83,18 +83,8 @@ public class NovaEngCoreConfig {
         @Config.Comment("Create entity class indexes only when that chunk section is queried.")
         public boolean lazyEntityClassIndexes = true;
         @Config.RequiresMcRestart
-        @Config.Comment("Bound idle MMCE recipe contexts and discard data rebuilt on the next borrow.")
-        public boolean boundedRecipeContexts = true;
-        @Config.RangeInt(min = 0, max = 1024)
-        public int recipeContextsPerRecipe = 8;
-        @Config.RangeInt(min = 0, max = 65536)
-        public int recipeContextLimit = 1024;
-        @Config.RequiresMcRestart
         @Config.Comment("Share a stack index within one inventory_changed evaluation.")
         public boolean sharedInventoryView = true;
-        @Config.RequiresMcRestart
-        @Config.Comment("Avoid replaying MMCE comparator notifications for an already committed mutation.")
-        public boolean coalesceMmceNotifications = true;
         @Config.RequiresMcRestart
         @Config.Comment("Release oversized idle VintageFix scratch after two low-use 64-task windows. Actinium mesh scratch is controlled in actinium-options.json.")
         public boolean trimChunkBuildScratch = true;
@@ -127,10 +117,6 @@ public class NovaEngCoreConfig {
 
     @SuppressWarnings("CanBeFinal")
     public static class Network {
-        @Config.RequiresMcRestart
-        @Config.Comment("Collect and print a bandwidth summary when a client disconnects or the server stops. Disabled by default and independent of optimization.")
-        public boolean enableBandwidthMonitoring = false;
-
         @Config.RequiresMcRestart
         @Config.Comment("Aggregate serialized PLAY traffic with Zstd after Forge login on dedicated-server and LAN TCP connections. Keep this switch the same on both endpoints. Pure single-player LocalChannel traffic bypasses the complete byte-processing chain; the chunk cache remains independent and can still run locally.")
         public boolean enableBandwidthOptimization = true;
@@ -317,16 +303,6 @@ public class NovaEngCoreConfig {
         public boolean deferSolarActivatorScreen = true;
 
         @Config.RequiresMcRestart
-        @Config.Name("OptimizeMmcePreviewIngredients")
-        @Config.Comment("Index preview ingredient groups by their first item while retaining the original matching and merge order.")
-        public boolean optimizeMmcePreviewIngredients = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeMmceBlockStateDescriptorHash")
-        @Config.Comment("Disperse singleton vanilla-state descriptor hashes in MMCE's canonical pool. Keeps state equality, descriptor contents and pool lifecycle.")
-        public boolean optimizeMmceBlockStateDescriptorHash = true;
-
-        @Config.RequiresMcRestart
         @Config.Name("OptimizeNuclearCraftValidFluids")
         @Config.Comment("Index standard NuclearCraft fluid inputs only while building the allowed-fluid sets. Keeps custom matchers, overridden handlers and exception filters on the original scan.")
         public boolean optimizeNuclearCraftValidFluids = true;
@@ -435,11 +411,6 @@ public class NovaEngCoreConfig {
         @Config.Name("OptimizeThermalTransposerRecipes")
         @Config.Comment("Thermal Expansion's transposer JEI pages add one auto-generated entry per fluid container item in the pack (pour into it / drain it), and the drain probe behind those rows is the expensive half of its JEI setup. Skip that per-container scan only; the machine's own registered recipes and its JEI catalyst entry stay.")
         public boolean optimizeThermalTransposerRecipes = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeCreativeTabLookup")
-        @Config.Comment("Memoise ContentTweaker's creative tab label lookup. Applies on both sides.")
-        public boolean optimizeCreativeTabLookup = true;
 
         @Config.RequiresMcRestart
         @Config.Name("OptimizeJourneymapThemeCopy")
@@ -675,12 +646,12 @@ public class NovaEngCoreConfig {
 
         @Config.RequiresMcRestart
         @Config.Name("UnifiedOreGeneration")
-        @Config.Comment("Route standard vanilla and CoFH veins through one deduplicated scanner. Sample the largest overlapping ellipsoid per group for speed, slightly reducing ore volume. Changes vein shapes, random consumption and repeated callback counts.")
+        @Config.Comment("Route standard vanilla, FFD and CoFH veins through one deduplicated scanner. Sample the largest overlapping ellipsoid per group for speed, slightly reducing ore volume. Changes vein shapes, random consumption and repeated callback counts.")
         public boolean unifiedOreGeneration = true;
 
         @Config.RequiresMcRestart
         @Config.Name("GenerateOresInTerrain")
-        @Config.Comment("Generate supported vanilla and CoFH ores in new Overworld/RTG terrain before lighting. Changes ore positions and generation timing; persisted chunk markers prevent duplicate decoration.")
+        @Config.Comment("Generate supported vanilla and CoFH ores in new Overworld terrain before lighting. Changes ore positions and generation timing; persisted chunk markers prevent duplicate decoration.")
         public boolean generateOresInTerrain = true;
 
         @Config.RequiresMcRestart
@@ -688,19 +659,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Propagate leaf support through four queue layers, retaining block probes, Forge callbacks and decay decisions.")
         public boolean optimizeLeafDecayPropagation = true;
 
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeRtgBiomeWeights")
-        @Config.Comment("Skip zero RTG biome samples without changing float accumulation or terrain evaluation order.")
-        public boolean optimizeRtgBiomeWeights = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeRtgCellularBounds")
-        @Config.Comment("Skip RTG cellular regions whose exact square-distance lower bound cannot replace either nearest point.")
-        public boolean optimizeRtgCellularBounds = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("ForceChunkHandler")
-        public boolean forceChunkHandler = true;
 
         @Config.RequiresMcRestart
         @Config.Name("SpecialMachine")
@@ -709,11 +667,6 @@ public class NovaEngCoreConfig {
         @Config.RequiresMcRestart
         @Config.Name("bot")
         public boolean bot = true;
-
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeDECoreHatchScan")
-        @Config.Comment("Bind Modular Machinery energy hatches to Draconic Evolution energy cores from Circulation Networks block entity lifecycle events instead of rescanning a cube around every hatch on a timer.")
-        public boolean optimizeDECoreHatchScan = true;
 
         @Config.RequiresMcRestart
         @Config.Name("OptimizeStructureLookup")

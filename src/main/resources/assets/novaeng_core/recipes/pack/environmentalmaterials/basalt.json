@@ -1,0 +1,46 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    },
+    {
+      "item": "minecraft:lava_bucket"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "stone"
+    }
+  ],
+  "result": {
+    "item": "environmentalmaterials:basalt",
+    "count": 7
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "environmentalmaterials:basalt"
+    }
+  ]
+}

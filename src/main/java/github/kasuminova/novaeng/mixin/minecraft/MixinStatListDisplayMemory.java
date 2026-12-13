@@ -15,8 +15,8 @@ public abstract class MixinStatListDisplayMemory {
     @WrapOperation(method = {"initMiningStats", "initStats", "initItemDepleteStats", "initCraftableStats", "initPickedUpAndDroppedStats"},
         at = @At(value = "NEW", target = "net/minecraft/stats/StatCrafting"), require = 6)
     private static StatCrafting nova$compactOwnedDisplay(final String prefix, final String id,
-                                                        final ITextComponent display, final Item item,
-                                                        final Operation<StatCrafting> original) {
+                                                         final ITextComponent display, final Item item,
+                                                         final Operation<StatCrafting> original) {
         return original.call(prefix, id, CompactStatName.capture(display), item);
     }
 }

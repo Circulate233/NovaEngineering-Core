@@ -76,12 +76,6 @@ final class DirectoryResourceSnapshot {
         }
     }
 
-    private String key(final Path path) {
-        final String absolute = path.toString();
-        return absolute.length() == rootPath.length() ? ASSETS
-            : ASSETS + absolute.substring(prefix.length()).replace(File.separatorChar, '/');
-    }
-
     private static boolean isSimpleResourceName(final String name) {
         int start = ASSETS.length();
         for (int end = start; end <= name.length(); end++) {
@@ -131,6 +125,12 @@ final class DirectoryResourceSnapshot {
         return true;
     }
 
+    private String key(final Path path) {
+        final String absolute = path.toString();
+        return absolute.length() == rootPath.length() ? ASSETS
+            : ASSETS + absolute.substring(prefix.length()).replace(File.separatorChar, '/');
+    }
+
     /**
      * Returns null when a path needs the original filesystem probe.
      */
@@ -148,9 +148,12 @@ final class DirectoryResourceSnapshot {
             : ASSETS + path.substring(prefix.length()).replace(File.separatorChar, '/'));
     }
 
-    /** BASE strips every literal assets/ occurrence; only the ordinary leading prefix is indexed directly. */
+    /**
+     * BASE strips every literal assets/ occurrence; only the ordinary leading prefix is indexed directly.
+     */
     Boolean containsResource(final String name) {
-        if (!name.startsWith(ASSETS) || name.indexOf(ASSETS, ASSETS.length()) >= 0 || !isSimpleResourceName(name)) return null;
+        if (!name.startsWith(ASSETS) || name.indexOf(ASSETS, ASSETS.length()) >= 0 || !isSimpleResourceName(name))
+            return null;
         return lookup(name);
     }
 

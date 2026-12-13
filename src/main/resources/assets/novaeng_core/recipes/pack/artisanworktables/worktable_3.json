@@ -1,0 +1,32 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A",
+    "B",
+    "C"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:anvil"
+    },
+    "B": {
+      "item": "artisanworktables:worktable",
+      "data": 5
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "artisansHammer"
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 3
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    }
+  ]
+}

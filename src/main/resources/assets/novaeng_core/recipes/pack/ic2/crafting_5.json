@@ -1,0 +1,37 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "ic2:casing",
+      "data": 1
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "ingotCopper"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "plateIron"
+    }
+  },
+  "result": {
+    "item": "ic2:crafting",
+    "data": 5
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:casing"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:crafting"
+    }
+  ]
+}

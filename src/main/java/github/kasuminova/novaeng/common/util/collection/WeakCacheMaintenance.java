@@ -1,8 +1,9 @@
 package github.kasuminova.novaeng.common.util.collection;
 
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+
 import java.lang.ref.WeakReference;
 import java.util.List;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 
 /**
  * Services ingredient memo caches on their owning client thread, without retaining them.

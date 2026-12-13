@@ -2,17 +2,17 @@ package github.kasuminova.novaeng.mixin.minecraft;
 
 import net.minecraft.client.renderer.texture.Stitcher;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
-import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
-import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Final;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Overwrite;
+import org.spongepowered.asm.mixin.Shadow;
 
 import java.util.List;
 
 /**
  * @author circulation
  * @reason allocateSlot 对每个 sprite 线性尝试全部顶层 Slot 并重复计算 Holder 尺寸，
- *       将尺寸判断提升到循环外并跳过必然失败的 addSlot 调用，布局结果不变。
+ * 将尺寸判断提升到循环外并跳过必然失败的 addSlot 调用，布局结果不变。
  */
 @Mixin(Stitcher.class)
 public abstract class MixinStitcher {

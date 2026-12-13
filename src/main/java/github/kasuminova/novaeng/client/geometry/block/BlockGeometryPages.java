@@ -352,7 +352,8 @@ final class BlockGeometryPages {
         Sequence sequence(final short[] ids) {
             if (ids.length <= 4) {
                 long packed = 0;
-                for (int index = 0; index < ids.length; index++) packed |= (long) Short.toUnsignedInt(ids[index]) << index * 12;
+                for (int index = 0; index < ids.length; index++)
+                    packed |= (long) Short.toUnsignedInt(ids[index]) << index * 12;
                 return sequence(packed, ids.length / 2);
             }
             // A very common sequence can be shared; the lookup itself remains bounded.
@@ -393,7 +394,9 @@ final class BlockGeometryPages {
         }
     }
 
-    /** One or two pairs of unsigned 12-bit page IDs fit in one word, including their count. */
+    /**
+     * One or two pairs of unsigned 12-bit page IDs fit in one word, including their count.
+     */
     private record PackedSequence(Page page, long ids) implements Sequence {
 
         private static int idsHash(final long ids) {

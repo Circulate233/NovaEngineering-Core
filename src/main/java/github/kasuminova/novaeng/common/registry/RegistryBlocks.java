@@ -3,7 +3,6 @@ package github.kasuminova.novaeng.common.registry;
 import github.kasuminova.novaeng.NovaEngCoreConfig;
 import github.kasuminova.novaeng.common.block.BlockAngel;
 import github.kasuminova.novaeng.common.block.BlockDreamEnergyPort;
-import github.kasuminova.novaeng.common.block.BlockGeocentricDrillController;
 import github.kasuminova.novaeng.common.block.BlockRedstoneLogicalPort;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorCasing;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorCellDrive;
@@ -27,6 +26,9 @@ import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageCont
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageEnergyCell;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageMEChannel;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageVent;
+import github.kasuminova.novaeng.common.integration.prototype.processing.block.BlockDemonWillHatch;
+import github.kasuminova.novaeng.common.integration.prototype.processing.component.DemonWillHatch;
+import github.kasuminova.novaeng.common.integration.prototype.processing.controller.GeocentricDrillBlockEntity;
 import github.kasuminova.novaeng.common.item.ItemBlockAngel;
 import github.kasuminova.novaeng.common.item.ItemBlockME;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
@@ -55,14 +57,7 @@ import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageEnergyCell;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageMEChannel;
-import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import hellfirepvp.modularmachinery.common.block.BlockCustomName;
-import hellfirepvp.modularmachinery.common.block.BlockDynamicColor;
-import hellfirepvp.modularmachinery.common.block.BlockMachineComponent;
-import hellfirepvp.modularmachinery.common.item.ItemBlockCustomName;
-import hellfirepvp.modularmachinery.common.item.ItemBlockMachineComponent;
-import hellfirepvp.modularmachinery.common.item.ItemBlockMachineComponentCustomName;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.block.Block;
 import net.minecraft.client.renderer.block.model.ModelBakery;
@@ -80,15 +75,16 @@ import net.minecraftforge.fml.common.registry.GameRegistry;
 import java.util.List;
 import java.util.Objects;
 
-import static hellfirepvp.modularmachinery.common.registry.RegistryBlocks.pendingIBlockColorBlocks;
 
 @SuppressWarnings({"MethodMayBeStatic", "UnusedReturnValue"})
 public class RegistryBlocks {
     public static final List<Block> BLOCK_MODEL_TO_REGISTER = new ObjectArrayList<>();
 
     public static void registerBlocks() {
+        registerBlock(BlockDemonWillHatch.INSTANCE);
+        prepareItemBlockRegister(BlockDemonWillHatch.INSTANCE.createItem());
+        registerTileEntity(DemonWillHatch.class, "demon_will_hatch");
         prepareItemBlockRegister(new ItemBlockAngel(registerBlock(BlockAngel.INSTANCE)));
-        prepareItemBlockRegister(registerBlock(BlockGeocentricDrillController.INSTANCE));
         prepareItemBlockRegister(registerBlock(BlockRedstoneLogicalPort.INSTANCE));
         if (NovaEngCoreConfig.SERVER.specialMachine) {
             prepareItemBlockRegister(registerBlock(BlockDreamEnergyPort.INSTANCE));
@@ -114,10 +110,6 @@ public class RegistryBlocks {
         prepareItemBlockRegister(new ItemEFabricatorParallelProc(registerBlock(BlockEFabricatorParallelProc.L6)));
         prepareItemBlockRegister(new ItemEFabricatorParallelProc(registerBlock(BlockEFabricatorParallelProc.L9)));
         prepareItemBlockRegister(new ItemEFabricatorMEChannel(registerBlock(BlockEFabricatorMEChannel.INSTANCE)));
-        // 烂了，模型作者自己都修不好。
-//        prepareItemBlockRegister(registerBlock(BlockEFabricatorTail.L4));
-//        prepareItemBlockRegister(registerBlock(BlockEFabricatorTail.L6));
-//        prepareItemBlockRegister(registerBlock(BlockEFabricatorTail.L9));
         prepareItemBlockRegister(new ItemEFabricatorPatternBus(registerBlock(BlockEFabricatorPatternBus.INSTANCE)));
         prepareItemBlockRegister(new ItemEFabricatorWorker(registerBlock(BlockEFabricatorWorker.INSTANCE)));
         prepareItemBlockRegister(registerBlock(BlockEFabricatorVent.INSTANCE));
@@ -143,10 +135,12 @@ public class RegistryBlocks {
         prepareItemBlockRegister(new ItemECalculatorCellDrive(registerBlock(BlockECalculatorCellDrive.INSTANCE)));
         prepareItemBlockRegister(registerBlock(BlockECalculatorTransmitterBus.INSTANCE));
         prepareItemBlockRegister(registerBlock(BlockECalculatorCasing.INSTANCE));
+
+        RegistryPackBlocks.register();
     }
 
     public static void registerTileEntities() {
-        registerTileEntity(GeocentricDrillController.class, "geocentric_drill_controller");
+        registerTileEntity(GeocentricDrillBlockEntity.class, "geocentric_drill_controller");
 
         // EStorage
         registerTileEntity(EStorageController.class, "estorage_controller");
@@ -184,27 +178,11 @@ public class RegistryBlocks {
     public static <T extends Block> T registerBlock(T block) {
         BLOCK_MODEL_TO_REGISTER.add(block);
         GenericRegistryPrimer.INSTANCE.register(block);
-        if (block instanceof BlockDynamicColor) {
-            pendingIBlockColorBlocks.add((BlockDynamicColor) block);
-        }
-
         return block;
     }
 
     public static ItemBlock prepareItemBlockRegister(Block block) {
-        if (block instanceof BlockMachineComponent) {
-            if (block instanceof BlockCustomName) {
-                return prepareItemBlockRegister(new ItemBlockMachineComponentCustomName(block));
-            } else {
-                return prepareItemBlockRegister(new ItemBlockMachineComponent(block));
-            }
-        } else {
-            if (block instanceof BlockCustomName) {
-                return prepareItemBlockRegister(new ItemBlockCustomName(block));
-            } else {
-                return prepareItemBlockRegister(new ItemBlock(block));
-            }
-        }
+        return prepareItemBlockRegister(new ItemBlock(block));
     }
 
     public static <T extends ItemBlock> T prepareItemBlockRegister(T item) {
@@ -230,7 +208,6 @@ public class RegistryBlocks {
         GenericRegistryPrimer.INSTANCE.wipe(event.getGenericType());
 
         ItemRawOre.regAll();
-        RegistryExtended.declareBasicItems();
         RegistryExtended.registerBlocks();
         registerBlocks();
         registerTileEntities();

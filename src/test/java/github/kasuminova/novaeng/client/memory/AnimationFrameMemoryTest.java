@@ -8,9 +8,24 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Random;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotSame;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class AnimationFrameMemoryTest {
+    private static int[][] frame(final int number) {
+        final int[][] frame = new int[][]{new int[16384], new int[4096], null};
+        for (int level = 0; level < 2; level++) {
+            for (int i = 0; i < frame[level].length; i++) frame[level][i] = 0xff000000 | number << 16 | i % 17;
+        }
+        return frame;
+    }
+
     @Test
     void itemContoursConsumeBorrowedFramesWithoutPublishingTheirPixelArrays() throws Exception {
         final OwnedAnimationFrames frames = new OwnedAnimationFrames();
@@ -77,13 +92,14 @@ class AnimationFrameMemoryTest {
         for (int trial = 0; trial < 500; trial++) {
             final int length = trial < 80 ? trial : random.nextInt(12000);
             final int[] input = new int[length];
-            for (int i = 0; i < length; i++) input[i] = switch (trial % 5) {
-                case 0 -> random.nextInt();
-                case 1 -> i % 9;
-                case 2 -> 0xff336699;
-                case 3 -> random.nextInt(5) * 0x1020304;
-                default -> 0xff000000 | (i / 13 & 255);
-            };
+            for (int i = 0; i < length; i++)
+                input[i] = switch (trial % 5) {
+                    case 0 -> random.nextInt();
+                    case 1 -> i % 9;
+                    case 2 -> 0xff336699;
+                    case 3 -> random.nextInt(5) * 0x1020304;
+                    default -> 0xff000000 | (i / 13 & 255);
+                };
             final byte[] encoded = PixelFrameCodec.encode(input, dictionary);
             final int[] output = new int[length];
             Arrays.fill(output, -1);
@@ -114,14 +130,6 @@ class AnimationFrameMemoryTest {
                 assertArrayEquals(input, actual, "distance=" + distance + ", prefix=" + prefix);
             }
         }
-    }
-
-    private static int[][] frame(final int number) {
-        final int[][] frame = new int[][]{new int[16384], new int[4096], null};
-        for (int level = 0; level < 2; level++) {
-            for (int i = 0; i < frame[level].length; i++) frame[level][i] = 0xff000000 | number << 16 | i % 17;
-        }
-        return frame;
     }
 
     @Test

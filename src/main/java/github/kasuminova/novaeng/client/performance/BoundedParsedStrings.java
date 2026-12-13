@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.client.performance;
 
-/** A small, input-keyed cache for immutable parsed config values, including null results. */
+/**
+ * A small, input-keyed cache for immutable parsed config values, including null results.
+ */
 public final class BoundedParsedStrings<V> {
     private static final int MAX_KEY_LENGTH = 4096;
     private final Entry<V>[] slots;
@@ -23,5 +25,6 @@ public final class BoundedParsedStrings<V> {
         }
     }
 
-    public record Entry<V>(String input, V value) { }
+    public record Entry<V>(String input, V value) {
+    }
 }

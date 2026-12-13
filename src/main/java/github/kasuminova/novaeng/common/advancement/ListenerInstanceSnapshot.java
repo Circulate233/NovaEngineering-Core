@@ -25,10 +25,14 @@ import java.util.function.Function;
  */
 public final class ListenerInstanceSnapshot<L, I> {
 
-    /** Elements of the current snapshot, parallel to {@link #instances}; null when no snapshot is held. */
+    /**
+     * Elements of the current snapshot, parallel to {@link #instances}; null when no snapshot is held.
+     */
     private Object[] listeners;
 
-    /** Values derived from {@link #listeners}; null when no snapshot is held. */
+    /**
+     * Values derived from {@link #listeners}; null when no snapshot is held.
+     */
     private Object[] instances;
 
     /**
@@ -58,7 +62,7 @@ public final class ListenerInstanceSnapshot<L, I> {
      * elements out, and each element's value is read exactly once - which is the read a walk would otherwise repeat.
      * An empty collection still builds, so a walk does not rebuild on every call while nothing is registered.</p>
      *
-     * @param source the collection to snapshot
+     * @param source     the collection to snapshot
      * @param instanceOf reads the value of one element
      */
     public void rebuild(final Collection<L> source, final Function<L, I> instanceOf) {

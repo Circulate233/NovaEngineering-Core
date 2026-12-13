@@ -1,0 +1,9 @@
+{
+  "title": "Purpur Smelting Plant",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "enderio:block_enhanced_alloy_smelter"
+  }
+}

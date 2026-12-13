@@ -15,8 +15,12 @@ import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import net.minecraft.block.Block;
 import net.minecraft.block.state.IBlockState;
+import net.minecraft.init.Blocks;
 import net.minecraft.world.World;
+import net.minecraft.world.chunk.Chunk;
 import net.minecraft.world.gen.feature.WorldGenerator;
+import xy177.farmersfuturedelight.common.registry.FFDBlocks;
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
 
 import java.util.List;
 
@@ -25,7 +29,27 @@ public final class CofhPrimerOreCompiler {
     private CofhPrimerOreCompiler() {
     }
 
-    /** Only called after CoFH World has been confirmed present. */
+    // The legacy decorator can only see Y >= 0. Finish the real floor before FFD lights the chunk.
+    static void flattenFloor(Chunk chunk) {
+        if (!WorldProps.enableFlatBedrock) return;
+        var section = chunk.getBlockStorageArray()[FFDHeightHooks.storageIndex(FFDHeightHooks.MIN_Y, chunk.getWorld())];
+        if (section == null) return;
+        for (int x = 0; x < 16; x++) {
+            for (int z = 0; z < 16; z++) {
+                for (int depth = 1; depth < 5; depth++) {
+                    if (depth < WorldProps.numBedrockLayers) {
+                        section.set(x, depth, z, Blocks.BEDROCK.getDefaultState());
+                    } else if (section.get(x, depth, z).getBlock() == Blocks.BEDROCK) {
+                        section.set(x, depth, z, FFDBlocks.DEEPSLATE.getDefaultState());
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * Only called after CoFH World has been confirmed present.
+     */
     public static List<PrimerOreRule> compileRules(final World world) {
         if (WorldProps.disableFeatureGeneration) return ObjectLists.emptyList();
         final var features = WorldHandler.getFeatures();
@@ -71,7 +95,7 @@ public final class CofhPrimerOreCompiler {
             final WeightedBlock output = outputs.get(index);
             final IBlockState state = output.getState();
             if (output.data != null || output.itemWeight <= 0 || state.getMaterial().isLiquid()
-                || state.getBlock().hasTileEntity(state) || state.getLightValue() != 0) return null;
+                || state.getBlock().hasTileEntity(state)) return null;
             if (outputCount == 1) single = state;
             else {
                 states[index] = state;

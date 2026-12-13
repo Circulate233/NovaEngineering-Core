@@ -9,6 +9,8 @@ import net.minecraft.world.World;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
+
 import java.util.Random;
 
 @Mixin(value = WorldHandler.class, remap = false)
@@ -19,7 +21,7 @@ public abstract class MixinFlatBedrock {
      */
     @Overwrite
     public void replaceBedrock(Random random, int chunkX, int chunkZ, World world, boolean newGen) {
-        if (!WorldProps.enableFlatBedrock | !newGen & !WorldProps.enableRetroactiveFlatBedrock) {
+        if (!WorldProps.enableFlatBedrock || !newGen && !WorldProps.enableRetroactiveFlatBedrock || FFDHeightHooks.isExtended(world)) {
             return;
         }
         int offsetX = chunkX * 16 + 8;

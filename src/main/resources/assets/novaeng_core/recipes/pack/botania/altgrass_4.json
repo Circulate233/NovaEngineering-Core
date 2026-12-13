@@ -1,0 +1,34 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "dirt"
+    },
+    "B": {
+      "item": "botania:grassseeds",
+      "data": 7
+    }
+  },
+  "result": {
+    "item": "botania:altgrass",
+    "data": 4,
+    "count": 16
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:altgrass"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "botania:grassseeds"
+    }
+  ]
+}

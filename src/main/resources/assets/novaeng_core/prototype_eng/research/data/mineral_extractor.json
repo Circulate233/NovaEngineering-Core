@@ -1,0 +1,9 @@
+{
+  "title": "A Better Way Underground",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:mineral_extractor_controller"
+  }
+}

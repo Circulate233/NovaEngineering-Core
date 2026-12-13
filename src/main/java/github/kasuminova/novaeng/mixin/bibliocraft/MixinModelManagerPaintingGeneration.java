@@ -8,7 +8,9 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/** Bounds the optional BiblioCraft scan cache to one complete model resource reload. */
+/**
+ * Bounds the optional BiblioCraft scan cache to one complete model resource reload.
+ */
 @Mixin(ModelManager.class)
 public abstract class MixinModelManagerPaintingGeneration {
 

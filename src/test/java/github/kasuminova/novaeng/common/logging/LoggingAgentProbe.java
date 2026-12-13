@@ -20,7 +20,9 @@ import java.nio.charset.StandardCharsets;
 import java.util.logging.Handler;
 import java.util.logging.LogRecord;
 
-/** Standalone child process target. No JUnit dependency is needed inside either premain. */
+/**
+ * Standalone child process target. No JUnit dependency is needed inside either premain.
+ */
 public final class LoggingAgentProbe {
     private static final Logger EXISTING = LogManager.getLogger("novaeng-agent-probe-existing");
     private static final java.util.logging.Logger JUL = java.util.logging.Logger.getLogger("novaeng-agent-probe-jul");
@@ -34,15 +36,6 @@ public final class LoggingAgentProbe {
     private static boolean initialized;
 
     private LoggingAgentProbe() {
-    }
-
-    public static final class PreloadAgent {
-        private PreloadAgent() {
-        }
-
-        public static void premain(final String options, final Instrumentation instrumentation) {
-            initialize();
-        }
     }
 
     private static void initialize() {
@@ -78,7 +71,7 @@ public final class LoggingAgentProbe {
         initialized = true;
     }
 
-    public static void main(final String[] arguments) {
+    static void main(final String[] arguments) {
         if (!initialized) initialize();
         final boolean suppressed = Boolean.parseBoolean(arguments[0]);
         check(Boolean.getBoolean("novaeng.logOutputSuppressed") == suppressed, "Agent activation flag");
@@ -103,7 +96,7 @@ public final class LoggingAgentProbe {
             supplied++;
             return "supplier-message";
         });
-        EXISTING.atInfo().log((Supplier<Message>) () -> {
+        EXISTING.atInfo().log(() -> {
             supplied++;
             return new SimpleMessage("builder-message");
         });
@@ -175,5 +168,14 @@ public final class LoggingAgentProbe {
         if (!value) throw new AssertionError(message + " [events=" + events + ", formatted=" + formatted
             + ", supplied=" + supplied + ", stringified=" + stringified + ", julEvents=" + julEvents
             + ", julSupplied=" + julSupplied + ']');
+    }
+
+    public static final class PreloadAgent {
+        private PreloadAgent() {
+        }
+
+        public static void premain(final String options, final Instrumentation instrumentation) {
+            initialize();
+        }
     }
 }

@@ -9,8 +9,8 @@ import java.lang.classfile.Instruction;
 import java.lang.classfile.MethodModel;
 import java.lang.classfile.Opcode;
 import java.lang.classfile.attribute.CodeAttribute;
-import java.lang.classfile.instruction.LoadInstruction;
 import java.lang.classfile.instruction.FieldInstruction;
+import java.lang.classfile.instruction.LoadInstruction;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
@@ -26,7 +26,7 @@ class LoggingMethodTransformerTest {
 
     private static byte[] resource(final String name) throws Exception {
         try (final InputStream input = LoggingMethodTransformerTest.class.getClassLoader()
-            .getResourceAsStream(name + ".class")) {
+                                                                         .getResourceAsStream(name + ".class")) {
             assertNotNull(input, name);
             return input.readAllBytes();
         }
@@ -42,7 +42,7 @@ class LoggingMethodTransformerTest {
             // must produce exactly the same verifier diagnostics as the original class.
             final var originalErrors = ClassFile.of().verify(original);
             assertTrue(originalErrors.stream().allMatch(error -> error.getMessage()
-                .contains("Could not resolve class EventTranslatorVararg")), () -> name + ": " + originalErrors);
+                                                                      .contains("Could not resolve class EventTranslatorVararg")), () -> name + ": " + originalErrors);
             assertEquals(originalErrors.stream().map(Throwable::getMessage).toList(),
                 errors.stream().map(Throwable::getMessage).toList(), name);
         } else {
@@ -53,7 +53,7 @@ class LoggingMethodTransformerTest {
 
     private static List<Instruction> instructions(final MethodModel method) {
         return method.code().orElseThrow().elementStream()
-            .filter(Instruction.class::isInstance).map(Instruction.class::cast).toList();
+                     .filter(Instruction.class::isInstance).map(Instruction.class::cast).toList();
     }
 
     private static List<String> shape(final ClassModel model) {
@@ -79,9 +79,9 @@ class LoggingMethodTransformerTest {
             assertEquals(shape(original), shape(transformed), name);
             assertEquals(original.flags().flagsMask(), transformed.flags().flagsMask(), name);
             assertEquals(original.fields().stream().map(field -> field.fieldName().stringValue()
-                + field.fieldType().stringValue() + "/" + field.flags().flagsMask()).toList(),
+                    + field.fieldType().stringValue() + "/" + field.flags().flagsMask()).toList(),
                 transformed.fields().stream().map(field -> field.fieldName().stringValue()
-                + field.fieldType().stringValue() + "/" + field.flags().flagsMask()).toList(), name);
+                    + field.fieldType().stringValue() + "/" + field.flags().flagsMask()).toList(), name);
             int targetEntries = 0;
             for (final MethodModel method : transformed.methods()) {
                 final String methodName = method.methodName().stringValue();
@@ -134,7 +134,7 @@ class LoggingMethodTransformerTest {
         for (final MethodModel method : transformed.methods()) {
             if (!method.methodName().stringValue().startsWith("at")
                 || !method.methodTypeSymbol().returnType().descriptorString()
-                    .equals("Lorg/apache/logging/log4j/LogBuilder;")) continue;
+                          .equals("Lorg/apache/logging/log4j/LogBuilder;")) continue;
             final var code = instructions(method);
             assertEquals(List.of(Opcode.GETSTATIC, Opcode.ARETURN), code.stream().map(Instruction::opcode).toList());
             final FieldInstruction field = (FieldInstruction) code.getFirst();

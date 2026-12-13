@@ -7,12 +7,15 @@ import org.objectweb.asm.tree.MethodInsnNode;
 import org.objectweb.asm.tree.MethodNode;
 import org.objectweb.asm.tree.TypeInsnNode;
 
-/** A guarded, whole-expression patch; all anchors are checked before any mutation. */
+/**
+ * A guarded, whole-expression patch; all anchors are checked before any mutation.
+ */
 public final class RuntimeEventAllocationTransform {
     private static final String EVENT = "xyz/phanta/tconevo/client/event/ItemStackBarEvent";
     private static final String SET = "java/util/LinkedHashSet";
 
-    private RuntimeEventAllocationTransform() { }
+    private RuntimeEventAllocationTransform() {
+    }
 
     public static boolean apply(final ClassNode type) {
         if (!EVENT.equals(type.name)) return false;

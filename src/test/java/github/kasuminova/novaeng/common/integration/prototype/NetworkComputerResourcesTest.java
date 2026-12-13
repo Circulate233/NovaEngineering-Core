@@ -7,6 +7,7 @@ import com.circulation.prototype_eng.api.network.resource.NetworkComputerCompone
 import com.circulation.prototype_eng.api.network.resource.NetworkComputerComponentRegistry;
 import com.circulation.prototype_eng.storage.SlottedResourceBuffer;
 import github.kasuminova.novaeng.testutil.AETestEnvironment;
+import it.unimi.dsi.fastutil.objects.ObjectLists;
 import it.unimi.dsi.fastutil.objects.Reference2DoubleMaps;
 import it.unimi.dsi.fastutil.objects.Reference2LongMaps;
 import net.minecraft.init.Items;
@@ -16,8 +17,6 @@ import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
-
-import it.unimi.dsi.fastutil.objects.ObjectLists;
 
 import static github.kasuminova.novaeng.common.integration.prototype.NovaNetworkResources.COMPUTE;
 import static github.kasuminova.novaeng.common.integration.prototype.NovaNetworkResources.COOLING;
@@ -46,7 +45,8 @@ class NetworkComputerResourcesTest {
         registry.register(processor, (_, _) -> NetworkComponentItem.definition(false, 60, 200_000));
         registry.register(memory, (_, _) -> NetworkComponentItem.definition(true, 125, 150_000));
         registry.freeze();
-        var inventory = new SlottedResourceBuffer(2, Reference2LongMaps.singleton(AEKeyType.items(), 64), () -> {});
+        var inventory = new SlottedResourceBuffer(2, Reference2LongMaps.singleton(AEKeyType.items(), 64), () -> {
+        });
         inventory.insert(AEItemKey.of(processor), 2, Actionable.MODULATE);
         inventory.insert(AEItemKey.of(memory), 1, Actionable.MODULATE);
         var captured = NetworkComputerComponentInventory.capture(registry, null, ObjectLists.singleton(inventory));
@@ -74,7 +74,8 @@ class NetworkComputerResourcesTest {
             assertEquals(1, recipe.unitsFor(Reference2DoubleMaps.singleton(COOLING, 3_001), Reference2DoubleMaps.singleton(COOLING, 1)));
         }
         double[] limits = {20, 2_000, 24_000, 80_000};
-        for (int tier = 0; tier < limits.length; tier++) assertEquals(limits[tier], NetworkDevices.computeLimit(tier, 1));
+        for (int tier = 0; tier < limits.length; tier++)
+            assertEquals(limits[tier], NetworkDevices.computeLimit(tier, 1));
         for (int sections = 1; sections <= 10; sections++) {
             assertEquals(80_000.0 * sections, NetworkDevices.computeLimit(3, sections));
             assertTrue(cooling.getFirst().unitsFor(Reference2DoubleMaps.singleton(COOLING, 160_000 * sections),

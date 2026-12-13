@@ -32,8 +32,8 @@ public abstract class MixinModelBakeryErrorState {
     private static boolean nova$reportedUnhandledErrorState;
 
     @Redirect(method = "getCachedModel", at = @At(value = "INVOKE",
-            target = "Lcodechicken/lib/internal/CCLLog;logOncePerTick(Lorg/apache/logging/log4j/Level;Ljava/lang/String;[Ljava/lang/Object;)V",
-            ordinal = 0), remap = false, require = 1)
+        target = "Lcodechicken/lib/internal/CCLLog;logOncePerTick(Lorg/apache/logging/log4j/Level;Ljava/lang/String;[Ljava/lang/Object;)V",
+        ordinal = 0), remap = false, require = 1)
     private static void nova$reportUnhandledErrorStateOnce(final Level level, final String message, final Object[] args) {
         if (!NovaEngCoreConfig.CLIENT.optimizeCodeChickenErrorStateLog) {
             CCLLog.logOncePerTick(level, message, args);
@@ -44,9 +44,9 @@ public abstract class MixinModelBakeryErrorState {
         }
         nova$reportedUnhandledErrorState = true;
         NovaEngineeringCore.log.warn("A block state was baked without a value for ModelErrorStateProperty.ERROR_STATE," +
-                " which CodeChickenLib logs as a FATAL once per tick. The state was never passed through" +
-                " ModelBakery.handleExtendedState, so it has no LAYER_FACE_SPRITE_MAP either and cannot be baked;" +
-                " this is what JourneyMap's map renderer does from its worker threads. The models stay unrendered, the" +
-                " log spam is suppressed.");
+            " which CodeChickenLib logs as a FATAL once per tick. The state was never passed through" +
+            " ModelBakery.handleExtendedState, so it has no LAYER_FACE_SPRITE_MAP either and cannot be baked;" +
+            " this is what JourneyMap's map renderer does from its worker threads. The models stay unrendered, the" +
+            " log spam is suppressed.");
     }
 }

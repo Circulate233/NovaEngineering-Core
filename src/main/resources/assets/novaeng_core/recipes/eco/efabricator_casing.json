@@ -1,0 +1,51 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEF"
+  ],
+  "key": {
+    "A": {
+      "item": "ic2:crafting",
+      "data": 15
+    },
+    "B": {
+      "item": "ic2:plate",
+      "data": 13
+    },
+    "C": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    },
+    "D": {
+      "item": "prototype_eng:block_casing"
+    },
+    "E": {
+      "type": "forge:ore_dict",
+      "ore": "plateDenseLapis"
+    },
+    "F": {
+      "type": "forge:ore_dict",
+      "ore": "plateCarbon"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:efabricator_casing",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:crafting"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:plate"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "prototype_eng:block_casing"
+    }
+  ]
+}

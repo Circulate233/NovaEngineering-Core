@@ -1,0 +1,9 @@
+{
+  "title": "Order and Precision",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:assembly_line_controller"
+  }
+}

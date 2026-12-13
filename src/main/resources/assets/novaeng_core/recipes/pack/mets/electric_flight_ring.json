@@ -1,0 +1,53 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "ACA",
+    "DED"
+  ],
+  "key": {
+    "A": {
+      "item": "mets:niobium_titanium_plate"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitAdvanced"
+    },
+    "C": {
+      "item": "environmentaltech:litherite_crystal"
+    },
+    "D": {
+      "item": "ic2:dust",
+      "data": 6
+    },
+    "E": {
+      "item": "ic2:jetpack_electric"
+    }
+  },
+  "result": {
+    "item": "mets:electric_flight_ring"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "environmentaltech:litherite_crystal"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:dust"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:jetpack_electric"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:electric_flight_ring"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:niobium_titanium_plate"
+    }
+  ]
+}

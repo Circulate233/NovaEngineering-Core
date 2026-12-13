@@ -1,0 +1,55 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:pattern_expansion_card"
+    },
+    "B": {
+      "item": "novaeng_core:efabricator_casing"
+    },
+    "C": {
+      "item": "ae2:fluix_smart_cable"
+    },
+    "D": {
+      "item": "ae2:engineering_processor"
+    },
+    "E": {
+      "item": "ae2:cell_component_1k"
+    },
+    "F": {
+      "item": "ae2:chest"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:efabricator_pattern_bus",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:cell_component_1k"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:chest"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:engineering_processor"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:fluix_smart_cable"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:pattern_expansion_card"
+    }
+  ]
+}

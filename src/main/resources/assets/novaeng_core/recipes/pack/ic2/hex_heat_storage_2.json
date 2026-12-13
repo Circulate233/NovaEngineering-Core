@@ -1,0 +1,39 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "ACA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "ic2:casing",
+      "data": 6
+    },
+    "B": {
+      "item": "ic2:tri_heat_storage"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "plateCopper"
+    }
+  },
+  "result": {
+    "item": "ic2:hex_heat_storage"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:casing"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:hex_heat_storage"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:tri_heat_storage"
+    }
+  ]
+}

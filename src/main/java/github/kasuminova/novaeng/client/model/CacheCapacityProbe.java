@@ -2,7 +2,9 @@ package github.kasuminova.novaeng.client.model;
 
 import github.kasuminova.novaeng.NovaEngineeringCore;
 
-/** Reports reload-scoped cache peaks so presets can be sized from the production pack. */
+/**
+ * Reports reload-scoped cache peaks so presets can be sized from the production pack.
+ */
 public final class CacheCapacityProbe {
     private CacheCapacityProbe() {
     }

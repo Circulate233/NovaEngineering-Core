@@ -166,10 +166,11 @@ public final class EFabricatorWorker extends EFabricatorPart {
 
     public static final class CraftingQueue {
         private final Deque<CraftWork> queue = new ArrayDeque<>();
+        private final Collection<CraftWork> view = Collections.unmodifiableCollection(queue);
         private int size;
 
         public Collection<CraftWork> getQueue() {
-            return Collections.unmodifiableCollection(queue);
+            return view;
         }
 
         public int size() {

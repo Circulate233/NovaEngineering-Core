@@ -1,11 +1,10 @@
 package github.kasuminova.novaeng.common.util.collection;
 
 import com.google.common.collect.BiMap;
-import org.jetbrains.annotations.NotNull;
-
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.IntSet;
 import it.unimi.dsi.fastutil.objects.ObjectSet;
+import org.jetbrains.annotations.NotNull;
 
 public interface Int2ObjectBiMap<V> extends BiMap<Integer, V> {
     V get(int key);

@@ -1,0 +1,50 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDE",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "alloyAdvanced"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitBasic"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "chest"
+    },
+    "D": {
+      "item": "mekanism:basicblock",
+      "data": 9
+    },
+    "E": {
+      "item": "mekanism:gastank",
+      "nbt": "{tier: 0}",
+      "type": "minecraft:item_nbt"
+    }
+  },
+  "result": {
+    "item": "mekanism:machineblock2",
+    "data": 1
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:basicblock"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:gastank"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:machineblock2"
+    }
+  ]
+}

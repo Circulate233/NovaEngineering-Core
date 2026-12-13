@@ -1,0 +1,9 @@
+{
+  "title": "§fMineral Extraction Improvement 3",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:orichalcos_drill_controller"
+  }
+}

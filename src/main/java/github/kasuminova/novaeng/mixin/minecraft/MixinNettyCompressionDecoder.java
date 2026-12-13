@@ -2,7 +2,6 @@ package github.kasuminova.novaeng.mixin.minecraft;
 
 import github.kasuminova.novaeng.NovaEngCoreConfig;
 import github.kasuminova.novaeng.common.network.bandwidth.NetworkLimits;
-import github.kasuminova.novaeng.common.profiler.CPacketProfiler;
 import io.netty.buffer.ByteBuf;
 import io.netty.buffer.Unpooled;
 import io.netty.channel.ChannelHandlerContext;
@@ -50,7 +49,6 @@ public abstract class MixinNettyCompressionDecoder extends ByteToMessageDecoder 
         if (decompressedLength == 0) {
             final int readable = packetBuffer.readableBytes();
             final ByteBuf decoded = packetBuffer.readBytes(readable);
-            CPacketProfiler.onPacketDecoded(readable);
             output.add(decoded);
             return;
         }
@@ -78,7 +76,6 @@ public abstract class MixinNettyCompressionDecoder extends ByteToMessageDecoder 
             scratch = new byte[compressedLength];
         }
         packetBuffer.readBytes(scratch, 0, compressedLength);
-        CPacketProfiler.onPacketDecoded(compressedLength);
 
         this.inflater.setInput(scratch, 0, compressedLength);
         final byte[] inflated = new byte[decompressedLength];

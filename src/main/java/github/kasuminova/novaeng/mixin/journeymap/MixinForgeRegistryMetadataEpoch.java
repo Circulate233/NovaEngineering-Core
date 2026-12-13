@@ -8,7 +8,9 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/** Common-side invalidation: no references to JourneyMap/client classes or eager prefix-cache loading. */
+/**
+ * Common-side invalidation: no references to JourneyMap/client classes or eager prefix-cache loading.
+ */
 @Mixin(value = ForgeRegistry.class, remap = false)
 public abstract class MixinForgeRegistryMetadataEpoch {
     @Inject(method = {"register", "registerAll", "sync", "clear", "addAlias", "addDummy", "loadIds", "processMissingEvent"},

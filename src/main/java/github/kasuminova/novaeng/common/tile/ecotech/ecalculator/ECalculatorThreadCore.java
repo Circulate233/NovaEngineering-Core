@@ -1,15 +1,15 @@
 package github.kasuminova.novaeng.common.tile.ecotech.ecalculator;
 
-import net.minecraftforge.fml.common.FMLCommonHandler;
 import github.kasuminova.novaeng.common.ecalculator.ECPUCluster;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectLists;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
 import net.minecraft.network.play.server.SPacketUpdateTileEntity;
 import net.minecraftforge.common.util.Constants;
+import net.minecraftforge.fml.common.FMLCommonHandler;
 
 import javax.annotation.Nonnull;
-import java.util.Collections;
 import java.util.List;
 
 public class ECalculatorThreadCore extends ECalculatorPart {
@@ -17,12 +17,11 @@ public class ECalculatorThreadCore extends ECalculatorPart {
     private static final ThreadLocal<Boolean> WRITE_CPU_NBT = ThreadLocal.withInitial(() -> true);
 
     protected final ObjectArrayList<ECPUCluster> cpus = new ObjectArrayList<>();
-
-    private NBTTagList pendingClusters;
-
+    private final List<ECPUCluster> cpuView = ObjectLists.unmodifiable(cpus);
     protected int threads = 0;
     protected int maxThreads = 0;
     protected int maxHyperThreads = 0;
+    private NBTTagList pendingClusters;
 
     public ECalculatorThreadCore() {
     }
@@ -33,7 +32,7 @@ public class ECalculatorThreadCore extends ECalculatorPart {
     }
 
     public List<ECPUCluster> getCpus() {
-        return Collections.unmodifiableList(cpus);
+        return cpuView;
     }
 
     public boolean hasNormalThread() {

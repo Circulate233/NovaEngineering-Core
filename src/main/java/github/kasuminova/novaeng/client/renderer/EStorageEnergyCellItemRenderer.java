@@ -13,21 +13,23 @@ import net.minecraft.util.ResourceLocation;
 import javax.annotation.Nonnull;
 
 public class EStorageEnergyCellItemRenderer implements ItemMeshDefinition {
+    private static final EnergyCellStatus[] STATUSES = EnergyCellStatus.values();
 
     protected final ResourceLocation modelLocation;
+    private final ModelResourceLocation[] models = new ModelResourceLocation[STATUSES.length];
 
     public EStorageEnergyCellItemRenderer(ItemBlockEStorageEnergyCell item, String level) {
         this.modelLocation = new ResourceLocation("novaeng_core", "estorage_energy_cell_" + level);
-        for (EnergyCellStatus status : EnergyCellStatus.values()) {
-            ModelBakery.registerItemVariants(item, new ModelResourceLocation(
-                modelLocation, "facing=north," + EnergyCellStatus.STATUS.getName() + "=" + status.getName())
-            );
+        for (var status : STATUSES) {
+            models[status.ordinal()] = new ModelResourceLocation(
+                modelLocation, "facing=north," + EnergyCellStatus.STATUS.getName() + "=" + status.getName());
         }
+        ModelBakery.registerItemVariants(item, models);
     }
 
     private static double getFillFactor(ItemStack stack) {
         NBTTagCompound tag = stack.getTagCompound();
-        if (tag == null || tag.isEmpty()) {
+        if (tag == null) {
             return 0;
         }
 
@@ -47,7 +49,7 @@ public class EStorageEnergyCellItemRenderer implements ItemMeshDefinition {
     public ModelResourceLocation getModelLocation(@Nonnull final ItemStack stack) {
         double fillFactor = getFillFactor(stack);
         EnergyCellStatus status = EStorageEnergyCell.getStatusFromFillFactor(fillFactor);
-        return new ModelResourceLocation(modelLocation, "facing=north," + EnergyCellStatus.STATUS.getName() + "=" + status.getName());
+        return models[status.ordinal()];
     }
 
 }

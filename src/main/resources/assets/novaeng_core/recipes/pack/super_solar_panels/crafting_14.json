@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "   ",
+    "ABA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "craftingSunnarium"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "ingotUranium"
+    }
+  },
+  "result": {
+    "item": "super_solar_panels:crafting",
+    "data": 14
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "super_solar_panels:crafting"
+    }
+  ]
+}

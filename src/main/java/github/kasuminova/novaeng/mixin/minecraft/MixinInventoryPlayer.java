@@ -13,8 +13,12 @@ public abstract class MixinInventoryPlayer {
 
     @Shadow
     public NonNullList<ItemStack> mainInventory;
-    @Shadow @Final public NonNullList<ItemStack> armorInventory;
-    @Shadow @Final public NonNullList<ItemStack> offHandInventory;
+    @Shadow
+    @Final
+    public NonNullList<ItemStack> armorInventory;
+    @Shadow
+    @Final
+    public NonNullList<ItemStack> offHandInventory;
 
     /**
      * @author circulation

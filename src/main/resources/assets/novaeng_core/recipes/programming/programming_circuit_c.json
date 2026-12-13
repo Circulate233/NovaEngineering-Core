@@ -1,0 +1,18 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "  A",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "programmingCircuit"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:programming_circuit_c"
+  }
+}

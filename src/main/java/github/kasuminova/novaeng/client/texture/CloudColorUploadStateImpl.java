@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.client.texture;
 
-/** Identity-based implementation of {@link CloudColorUploadState}. */
+/**
+ * Identity-based implementation of {@link CloudColorUploadState}.
+ */
 public final class CloudColorUploadStateImpl implements CloudColorUploadState {
 
     private Object texture;

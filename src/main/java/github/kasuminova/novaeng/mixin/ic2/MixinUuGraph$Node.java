@@ -18,6 +18,8 @@ import java.util.Set;
 @Mixin(value = UuGraph.Node.class, remap = false)
 public class MixinUuGraph$Node implements UuGraphNodeView {
 
+    @Shadow
+    public Set<UuGraph.NodeTransform> provides;
     @Unique
     private volatile Collection<UuGraph.Node> nova$singleNodeView;
 
@@ -35,9 +37,6 @@ public class MixinUuGraph$Node implements UuGraphNodeView {
         }
         return view;
     }
-
-    @Shadow
-    public Set<UuGraph.NodeTransform> provides;
 
     @Inject(method = "<init>", at = @At("TAIL"))
     public void onInit(LeanItemStack stack, CallbackInfo ci) {

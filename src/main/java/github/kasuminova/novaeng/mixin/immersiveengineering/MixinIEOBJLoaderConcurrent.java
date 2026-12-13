@@ -14,7 +14,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.util.Map;
 
-/** Makes IE's OBJ loader caches safe for StellarCore's parallel model loader. */
+/**
+ * Makes IE's OBJ loader caches safe for StellarCore's parallel model loader.
+ */
 @Mixin(value = IEOBJLoader.class, remap = false)
 public abstract class MixinIEOBJLoaderConcurrent {
 

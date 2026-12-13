@@ -49,24 +49,24 @@ public abstract class MixinFMLOutboundHandlerReply {
      * dispatcher type here makes the mixin refuse to apply.
      */
     @Redirect(method = "selectNetworks", at = @At(value = "INVOKE",
-            target = "Lcom/google/common/collect/ImmutableList;of(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;"),
-            remap = false, require = 1)
+        target = "Lcom/google/common/collect/ImmutableList;of(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;"),
+        remap = false, require = 1)
     private ImmutableList<NetworkDispatcher> nova$dropReplyWithoutOriginator(final Object originator) {
         if (originator != null || !NovaEngCoreConfig.SERVER.guardForgeNetworkReplyTarget
-                || (Object) this != FMLOutboundHandler.OutboundTarget.REPLY) {
+            || (Object) this != FMLOutboundHandler.OutboundTarget.REPLY) {
             return ImmutableList.of((NetworkDispatcher) originator);
         }
         if (!nova$reportedMissingOriginator) {
             nova$reportedMissingOriginator = true;
             NovaEngineeringCore.log.warn("A packet was dispatched with Forge's REPLY target while carrying no" +
-                    " originator dispatcher, the one combination OutboundTarget.REPLY throws a NullPointerException" +
-                    " on. FMLProxyPacket.processPacket turns that exception into a rejected handshake (\"A fatal error" +
-                    " has occurred, this connection is terminated\"), which drops the player out of the world. Forge" +
-                    " keeps the send target in a channel attribute, so a reply written on the same channel can take" +
-                    " it away from a send that is still in flight; this happened to an Astral Sorcery ritual" +
-                    " broadcasting to everyone around its pedestal. The packet is dropped, which is all the reply" +
-                    " target could have done with it. Set GuardForgeNetworkReplyTarget=false to get the exception" +
-                    " back.");
+                " originator dispatcher, the one combination OutboundTarget.REPLY throws a NullPointerException" +
+                " on. FMLProxyPacket.processPacket turns that exception into a rejected handshake (\"A fatal error" +
+                " has occurred, this connection is terminated\"), which drops the player out of the world. Forge" +
+                " keeps the send target in a channel attribute, so a reply written on the same channel can take" +
+                " it away from a send that is still in flight; this happened to an Astral Sorcery ritual" +
+                " broadcasting to everyone around its pedestal. The packet is dropped, which is all the reply" +
+                " target could have done with it. Set GuardForgeNetworkReplyTarget=false to get the exception" +
+                " back.");
         }
         return ImmutableList.of();
     }

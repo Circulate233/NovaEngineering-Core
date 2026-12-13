@@ -1,9 +1,10 @@
 package github.kasuminova.novaeng.common.performance;
 
-import net.minecraft.util.EnumFacing;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import net.minecraft.util.EnumFacing;
 import org.junit.jupiter.api.Test;
 
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
@@ -16,10 +17,11 @@ class ProcessorDirectionsTest {
         for (int mask = 0; mask < 64; mask++) {
             final Object[] handlers = new Object[6];
             final List<EnumFacing> expected = new ObjectArrayList<>();
-            for (int i = 0; i < 6; i++) if ((mask & (1 << i)) != 0) {
-                handlers[i] = new Object();
-                expected.add(EnumFacing.values()[i]);
-            }
+            for (int i = 0; i < 6; i++)
+                if ((mask & (1 << i)) != 0) {
+                    handlers[i] = new Object();
+                    expected.add(EnumFacing.values()[i]);
+                }
             final List<EnumFacing> actual = ProcessorDirections.snapshot(handlers);
             final List<EnumFacing> sibling = ProcessorDirections.snapshot(handlers);
             assertEquals(expected, actual);
@@ -32,7 +34,7 @@ class ProcessorDirectionsTest {
             actual.clear();
             assertEquals(expected, sibling);
             assertEquals(expected, ProcessorDirections.snapshot(handlers));
-            java.util.Arrays.fill(handlers, null);
+            Arrays.fill(handlers, null);
             assertEquals(expected, sibling);
         }
     }

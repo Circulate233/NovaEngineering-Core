@@ -1,0 +1,34 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:brick_block"
+    },
+    "B": {
+      "item": "artisanworktables:artisans_chisel_wood"
+    },
+    "C": {
+      "item": "artisanworktables:worktable",
+      "data": 5
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:artisans_chisel_wood"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    }
+  ]
+}

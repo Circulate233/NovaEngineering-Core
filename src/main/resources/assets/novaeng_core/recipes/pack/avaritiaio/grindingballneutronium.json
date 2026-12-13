@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "BAA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "ingotCosmicNeutronium"
+    },
+    "B": {
+      "item": "avaritia:resource",
+      "data": 4
+    }
+  },
+  "result": {
+    "item": "avaritiaio:grindingballneutronium",
+    "count": 24
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritia:resource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "avaritiaio:grindingballneutronium"
+    }
+  ]
+}

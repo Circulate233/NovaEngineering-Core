@@ -1,0 +1,32 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " AA",
+    "BCC",
+    " AA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "plateTin"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "stickIron"
+    },
+    "C": {
+      "item": "ic2:crafting",
+      "data": 5
+    }
+  },
+  "result": {
+    "item": "novaeng_core:electric_motor_v1"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:crafting"
+    }
+  ]
+}

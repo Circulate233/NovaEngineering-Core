@@ -1,0 +1,4438 @@
+{
+  "id": "novaeng_core:eco-t7/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:light_blue_glazed_terracotta",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:dreamwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "minecraft:light_blue_glazed_terracotta",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "minecraft:light_blue_glazed_terracotta",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:light_blue_glazed_terracotta",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:dreamwood0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "botania:pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "botania:pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "taiga:lumix_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:dreamwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:shimmerrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 10
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_output_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:dreamwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 10
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:mana_output_hatch_1|prototype_eng:mana_output_hatch_2|prototype_eng:mana_output_hatch_3|prototype_eng:mana_output_hatch_4|prototype_eng:me_output_assembly|prototype_eng:mana_mixed_hatch_1|prototype_eng:mana_mixed_hatch_2|prototype_eng:mana_mixed_hatch_3|prototype_eng:mana_mixed_hatch_4|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "taiga:lumix_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:dreamwood0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:dreamwood0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerrock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerrock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "taiga:proxii_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:pool",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:pool",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:shimmerrock0stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "tconstruct:clear_stained_glass",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:shimmerrock0stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:bifrostpermpane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 10
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:mana_output_hatch_1|prototype_eng:mana_output_hatch_2|prototype_eng:mana_output_hatch_3|prototype_eng:mana_output_hatch_4|prototype_eng:me_output_assembly|prototype_eng:mana_mixed_hatch_1|prototype_eng:mana_mixed_hatch_2|prototype_eng:mana_mixed_hatch_3|prototype_eng:mana_mixed_hatch_4|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:quartzstairsmana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:elfglasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:pool",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "rpsideas:bright_plate",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:pool",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerrock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:livingwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerrock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "botania:shimmerwoodplanks0stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:shimmerrock0slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:managlasspane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:managlass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "botania:livingrock",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:dreamwood",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:dreamwood0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:dreamwood0stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "botania:livingrock",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "botania:livingrock0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "botania:livingrock0slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 0
+    }
+  ]
+}

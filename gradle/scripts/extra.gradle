@@ -32,19 +32,6 @@ runtimeTestProductionMods.attributes {
     attribute(Usage.USAGE_ATTRIBUTE, objects.named(Usage, 'java-runtime'))
 }
 
-def modularMachineryDependency = configurations.modImplementation.dependencies.find {
-    it.name == 'ModularMachinery-CE'
-}
-def modularMachineryDevJarName = "${modularMachineryDependency.name}-${modularMachineryDependency.version}-dev.jar"
-def remapJarType = productionJarTask.get().class.superclass
-def runtimeTestReobfModularMachinery = tasks.register('runtimeTestReobfModularMachinery', remapJarType) {
-    input = layout.projectDirectory.file("lib/${modularMachineryDevJarName}")
-    libraries.from(sourceSets.main.compileClasspath)
-    obfuscation.configureNamedToSrgOperation(remapOperation)
-    archiveFileName = "${modularMachineryDependency.name}-${modularMachineryDependency.version}.jar"
-    destinationDirectory = layout.buildDirectory.dir('runtime-test/remapped-mods')
-}
-
 def runtimeTestModsDir = providers.gradleProperty('runtimeTestModsDir')
     .map { file(it) }
     .orElse(layout.buildDirectory.dir('runtime-test/instance/mods'))
@@ -58,16 +45,13 @@ def runtimeMcpRemapMarker = layout.buildDirectory.file(
 )
 
 def runtimeMcpRemapTask = tasks.register('runtimeTestRemapMcp') {
-    dependsOn runtimeTestReobfModularMachinery
     inputs.files(runtimeTestProductionMods)
-    inputs.file(runtimeTestReobfModularMachinery.flatMap { it.archiveFile })
     inputs.property('runtimeRemapSchema', 'moddevgradle-mcp-runtime-classpath-v1')
     outputs.file(runtimeMcpRemapMarker)
     doLast {
         def files = runtimeTestProductionMods.files.findAll {
-            it.name.endsWith('.jar') && !it.name.endsWith('-sources.jar') && it.name != modularMachineryDevJarName
+            it.name.endsWith('.jar') && !it.name.endsWith('-sources.jar')
         }
-        files += runtimeTestReobfModularMachinery.get().archiveFile.get().asFile
         runtimeMcpRemapMarker.get().asFile.with {
             parentFile.mkdirs()
             text = files.collect { it.name }.sort().join('\n') + '\n'
@@ -85,9 +69,7 @@ tasks.register('stageRuntimeTestMods', Sync) {
     from(runtimeTestProductionMods) {
         include '*.jar'
         exclude '*-sources.jar'
-        exclude modularMachineryDevJarName
     }
-    from(runtimeTestReobfModularMachinery.flatMap { it.archiveFile })
     into(runtimeTestModsDir)
     include '*.jar'
     duplicatesStrategy = DuplicatesStrategy.FAIL

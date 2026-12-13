@@ -17,9 +17,13 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 class DirectoryExistenceCacheTest {
+    private final DirectoryExistenceCache cache = DirectoryExistenceCache.instance();
     @TempDir
     Path temporary;
-    private final DirectoryExistenceCache cache = DirectoryExistenceCache.instance();
+
+    private static boolean original(final File root, final String name) {
+        return new File(root, name.replace("assets/", "")).exists();
+    }
 
     @AfterEach
     void closeGeneration() {
@@ -31,10 +35,6 @@ class DirectoryExistenceCacheTest {
         Files.createDirectories(root.resolve("namespace/textures"));
         Files.writeString(root.resolve("namespace/textures/present.txt"), "present");
         return root.toFile();
-    }
-
-    private static boolean original(final File root, final String name) {
-        return new File(root, name.replace("assets/", "")).exists();
     }
 
     @Test

@@ -15,6 +15,17 @@ import java.util.List;
 
 @Mixin(value = VanillaBlockSpriteProxy.class, remap = false)
 public abstract class MixinVanillaBlockSpriteDedupe {
+    @Unique
+    private static boolean nova$addSprite(final HashMap<String, ColoredSprite> sprites, final BakedQuad quad) {
+        final TextureAtlasSprite sprite = quad.getSprite();
+        if (sprite == null) return false;
+        final String name = sprite.getIconName();
+        if (sprites.containsKey(name) || JMResourceLocation.parse(name).equals(JMResourceLocation.parse("missingno")))
+            return false;
+        sprites.put(name, new ColoredSprite(quad));
+        return true;
+    }
+
     /**
      * @author NovaEngineering
      * @reason Deduplicate quad identities in one pass without JDK bucket-order emulation or a temporary list.
@@ -33,15 +44,5 @@ public abstract class MixinVanillaBlockSpriteDedupe {
         } finally {
             scratch.close();
         }
-    }
-
-    @Unique
-    private static boolean nova$addSprite(final HashMap<String, ColoredSprite> sprites, final BakedQuad quad) {
-        final TextureAtlasSprite sprite = quad.getSprite();
-        if (sprite == null) return false;
-        final String name = sprite.getIconName();
-        if (sprites.containsKey(name) || JMResourceLocation.parse(name).equals(JMResourceLocation.parse("missingno"))) return false;
-        sprites.put(name, new ColoredSprite(quad));
-        return true;
     }
 }

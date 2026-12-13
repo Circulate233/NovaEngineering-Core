@@ -1,0 +1,29 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "super_solar_panels:crafting",
+      "data": 29
+    },
+    "B": {
+      "item": "super_solar_panels:crafting",
+      "data": 34
+    }
+  },
+  "result": {
+    "item": "super_solar_panels:crafting",
+    "data": 30
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "super_solar_panels:crafting"
+    }
+  ]
+}

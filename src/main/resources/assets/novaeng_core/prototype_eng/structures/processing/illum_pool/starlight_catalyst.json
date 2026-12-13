@@ -1,0 +1,202 @@
+{
+  "id": "novaeng_core:illum_pool/starlight_catalyst",
+  "type": "slice",
+  "minCount": 0,
+  "maxCount": 1,
+  "sliceOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    }
+  ]
+}

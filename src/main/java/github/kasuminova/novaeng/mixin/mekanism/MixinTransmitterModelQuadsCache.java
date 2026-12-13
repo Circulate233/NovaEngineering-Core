@@ -51,8 +51,8 @@ public abstract class MixinTransmitterModelQuadsCache {
         }
         final Object[] cache = this.nova$quadsCache;
         if (cache != null && cache[0] == state
-                && cache[1] == MinecraftForgeClient.getRenderLayer()
-                && ((Long) cache[2]).longValue() == rand) {
+            && cache[1] == MinecraftForgeClient.getRenderLayer()
+            && ((Long) cache[2]).longValue() == rand) {
             cir.setReturnValue((List<BakedQuad>) cache[3]);
         }
     }

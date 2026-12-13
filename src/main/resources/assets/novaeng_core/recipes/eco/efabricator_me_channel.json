@@ -1,0 +1,37 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:efabricator_casing"
+    },
+    "B": {
+      "item": "gravisuite:crafting",
+      "data": 1
+    },
+    "C": {
+      "item": "ae2:fluix_smart_cable"
+    },
+    "D": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:efabricator_me_channel"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:fluix_smart_cable"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "gravisuite:crafting"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Industrial Upgrade - Circuit Inscribing",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "ae2:engineering_processor_press"
+  }
+}

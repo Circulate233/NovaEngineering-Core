@@ -13,9 +13,9 @@ import com.circulation.circulation_networks.manager.HandlerInvalidationSink;
 import com.circulation.circulation_networks.network.nodes.HubNode;
 import com.circulation.circulation_networks.network.nodes.Node;
 import com.circulation.circulation_networks.tiles.nodes.BaseNodeTileEntity;
+import com.circulation.prototype_eng.api.machine.MachineControllerHost;
 import github.kasuminova.novaeng.common.block.BlockDreamEnergyPort;
-import github.kasuminova.novaeng.common.machine.DreamEnergyCore;
-import hellfirepvp.modularmachinery.common.tiles.base.TileMultiblockMachineController;
+import github.kasuminova.novaeng.common.integration.prototype.processing.controller.DreamEnergyCoreController;
 import lombok.Getter;
 import lombok.Setter;
 import net.minecraft.item.ItemStack;
@@ -64,24 +64,15 @@ public class TileDreamEnergyPort extends BaseNodeTileEntity<IMachineNode> implem
         }
     }
 
-    public TileMultiblockMachineController getCtrl() {
-        if (ctrlPos == null || this.world == null) {
-            return null;
-        }
-        if (this.world.getTileEntity(ctrlPos) instanceof TileMultiblockMachineController ctrl) {
-            if (ctrl.getFoundMachine() != null && ctrl.getFoundMachine().getRegistryName().getPath().equals(DreamEnergyCore.REGISTRY_NAME.getPath())) {
-                return ctrl;
-            }
-        }
-        return null;
+    @Nullable
+    public DreamEnergyCoreController getCtrl() {
+        if (ctrlPos == null || world == null || !world.isBlockLoaded(ctrlPos)) return null;
+        if (!(world.getTileEntity(ctrlPos) instanceof MachineControllerHost controller)) return null;
+        return controller.formed() && controller.machine() instanceof DreamEnergyCoreController core ? core : null;
     }
 
     public boolean getCtrlStructureFormed() {
-        var ctrl = getCtrl();
-        if (ctrl != null) {
-            return ctrl.isStructureFormed();
-        }
-        return false;
+        return getCtrl() != null;
     }
 
     public static final class DreamNode extends Node implements IMachineNode {
@@ -121,9 +112,7 @@ public class TileDreamEnergyPort extends BaseNodeTileEntity<IMachineNode> implem
             HandlerBindingPolicy.PairMatching.NONE
         );
 
-        private final EnergyAmount received = EnergyAmount.obtain(0L);
-        private final EnergyAmount extracted = EnergyAmount.obtain(0L);
-        private final EnergyAmount available = EnergyAmount.obtain(0L);
+        private DreamEnergyCoreController activeController;
 
         private boolean blockEntityBound;
         private boolean transferActive;
@@ -160,14 +149,10 @@ public class TileDreamEnergyPort extends BaseNodeTileEntity<IMachineNode> implem
             }
 
             activeEpoch = epoch;
-            received.setZero();
-            extracted.setZero();
-            available.setZero();
+            activeController = null;
 
-            transferActive = getCtrlStructureFormed();
-            if (transferActive) {
-                available.init(DreamEnergyCore.getEnergyStoredString(getCtrl()));
-            }
+            activeController = getCtrl();
+            transferActive = activeController != null;
 
             if (advertisedTransferActive != transferActive) {
                 advertisedTransferActive = transferActive;
@@ -184,32 +169,14 @@ public class TileDreamEnergyPort extends BaseNodeTileEntity<IMachineNode> implem
                 );
             }
 
-            try {
-                if (!transferActive) {
-                    return;
-                }
-
-                var controller = getCtrl();
-                if (extracted.isPositive()) {
-                    DreamEnergyCore.extractEnergy(controller, extracted.asBigInteger());
-                }
-                if (received.isPositive()) {
-                    DreamEnergyCore.receiveEnergy(controller, received.asBigInteger());
-                }
-            } finally {
-                received.setZero();
-                extracted.setZero();
-                available.setZero();
-                transferActive = false;
-                activeEpoch = Long.MIN_VALUE;
-            }
+            activeController = null;
+            transferActive = false;
+            activeEpoch = Long.MIN_VALUE;
         }
 
         @Override
         public void unbindBlockEntity() {
-            received.setZero();
-            extracted.setZero();
-            available.setZero();
+            activeController = null;
             transferActive = false;
             advertisedTransferActive = false;
             activeEpoch = Long.MIN_VALUE;
@@ -232,32 +199,25 @@ public class TileDreamEnergyPort extends BaseNodeTileEntity<IMachineNode> implem
                 return EnergyAmounts.ZERO;
             }
 
-            received.add(maxReceive);
+            activeController.receive(maxReceive);
             return EnergyAmount.obtain(maxReceive);
         }
 
         @Override
         public EnergyAmount extractEnergy(EnergyAmount maxExtract, @Nullable HubNode.HubMetadata hubMetadata) {
-            if (!transferActive || !maxExtract.isPositive() || !available.isPositive()) {
+            if (!transferActive || !maxExtract.isPositive() || !activeController.hasEnergy()) {
                 return EnergyAmounts.ZERO;
             }
 
-            EnergyAmount transferred;
-            if (maxExtract.compareTo(available) >= 0) {
-                transferred = EnergyAmount.obtain(available);
-                available.setZero();
-            } else {
-                transferred = EnergyAmount.obtain(maxExtract);
-                available.subtract(transferred);
-            }
-
-            extracted.add(transferred);
-            return transferred;
+            return activeController.extract(maxExtract);
         }
 
         @Override
         public EnergyAmount canExtractValue(@Nullable HubNode.HubMetadata hubMetadata) {
-            return transferActive ? EnergyAmount.obtain(available) : EnergyAmounts.ZERO;
+            if (!transferActive) return EnergyAmounts.ZERO;
+            var available = EnergyAmount.obtain(0);
+            activeController.copyEnergy(available);
+            return available;
         }
 
         @Override
@@ -267,7 +227,7 @@ public class TileDreamEnergyPort extends BaseNodeTileEntity<IMachineNode> implem
 
         @Override
         public boolean canExtract(IEnergyHandler receiveHandler, @Nullable HubNode.HubMetadata hubMetadata) {
-            return transferActive && available.isPositive();
+            return transferActive && activeController.hasEnergy();
         }
 
         @Override

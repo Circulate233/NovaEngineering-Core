@@ -10,7 +10,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import java.util.List;
 import java.util.function.BiFunction;
 
-/** Older Actinium versions do not expose the scoped pixel editor. */
+/**
+ * Older Actinium versions do not expose the scoped pixel editor.
+ */
 @Pseudo
 @Mixin(targets = "com.dhj.actinium.texture.SpriteMipPixels", remap = false)
 public abstract class MixinSpriteMipPixels {

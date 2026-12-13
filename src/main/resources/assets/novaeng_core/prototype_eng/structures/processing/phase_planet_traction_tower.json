@@ -1,0 +1,5032 @@
+{
+  "id": "novaeng_core:phase_planet_traction_tower/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 19,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 19,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 31,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 31,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 23,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 31,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 23,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 32,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 20,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 18,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 18,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 18,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 18,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 20,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 20,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 34,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 34,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 20,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 29,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 33,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 18,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 18,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 33,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 18,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 18,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 19,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 5
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 19,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 19,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 19,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 11,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 19,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 21,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 30,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 35,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 22,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 22,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 32,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 22,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 32,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 11,
+        "z": 5
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 28,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 35,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 35,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 35,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 21,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 37,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 17,
+        "z": 9
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 12,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 12,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 19,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 19,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 34,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 23,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 23,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 19,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 23,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 19,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 30,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 23,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 30,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 23,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 30,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 15,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 19,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 19,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 23,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 19,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 23,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 23,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 19,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 22,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 4
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 33,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 17,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 29,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 17,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 29,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 17,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 18,
+        "z": -3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 37,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 37,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 37,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 29,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 16,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 18,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 15,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 30,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 30,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 24,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 30,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 30,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 24,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 24,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 14,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 14,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 15,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 27,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 27,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 36,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 15,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 31,
+        "z": 4
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 31,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 36,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 35,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 31,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 31,
+        "z": 2
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 31,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 23,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 23,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 32,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 25,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 25,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 23,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 25,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 25,
+        "z": 0
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 25,
+        "z": 6
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 36,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 12,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 34,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 19,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 19,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 19,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 19,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 12,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 20,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 19,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 33,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 13,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 27,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 27,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 27,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 27,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 28,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 18,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 28,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 18,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 18,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 18,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 17,
+        "z": -3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 25,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 14,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 28,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 22,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 19,
+        "z": 8
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 19,
+        "z": 9
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:crystalmatrixforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 19,
+        "z": 10
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 18,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 19,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 15,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 15,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 20,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 40,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 21,
+        "z": 9
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 19,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 19,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 19,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 20,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 30,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 21,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 20,
+        "z": 8
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 11,
+        "z": 5
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 13,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 11,
+        "z": 1
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 18,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 18,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 41,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 27,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 29,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 29,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 19,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 29,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 19,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 13,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 28,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 28,
+        "z": 6
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 20,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 18,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 18,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 18,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 18,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 28,
+        "z": 0
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 28,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 39,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 23,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 23,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 23,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 31,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 31,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 18,
+        "z": 9
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 31,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 18,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 18,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 14,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 18,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 18,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 18,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 20,
+        "z": -4
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 15,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 27,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 20,
+        "z": -3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:crystalmatrixforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 15,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 20,
+        "z": -2
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 27,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 27,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 20,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 13,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 27,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 13,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 38,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 16,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 20,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 25,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 24,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 29,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 12,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 27,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 27,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 20,
+        "z": -3
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 12,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 0
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 2
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 4
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 6
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 31,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 19,
+        "z": -2
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 26,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 22,
+        "z": 9
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 31,
+        "z": 3
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 31,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 31,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 31,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 19,
+        "z": -4
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 19,
+        "z": -3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:crystalmatrixforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 29,
+        "z": 6
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 29,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 29,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 36,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 28,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 28,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 28,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 25,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 29,
+        "z": 0
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 13,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 13,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 13,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 19,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 13,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 19,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 12,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 19,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 19,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 19,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 19,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 19,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 15,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 15,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 16,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 18,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 16,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 16,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 18,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 24,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 26,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 18,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 18,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 14,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 18,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 18,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 14,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 18,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 21,
+        "z": 9
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 15,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 15,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 15,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 21,
+        "z": -3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 37,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 23,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 23,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 23,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 30,
+        "z": 2
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 31,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 30,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 31,
+        "z": 3
+      },
+      "blockId": "extendedcrafting:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 31,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 31,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 30,
+        "z": 4
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 31,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:livingrock1stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 22,
+        "z": -3
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 20,
+        "z": 9
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:crystalmatrixforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 20,
+        "z": 10
+      },
+      "blockId": "botania:dreamwood0wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 28,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 13,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 13,
+        "z": 5
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 36,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 25,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 13,
+        "z": 1
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 21,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 21,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 21,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 27,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 23,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 15,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 19,
+        "z": 3
+      },
+      "blockId": "astraladditions:block_marble_arch_wall",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 23,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 19,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 19,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarblestairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 15,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 8
+    }
+  ]
+}

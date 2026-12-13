@@ -1,0 +1,9 @@
+{
+  "title": "§eParticle Data Manifestation",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:extendable_fabricator_subsystem_l4"
+  }
+}

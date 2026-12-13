@@ -1,19 +1,15 @@
 package github.kasuminova.novaeng.mixin.minecraft.forge;
 
 import com.google.common.collect.BiMap;
-
-import github.kasuminova.novaeng.common.util.collection.Object2IntHashBiMap;
 import github.kasuminova.novaeng.common.util.collection.Object2IntBiMap;
+import github.kasuminova.novaeng.common.util.collection.Object2IntHashBiMap;
 import github.kasuminova.novaeng.common.util.collection.PrimitiveBiMaps;
-
 import io.netty.buffer.ByteBuf;
-
 import net.minecraftforge.common.network.ForgeMessage.FluidIdMapMessage;
 import net.minecraftforge.fluids.Fluid;
 import net.minecraftforge.fluids.FluidRegistry;
 import net.minecraftforge.fml.common.FMLLog;
 import net.minecraftforge.fml.common.network.ByteBufUtils;
-
 import org.objectweb.asm.Opcodes;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;

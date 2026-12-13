@@ -1,0 +1,52 @@
+{
+  "id": "novaeng_core:extendable_calculator_subsystem_l9/end_casing",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:ecalculator_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:ecalculator_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "novaeng_core:ecalculator_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:ecalculator_casing",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:ecalculator_casing",
+      "meta": 0
+    }
+  ]
+}

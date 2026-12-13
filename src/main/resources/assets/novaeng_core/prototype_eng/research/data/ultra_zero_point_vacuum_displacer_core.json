@@ -1,0 +1,9 @@
+{
+  "title": "§6Zero-Point Energy",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:field_generator_v2"
+  }
+}

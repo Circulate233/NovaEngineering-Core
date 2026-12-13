@@ -1,0 +1,5237 @@
+{
+  "id": "novaeng_core:mk2/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -6
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -1
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -1
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -6
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 6
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -3
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_input_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -2,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 0
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:output_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:output_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_output_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:me_interface",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_assembly",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:me_pattern_mirror",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": -5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -3
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:fixed_star_alloys_coil",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "alternatives": [
+        {
+          "blockId": "prototype_eng:energy_input_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_9",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_input_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "novaeng_core:extrememachineblock",
+          "meta": 0
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_1",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_10",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_2",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_3",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_4",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_5",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_6",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_7",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_8",
+          "meta": 2
+        },
+        {
+          "blockId": "prototype_eng:energy_mixed_hatch_9",
+          "meta": 2
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    }
+  ]
+}

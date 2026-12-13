@@ -1,0 +1,47 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:energytablet"
+    },
+    "B": {
+      "item": "enderio:item_endergy_conduit",
+      "data": 11
+    },
+    "C": {
+      "item": "novaeng_core:field_generator_v1"
+    },
+    "D": {
+      "item": "ic2:resource",
+      "data": 13
+    }
+  },
+  "result": {
+    "item": "mets:te",
+    "data": 34
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_endergy_conduit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:resource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:energytablet"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:te"
+    }
+  ]
+}

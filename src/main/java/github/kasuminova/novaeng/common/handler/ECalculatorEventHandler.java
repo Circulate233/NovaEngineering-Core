@@ -1,14 +1,11 @@
 package github.kasuminova.novaeng.common.handler;
 
 import ae2.util.inv.AppEngInternalInventory;
-import github.kasuminova.novaeng.common.container.ContainerECalculatorController;
 import github.kasuminova.novaeng.common.item.ecalculator.ECalculatorCell;
-import github.kasuminova.novaeng.common.network.NovaNetwork;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorCellDrive;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorMEChannel;
 import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.inventory.EntityEquipmentSlot;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tileentity.TileEntity;
@@ -18,8 +15,6 @@ import net.minecraft.world.World;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
-import net.minecraftforge.fml.common.gameevent.TickEvent;
-import net.minecraftforge.fml.relauncher.Side;
 
 import java.util.Objects;
 
@@ -27,29 +22,6 @@ import java.util.Objects;
 public class ECalculatorEventHandler {
 
     public static final ECalculatorEventHandler INSTANCE = new ECalculatorEventHandler();
-
-    public static final int UPDATE_INTERVAL = 10;
-
-    @SubscribeEvent
-    public void onPlayerTick(TickEvent.PlayerTickEvent event) {
-        if (event.phase != TickEvent.Phase.START || event.side == Side.CLIENT) {
-            return;
-        }
-        if (!(event.player instanceof final EntityPlayerMP player)) {
-            return;
-        }
-        if (!(player.openContainer instanceof ContainerECalculatorController containerECController)) {
-            return;
-        }
-        World world = player.getEntityWorld();
-        int tickExisted = containerECController.getTickExisted();
-        containerECController.setTickExisted(tickExisted + 1);
-        if (world.getTotalWorldTime() % UPDATE_INTERVAL != 0 && tickExisted > 1) {
-            return;
-        }
-        ECalculatorController controller = containerECController.getOwner();
-        NovaNetwork.sendToClient(player, controller.getGuiDataPacket());
-    }
 
     @SubscribeEvent(priority = EventPriority.LOW)
     public void onRightClickBlock(PlayerInteractEvent.RightClickBlock event) {
@@ -105,5 +77,4 @@ public class ECalculatorEventHandler {
         player.sendMessage(new TextComponentTranslation("novaeng.ecalculator_cell_drive.player.removed"));
         event.setCanceled(true);
     }
-
 }

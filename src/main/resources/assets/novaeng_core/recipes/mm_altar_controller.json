@@ -1,0 +1,37 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "prototype_eng:block_casing"
+    },
+    "B": {
+      "item": "bloodmagic:blood_rune"
+    },
+    "C": {
+      "item": "bloodmagic:altar"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:mm_altar_controller"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "bloodmagic:altar"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "bloodmagic:blood_rune"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "prototype_eng:block_casing"
+    }
+  ]
+}

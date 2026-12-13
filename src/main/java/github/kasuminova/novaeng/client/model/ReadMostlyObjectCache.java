@@ -6,7 +6,9 @@ import java.lang.invoke.MethodHandles;
 import java.lang.invoke.VarHandle;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/** Read-mostly cache with release-published slots and striped write locks. */
+/**
+ * Read-mostly cache with release-published slots and striped write locks.
+ */
 final class ReadMostlyObjectCache<K, V> {
     private static final int STRIPE_COUNT = 256;
     private static final int MIN_STRIPE_CAPACITY = 32;
@@ -28,6 +30,15 @@ final class ReadMostlyObjectCache<K, V> {
         for (int i = 0; i < stripes.length; i++) {
             stripes[i] = new Stripe<>(this, initialStripeCapacity);
         }
+    }
+
+    private static int stripeCount(final int expectedEntries) {
+        final int target = Math.clamp(expectedEntries / 4, 1, STRIPE_COUNT);
+        int count = 1;
+        while ((count << 1) <= target) {
+            count <<= 1;
+        }
+        return count;
     }
 
     V get(final K key) {
@@ -74,15 +85,6 @@ final class ReadMostlyObjectCache<K, V> {
             capacity <<= 1;
         }
         return capacity;
-    }
-
-    private static int stripeCount(final int expectedEntries) {
-        final int target = Math.clamp(expectedEntries / 4, 1, STRIPE_COUNT);
-        int count = 1;
-        while ((count << 1) <= target) {
-            count <<= 1;
-        }
-        return count;
     }
 
     private Stripe<K, V> stripe(final K key) {

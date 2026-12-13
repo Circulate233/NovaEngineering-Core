@@ -16,8 +16,8 @@ public final class RecipeXmlReader {
     }
 
     public static <T extends IRecipeConfigElement> T read(final StaxFactory factory, final XMLEventReader reader,
-                                                         final String source, final T target,
-                                                         final StartElement start) throws InvalidRecipeConfigException, XMLStreamException {
+                                                          final String source, final T target,
+                                                          final StartElement start) throws InvalidRecipeConfigException, XMLStreamException {
         target.setSource(source != null ? source : "unkown");
         try {
             final Iterator<?> attributes = start.getAttributes();
@@ -54,7 +54,7 @@ public final class RecipeXmlReader {
     }
 
     private static InvalidRecipeConfigException withLocation(final InvalidRecipeConfigException failure,
-                                                              final XMLEvent event) {
+                                                             final XMLEvent event) {
         if (failure.getMessage().contains("[row,col]")) {
             return failure;
         }

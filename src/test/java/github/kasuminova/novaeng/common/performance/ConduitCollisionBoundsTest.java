@@ -12,6 +12,15 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class ConduitCollisionBoundsTest {
+    private static void assertBits(final AxisAlignedBB expected, final AxisAlignedBB actual) {
+        assertEquals(Double.doubleToRawLongBits(expected.minX), Double.doubleToRawLongBits(actual.minX));
+        assertEquals(Double.doubleToRawLongBits(expected.minY), Double.doubleToRawLongBits(actual.minY));
+        assertEquals(Double.doubleToRawLongBits(expected.minZ), Double.doubleToRawLongBits(actual.minZ));
+        assertEquals(Double.doubleToRawLongBits(expected.maxX), Double.doubleToRawLongBits(actual.maxX));
+        assertEquals(Double.doubleToRawLongBits(expected.maxY), Double.doubleToRawLongBits(actual.maxY));
+        assertEquals(Double.doubleToRawLongBits(expected.maxZ), Double.doubleToRawLongBits(actual.maxZ));
+    }
+
     @Test
     void changedArgumentsCannotUseTheComponentCache() {
         final AxisAlignedBB source = new AxisAlignedBB(-0.0, .25, .5, 1, .75, 1);
@@ -67,14 +76,5 @@ class ConduitCollisionBoundsTest {
             final double f = Double.longBitsToDouble(random.nextLong());
             assertBits(new AxisAlignedBB(a, b, c, d, e, f), ConduitCollisionBounds.create(a, b, c, d, e, f));
         }
-    }
-
-    private static void assertBits(final AxisAlignedBB expected, final AxisAlignedBB actual) {
-        assertEquals(Double.doubleToRawLongBits(expected.minX), Double.doubleToRawLongBits(actual.minX));
-        assertEquals(Double.doubleToRawLongBits(expected.minY), Double.doubleToRawLongBits(actual.minY));
-        assertEquals(Double.doubleToRawLongBits(expected.minZ), Double.doubleToRawLongBits(actual.minZ));
-        assertEquals(Double.doubleToRawLongBits(expected.maxX), Double.doubleToRawLongBits(actual.maxX));
-        assertEquals(Double.doubleToRawLongBits(expected.maxY), Double.doubleToRawLongBits(actual.maxY));
-        assertEquals(Double.doubleToRawLongBits(expected.maxZ), Double.doubleToRawLongBits(actual.maxZ));
     }
 }

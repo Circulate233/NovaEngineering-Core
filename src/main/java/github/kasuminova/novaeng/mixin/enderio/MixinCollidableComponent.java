@@ -12,9 +12,12 @@ import org.spongepowered.asm.mixin.Unique;
 
 @Mixin(value = CollidableComponent.class, remap = false)
 public abstract class MixinCollidableComponent implements ConduitComponentBounds {
-    @Shadow @Final public BoundingBox bound;
+    @Shadow
+    @Final
+    public BoundingBox bound;
 
-    @Unique private volatile AxisAlignedBB nova$ordinaryBounds;
+    @Unique
+    private volatile AxisAlignedBB nova$ordinaryBounds;
 
     @Override
     public AxisAlignedBB nova$ordinaryCollisionBounds() {

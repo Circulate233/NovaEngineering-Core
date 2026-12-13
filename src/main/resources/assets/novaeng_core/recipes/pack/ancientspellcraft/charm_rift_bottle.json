@@ -1,0 +1,21 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "ancientspellcraft:astral_diamond_charged"
+    }
+  ],
+  "result": {
+    "item": "ancientspellcraft:charm_rift_bottle"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ancientspellcraft:astral_diamond_charged"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ancientspellcraft:charm_rift_bottle"
+    }
+  ]
+}

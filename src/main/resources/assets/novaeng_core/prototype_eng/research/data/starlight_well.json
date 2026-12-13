@@ -1,0 +1,9 @@
+{
+  "title": "Starlight Gathering Well",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "astralsorcery:blockwell"
+  }
+}

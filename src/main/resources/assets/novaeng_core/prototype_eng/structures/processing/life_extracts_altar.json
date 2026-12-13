@@ -1,0 +1,1906 @@
+{
+  "id": "novaeng_core:life_extracts_altar/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "jaopca:block_blockwillowalloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "jaopca:block_blockwillowalloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "bloodmagic:altar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "jaopca:block_blockwillowalloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "jaopca:block_blockwillowalloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "tconstruct:seared_slab",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "bloodmagic:ritual_stone",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:life_essence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "bloodmagic:blood_rune",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "farmers_future_delight:netherite_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "bloodmagic:demon_pylon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "bloodmagic:decorative_brick",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 10
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_output_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    }
+  ]
+}

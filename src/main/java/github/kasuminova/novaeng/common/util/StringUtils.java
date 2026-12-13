@@ -2,8 +2,8 @@ package github.kasuminova.novaeng.common.util;
 
 import crafttweaker.annotations.ZenRegister;
 import github.kasuminova.novaeng.NovaEngineeringCore;
-import it.unimi.dsi.fastutil.objects.ObjectHeapPriorityQueue;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectHeapPriorityQueue;
 import it.unimi.dsi.fastutil.objects.ObjectLists;
 import net.minecraft.util.text.translation.I18n;
 import org.jetbrains.annotations.NotNull;

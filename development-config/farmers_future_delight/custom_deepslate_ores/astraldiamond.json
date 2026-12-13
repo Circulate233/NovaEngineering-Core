@@ -1,0 +1,17 @@
+{
+  "material": "astraldiamond",
+  "ore": "block:ancientspellcraft:astral_diamond_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 3,
+      "size": 3,
+      "minY": -59,
+      "maxY": -50
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Astral Diamond Ore",
+    "zh_cn": "深层星芒宝钻矿石"
+  }
+}

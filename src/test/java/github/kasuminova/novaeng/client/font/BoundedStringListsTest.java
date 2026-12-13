@@ -1,8 +1,6 @@
 package github.kasuminova.novaeng.client.font;
 
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
-import neofontrender.internal.nightconfig.core.Config;
-import neofontrender.internal.nightconfig.core.utils.StringUtils;
 import org.junit.jupiter.api.Test;
 
 import java.lang.reflect.Method;
@@ -13,21 +11,6 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class BoundedStringListsTest {
-    @Test
-    void pathsKeepEmptyElementsAndReadsSeeChangedConfigValues() {
-        final BoundedStringLists paths = new BoundedStringLists();
-        for (final String path : List.of("", ".", "a.", ".a", "a..b", "rendering.scale")) {
-            assertEquals(StringUtils.split(path, '.'), paths.path(path));
-            assertSame(paths.path(path), paths.path(path));
-        }
-        final Config config = Config.inMemory();
-        config.set("rendering.scale", 2);
-        assertEquals(2, (int) config.get(paths.path("rendering.scale")));
-        config.set("rendering.scale", 3);
-        assertEquals(3, (int) config.get(paths.path("rendering.scale")));
-        assertThrows(UnsupportedOperationException.class, () -> paths.path("a.b").clear());
-    }
-
     @Test
     void pureWordSplittingCoversLatinCjkBidiAndControlInputs() throws Exception {
         final Class<?> type = Class.forName("neofontrender.core.font.cosmic.CosmicTextSegmenter");

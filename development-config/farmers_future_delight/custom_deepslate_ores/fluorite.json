@@ -1,0 +1,17 @@
+{
+  "material": "fluorite",
+  "ore": "block:mekanism:oreblock@3",
+  "generation": [
+    {
+      "template": "common",
+      "count": 16,
+      "size": 8,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Fluorite Ore",
+    "zh_cn": "深层萤石矿石"
+  }
+}

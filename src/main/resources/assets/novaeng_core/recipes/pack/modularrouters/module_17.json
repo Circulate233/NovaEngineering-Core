@@ -1,0 +1,34 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "modularrouters:module",
+      "data": 6,
+      "nbt": "{ModuleFilter: [], Flags: 13b}",
+      "type": "minecraft:item_nbt"
+    },
+    "B": {
+      "item": "modularrouters:blank_module"
+    }
+  },
+  "result": {
+    "item": "modularrouters:module",
+    "data": 17,
+    "nbt": "{ModuleFilter: [], Flags: 13b}"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "modularrouters:blank_module"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "modularrouters:module"
+    }
+  ]
+}

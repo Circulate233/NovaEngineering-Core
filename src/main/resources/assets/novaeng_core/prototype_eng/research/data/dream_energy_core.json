@@ -1,0 +1,10 @@
+{
+  "title": "Inheriting All of Alfheim",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:dreamwood",
+    "meta": 5
+  }
+}

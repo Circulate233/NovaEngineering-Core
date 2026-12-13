@@ -3,7 +3,9 @@ package github.kasuminova.novaeng.common.performance;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.math.BlockPos;
 
-/** Reuses one block's extension only within the public getSprites call that owns it. */
+/**
+ * Reuses one block's extension only within the public getSprites call that owns it.
+ */
 public final class JourneyMapStateMemo implements AutoCloseable {
     private static final ThreadLocal<JourneyMapStateMemo> ACTIVE = new ThreadLocal<>();
     private static final ThreadLocal<JourneyMapStateMemo> IDLE = new ThreadLocal<>();

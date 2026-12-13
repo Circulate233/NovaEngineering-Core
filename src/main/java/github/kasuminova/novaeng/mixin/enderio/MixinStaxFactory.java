@@ -15,8 +15,12 @@ import javax.xml.stream.events.StartElement;
 
 @Mixin(value = StaxFactory.class, remap = false)
 public abstract class MixinStaxFactory {
-    @Shadow @Final private XMLEventReader eventReader;
-    @Shadow @Final private String source;
+    @Shadow
+    @Final
+    private XMLEventReader eventReader;
+    @Shadow
+    @Final
+    private String source;
 
     /**
      * @author circulation

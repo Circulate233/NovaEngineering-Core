@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanismgenerators:reactorglass"
+    },
+    "B": {
+      "item": "novaeng_core:sensor_v2"
+    }
+  },
+  "result": {
+    "item": "mekanismmultiblockmachine:laserlenses"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanismgenerators:reactorglass"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanismmultiblockmachine:laserlenses"
+    }
+  ]
+}

@@ -26,22 +26,6 @@ import java.lang.reflect.Method;
 @Mixin(value = EventBus.class, remap = false)
 public class MixinEventBus {
 
-    @Redirect(method = "register(Ljava/lang/Object;)V", at = @At(value = "INVOKE",
-        target = "Ljava/lang/Class;getMethods()[Ljava/lang/reflect/Method;",
-        remap = false), remap = false, require = 1)
-    private Method[] nova$publicMethodsFromCache(final Class<?> owner) {
-        return DeclaredMethodTable.publicMethods(owner);
-    }
-
-    @Redirect(method = "register(Ljava/lang/Object;)V", at = @At(value = "INVOKE",
-        target = "Ljava/lang/Class;getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;",
-        remap = false), remap = false, require = 1)
-    private Method nova$probeFromCache(final Class<?> owner,
-                                       final String name,
-                                       final Class<?>[] parameterTypes) {
-        return DeclaredMethodTable.lookup(owner, name, parameterTypes);
-    }
-
     /**
      * Covers the supertype lookup, which the compiler moved into a synthetic method of its own.
      *
@@ -55,6 +39,22 @@ public class MixinEventBus {
     private static Method nova$superLookupFromCache(final Class<?> owner,
                                                     final String name,
                                                     final Class<?>[] parameterTypes) {
+        return DeclaredMethodTable.lookup(owner, name, parameterTypes);
+    }
+
+    @Redirect(method = "register(Ljava/lang/Object;)V", at = @At(value = "INVOKE",
+        target = "Ljava/lang/Class;getMethods()[Ljava/lang/reflect/Method;",
+        remap = false), remap = false, require = 1)
+    private Method[] nova$publicMethodsFromCache(final Class<?> owner) {
+        return DeclaredMethodTable.publicMethods(owner);
+    }
+
+    @Redirect(method = "register(Ljava/lang/Object;)V", at = @At(value = "INVOKE",
+        target = "Ljava/lang/Class;getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;",
+        remap = false), remap = false, require = 1)
+    private Method nova$probeFromCache(final Class<?> owner,
+                                       final String name,
+                                       final Class<?>[] parameterTypes) {
         return DeclaredMethodTable.lookup(owner, name, parameterTypes);
     }
 

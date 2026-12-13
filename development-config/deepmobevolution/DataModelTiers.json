@@ -1,0 +1,65 @@
+[
+  {
+    "tier": 0,
+    "displayColor": "dark_gray",
+    "killMultiplier": 1,
+    "dataToNext": 32,
+    "canSimulate": false,
+    "trial": {
+      "pristine": 2,
+      "maxWave": 1,
+      "affixes": 0,
+      "glitchChance": 0
+    }
+  },
+  {
+    "tier": 1,
+    "displayColor": "green",
+    "killMultiplier": 10,
+    "dataToNext": 10000,
+    "pristineChance": 4,
+    "trial": {
+      "pristine": 5,
+      "maxWave": 2,
+      "affixes": 1,
+      "glitchChance": 1
+    }
+  },
+  {
+    "tier": 2,
+    "displayColor": "blue",
+    "killMultiplier": 10,
+    "dataToNext": 10000,
+    "pristineChance": 10,
+    "trial": {
+      "pristine": 8,
+      "maxWave": 4,
+      "affixes": 1,
+      "glitchChance": 3
+    }
+  },
+  {
+    "tier": 3,
+    "displayColor": "light_purple",
+    "killMultiplier": 10,
+    "dataToNext": 10000,
+    "pristineChance": 12,
+    "trial": {
+      "pristine": 12,
+      "maxWave": 5,
+      "affixes": 2,
+      "glitchChance": 6
+    }
+  },
+  {
+    "tier": 4,
+    "displayColor": "gold",
+    "pristineChance": 18,
+    "trial": {
+      "pristine": 18,
+      "maxWave": 7,
+      "affixes": 3,
+      "glitchChance": 11
+    }
+  }
+]

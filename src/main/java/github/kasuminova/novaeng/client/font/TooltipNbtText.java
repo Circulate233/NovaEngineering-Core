@@ -15,11 +15,14 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
-/** Writes the vanilla SNBT identity into its final builder, without a string for every subtree. */
+/**
+ * Writes the vanilla SNBT identity into its final builder, without a string for every subtree.
+ */
 public final class TooltipNbtText {
     private static final Logger COMPOUND_LOGGER = LogManager.getLogger(NBTTagCompound.class);
 
-    private TooltipNbtText() { }
+    private TooltipNbtText() {
+    }
 
     public static StringBuilder append(final StringBuilder output, final Object value) {
         final int start = output.length();

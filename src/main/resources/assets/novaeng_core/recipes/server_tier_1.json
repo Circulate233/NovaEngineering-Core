@@ -1,0 +1,40 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "DDD",
+    "CBC"
+  ],
+  "key": {
+    "A": {
+      "item": "ic2:resource",
+      "data": 12
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitElite"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "machineBlock"
+    },
+    "D": {
+      "item": "extrabotany:material",
+      "data": 2
+    }
+  },
+  "result": {
+    "item": "novaeng_core:server_tier_1"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "extrabotany:material"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:resource"
+    }
+  ]
+}

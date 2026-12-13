@@ -1,0 +1,20 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "modularrouters:module",
+      "data": 7
+    }
+  ],
+  "result": {
+    "item": "modularrouters:module",
+    "data": 7,
+    "nbt": "{ModuleFilter: [], Flags: 13b}"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "modularrouters:module"
+    }
+  ]
+}

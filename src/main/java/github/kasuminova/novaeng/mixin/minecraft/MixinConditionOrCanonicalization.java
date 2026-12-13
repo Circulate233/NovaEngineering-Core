@@ -18,12 +18,11 @@ import java.util.List;
 
 @Mixin(ConditionOr.class)
 public abstract class MixinConditionOrCanonicalization {
+    @Unique
+    private final BlockStatePredicateCache nova$predicateCache = new BlockStatePredicateCache();
     @Shadow
     @Final
     Iterable<ICondition> conditions;
-
-    @Unique
-    private final BlockStatePredicateCache nova$predicateCache = new BlockStatePredicateCache();
 
     /**
      * @author circulation

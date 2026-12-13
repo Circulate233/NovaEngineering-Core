@@ -26,7 +26,9 @@ import java.util.stream.Stream;
 @Mixin(NonNullList.class)
 public abstract class MixinNonNullList<E> extends AbstractList<E> {
 
-    @Shadow @Final private List<E> delegate;
+    @Shadow
+    @Final
+    private List<E> delegate;
 
     @Redirect(method = "clear", at = @At(value = "INVOKE", target = "Ljava/util/AbstractList;clear()V"))
     private void nova$clearThroughDelegate(AbstractList<Object> instance) {

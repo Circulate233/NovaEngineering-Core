@@ -1,10 +1,10 @@
 package github.kasuminova.novaeng;
 
-import github.kasuminova.novaeng.common.performance.ZenTokenerDfaTransform;
 import github.kasuminova.novaeng.common.performance.EnderIoProfilerLabelTransform;
 import github.kasuminova.novaeng.common.performance.FusionInjectorScanTransform;
 import github.kasuminova.novaeng.common.performance.RuntimeEventAllocationTransform;
 import github.kasuminova.novaeng.common.performance.SpriteAnimationReadTransform;
+import github.kasuminova.novaeng.common.performance.ZenTokenerDfaTransform;
 import github.kasuminova.novaeng.common.util.MixinDecisions;
 import github.kasuminova.novaeng.novaeng_core.Tags;
 import net.minecraftforge.common.config.Config;
@@ -20,6 +20,14 @@ import java.util.Set;
 public class NovaEngCoreMixinConfigPlugin implements IMixinConfigPlugin {
 
     private static final String MIXIN_ROOT = "github.kasuminova.novaeng.mixin.";
+
+    private static void reportRuntimeTransform(final String targetClassName, final boolean applied) {
+        if (applied) {
+            NovaEngCoreEarlyMixinLoader.LOG.debug("Applied runtime allocation optimization: {}", targetClassName);
+        } else {
+            NovaEngCoreEarlyMixinLoader.LOG.warn("Skipped runtime allocation optimization for unsupported bytecode: {}", targetClassName);
+        }
+    }
 
     @Override
     public void onLoad(final String mixinPackage) {
@@ -67,14 +75,6 @@ public class NovaEngCoreMixinConfigPlugin implements IMixinConfigPlugin {
         }
         if (mixinClassName.equals(MIXIN_ROOT + "enderio.MixinRelayingModelProfilerLabels")) {
             reportRuntimeTransform(targetClassName, EnderIoProfilerLabelTransform.apply(targetClass));
-        }
-    }
-
-    private static void reportRuntimeTransform(final String targetClassName, final boolean applied) {
-        if (applied) {
-            NovaEngCoreEarlyMixinLoader.LOG.debug("Applied runtime allocation optimization: {}", targetClassName);
-        } else {
-            NovaEngCoreEarlyMixinLoader.LOG.warn("Skipped runtime allocation optimization for unsupported bytecode: {}", targetClassName);
         }
     }
 

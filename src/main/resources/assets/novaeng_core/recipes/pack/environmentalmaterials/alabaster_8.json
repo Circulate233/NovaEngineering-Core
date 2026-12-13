@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "emcraftingAlabasterNormal"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "dyeLightGray"
+    }
+  },
+  "result": {
+    "item": "environmentalmaterials:alabaster",
+    "data": 8,
+    "count": 8
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "environmentalmaterials:alabaster"
+    }
+  ]
+}

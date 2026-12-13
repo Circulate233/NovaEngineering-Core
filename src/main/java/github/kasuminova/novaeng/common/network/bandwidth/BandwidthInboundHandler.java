@@ -35,7 +35,6 @@ public final class BandwidthInboundHandler extends ChannelInboundHandlerAdapter 
             }
             try {
                 connection.handleControl(control);
-                BandwidthStats.incomingPacket(packet.readableBytes());
             } catch (Throwable failure) {
                 connection.close();
                 ctx.fireExceptionCaught(failure);
@@ -48,13 +47,9 @@ public final class BandwidthInboundHandler extends ChannelInboundHandlerAdapter 
         try {
             ByteBuf body = BandwidthWire.envelope(packet, connection.incomingPayloadId);
             if (body == null) {
-                BandwidthStats.incomingPacket(packet.readableBytes());
                 connection.observeIncoming(packet);
                 ctx.fireChannelRead(packet.retain());
-            } else if (connection.handleControl(body)) {
-                BandwidthStats.incomingPacket(packet.readableBytes());
-            } else {
-                int wireBytes = packet.readableBytes();
+            } else if (!connection.handleControl(body)) {
                 ObjectList<ByteBuf> subpackets;
                 try {
                     subpackets = connection.decode(ctx.alloc(), body);
@@ -62,11 +57,6 @@ public final class BandwidthInboundHandler extends ChannelInboundHandlerAdapter 
                     connection.handleDictionaryMismatch(mismatch.version());
                     return;
                 }
-                int rawBytes = 0;
-                for (ByteBuf subpacket : subpackets) {
-                    rawBytes += subpacket.readableBytes();
-                }
-                BandwidthStats.incomingBatch(rawBytes, wireBytes, subpackets.size());
                 int delivered = 0;
                 try {
                     for (; delivered < subpackets.size(); delivered++) {

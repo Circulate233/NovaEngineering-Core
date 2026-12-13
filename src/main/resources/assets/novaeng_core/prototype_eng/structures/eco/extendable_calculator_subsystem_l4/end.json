@@ -1,0 +1,24 @@
+{
+  "id": "novaeng_core:extendable_calculator_subsystem_l4/end",
+  "type": "template",
+  "hideWorldBlocks": false,
+  "pattern": [
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "novaeng_core:ecalculator_tail_l4",
+      "meta": 2
+    }
+  ],
+  "offset": {
+    "x": -1,
+    "y": 0,
+    "z": 0
+  },
+  "children": [
+    "novaeng_core:extendable_calculator_subsystem_l4/end_casing"
+  ]
+}

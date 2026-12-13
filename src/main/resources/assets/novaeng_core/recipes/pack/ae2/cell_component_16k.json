@@ -1,0 +1,41 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ACA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "circuitAdvanced"
+    },
+    "C": {
+      "item": "ae2:cell_component_4k"
+    },
+    "D": {
+      "item": "ae2:quartz_glass"
+    }
+  },
+  "result": {
+    "item": "ae2:cell_component_16k"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:cell_component_16k"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:cell_component_4k"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:quartz_glass"
+    }
+  ]
+}

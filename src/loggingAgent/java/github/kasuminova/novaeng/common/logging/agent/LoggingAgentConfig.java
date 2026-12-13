@@ -8,7 +8,9 @@ import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.util.Arrays;
 
-/** Reads the one startup switch before Forge or a logging framework is initialized. */
+/**
+ * Reads the one startup switch before Forge or a logging framework is initialized.
+ */
 public final class LoggingAgentConfig {
     private LoggingAgentConfig() {
     }

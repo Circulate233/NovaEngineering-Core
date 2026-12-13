@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.client.memory;
 
-/** Owner-thread hysteresis: release only after two full low-utilization task windows. */
+/**
+ * Owner-thread hysteresis: release only after two full low-utilization task windows.
+ */
 public final class ScratchRetention {
     private int samples;
     private long peak;

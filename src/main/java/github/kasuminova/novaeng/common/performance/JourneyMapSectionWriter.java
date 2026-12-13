@@ -2,8 +2,8 @@ package github.kasuminova.novaeng.common.performance;
 
 import com.google.common.cache.Cache;
 import com.google.common.cache.CacheBuilder;
-import it.unimi.dsi.fastutil.objects.Reference2IntOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.Reference2IntOpenHashMap;
 import net.minecraft.block.Block;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.nbt.NBTTagCompound;
@@ -18,14 +18,16 @@ import java.io.IOException;
 import java.util.Objects;
 import java.util.Set;
 
-/** JourneyMap 6.0.10's section format; scratch is borrowed only for the synchronous write. */
+/**
+ * JourneyMap 6.0.10's section format; scratch is borrowed only for the synchronous write.
+ */
 public final class JourneyMapSectionWriter {
     private static final ThreadLocal<Scratch> IDLE = new ThreadLocal<>();
     // Weak keys preserve state identity and do not keep an old registry alive. The weight also
     // bounds unusually long mod property names rather than merely bounding the entry count.
     private static final Cache<IBlockState, Prefix> STATE_PREFIXES = CacheBuilder.newBuilder()
-        .weakKeys().maximumWeight(4 * 1024 * 1024)
-        .weigher((IBlockState state, Prefix prefix) -> prefix.bytes.length + 96).build();
+                                                                                 .weakKeys().maximumWeight(4 * 1024 * 1024)
+                                                                                 .weigher((IBlockState state, Prefix prefix) -> prefix.bytes.length + 96).build();
 
     private JourneyMapSectionWriter() {
     }
@@ -99,7 +101,9 @@ public final class JourneyMapSectionWriter {
         return encoded;
     }
 
-    /** Registry names can change during a registry restore/remap; the owner must invalidate then. */
+    /**
+     * Registry names can change during a registry restore/remap; the owner must invalidate then.
+     */
     public static void clearMetadata() {
         JourneyMapMetadataEpoch.invalidate();
         STATE_PREFIXES.invalidateAll();

@@ -70,7 +70,9 @@ public final class DirectoryExistenceCache {
         return exists;
     }
 
-    /** BASE resource names already contain the snapshot key; ordinary probes need no File or replacement String. */
+    /**
+     * BASE resource names already contain the snapshot key; ordinary probes need no File or replacement String.
+     */
     public boolean existsResource(final File root, final String name) {
         final Generation generation = this.activeGeneration;
         if (generation != null) {
@@ -82,14 +84,18 @@ public final class DirectoryExistenceCache {
         return exists(root, new File(root, name.replace("assets/", "")));
     }
 
-    /** Starts a generation, discarding everything remembered before the outermost one. */
+    /**
+     * Starts a generation, discarding everything remembered before the outermost one.
+     */
     public void begin() {
         if (this.depth.incrementAndGet() == 1) {
             this.activeGeneration = new Generation();
         }
     }
 
-    /** Ends the current generation, releasing every recorded answer once the outermost one finishes. */
+    /**
+     * Ends the current generation, releasing every recorded answer once the outermost one finishes.
+     */
     public void end() {
         if (this.depth.updateAndGet(current -> current > 0 ? current - 1 : 0) == 0) {
             this.activeGeneration = null;

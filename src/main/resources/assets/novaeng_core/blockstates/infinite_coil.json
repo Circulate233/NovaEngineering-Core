@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "textures": {
+      "texture": "novaeng_core:blocks/infinite_coil",
+      "particle": "novaeng_core:blocks/infinite_coil"
+    },
+    "model": "novaeng_core:infinite_coil",
+    "uvlock": true,
+    "transform": "forge:default-block"
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}]
+  }
+}

@@ -30,30 +30,6 @@ public class AnimationReadMonitorTest {
     private static final String CALLBACK = AnimationReadMonitorTest.class.getName().replace('.', '/');
     private static final ThreadLocal<Probe> ACTIVE = new ThreadLocal<>();
 
-    @Test
-    void ownedPixelsAreReadWhileLockedAndBothReturnsReleaseTheMonitor() throws Exception {
-        final OwnedAnimationFrames frames = owned();
-        exercise(frames, false, null, "updateAnimation");
-        exercise(frames, true, null, "updateAnimation");
-    }
-
-    @Test
-    void emptyAndOrdinaryListsRetainTheirNormalConsumerPath() throws Exception {
-        exercise(new OwnedAnimationFrames(), false, null, "updateAnimation");
-        exercise(new ObjectArrayList<>(), false, null, "updateAnimation");
-    }
-
-    @Test
-    void aConsumerExceptionReleasesTheMonitorAndRetainsItsIdentity() throws Exception {
-        final IllegalStateException failure = new IllegalStateException("pixel consumer failure");
-        exercise(owned(), false, failure, "updateAnimation");
-    }
-
-    @Test
-    void srgMethodsAreGuardedAndApplyingThePatchTwiceDoesNotNestMonitors() throws Exception {
-        exercise(owned(), false, null, "func_94219_l");
-    }
-
     private static OwnedAnimationFrames owned() {
         final OwnedAnimationFrames frames = new OwnedAnimationFrames();
         frames.add(new int[][]{{0x12345678}});
@@ -133,8 +109,34 @@ public class AnimationReadMonitorTest {
         type.accept(writer);
         final byte[] bytes = writer.toByteArray();
         return new ClassLoader(AnimationReadMonitorTest.class.getClassLoader()) {
-            Class<?> define() { return defineClass(FIXTURE.replace('/', '.'), bytes, 0, bytes.length); }
+            Class<?> define() {
+                return defineClass(FIXTURE.replace('/', '.'), bytes, 0, bytes.length);
+            }
         }.define();
+    }
+
+    @Test
+    void ownedPixelsAreReadWhileLockedAndBothReturnsReleaseTheMonitor() throws Exception {
+        final OwnedAnimationFrames frames = owned();
+        exercise(frames, false, null, "updateAnimation");
+        exercise(frames, true, null, "updateAnimation");
+    }
+
+    @Test
+    void emptyAndOrdinaryListsRetainTheirNormalConsumerPath() throws Exception {
+        exercise(new OwnedAnimationFrames(), false, null, "updateAnimation");
+        exercise(new ObjectArrayList<>(), false, null, "updateAnimation");
+    }
+
+    @Test
+    void aConsumerExceptionReleasesTheMonitorAndRetainsItsIdentity() throws Exception {
+        final IllegalStateException failure = new IllegalStateException("pixel consumer failure");
+        exercise(owned(), false, failure, "updateAnimation");
+    }
+
+    @Test
+    void srgMethodsAreGuardedAndApplyingThePatchTwiceDoesNotNestMonitors() throws Exception {
+        exercise(owned(), false, null, "func_94219_l");
     }
 
     private static final class Probe {

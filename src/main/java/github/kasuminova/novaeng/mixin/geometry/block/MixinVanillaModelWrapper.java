@@ -1,10 +1,10 @@
 package github.kasuminova.novaeng.mixin.geometry.block;
 
+import com.google.common.cache.LoadingCache;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
-import com.google.common.cache.LoadingCache;
 import github.kasuminova.novaeng.client.geometry.block.CompactBlockModel;
 import github.kasuminova.novaeng.client.geometry.block.CtmMaterialProbe;
 import net.minecraft.client.renderer.block.model.IBakedModel;
@@ -27,8 +27,8 @@ public abstract class MixinVanillaModelWrapper {
     @WrapOperation(method = "bake", at = @At(value = "INVOKE",
         target = "Lcom/google/common/cache/LoadingCache;getUnchecked(Ljava/lang/Object;)Ljava/lang/Object;"), require = 0)
     private Object nova$cacheTemporaryBake(final LoadingCache<?, ?> cache, final Object key, final Operation<Object> original,
-                                          @Local(argsOnly = true) final IModelState state, @Local(argsOnly = true) final VertexFormat format,
-                                          @Local(argsOnly = true) final Function<ResourceLocation, TextureAtlasSprite> getter) {
+                                           @Local(argsOnly = true) final IModelState state, @Local(argsOnly = true) final VertexFormat format,
+                                           @Local(argsOnly = true) final Function<ResourceLocation, TextureAtlasSprite> getter) {
         final CtmMaterialProbe probe = CtmMaterialProbe.forGetter(getter);
         if (probe == null) return original.call(cache, key);
         return probe.bake(this, key, () -> bakeImpl(state, format, getter));

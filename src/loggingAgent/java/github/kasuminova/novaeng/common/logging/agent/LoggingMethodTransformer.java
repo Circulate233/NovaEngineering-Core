@@ -10,14 +10,12 @@ import java.lang.constant.MethodTypeDesc;
 import java.lang.instrument.ClassFileTransformer;
 import java.security.ProtectionDomain;
 
-/** Replaces logging entry points before message construction, filtering or appender dispatch. */
+/**
+ * Replaces logging entry points before message construction, filtering or appender dispatch.
+ */
 public final class LoggingMethodTransformer implements ClassFileTransformer {
     private static final ClassDesc LOG_BUILDER = ClassDesc.of("org.apache.logging.log4j.LogBuilder");
     private volatile RuntimeException failure;
-
-    public RuntimeException getFailure() {
-        return failure;
-    }
 
     public static boolean isTarget(final String name) {
         if (name == null) return false;
@@ -41,22 +39,6 @@ public final class LoggingMethodTransformer implements ClassFileTransformer {
                  "org/spongepowered/asm/service/mojang/LoggerAdapterLog4j2" -> true;
             default -> false;
         };
-    }
-
-    @Override
-    public byte[] transform(final ClassLoader loader, final String name, final Class<?> redefined,
-                            final ProtectionDomain domain, final byte[] bytes) {
-        if (!isTarget(name)) return null;
-        try {
-            return rewrite(name, bytes);
-        } catch (final RuntimeException exception) {
-            if (failure == null) {
-                synchronized (this) {
-                    if (failure == null) failure = exception;
-                }
-            }
-            throw exception;
-        }
     }
 
     private static byte[] rewrite(final String name, final byte[] bytes) {
@@ -120,5 +102,25 @@ public final class LoggingMethodTransformer implements ClassFileTransformer {
         }
     }
 
-    private enum Body { VOID, FALSE, NULL, BUILDER, RESULT }
+    public RuntimeException getFailure() {
+        return failure;
+    }
+
+    @Override
+    public byte[] transform(final ClassLoader loader, final String name, final Class<?> redefined,
+                            final ProtectionDomain domain, final byte[] bytes) {
+        if (!isTarget(name)) return null;
+        try {
+            return rewrite(name, bytes);
+        } catch (final RuntimeException exception) {
+            if (failure == null) {
+                synchronized (this) {
+                    if (failure == null) failure = exception;
+                }
+            }
+            throw exception;
+        }
+    }
+
+    private enum Body {VOID, FALSE, NULL, BUILDER, RESULT}
 }

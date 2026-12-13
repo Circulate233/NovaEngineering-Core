@@ -1,0 +1,9 @@
+{
+  "title": "Dyson Cloud Theory",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:dyson_cloud_pos_data_card"
+  }
+}

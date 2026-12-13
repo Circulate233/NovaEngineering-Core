@@ -1,237 +1,178 @@
 package github.kasuminova.novaeng.common.handler;
 
-import crafttweaker.annotations.ZenRegister;
-import crafttweaker.api.item.IItemStack;
-import crafttweaker.api.minecraft.CraftTweakerMC;
-import github.kasuminova.novaeng.NovaEngineeringCore;
+import blusunrize.immersiveengineering.api.tool.ExcavatorHandler;
+import blusunrize.immersiveengineering.common.IESaveData;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
-import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
-import it.unimi.dsi.fastutil.objects.Object2ReferenceMap;
-import it.unimi.dsi.fastutil.objects.Object2ReferenceMaps;
+import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ReferenceOpenHashMap;
-import lombok.val;
+import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import net.minecraft.block.Block;
-import net.minecraft.block.state.IBlockState;
 import net.minecraft.init.Blocks;
+import net.minecraft.init.Items;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.ResourceLocation;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
 import net.minecraftforge.event.world.BlockEvent;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.oredict.OreDictionary;
-import org.jetbrains.annotations.NotNull;
-import stanhebben.zenscript.annotations.ZenClass;
-import stanhebben.zenscript.annotations.ZenMethod;
+import xy177.farmersfuturedelight.common.registry.FFDBlocks;
+import xy177.farmersfuturedelight.common.registry.FFDDeepslateOreCompat;
 
+import javax.annotation.Nullable;
 import java.util.List;
-import java.util.Map;
-import java.util.Objects;
 
-import static crafttweaker.CraftTweakerAPI.itemUtils;
-
-@ZenRegister
-@ZenClass("novaeng.hypernet.RawOre")
 public class OreHandler {
 
     public static final OreHandler INSTANCE = new OreHandler();
-    public static final Map<String, String> VeinMap = new Object2ObjectOpenHashMap<>();
-    public static final Map<String, IItemStack> VeinItemMap = new Object2ObjectOpenHashMap<>();
-    private static Map<OreKey, ItemStack> rawOreMap;
-    private static Map<OreKey, ItemStack> oreMap;
+    private static final Object2ReferenceOpenHashMap<String, Item> VEINS = new Object2ReferenceOpenHashMap<>();
+    private static final Reference2ObjectOpenHashMap<Item, Int2ObjectOpenHashMap<OreDrop>> DROPS = new Reference2ObjectOpenHashMap<>();
 
     private OreHandler() {
     }
 
-    public static IItemStack getRawOre(@NotNull ItemStack ore) {
-        return getRawOre(CraftTweakerMC.getIItemStack(ore));
+    public static @Nullable OreDrop drop(Item item, int metadata) {
+        var variants = DROPS.get(item);
+        return variants == null ? null : variants.get(metadata);
     }
 
-    @ZenMethod
-    public static IItemStack getRawOre(@NotNull IItemStack ore) {
-        if (rawOreMap.containsKey(OreKey.getKey(CraftTweakerMC.getItemStack(ore)))) {
-            return CraftTweakerMC.getIItemStack(rawOreMap.get(OreKey.getKey(CraftTweakerMC.getItemStack(ore))));
-        } else {
-            return null;
-        }
+    public static void registerOreVein(String name, Item item) {
+        VEINS.put(name, item);
     }
 
-    public static IItemStack getOre(@NotNull ItemStack ore) {
-        return getOre(CraftTweakerMC.getIItemStack(ore));
-    }
+    /**
+     * Applies an ore-vein item directly through Immersive Engineering's mineral API.
+     */
+    public static boolean setOreVein(World world, BlockPos pos, String name) {
+        if (world.isRemote) return false;
 
-    @ZenMethod
-    public static IItemStack getOre(@NotNull IItemStack ore) {
-        if (oreMap.containsKey(OreKey.getKey(CraftTweakerMC.getItemStack(ore)))) {
-            return CraftTweakerMC.getIItemStack(oreMap.get(OreKey.getKey(CraftTweakerMC.getItemStack(ore))));
-        } else {
-            return ore;
-        }
-    }
-
-    @ZenMethod
-    public static void regOreVein(String name, String oreVeinItemName) {
-        VeinMap.put(name, oreVeinItemName);
-    }
-
-    @ZenMethod
-    public static IItemStack getOreVeinItem(String name) {
-        var out = VeinItemMap.get(name);
-        if (out == null) {
-            out = itemUtils.getItem("contenttweaker:" + VeinMap.get(name), 0);
-            VeinMap.remove(name);
-            VeinItemMap.put(name, out);
-        }
-        return out;
-    }
-
-    public static void registry() {
-        Object2ReferenceMap<OreKey, ItemStack> map = new Object2ReferenceOpenHashMap<>();
-        Object2ReferenceMap<OreKey, ItemStack> mapO = new Object2ReferenceOpenHashMap<>();
-
-        for (var entry : ItemRawOre.getRawOreAndName()) {
-            val rawOreName = entry.getKey();
-            val rawOreItem = entry.getValue();
-            ItemStack rawOre = new ItemStack(rawOreItem);
-            final String oreName = rawOreItem.getOreOD();
-            if (!OreDictionary.getOres(oreName).isEmpty()) {
-                var ores = OreDictionary.getOres(oreName);
-                final ItemStack ODore = OreDictHelper.getPriorityItemFromOreDict(oreName, ores);
-                for (ItemStack ore : ores) {
-                    var ok = OreKey.getKey(ore);
-                    map.put(ok, rawOre);
-                    mapO.put(ok, ODore);
-                    NovaEngineeringCore.log.info("registered : {}[{}]", ok.toString(), rawOreName);
-                }
+        ExcavatorHandler.MineralMix selected = null;
+        for (ExcavatorHandler.MineralMix mineral : ExcavatorHandler.mineralList.keySet()) {
+            if (mineral.name.equalsIgnoreCase(name)) {
+                selected = mineral;
+                break;
             }
         }
+        if (selected == null) return false;
 
-        rawOreMap = Object2ReferenceMaps.unmodifiable(map);
-        oreMap = Object2ReferenceMaps.unmodifiable(mapO);
+        ExcavatorHandler.MineralWorldInfo info = ExcavatorHandler.getMineralWorldInfo(
+            world,
+            pos.getX() >> 4,
+            pos.getZ() >> 4
+        );
+        info.mineralOverride = selected;
+        info.depletion = 0;
+        IESaveData.setDirty(world.provider.getDimension());
+        return true;
+    }
+
+    public static ItemStack oreVeinStack(String name) {
+        var item = VEINS.get(name);
+        return item == null ? ItemStack.EMPTY : new ItemStack(item);
+    }
+
+    public static void registerDrops() {
+        var materials = new Object2ReferenceOpenHashMap<String, OreDrop>();
+        for (var raw : ItemRawOre.getRawOres()) {
+            var name = raw.getOreOD();
+            var ores = OreDictionary.getOres(name, false);
+            if (ores.isEmpty()) continue;
+            var drop = new OreDrop(raw, OreDictHelper.getPriorityItemFromOreDict(name, ores));
+            materials.put(raw.getName(), drop);
+            for (var ore : ores) {
+                DROPS.computeIfAbsent(ore.getItem(), _ -> new Int2ObjectOpenHashMap<>()).put(ore.getMetadata(), drop);
+            }
+        }
+        // OOI can already have replaced the dictionary stacks. Harvest events still carry the original block.
+        registerVariant(materials, FFDBlocks.DEEPSLATE_COAL_ORE, "coal");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_IRON_ORE, "iron");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_GOLD_ORE, "gold");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_DIAMOND_ORE, "diamond");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_EMERALD_ORE, "emerald");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_LAPIS_ORE, "lapis");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_REDSTONE_ORE, "redstone");
+        registerVariant(materials, FFDBlocks.DEEPSLATE_COPPER_ORE, "copper");
+        registerVariant(materials, FFDBlocks.COPPER_ORE, "copper");
+        registerVariant(materials, FFDBlocks.NETHER_GOLD_ORE, "gold");
+        for (var block : FFDDeepslateOreCompat.blocks()) {
+            registerVariant(materials, block, "quartzblack".equals(block.material()) ? "quartz_black" : block.material());
+        }
+    }
+
+    private static void registerVariant(Object2ReferenceOpenHashMap<String, OreDrop> materials, Block block, String material) {
+        var drop = materials.get(material);
+        if (drop == null) return;
+        var item = Item.getItemFromBlock(block);
+        if (item == Items.AIR) return;
+        var variants = DROPS.computeIfAbsent(item, _ -> new Int2ObjectOpenHashMap<>());
+        variants.put(0, drop);
+        if (block == FFDBlocks.DEEPSLATE_REDSTONE_ORE) variants.put(1, drop);
     }
 
     @SubscribeEvent(priority = EventPriority.LOW)
     public void onHarvestDropsEvent(BlockEvent.HarvestDropsEvent event) {
-        if (!event.getWorld().isRemote) {
-            IBlockState blockState = event.getState();
-            Block block = blockState.getBlock();
-            int meta = block.getMetaFromState(blockState);
-            final OreKey key = OreKey.getKey(block, meta);
-            if (rawOreMap.containsKey(key)) {
-                List<ItemStack> drops = event.getDrops();
-                drops.clear();
-                if (event.isSilkTouching()) {
-                    ItemStack ore = oreMap.get(key).copy();
-                    ore.setCount(1);
-                    if (drops.isEmpty()) {
-                        drops.add(ore);
-                    }
-                    return;
-                }
+        if (event.getWorld().isRemote) return;
+        var state = event.getState();
+        var block = state.getBlock();
+        var drop = block == Blocks.LIT_REDSTONE_ORE
+            ? drop(Item.getItemFromBlock(Blocks.REDSTONE_ORE), 0)
+            : drop(Item.getItemFromBlock(block), block.getMetaFromState(state));
+        if (drop == null) return;
 
-                int fortune = event.getFortuneLevel();
-                int random = event.getWorld().rand.nextInt((fortune + 2));
-                ItemStack rawOre = rawOreMap.get(key).copy();
-                rawOre.setCount(Math.max(random, 1));
-                if (drops.isEmpty()) {
-                    drops.add(rawOre);
-                }
-            }
+        var drops = event.getDrops();
+        drops.clear();
+        if (event.isSilkTouching()) {
+            var ore = drop.ore().copy();
+            ore.setCount(1);
+            drops.add(ore);
+        } else {
+            int count = Math.max(event.getWorld().rand.nextInt(event.getFortuneLevel() + 2), 1);
+            drops.add(new ItemStack(drop.raw(), count));
         }
     }
 
-    private final static class OreKey {
-        private static final OreKey redStone = new OreKey(new ItemStack(Blocks.REDSTONE_ORE));
-        private final ItemStack item;
-        private String toString;
-        private int hash = -1;
-
-        private OreKey(ItemStack item) {
-            this.item = item;
-        }
-
-        public static OreKey getKey(ItemStack itemStack) {
-            return new OreKey(itemStack);
-        }
-
-        public static OreKey getKey(Block block, int meta) {
-            if (block == Blocks.LIT_REDSTONE_ORE) return redStone;
-            return new OreKey(new ItemStack(block, 1, meta));
-        }
-
-        public int getMetadata() {
-            return item.getMetadata();
-        }
-
-        public ResourceLocation getRl() {
-            return item.getItem().getRegistryName();
-        }
-
-        @Override
-        public boolean equals(Object o) {
-            if (!(o instanceof OreKey oreKey)) return false;
-            return this.getMetadata() == oreKey.getMetadata() && Objects.equals(this.getRl(), oreKey.getRl());
-        }
-
-        @Override
-        public int hashCode() {
-            if (hash == -1) {
-                hash = Objects.hash(this.getRl(), this.getMetadata());
-            }
-            return hash;
-        }
-
-        @Override
-        public String toString() {
-            if (toString == null) {
-                toString = this.getRl().toString() + ":" + this.getMetadata();
-            }
-            return toString;
-        }
-
+    public record OreDrop(ItemRawOre raw, ItemStack ore) {
     }
 
-    public static class OreDictHelper {
-        private static final String[] MOD_PRIORITY = {
-            "minecraft",
-            "thermalfoundation",
-            "ic2",
-            "mekanism",
-            "immersiveengineering"
-        };
+    public static final class OreDictHelper {
+        private OreDictHelper() {
+        }
 
         public static ItemStack getPriorityItemFromOreDict(String oreName) {
-            return getPriorityItemFromOreDict(oreName, OreDictionary.getOres(oreName));
+            return getPriorityItemFromOreDict(oreName, OreDictionary.getOres(oreName, false));
         }
 
-        public static ItemStack getPriorityItemFromOreDict(String oreName, List<ItemStack> oreEntries) {
-            return switch (oreEntries.size()) {
-                case 0 -> ItemStack.EMPTY;
-                case 1 -> oreEntries.getFirst().copy();
-                default -> {
-                    if ("dimensional_shard_ore".equals(oreName)) {
-                        ItemStack item = oreEntries.getFirst().copy();
-                        item.setItemDamage(0);
-                        yield item;
-                    }
+        public static ItemStack getPriorityItemFromOreDict(String oreName, List<ItemStack> entries) {
+            if (entries.isEmpty()) return ItemStack.EMPTY;
+            var selected = entries.getFirst();
+            if (entries.size() == 1) return selected.copy();
+            if ("dimensional_shard_ore".equals(oreName)) {
+                var ore = selected.copy();
+                ore.setItemDamage(0);
+                return ore;
+            }
 
-                    ItemStack candidates = ItemStack.EMPTY;
-
-                    for (String modid : MOD_PRIORITY) {
-                        for (ItemStack stack : oreEntries) {
-                            String itemModID = stack.getItem().getRegistryName().getNamespace();
-                            if (modid.equals(itemModID)) {
-                                candidates = stack.copy();
-                                break;
-                            }
-                        }
-                        if (!candidates.isEmpty()) break;
-                    }
-
-                    var out = candidates.isEmpty() ? oreEntries.getFirst().copy() : candidates;
-                    if (out.getItemDamage() == 32767) out.setItemDamage(0);
-                    yield out;
-                }
-            };
+            int best = Integer.MAX_VALUE;
+            for (var stack : entries) {
+                var id = stack.getItem().getRegistryName();
+                int priority = switch (id.getNamespace()) {
+                    case "minecraft" -> 0;
+                    case "thermalfoundation" -> 1;
+                    case "ic2" -> 2;
+                    case "mekanism" -> 3;
+                    case "immersiveengineering" -> 4;
+                    case "farmers_future_delight" -> id.getPath().startsWith("deepslate_") ? 6 : 5;
+                    default -> 5;
+                };
+                if (priority >= best) continue;
+                selected = stack;
+                best = priority;
+                if (best == 0) break;
+            }
+            var result = selected.copy();
+            if (result.getItemDamage() == OreDictionary.WILDCARD_VALUE) result.setItemDamage(0);
+            return result;
         }
     }
 }

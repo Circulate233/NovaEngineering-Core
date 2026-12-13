@@ -1,0 +1,17 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "enderio:item_coord_selector"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:zbk"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_coord_selector"
+    }
+  ]
+}

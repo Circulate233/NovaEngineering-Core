@@ -16,8 +16,6 @@ package github.kasuminova.novaeng.common.util.collection;
 
 import com.google.common.collect.BiMap;
 import com.google.errorprone.annotations.CanIgnoreReturnValue;
-import org.jetbrains.annotations.NotNull;
-
 import it.unimi.dsi.fastutil.HashCommon;
 import it.unimi.dsi.fastutil.objects.AbstractObjectSet;
 import it.unimi.dsi.fastutil.objects.ObjectIntImmutablePair;
@@ -25,6 +23,7 @@ import it.unimi.dsi.fastutil.objects.ObjectIntPair;
 import it.unimi.dsi.fastutil.objects.ObjectIterator;
 import it.unimi.dsi.fastutil.objects.ObjectSet;
 import it.unimi.dsi.fastutil.objects.ObjectSets;
+import org.jetbrains.annotations.NotNull;
 
 import java.io.IOException;
 import java.io.InvalidObjectException;

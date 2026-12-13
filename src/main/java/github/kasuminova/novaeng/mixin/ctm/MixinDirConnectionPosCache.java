@@ -13,8 +13,8 @@ import team.chisel.ctm.client.util.Dir;
 public abstract class MixinDirConnectionPosCache {
 
     @Redirect(method = "applyConnection", at = @At(value = "INVOKE",
-            target = "Lnet/minecraft/util/math/BlockPos;add(Lnet/minecraft/util/math/Vec3i;)Lnet/minecraft/util/math/BlockPos;",
-            remap = true), remap = false, require = 1)
+        target = "Lnet/minecraft/util/math/BlockPos;add(Lnet/minecraft/util/math/Vec3i;)Lnet/minecraft/util/math/BlockPos;",
+        remap = true), remap = false, require = 1)
     private BlockPos nova$reuseNeighbourPosition(final BlockPos position, final Vec3i offset) {
         if (!NovaEngCoreConfig.CLIENT.optimizeChiselCtmConnectionOffsets) {
             return position.add(offset);

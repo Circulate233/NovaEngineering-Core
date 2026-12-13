@@ -8,6 +8,7 @@ import java.util.concurrent.atomic.AtomicLongArray;
 public final class PerformanceMetrics {
     private static final AtomicLongArray VALUES = new AtomicLongArray(Counter.values().length);
     public static volatile boolean enabled;
+
     private PerformanceMetrics() {
     }
 
@@ -31,7 +32,7 @@ public final class PerformanceMetrics {
         INVENTORY_SLOTS, INVENTORY_CRITERIA, INVENTORY_ITEM_MISSES,
         RECIPE_POOL_BORROWS, RECIPE_POOL_HITS, RECIPE_POOL_DISCARDS,
         SECTION_DECODED, SECTION_ENCODED, SECTION_STATES,
-        MMCE_NOTIFICATIONS, MMCE_NOTIFICATIONS_SKIPPED, AE_OUTPUT_INSERTS,
+        AE_OUTPUT_INSERTS,
         BUILD_DEFERRED, PENDING_TE_LOOKUPS, PENDING_TE_SCANNED,
         SAVE_COUNT, SAVE_NANOS
     }

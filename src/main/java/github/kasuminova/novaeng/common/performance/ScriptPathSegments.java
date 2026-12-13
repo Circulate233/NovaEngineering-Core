@@ -1,13 +1,16 @@
 package github.kasuminova.novaeng.common.performance;
 
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+
 import java.util.List;
 
 public final class ScriptPathSegments {
     private ScriptPathSegments() {
     }
 
-    /** Matches String.split on dot or the platform separator, including its trailing-empty rule. */
+    /**
+     * Matches String.split on dot or the platform separator, including its trailing-empty rule.
+     */
     public static String[] split(final String path, final char separator) {
         final List<String> parts = new ObjectArrayList<>();
         int start = 0;

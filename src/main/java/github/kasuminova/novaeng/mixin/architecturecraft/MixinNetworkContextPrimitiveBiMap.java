@@ -62,6 +62,13 @@ public abstract class MixinNetworkContextPrimitiveBiMap {
     @Shadow
     private int nextPacketId;
 
+    @SuppressWarnings("unchecked")
+    @Unique
+    private static void nova$setBooleanField(final WireField<?> field, final Message message,
+                                             final boolean value) {
+        ((WireField<Boolean>) field).set(message, value);
+    }
+
     @Redirect(
         method = {"<init>"},
         at =
@@ -154,13 +161,6 @@ public abstract class MixinNetworkContextPrimitiveBiMap {
             if (field.getType() != Boolean.TYPE) field.marshal(m, payload);
         }
         return new FMLProxyPacket(payload, this.channel);
-    }
-
-    @SuppressWarnings("unchecked")
-    @Unique
-    private static void nova$setBooleanField(final WireField<?> field, final Message message,
-                                             final boolean value) {
-        ((WireField<Boolean>) field).set(message, value);
     }
 
     /**

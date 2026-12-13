@@ -1,0 +1,9 @@
+{
+  "title": "CPU - Biological Integration",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:hypernet_cpu_t3"
+  }
+}

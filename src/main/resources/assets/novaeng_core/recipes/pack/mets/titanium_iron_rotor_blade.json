@@ -1,0 +1,28 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "ABA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "plateSteel"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "plateTitanium"
+    }
+  },
+  "result": {
+    "item": "mets:titanium_iron_rotor_blade"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mets:titanium_iron_rotor_blade"
+    }
+  ]
+}

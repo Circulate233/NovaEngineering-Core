@@ -17,10 +17,9 @@ public class ItemHorologiumCompass extends ItemBasic {
 
     private static final long dayTime = Config.dayLength;
     private static final int cycle = 36;
-    public static ItemHorologiumCompass INSTANCE = new ItemHorologiumCompass();
 
-    private ItemHorologiumCompass() {
-        super("horologium_compass");
+    public ItemHorologiumCompass() {
+        super();
     }
 
     private static int getActualDay(@NotNull World world, long seed) {

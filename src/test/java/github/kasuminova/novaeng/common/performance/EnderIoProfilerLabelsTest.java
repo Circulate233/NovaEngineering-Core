@@ -16,22 +16,6 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class EnderIoProfilerLabelsTest {
-    private static final class LabelBlock extends Block {
-        private List<String> calls;
-        private String[] currentName;
-
-        private LabelBlock() {
-            super(Material.ROCK);
-            throw new AssertionError("This label-only probe must not initialize Minecraft block state");
-        }
-
-        @Override
-        public String getLocalizedName() {
-            calls.add("name");
-            return currentName[0];
-        }
-    }
-
     private static LabelBlock labelBlock(final List<String> calls, final String[] currentName) throws Exception {
         // Only the overridden name reader is used. Avoid Block's instance initialization,
         // which requires Sounds bootstrap and would globally freeze registries for other tests.
@@ -41,27 +25,6 @@ class EnderIoProfilerLabelsTest {
         block.calls = calls;
         block.currentName = currentName;
         return block;
-    }
-
-    private static final class RecordingProfiler extends Profiler implements AccessorEnderIoProfiler {
-        private final boolean enabled;
-        private final List<String> calls;
-
-        private RecordingProfiler(final boolean enabled, final List<String> calls) {
-            super(enabled);
-            this.enabled = enabled;
-            this.calls = calls;
-        }
-
-        @Override
-        public boolean nova$isEnabled() {
-            return enabled;
-        }
-
-        @Override
-        public void stop(final long start, final String label) {
-            calls.add("stop:" + start + ":" + label);
-        }
     }
 
     @Test
@@ -88,5 +51,42 @@ class EnderIoProfilerLabelsTest {
         EnderIoProfilerLabels.stop(profiler, 456, state);
         assertEquals(List.of("block", "name", "stop:123:first (relayed)",
             "block", "name", "stop:456:after reload (relayed)"), calls);
+    }
+
+    private static final class LabelBlock extends Block {
+        private List<String> calls;
+        private String[] currentName;
+
+        private LabelBlock() {
+            super(Material.ROCK);
+            throw new AssertionError("This label-only probe must not initialize Minecraft block state");
+        }
+
+        @Override
+        public String getLocalizedName() {
+            calls.add("name");
+            return currentName[0];
+        }
+    }
+
+    private static final class RecordingProfiler extends Profiler implements AccessorEnderIoProfiler {
+        private final boolean enabled;
+        private final List<String> calls;
+
+        private RecordingProfiler(final boolean enabled, final List<String> calls) {
+            super(enabled);
+            this.enabled = enabled;
+            this.calls = calls;
+        }
+
+        @Override
+        public boolean nova$isEnabled() {
+            return enabled;
+        }
+
+        @Override
+        public void stop(final long start, final String label) {
+            calls.add("stop:" + start + ":" + label);
+        }
     }
 }

@@ -29,6 +29,7 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
     private final AppEngCellInventory driveInv = new AppEngCellInventory(this, 1);
     private UniversalCellInventory cellInventory;
     private long lastWriteTick = -40;
+    private boolean capacityDirty = true;
     @Getter
     private boolean writing;
     private DriveStorageCapacity displayedCapacity = DriveStorageCapacity.EMPTY;
@@ -44,8 +45,9 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
 
     @Nullable
     public UniversalCellInventory getCellInventory() {
+        if (cellInventory != null) return cellInventory;
         ItemStack stack = driveInv.peekStackInSlot(0);
-        if (cellInventory == null && stack.getItem() instanceof EStorageCell cell) {
+        if (stack.getItem() instanceof EStorageCell cell) {
             cellInventory = cell.open(stack, this::onCellChanged);
             driveInv.replaceHandlerWithoutPersisting(0, cellInventory);
         }
@@ -55,6 +57,7 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
     private void onCellChanged() {
         markChunkDirty();
         lastWriteTick = world.getTotalWorldTime();
+        capacityDirty = true;
     }
 
     public DriveStorageCapacity getCapacity() {
@@ -71,10 +74,11 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
         return DriveStorageCapacity.EMPTY;
     }
 
-    public void updateWriteState() {
-        long tick = world.getTotalWorldTime();
+    public void updateWriteState(long tick) {
         boolean active = cellInventory != null && tick - lastWriteTick < 40;
-        var capacity = getCapacity();
+        if (!capacityDirty && writing == active) return;
+        var capacity = capacityDirty ? getCapacity() : displayedCapacity;
+        capacityDirty = false;
         if (writing == active && displayedCapacity == capacity) return;
         writing = active;
         displayedCapacity = capacity;
@@ -110,6 +114,8 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
     @Override
     public void onChangeInventory(AppEngInternalInventory inventory, int slot) {
         cellInventory = null;
+        capacityDirty = true;
+        lastWriteTick = -40;
         driveInv.replaceHandlerWithoutPersisting(slot, null);
         if (partController != null) {
             partController.recalculateEnergyUsage();
@@ -150,6 +156,8 @@ public class EStorageCellDrive extends EStoragePart implements InternalInventory
     public void readCustomNBT(NBTTagCompound tag) {
         super.readCustomNBT(tag);
         cellInventory = null;
+        capacityDirty = true;
+        lastWriteTick = -40;
         driveInv.replaceHandlerWithoutPersisting(0, null);
         driveInv.setItemDirect(0, new ItemStack(tag.getCompoundTag("matrix")));
         writing = tag.getBoolean("writing");

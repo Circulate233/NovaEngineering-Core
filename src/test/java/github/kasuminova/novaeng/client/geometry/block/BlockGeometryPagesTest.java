@@ -1,9 +1,9 @@
 package github.kasuminova.novaeng.client.geometry.block;
 
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.vertex.DefaultVertexFormats;
 import net.minecraft.util.EnumFacing;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;
@@ -22,6 +22,15 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class BlockGeometryPagesTest {
+    private static Object pageValue(final BlockGeometryPages.Sequence sequence, final String name, final int index) throws Exception {
+        final var page = sequence.getClass().getDeclaredField("page");
+        page.setAccessible(true);
+        final Object value = page.get(sequence);
+        final var data = value.getClass().getDeclaredField(name);
+        data.setAccessible(true);
+        return ((Object[]) data.get(value))[index];
+    }
+
     @Test
     void capturingGeometryAndMaterialsDoesNotWaitForAnUnrelatedPageBind() throws Exception {
         final BlockGeometryPages pages = new BlockGeometryPages(1);
@@ -99,15 +108,6 @@ class BlockGeometryPagesTest {
         assertSame(next.capture(words, 7, 0), next.capture(words, 7, 0));
         assertNotSame(pages.capture(words, 7, 0), pages.capture(words, 7, 0));
         next.seal();
-    }
-
-    private static Object pageValue(final BlockGeometryPages.Sequence sequence, final String name, final int index) throws Exception {
-        final var page = sequence.getClass().getDeclaredField("page");
-        page.setAccessible(true);
-        final Object value = page.get(sequence);
-        final var data = value.getClass().getDeclaredField(name);
-        data.setAccessible(true);
-        return ((Object[]) data.get(value))[index];
     }
 
     @Test

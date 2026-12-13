@@ -1,0 +1,13 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:skull",
+      "data": 3
+    }
+  ],
+  "result": {
+    "item": "minecraft:skull",
+    "data": 3
+  }
+}

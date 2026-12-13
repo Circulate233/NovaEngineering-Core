@@ -1,0 +1,22 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "cropTomatillo"
+    }
+  },
+  "result": {
+    "item": "harvestcraft:candleberryitem"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "harvestcraft:candleberryitem"
+    }
+  ]
+}

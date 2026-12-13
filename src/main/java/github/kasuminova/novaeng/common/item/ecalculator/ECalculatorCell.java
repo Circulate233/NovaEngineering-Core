@@ -3,13 +3,11 @@ package github.kasuminova.novaeng.common.item.ecalculator;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.DriveStorageLevel;
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
 import github.kasuminova.novaeng.common.crafttweaker.util.NovaEngUtils;
-import github.kasuminova.novaeng.novaeng_core.Tags;
 import lombok.Getter;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.client.util.ITooltipFlag;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 import org.lwjgl.input.Keyboard;
@@ -19,9 +17,6 @@ import java.util.List;
 
 public class ECalculatorCell extends Item {
 
-    public static final ECalculatorCell L4 = new ECalculatorCell(DriveStorageLevel.A, 64);
-    public static final ECalculatorCell L6 = new ECalculatorCell(DriveStorageLevel.B, 1024);
-    public static final ECalculatorCell L9 = new ECalculatorCell(DriveStorageLevel.C, 16384);
 
     @Getter
     protected final DriveStorageLevel level;
@@ -33,8 +28,6 @@ public class ECalculatorCell extends Item {
         this.totalBytes = (millionBytes * 1000) * 1024;
         this.setMaxStackSize(1);
         this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
-        this.setRegistryName(new ResourceLocation(Tags.MOD_ID, "ecalculator_cell_" + millionBytes + "m"));
-        this.setTranslationKey(Tags.MOD_ID + '.' + "ecalculator_cell_" + millionBytes + "m");
     }
 
     @Override
@@ -49,9 +42,9 @@ public class ECalculatorCell extends Item {
         tooltip.add(I18n.format("novaeng.ecalculator_cell.tip.3",
             shiftPressed ? NovaEngUtils.formatNumber(cell.totalBytes) : NovaEngUtils.formatDecimal(cell.totalBytes))
         );
-        if (cell == L6) {
+        if (level == DriveStorageLevel.B) {
             tooltip.add(I18n.format("novaeng.ecalculator_cell.l6.tip"));
-        } else if (cell == L9) {
+        } else if (level == DriveStorageLevel.C) {
             tooltip.add(I18n.format("novaeng.ecalculator_cell.l9.tip"));
         }
         super.addInformation(stack, worldIn, tooltip, flagIn);

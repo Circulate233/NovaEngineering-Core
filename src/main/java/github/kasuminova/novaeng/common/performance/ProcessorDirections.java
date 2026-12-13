@@ -8,7 +8,9 @@ import java.util.AbstractList;
 import java.util.List;
 import java.util.RandomAccess;
 
-/** Six-direction snapshots; each caller retains independent, fully mutable List semantics. */
+/**
+ * Six-direction snapshots; each caller retains independent, fully mutable List semantics.
+ */
 public final class ProcessorDirections {
     private static final List<List<EnumFacing>> DIRECTIONS = createDirections();
 
@@ -41,8 +43,15 @@ public final class ProcessorDirections {
             this.values = values;
         }
 
-        @Override public EnumFacing get(final int index) { return values.get(index); }
-        @Override public int size() { return values.size(); }
+        @Override
+        public EnumFacing get(final int index) {
+            return values.get(index);
+        }
+
+        @Override
+        public int size() {
+            return values.size();
+        }
 
         private void copy() {
             if (!copied) {
@@ -51,18 +60,21 @@ public final class ProcessorDirections {
             }
         }
 
-        @Override public EnumFacing set(final int index, final EnumFacing value) {
+        @Override
+        public EnumFacing set(final int index, final EnumFacing value) {
             copy();
             return values.set(index, value);
         }
 
-        @Override public void add(final int index, final EnumFacing value) {
+        @Override
+        public void add(final int index, final EnumFacing value) {
             copy();
             values.add(index, value);
             modCount++;
         }
 
-        @Override public EnumFacing remove(final int index) {
+        @Override
+        public EnumFacing remove(final int index) {
             copy();
             final EnumFacing previous = values.remove(index);
             modCount++;

@@ -17,7 +17,6 @@ import com.circulation.universa_cell.cells.UniversalCellInventory;
 import com.circulation.universa_cell.items.IUniversalStorageCellItem;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.prop.DriveStorageLevel;
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
-import github.kasuminova.novaeng.novaeng_core.Tags;
 import net.minecraft.client.resources.I18n;
 import net.minecraft.client.util.ITooltipFlag;
 import net.minecraft.item.Item;
@@ -32,9 +31,6 @@ import javax.annotation.Nullable;
 import java.util.List;
 
 public final class EStorageCell extends Item implements IUniversalStorageCellItem {
-    public static final EStorageCell LEVEL_A = new EStorageCell(DriveStorageLevel.A, 16, 4);
-    public static final EStorageCell LEVEL_B = new EStorageCell(DriveStorageLevel.B, 64, 16);
-    public static final EStorageCell LEVEL_C = new EStorageCell(DriveStorageLevel.C, 256, 64);
 
     private static final int TOTAL_TYPES = 325;
     private final DriveStorageLevel level;
@@ -42,15 +38,13 @@ public final class EStorageCell extends Item implements IUniversalStorageCellIte
     private final int bytesPerType;
     private final int byteMultiplier;
 
-    private EStorageCell(DriveStorageLevel level, int millionBytes, int byteMultiplier) {
+    public EStorageCell(DriveStorageLevel level, int millionBytes, int byteMultiplier) {
         this.level = level;
         int totalBytes = millionBytes * 1000 * 1024;
         double idleDrain = (double) totalBytes / 1024 / 1024;
         this.tier = new StorageTier(level.ordinal(), millionBytes + "m", totalBytes, idleDrain, () -> this);
         this.bytesPerType = byteMultiplier * 1024;
         this.byteMultiplier = byteMultiplier;
-        setRegistryName(Tags.MOD_ID, "estorage_cell_" + millionBytes + "m");
-        setTranslationKey(Tags.MOD_ID + ".estorage_cell_" + millionBytes + "m");
         setMaxStackSize(1);
         setCreativeTab(CreativeTabNovaEng.INSTANCE);
     }

@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.client.gui;
 
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import neofontrender.addons.api.ui.navigation.UiAction;
 import neofontrender.addons.api.ui.navigation.UiInteractionMode;
 import neofontrender.addons.api.ui.navigation.UiNavigationHints;
@@ -16,13 +17,12 @@ import net.minecraft.util.ResourceLocation;
 import org.junit.jupiter.api.Test;
 
 import java.util.Collection;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 
-import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
@@ -34,6 +34,15 @@ class UiTreeRefreshCacheTest {
 
     private static ImmutableUiTreeSnapshot tree(final UiNode node) {
         return new ImmutableUiTreeSnapshot(1, null, UiInteractionMode.HYBRID, List.of(ROOT), List.of(node), null, null);
+    }
+
+    private static String validationFailure(final Runnable action) {
+        try {
+            action.run();
+            return "valid";
+        } catch (final RuntimeException failure) {
+            return failure.getClass().getName() + ":" + failure.getMessage();
+        }
     }
 
     @Test
@@ -176,11 +185,26 @@ class UiTreeRefreshCacheTest {
             final UiNodeId focus = (mask & 256) != 0 ? missing : (mask & 64) != 0 ? ROOT : null;
             final UiNodeId scope = (mask & 128) != 0 ? missing : null;
             final UiTreeSnapshot snapshot = new UiTreeSnapshot() {
-                public long revision() { return 0; }
-                public GuiScreen screen() { return null; }
-                public UiInteractionMode interactionMode() { return UiInteractionMode.HYBRID; }
-                public List<UiNodeId> roots() { return roots; }
-                public Collection<UiNode> nodes() { return nodes; }
+                public long revision() {
+                    return 0;
+                }
+
+                public GuiScreen screen() {
+                    return null;
+                }
+
+                public UiInteractionMode interactionMode() {
+                    return UiInteractionMode.HYBRID;
+                }
+
+                public List<UiNodeId> roots() {
+                    return roots;
+                }
+
+                public Collection<UiNode> nodes() {
+                    return nodes;
+                }
+
                 public UiNode node(final UiNodeId id) {
                     for (int index = 0; index < nodes.size(); index++) {
                         final UiNode node = nodes.get(index);
@@ -188,17 +212,18 @@ class UiTreeRefreshCacheTest {
                     }
                     return null;
                 }
-                public UiNodeId focusedNodeId() { return focus; }
-                public UiNodeId activeScopeId() { return scope; }
+
+                public UiNodeId focusedNodeId() {
+                    return focus;
+                }
+
+                public UiNodeId activeScopeId() {
+                    return scope;
+                }
             };
             assertEquals(validationFailure(() -> UiTreeValidator.validate(snapshot)),
                 validationFailure(() -> UiValidationScratch.validate(snapshot)), "mask=" + mask);
         }
-    }
-
-    private static String validationFailure(final Runnable action) {
-        try { action.run(); return "valid"; }
-        catch (final RuntimeException failure) { return failure.getClass().getName() + ":" + failure.getMessage(); }
     }
 
     private static final class MutableNode implements UiNode {

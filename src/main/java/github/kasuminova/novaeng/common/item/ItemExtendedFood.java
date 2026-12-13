@@ -1,7 +1,6 @@
 package github.kasuminova.novaeng.common.item;
 
 import github.kasuminova.novaeng.common.core.CreativeTabNovaEng;
-import github.kasuminova.novaeng.novaeng_core.Tags;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.init.MobEffects;
@@ -9,7 +8,6 @@ import net.minecraft.item.ItemFood;
 import net.minecraft.item.ItemStack;
 import net.minecraft.potion.Potion;
 import net.minecraft.potion.PotionEffect;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.World;
 import org.jetbrains.annotations.NotNull;
 
@@ -26,18 +24,37 @@ public class ItemExtendedFood extends ItemFood {
     private final int useDuration;
     private final List<Effect> effects;
 
-    public ItemExtendedFood(final String name, final int hunger, final float saturation,
+    public ItemExtendedFood(final int hunger, final float saturation,
                             final int useDuration, final List<Effect> effects) {
         super(hunger, saturation, false);
         this.useDuration = useDuration;
         this.effects = effects;
         this.setCreativeTab(CreativeTabNovaEng.INSTANCE);
-        this.setRegistryName(new ResourceLocation(Tags.MOD_ID, name));
-        this.setTranslationKey(Tags.MOD_ID + '.' + name);
+
     }
 
     public static List<Effect> effects() {
         return new ObjectArrayList<>();
+    }
+
+    public static Effect speed(final int duration, final int amplifier) {
+        return new Effect(MobEffects.SPEED, duration, amplifier, 1.0F);
+    }
+
+    public static Effect strength(final int duration, final int amplifier) {
+        return new Effect(MobEffects.STRENGTH, duration, amplifier, 1.0F);
+    }
+
+    public static Effect regeneration(final int duration, final int amplifier) {
+        return new Effect(MobEffects.REGENERATION, duration, amplifier, 1.0F);
+    }
+
+    public static Effect resistance(final int duration, final int amplifier) {
+        return new Effect(MobEffects.RESISTANCE, duration, amplifier, 1.0F);
+    }
+
+    public static Effect absorption(final int duration, final int amplifier, final float chance) {
+        return new Effect(MobEffects.ABSORPTION, duration, amplifier, chance);
     }
 
     @Override
@@ -71,26 +88,6 @@ public class ItemExtendedFood extends ItemFood {
             this.amplifier = amplifier;
             this.chance = chance;
         }
-    }
-
-    public static Effect speed(final int duration, final int amplifier) {
-        return new Effect(MobEffects.SPEED, duration, amplifier, 1.0F);
-    }
-
-    public static Effect strength(final int duration, final int amplifier) {
-        return new Effect(MobEffects.STRENGTH, duration, amplifier, 1.0F);
-    }
-
-    public static Effect regeneration(final int duration, final int amplifier) {
-        return new Effect(MobEffects.REGENERATION, duration, amplifier, 1.0F);
-    }
-
-    public static Effect resistance(final int duration, final int amplifier) {
-        return new Effect(MobEffects.RESISTANCE, duration, amplifier, 1.0F);
-    }
-
-    public static Effect absorption(final int duration, final int amplifier, final float chance) {
-        return new Effect(MobEffects.ABSORPTION, duration, amplifier, chance);
     }
 
 }

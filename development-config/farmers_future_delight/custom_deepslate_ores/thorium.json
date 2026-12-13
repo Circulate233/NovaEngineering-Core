@@ -1,0 +1,17 @@
+{
+  "material": "thorium",
+  "ore": "block:nuclearcraft:ore@3",
+  "generation": [
+    {
+      "template": "common",
+      "count": 3,
+      "size": 3,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Thorium Ore",
+    "zh_cn": "深层钍矿石"
+  }
+}

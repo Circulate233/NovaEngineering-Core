@@ -1,0 +1,27 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "nuclearcraft:cocoa_solids",
+      "data": 0
+    },
+    {
+      "item": "nuclearcraft:cocoa_solids",
+      "data": 0
+    }
+  ],
+  "result": {
+    "item": "farmers_future_delight:brown_dye",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "farmers_future_delight:brown_dye"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "nuclearcraft:cocoa_solids"
+    }
+  ]
+}

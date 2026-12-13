@@ -45,13 +45,11 @@ public final class NovaBandwidth {
     private NovaBandwidth() {
     }
 
-    /** Install before login so a peer's first aggregated packet can always be decoded. */
+    /**
+     * Install before login so a peer's first aggregated packet can always be decoded.
+     */
     public static void install(NetworkManager manager) {
         var config = NovaEngCoreConfig.NETWORK;
-        // Apply the listener setting before classifying the channel. LocalChannel is
-        // deliberately excluded from all byte processing, but its bypass may still be
-        // reported when monitoring is enabled.
-        BandwidthStats.setEnabled(config.enableBandwidthMonitoring);
         Channel channel = manager.channel();
         if (channel == null) {
             return;
@@ -70,7 +68,6 @@ public final class NovaBandwidth {
             // integrated server is opened to LAN, its remote clients use TCP channels and
             // take the normal path below; the local player's channel remains packet-only.
             if (channel.attr(LOCAL_BYPASS_RECORDED).setIfAbsent(Boolean.TRUE) == null) {
-                BandwidthStats.localTransportBypassed();
                 LOG.info("Skipped byte-level bandwidth transport for LocalChannel {}; pipeline={} (local packets are not serialized)",
                     channel.remoteAddress(), channel.pipeline().names());
             }
@@ -112,7 +109,6 @@ public final class NovaBandwidth {
         channel.attr(START_RETRIES).set(null);
         channel.attr(START_RETRY_SCHEDULED).set(null);
         connection.indexChannels = config.indexCustomPayloadChannels;
-        BandwidthStats.connectionOpened();
         boolean inboundAdded = false;
         boolean outboundAdded = false;
         try {
@@ -129,15 +125,12 @@ public final class NovaBandwidth {
             }
             channel.attr(CONNECTION).set(null);
             connection.close();
-            BandwidthStats.connectionClosed();
             throw failure;
         }
         LOG.info("Installed bandwidth transport on {} (direction={}, decoder={}, encoder={}, pipeline={})",
             channel.remoteAddress(), manager.getDirection(), decoder, encoder, pipeline.names());
         channel.closeFuture().addListener(ignored -> {
             connection.close();
-            BandwidthStats.connectionClosed();
-            LOG.debug("Closed bandwidth connection {}: {}", channel.remoteAddress(), connection.statistics());
             channel.attr(CONNECTION).set(null);
         });
     }
@@ -238,7 +231,9 @@ public final class NovaBandwidth {
         return connection != null && connection.isOutgoingEnvelope(packet);
     }
 
-    /** Compression is installed later during login, outside our handlers and inside framing. */
+    /**
+     * Compression is installed later during login, outside our handlers and inside framing.
+     */
     public static String compressionAnchor(NetworkManager manager, String original) {
         if (manager.channel().attr(CONNECTION).get() == null) {
             return original;

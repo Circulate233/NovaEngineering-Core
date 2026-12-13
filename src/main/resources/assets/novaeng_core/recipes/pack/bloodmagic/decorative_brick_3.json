@@ -1,0 +1,25 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "bloodmagic:decorative_brick",
+      "data": 2
+    }
+  },
+  "result": {
+    "item": "bloodmagic:decorative_brick",
+    "data": 3,
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "bloodmagic:decorative_brick"
+    }
+  ]
+}

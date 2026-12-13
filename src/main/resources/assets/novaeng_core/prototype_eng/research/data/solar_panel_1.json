@@ -1,0 +1,9 @@
+{
+  "title": "Energy Upgrade - Advanced Solar Thermal Technology",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:solar_panel_1_controller"
+  }
+}

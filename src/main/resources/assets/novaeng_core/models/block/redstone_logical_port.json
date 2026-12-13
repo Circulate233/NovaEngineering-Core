@@ -1,7 +1,36 @@
 {
-  "parent": "modularmachinery:block/blockmodel_overlay_all",
+  "parent": "block/block",
   "textures": {
-    "bg_all": "modularmachinery:blocks/blockcasing_plain",
-    "ov_all": "minecraft:items/redstone_dust"
-  }
+    "particle": "prototype_eng:blocks/block_casing_plain_side",
+    "side": "prototype_eng:blocks/block_casing_plain_side",
+    "top": "prototype_eng:blocks/block_casing_top",
+    "bottom": "prototype_eng:blocks/block_casing_down",
+    "overlay": "minecraft:items/redstone_dust"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": { "texture": "#bottom", "cullface": "down" },
+        "up": { "texture": "#top", "cullface": "up" },
+        "north": { "texture": "#side", "cullface": "north" },
+        "south": { "texture": "#side", "cullface": "south" },
+        "east": { "texture": "#side", "cullface": "east" },
+        "west": { "texture": "#side", "cullface": "west" }
+      }
+    },
+    {
+      "from": [-0.01, -0.01, -0.01],
+      "to": [16.01, 16.01, 16.01],
+      "faces": {
+        "down": { "texture": "#overlay", "uv": [0, 0, 16, 16], "cullface": "down" },
+        "up": { "texture": "#overlay", "uv": [0, 0, 16, 16], "cullface": "up" },
+        "north": { "texture": "#overlay", "uv": [0, 0, 16, 16], "cullface": "north" },
+        "south": { "texture": "#overlay", "uv": [0, 0, 16, 16], "cullface": "south" },
+        "east": { "texture": "#overlay", "uv": [0, 0, 16, 16], "cullface": "east" },
+        "west": { "texture": "#overlay", "uv": [0, 0, 16, 16], "cullface": "west" }
+      }
+    }
+  ]
 }

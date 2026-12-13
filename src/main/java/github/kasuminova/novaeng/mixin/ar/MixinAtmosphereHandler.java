@@ -35,10 +35,6 @@ public abstract class MixinAtmosphereHandler {
     @Shadow
     private HashMap<IBlobHandler, AreaBlob> blobs;
 
-    @Shadow
-    @Nonnull
-    public abstract IAtmosphere getDefaultAtmosphereType();
-
     @Redirect(method = "onBlockChange(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)V",
         at = @At(value = "INVOKE",
             target = "Lzmaster587/advancedRocketry/atmosphere/AtmosphereHandler;getOxygenHandler(I)Lzmaster587/advancedRocketry/atmosphere/AtmosphereHandler;",
@@ -160,6 +156,10 @@ public abstract class MixinAtmosphereHandler {
         return nova$reuseEntityAtmospherePosition(pos.getX(), pos.getY(), pos.getZ());
     }
 
+    @Shadow
+    @Nonnull
+    public abstract IAtmosphere getDefaultAtmosphereType();
+
     /**
      * @author circulation
      * @reason Avoid coordinate wrappers and iterators when a dimension has no local atmosphere blobs.
@@ -187,21 +187,6 @@ public abstract class MixinAtmosphereHandler {
         return this.getDefaultAtmosphereType();
     }
 
-    private static final class NovaBlockChangeLookup {
-        private AtmosphereHandler handler;
-        private World world;
-        private int atmosphereX;
-        private int atmosphereY;
-        private int atmosphereZ;
-        private int blockStateX;
-        private int blockStateY;
-        private int blockStateZ;
-        private IAtmosphere atmosphere;
-        private IBlockState blockState;
-        private boolean atmosphereValid;
-        private boolean blockStateValid;
-    }
-
     /**
      * @author circulation
      * @reason Keep the mutable, ordered result without allocating a linked-list node for every nearby blob.
@@ -218,5 +203,20 @@ public abstract class MixinAtmosphereHandler {
             }
         }
         return nearby;
+    }
+
+    private static final class NovaBlockChangeLookup {
+        private AtmosphereHandler handler;
+        private World world;
+        private int atmosphereX;
+        private int atmosphereY;
+        private int atmosphereZ;
+        private int blockStateX;
+        private int blockStateY;
+        private int blockStateZ;
+        private IAtmosphere atmosphere;
+        private IBlockState blockState;
+        private boolean atmosphereValid;
+        private boolean blockStateValid;
     }
 }

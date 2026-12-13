@@ -2,8 +2,8 @@ package github.kasuminova.novaeng.mixin.minecraft;
 
 import github.kasuminova.novaeng.NovaEngCoreConfig;
 import github.kasuminova.novaeng.common.network.bandwidth.DelayedChunkCache;
-import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectMap;
+import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.server.management.PlayerChunkMap;
 import net.minecraft.server.management.PlayerChunkMapEntry;
@@ -24,18 +24,16 @@ import java.util.concurrent.TimeUnit;
 
 @Mixin(PlayerChunkMap.class)
 public abstract class MixinPlayerChunkMapCache {
+    @Unique
+    private final Reference2ObjectMap<EntityPlayerMP, DelayedChunkCache> novaeng$chunkCaches = new Reference2ObjectOpenHashMap<>();
     @Final
     @Shadow
     private List<EntityPlayerMP> players;
-
     @Shadow
     private int playerViewRadius;
 
     @Shadow
     public abstract PlayerChunkMapEntry getEntry(int x, int z);
-
-    @Unique
-    private final Reference2ObjectMap<EntityPlayerMP, DelayedChunkCache> novaeng$chunkCaches = new Reference2ObjectOpenHashMap<>();
 
     @Redirect(method = "updateMovingPlayer", at = @At(value = "INVOKE",
         target = "Lnet/minecraft/server/management/PlayerChunkMapEntry;addPlayer(Lnet/minecraft/entity/player/EntityPlayerMP;)V"))

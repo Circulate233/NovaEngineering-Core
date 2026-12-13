@@ -1,0 +1,43 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "ic2:crafting",
+      "data": 4
+    },
+    "B": {
+      "item": "ic2:plate",
+      "data": 4
+    },
+    "C": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    },
+    "D": {
+      "item": "prototype_eng:block_casing"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:ecalculator_casing",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:crafting"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:plate"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "prototype_eng:block_casing"
+    }
+  ]
+}

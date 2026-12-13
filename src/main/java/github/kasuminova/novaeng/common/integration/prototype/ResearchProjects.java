@@ -169,9 +169,9 @@ public final class ResearchProjects {
 
     private static ResearchDefinition research(String name, int tier, long durationTicks, double compute, String... prerequisites) {
         var stage = ResearchLevelStage.builder(1, 1)
-            .researchTier(tier)
-            .durationTicks(durationTicks)
-            .resourceFormula(ResearchResourceFormula.builder().constant(COMPUTE, compute).build());
+                                      .researchTier(tier)
+                                      .durationTicks(durationTicks)
+                                      .resourceFormula(ResearchResourceFormula.builder().constant(COMPUTE, compute).build());
         for (var prerequisite : prerequisites) stage.prerequisite(id(prerequisite), 1);
         return ResearchDefinition.builder(id(name)).maxLevel(1).stage(stage.build()).build();
     }
@@ -180,7 +180,8 @@ public final class ResearchProjects {
         double maximum = 0;
         for (var project : PROJECTS) {
             var stage = project.stageForLevel(1);
-            if (stage.researchTier() <= tier) maximum = Math.max(maximum, stage.resourceLimitsForLevel(1).getDouble(COMPUTE));
+            if (stage.researchTier() <= tier)
+                maximum = Math.max(maximum, stage.resourceLimitsForLevel(1).getDouble(COMPUTE));
         }
         return Reference2DoubleMaps.singleton(COMPUTE, maximum);
     }

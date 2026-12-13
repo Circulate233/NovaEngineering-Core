@@ -15,12 +15,42 @@ import java.util.Set;
 import java.util.jar.JarEntry;
 import java.util.jar.JarOutputStream;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class KirinoScanTest {
     private static final String COMPONENT = "com.cleanroommc.kirino.ecs.component.scan.CleanComponentSignature";
     private static final String STRUCT = "com.cleanroommc.kirino.ecs.component.scan.CleanStructSignature";
-    @TempDir Path directory;
+    @TempDir
+    Path directory;
+
+    private static CountingGraph graph(final Path path) {
+        final CountingGraph graph = new CountingGraph();
+        graph.overrideClasspath(path.toString()).enableClassInfo().ignoreClassVisibility()
+             .enableAnnotationInfo().enableFieldInfo().ignoreFieldVisibility().acceptPackages("test.scan");
+        return graph;
+    }
+
+    private static void write(final Path file, final boolean extra) throws Exception {
+        try (final JarOutputStream jar = new JarOutputStream(Files.newOutputStream(file))) {
+            entry(jar, "test/scan/Component", COMPONENT);
+            entry(jar, "test/scan/Struct", STRUCT);
+            if (extra) entry(jar, "test/scan/Added", STRUCT);
+        }
+    }
+
+    private static void entry(final JarOutputStream jar, final String name, final String annotation) throws Exception {
+        jar.putNextEntry(new JarEntry(name + ".class"));
+        jar.write(sample(name, annotation));
+        jar.closeEntry();
+    }
+
+    private static byte[] sample(final String name, final String annotation) {
+        final ClassWriter writer = new ClassWriter(0);
+        writer.visit(Opcodes.V1_8, Opcodes.ACC_PUBLIC, name, null, "java/lang/Object", null);
+        writer.visitAnnotation("L" + annotation.replace('.', '/') + ";", true).visitEnd();
+        writer.visitEnd();
+        return writer.toByteArray();
+    }
 
     @Test
     void pairedScanUsesOneFullScanAndStillDetectsArchiveChanges() throws Exception {
@@ -73,7 +103,11 @@ class KirinoScanTest {
         write(jar, false);
         final CountingGraph during = graph(jar);
         during.afterScan = () -> {
-            try { write(jar, true); } catch (Exception error) { throw new AssertionError(error); }
+            try {
+                write(jar, true);
+            } catch (Exception error) {
+                throw new AssertionError(error);
+            }
         };
         KirinoScanCache.scanConfigured(List.of("test.scan"), COMPONENT, during);
         final CountingGraph after = graph(jar);
@@ -93,47 +127,22 @@ class KirinoScanTest {
         assertEquals(1, denied.classpathScans);
     }
 
-    private static CountingGraph graph(final Path path) {
-        final CountingGraph graph = new CountingGraph();
-        graph.overrideClasspath(path.toString()).enableClassInfo().ignoreClassVisibility()
-            .enableAnnotationInfo().enableFieldInfo().ignoreFieldVisibility().acceptPackages("test.scan");
-        return graph;
-    }
-
-    private static void write(final Path file, final boolean extra) throws Exception {
-        try (final JarOutputStream jar = new JarOutputStream(Files.newOutputStream(file))) {
-            entry(jar, "test/scan/Component", COMPONENT);
-            entry(jar, "test/scan/Struct", STRUCT);
-            if (extra) entry(jar, "test/scan/Added", STRUCT);
-        }
-    }
-
-    private static void entry(final JarOutputStream jar, final String name, final String annotation) throws Exception {
-        jar.putNextEntry(new JarEntry(name + ".class"));
-        jar.write(sample(name, annotation));
-        jar.closeEntry();
-    }
-
-    private static byte[] sample(final String name, final String annotation) {
-        final ClassWriter writer = new ClassWriter(0);
-        writer.visit(Opcodes.V1_8, Opcodes.ACC_PUBLIC, name, null, "java/lang/Object", null);
-        writer.visitAnnotation("L" + annotation.replace('.', '/') + ";", true).visitEnd();
-        writer.visitEnd();
-        return writer.toByteArray();
-    }
-
     private static final class CountingGraph extends ClassGraph {
         int scans;
         int classpathScans;
         Runnable afterScan;
         boolean denyValidation;
-        @Override public ScanResult scan() {
+
+        @Override
+        public ScanResult scan() {
             scans++;
             final ScanResult result = super.scan(2);
             if (afterScan != null) afterScan.run();
             return result;
         }
-        @Override public List<File> getClasspathFiles() {
+
+        @Override
+        public List<File> getClasspathFiles() {
             classpathScans++;
             if (denyValidation) throw new SecurityException("test validation denied");
             return super.getClasspathFiles();

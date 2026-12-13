@@ -1,0 +1,9 @@
+{
+  "title": "Bootes Ritual Construction",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:medal_radiant_bootes"
+  }
+}

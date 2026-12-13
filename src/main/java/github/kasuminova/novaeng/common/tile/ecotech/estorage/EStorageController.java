@@ -1,13 +1,12 @@
 package github.kasuminova.novaeng.common.tile.ecotech.estorage;
 
-import ae2.api.orientation.BlockOrientation;
-import com.circulation.prototype_eng.api.machine.MachineType;
-import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
-
 import ae2.api.config.Actionable;
 import ae2.api.networking.events.GridPowerStorageChanged;
+import ae2.api.orientation.BlockOrientation;
 import ae2.api.storage.IStorageProvider;
+import com.circulation.prototype_eng.api.machine.MachineType;
 import github.kasuminova.novaeng.common.block.ecotech.estorage.BlockEStorageController;
+import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
 import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.bus.EStorageBus;
 import net.minecraft.block.Block;
@@ -35,8 +34,9 @@ public class EStorageController extends EPartController<EStoragePart> {
     }
 
     protected boolean onSyncTick() {
-        if (world.getTotalWorldTime() % 5 == 0) {
-            getCellDrives().forEach(EStorageCellDrive::updateWriteState);
+        long now = world.getTotalWorldTime();
+        if (now % 5 == 0) {
+            for (var drive : getCellDrives()) drive.updateWriteState(now);
             for (var cell : parts.getParts(EStorageEnergyCell.class)) {
                 if (cell.shouldRecalculateCap()) cell.recalculateCapacity();
             }

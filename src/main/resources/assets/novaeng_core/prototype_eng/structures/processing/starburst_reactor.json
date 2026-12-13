@@ -1,0 +1,7927 @@
+{
+  "id": "novaeng_core:starburst_reactor/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -10,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -10,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 15,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -15,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -10,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -6,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -6,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -6,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -6,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -6,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -6,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": -2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "chisel:futura",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -8,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -9,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": -2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -11,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 5
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "chisel:futura",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -12,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 5
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 5
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -17,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -15,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 5
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -14,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -14,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -14,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 15,
+        "y": -17,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -15,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -15,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -15,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -16,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -15,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -16,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -15,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 15,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -10,
+        "z": -13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -17,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -14,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -17,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -15,
+        "y": -17,
+        "z": 0
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -12,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -12,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -15
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": -11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -10,
+        "z": -11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -11,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -10,
+        "z": -11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": -11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -15,
+        "z": -13
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": -13
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": 14
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -15,
+        "z": -13
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": 14
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -9,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": -13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 14
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -8,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -8,
+        "z": 1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -6,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -10,
+        "z": -9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -6,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -15,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 14
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 15,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 14
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -3,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 14
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "novaeng_core:crystalloid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": -7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": -7
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -5
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": -5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -5
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -5
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": -1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": -5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -3,
+        "z": -1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^novaeng_core:ark_auxiliary_warehouse_controller$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -5
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -3,
+        "z": -1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^novaeng_core:ark_auxiliary_warehouse_controller$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 15,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -10,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -15,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -7
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -10,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -6,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -6,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -8,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -8,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -10,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -10,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -9,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -11,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -12,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -12,
+        "z": -1
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 6
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": -3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -14,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -17,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -15,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": -1
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -15,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -14
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -16,
+        "z": -1
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 15,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -14
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -15,
+        "y": -17,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -14
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 15
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 15
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -10,
+        "z": -12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -10,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": -14
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": -14
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": -14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": -14
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": 2
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -14
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -14
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 4
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -10,
+        "z": -10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -10,
+        "z": -10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": -12
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": 13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -14,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -16,
+        "z": -12
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -16,
+        "z": -12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -15,
+        "z": 13
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -15,
+        "z": 13
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -16,
+        "z": -12
+      },
+      "blockId": "ae2:quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -15,
+        "z": 13
+      },
+      "blockId": "ae2:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -8,
+        "z": -8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -17,
+        "z": -12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": -12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -12
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": -12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -17,
+        "z": -12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": -10,
+        "z": -8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -17,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": -8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 11
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -17,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": -8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": -10,
+        "z": -8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -4
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -11,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": 13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -11,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -12,
+        "z": -8
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": -4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "tconevo:metal_block",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": -10
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -10,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": -6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -9,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -9,
+        "z": 13
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -9,
+        "z": 13
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -17,
+        "z": 9
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -10,
+        "z": -6
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:novaeng_core:arkforcefieldcontrolblock)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": -10,
+        "z": -6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -11,
+        "z": -6
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": -2
+      },
+      "blockId": "novaeng_core:arkmachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 14,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 13,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 12,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": -2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    }
+  ]
+}

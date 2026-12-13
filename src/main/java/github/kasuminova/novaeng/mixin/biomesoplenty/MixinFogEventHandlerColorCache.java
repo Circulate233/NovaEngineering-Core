@@ -24,14 +24,6 @@ public abstract class MixinFogEventHandlerColorCache {
     @Shadow
     private static boolean fogInit;
 
-    @Inject(method = "onRenderFog", at = @At("HEAD"), require = 1)
-    private void nova$invalidateOnWorldChange(final EntityViewRenderEvent.RenderFogEvent event, final CallbackInfo ci) {
-        final World world = event.getEntity().world;
-        if (ClientWorldMemos.FOG.select(world)) {
-            fogInit = false;
-        }
-    }
-
     @Redirect(
         method = "onRenderFog",
         at = @At(value = "FIELD", target = "Lbiomesoplenty/common/handler/FogEventHandler;fogX:D", opcode = Opcodes.PUTSTATIC),
@@ -48,5 +40,13 @@ public abstract class MixinFogEventHandlerColorCache {
     )
     private static void nova$cacheBlockZ(final double value) {
         fogZ = Math.floor(value);
+    }
+
+    @Inject(method = "onRenderFog", at = @At("HEAD"), require = 1)
+    private void nova$invalidateOnWorldChange(final EntityViewRenderEvent.RenderFogEvent event, final CallbackInfo ci) {
+        final World world = event.getEntity().world;
+        if (ClientWorldMemos.FOG.select(world)) {
+            fogInit = false;
+        }
     }
 }

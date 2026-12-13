@@ -14,16 +14,16 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public class MixinEntityRenderer {
 
     @Redirect(method = "updateLightmap(F)V",
-        at = @At(value = "FIELD", target = "Lnet/minecraft/client/settings/GameSettings;gammaSetting:F", opcode = Opcodes.GETFIELD))
-    private float nova$fullbrightGamma(final GameSettings settings) {
-        return ClientLightingGuard.isActive() ? LightingConstants.MAX_GAMMA : settings.gammaSetting;
-    }
-
-    @Redirect(method = "updateLightmap(F)V",
         at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/texture/DynamicTexture;updateDynamicTexture()V"))
     private static void nova$skipLightmapUpload(final DynamicTexture texture) {
         if (ClientLightingGuard.shouldUploadLightmap()) {
             texture.updateDynamicTexture();
         }
+    }
+
+    @Redirect(method = "updateLightmap(F)V",
+        at = @At(value = "FIELD", target = "Lnet/minecraft/client/settings/GameSettings;gammaSetting:F", opcode = Opcodes.GETFIELD))
+    private float nova$fullbrightGamma(final GameSettings settings) {
+        return ClientLightingGuard.isActive() ? LightingConstants.MAX_GAMMA : settings.gammaSetting;
     }
 }

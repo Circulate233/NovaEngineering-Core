@@ -1,0 +1,38 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "DBA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "alloyBasic"
+    },
+    "B": {
+      "item": "ae2:certus_quartz_crystal"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "circuitBasic"
+    },
+    "D": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "ae2:cell_component_1k"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:cell_component_1k"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:certus_quartz_crystal"
+    }
+  ]
+}

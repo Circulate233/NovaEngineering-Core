@@ -12,7 +12,10 @@ public abstract class MixinBuildOutputBudgetRelease {
     @Redirect(method = "delete", at = @At(value = "INVOKE",
         target = "Ldhj/embeddedt/embeddium/impl/render/chunk/data/BuiltSectionMeshParts;free()V"), require = 1)
     private void nova$disposeBudget(final BuiltSectionMeshParts mesh) {
-        try { mesh.free(); }
-        finally { ((BudgetOutputAccess) this).nova$releaseOutputBudget(); }
+        try {
+            mesh.free();
+        } finally {
+            ((BudgetOutputAccess) this).nova$releaseOutputBudget();
+        }
     }
 }

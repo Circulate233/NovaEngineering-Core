@@ -14,7 +14,9 @@ import org.spongepowered.asm.mixin.injection.At;
 import java.io.IOException;
 import java.io.InputStream;
 
-/** The second getInputStream opens the winning data file; the first opens its optional .mcmeta. */
+/**
+ * The second getInputStream opens the winning data file; the first opens its optional .mcmeta.
+ */
 @Mixin(FallbackResourceManager.class)
 public abstract class MixinFallbackResourceManager {
     @WrapOperation(method = "getResource", at = @At(value = "INVOKE",

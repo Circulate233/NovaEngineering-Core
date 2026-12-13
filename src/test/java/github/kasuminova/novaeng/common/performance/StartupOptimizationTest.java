@@ -7,8 +7,8 @@ import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-import javax.xml.stream.XMLInputFactory;
 import javax.xml.stream.XMLEventReader;
+import javax.xml.stream.XMLInputFactory;
 import javax.xml.stream.events.StartElement;
 import java.io.StringReader;
 import java.lang.reflect.Proxy;
@@ -25,9 +25,56 @@ import java.util.Set;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.regex.Pattern;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class StartupOptimizationTest {
+    private static List<String> readXml(final String xml, final boolean optimized) throws Exception {
+        final List<String> events = new ObjectArrayList<>();
+        final XMLEventReader reader = XMLInputFactory.newFactory().createXMLEventReader(new StringReader(xml));
+        final StaxFactory factory = new StaxFactory(reader, null);
+        try {
+            final StartElement root = reader.nextTag().asStartElement();
+            readElement(factory, reader, root, optimized, events);
+        } catch (Exception failure) {
+            events.add(failure.getClass().getName() + ":" + failure.getMessage());
+        } finally {
+            reader.close();
+        }
+        return events;
+    }
+
+    private static void readElement(final StaxFactory factory, final XMLEventReader reader,
+                                    final StartElement start, final boolean optimized,
+                                    final List<String> events) throws Exception {
+        final IRecipeConfigElement target = (IRecipeConfigElement) Proxy.newProxyInstance(
+            IRecipeConfigElement.class.getClassLoader(), new Class<?>[]{IRecipeConfigElement.class}, (proxy, method, args) -> {
+                switch (method.getName()) {
+                    case "setSource" -> events.add("source:" + args[0]);
+                    case "setAttribute" -> {
+                        events.add("attribute:" + args[1] + "=" + args[2]);
+                        return !"bad".equals(args[1]);
+                    }
+                    case "setElement" -> {
+                        events.add("element:" + args[1]);
+                        if ("bad".equals(args[1])) return false;
+                        readElement(factory, reader, (StartElement) args[2], optimized, events);
+                        return true;
+                    }
+                    case "readResolve" -> events.add("resolved:" + start.getName());
+                    default -> throw new AssertionError(method);
+                }
+                return null;
+            });
+        if (optimized) {
+            RecipeXmlReader.read(factory, reader, null, target, start);
+        } else {
+            factory.read(target, start);
+        }
+    }
+
     @Test
     void formattingMatchesMinecraftPatternAcrossAllCharacters() {
         final Pattern baseline = Pattern.compile("(?i)\u00a7[0-9A-FK-OR]");
@@ -84,55 +131,11 @@ class StartupOptimizationTest {
         }
     }
 
-    private static List<String> readXml(final String xml, final boolean optimized) throws Exception {
-        final List<String> events = new ObjectArrayList<>();
-        final XMLEventReader reader = XMLInputFactory.newFactory().createXMLEventReader(new StringReader(xml));
-        final StaxFactory factory = new StaxFactory(reader, null);
-        try {
-            final StartElement root = reader.nextTag().asStartElement();
-            readElement(factory, reader, root, optimized, events);
-        } catch (Exception failure) {
-            events.add(failure.getClass().getName() + ":" + failure.getMessage());
-        } finally {
-            reader.close();
-        }
-        return events;
-    }
-
-    private static void readElement(final StaxFactory factory, final XMLEventReader reader,
-                                     final StartElement start, final boolean optimized,
-                                     final List<String> events) throws Exception {
-        final IRecipeConfigElement target = (IRecipeConfigElement) Proxy.newProxyInstance(
-            IRecipeConfigElement.class.getClassLoader(), new Class<?>[]{IRecipeConfigElement.class}, (proxy, method, args) -> {
-                switch (method.getName()) {
-                    case "setSource" -> events.add("source:" + args[0]);
-                    case "setAttribute" -> {
-                        events.add("attribute:" + args[1] + "=" + args[2]);
-                        return !"bad".equals(args[1]);
-                    }
-                    case "setElement" -> {
-                        events.add("element:" + args[1]);
-                        if ("bad".equals(args[1])) return false;
-                        readElement(factory, reader, (StartElement) args[2], optimized, events);
-                        return true;
-                    }
-                    case "readResolve" -> events.add("resolved:" + start.getName());
-                    default -> throw new AssertionError(method);
-                }
-                return null;
-            });
-        if (optimized) {
-            RecipeXmlReader.read(factory, reader, null, target, start);
-        } else {
-            factory.read(target, start);
-        }
-    }
-
     @Test
     void jarRootUriListsRealResourcesAndKeepsExistingFileSystemOpen(@TempDir final Path rootDirectory) throws Exception {
         final Path archive = rootDirectory.resolve("pack with spaces.jar");
         final var normalizer = Class.forName("github.kasuminova.novaeng.mixin.vintagefix.MixinDefaultPackJarUri")
-            .getDeclaredMethod("nova$completeJarRoot", String.class);
+                                    .getDeclaredMethod("nova$completeJarRoot", String.class);
         normalizer.setAccessible(true);
         final String input = "jar:" + archive.toUri();
         final URI root = URI.create((String) normalizer.invoke(null, input));
@@ -159,7 +162,10 @@ class StartupOptimizationTest {
         assertEquals(Set.of(root.relativize(a).toString(), root.relativize(b).toString()), paths);
         final AtomicBoolean current = new AtomicBoolean(true);
         paths.clear();
-        DirectoryTreeScan.scan(root.toFile(), current::get, path -> { paths.add(path); current.set(false); });
+        DirectoryTreeScan.scan(root.toFile(), current::get, path -> {
+            paths.add(path);
+            current.set(false);
+        });
         assertEquals(1, paths.size());
         paths.clear();
         DirectoryTreeScan.scan(root.toFile(), () -> false, paths::add);

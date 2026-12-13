@@ -35,7 +35,7 @@ public final class SlotCapacityFrontierImpl implements SlotCapacityFrontier {
     /**
      * Creates the frontier for one unoccupied, unsplit slot.
      *
-     * @param width slot width
+     * @param width  slot width
      * @param height slot height
      * @return a frontier containing the slot when both dimensions are positive, otherwise empty
      */
@@ -68,7 +68,7 @@ public final class SlotCapacityFrontierImpl implements SlotCapacityFrontier {
             }
         }
         rectangles.sort(Comparator.comparingInt(Rectangle::width).reversed()
-            .thenComparing(Comparator.comparingInt(Rectangle::height).reversed()));
+                                  .thenComparing(Comparator.comparingInt(Rectangle::height).reversed()));
 
         final int[] mergedWidths = new int[rectangles.size()];
         final int[] mergedHeights = new int[rectangles.size()];

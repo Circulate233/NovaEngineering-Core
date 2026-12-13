@@ -11,7 +11,9 @@ import org.objectweb.asm.tree.MethodNode;
 import org.objectweb.asm.tree.TryCatchBlockNode;
 import org.objectweb.asm.tree.VarInsnNode;
 
-/** Guards the actual pixel consumer, leaving atlas dispatch and visibility gates to their owners. */
+/**
+ * Guards the actual pixel consumer, leaving atlas dispatch and visibility gates to their owners.
+ */
 public final class SpriteAnimationReadTransform {
     private static final String SPRITE = "net/minecraft/client/renderer/texture/TextureAtlasSprite";
     private static final String READS = "github/kasuminova/novaeng/client/memory/SpriteFrameReads";
@@ -24,9 +26,11 @@ public final class SpriteAnimationReadTransform {
         for (int i = 0; i < type.methods.size(); i++) {
             final MethodNode method = type.methods.get(i);
             if ((!method.name.equals("updateAnimation") && !method.name.equals("func_94219_l"))
-                || !method.desc.equals("()V") || (method.access & (Opcodes.ACC_STATIC | Opcodes.ACC_ABSTRACT | Opcodes.ACC_NATIVE)) != 0) continue;
+                || !method.desc.equals("()V") || (method.access & (Opcodes.ACC_STATIC | Opcodes.ACC_ABSTRACT | Opcodes.ACC_NATIVE)) != 0)
+                continue;
             for (final var instruction : method.instructions) {
-                if (instruction instanceof MethodInsnNode call && call.owner.equals(READS) && call.name.equals("animationReadLock")) return true;
+                if (instruction instanceof MethodInsnNode call && call.owner.equals(READS) && call.name.equals("animationReadLock"))
+                    return true;
             }
             guard(method);
             return true;
@@ -51,7 +55,7 @@ public final class SpriteAnimationReadTransform {
 
         // Share an exit outside the protected body, including returns added by cancellable injectors.
         final LabelNode exit = new LabelNode();
-        for (var instruction = method.instructions.getFirst(); instruction != null;) {
+        for (var instruction = method.instructions.getFirst(); instruction != null; ) {
             final var next = instruction.getNext();
             if (instruction.getOpcode() == Opcodes.RETURN) {
                 method.instructions.set(instruction, new JumpInsnNode(Opcodes.GOTO, exit));

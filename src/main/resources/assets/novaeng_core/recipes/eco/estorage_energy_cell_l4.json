@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "ACA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:dense_energy_cell"
+    },
+    "B": {
+      "item": "novaeng_core:estorage_casing"
+    },
+    "C": {
+      "item": "ae2:calculation_processor"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:estorage_energy_cell_l4"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:calculation_processor"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:dense_energy_cell"
+    }
+  ]
+}

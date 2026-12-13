@@ -1,0 +1,10 @@
+{
+  "title": "Energy from the Stars",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "astralsorcery:itemcraftingcomponent",
+    "meta": 2
+  }
+}

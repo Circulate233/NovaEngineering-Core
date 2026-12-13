@@ -11,7 +11,9 @@ import net.minecraft.world.World;
 
 import java.util.function.Function;
 
-/** Samples ECO-owned CPUs without changing AE's scheduling or dispatch rules. */
+/**
+ * Samples ECO-owned CPUs without changing AE's scheduling or dispatch rules.
+ */
 public final class ECPUCraftingLogic extends CraftingCpuLogic {
     private final Samples samples = new Samples(100);
     private long dispatchedPatterns;

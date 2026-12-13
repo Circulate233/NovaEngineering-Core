@@ -47,14 +47,6 @@ public final class CompactItemModel implements IBakedModel, CompactModel {
         this(new Storage(contours.clone(), sprites.clone(), particle, transforms, overrides, format), false);
     }
 
-    /** The private ItemLayerModel bake transfers its completed local arrays and never uses them again. */
-    public static CompactItemModel fromOwnedLayers(final ItemContour[] contours, final TextureAtlasSprite[] sprites,
-                                                   final TextureAtlasSprite particle,
-                                                   final ImmutableMap<TransformType, TRSRTransformation> transforms,
-                                                   final ItemOverrideList overrides, final VertexFormat format) {
-        return new CompactItemModel(new Storage(contours, sprites, particle, transforms, overrides, format), false);
-    }
-
     private CompactItemModel(final Storage storage, final boolean gui) {
         this.storage = storage;
         this.gui = gui;
@@ -64,6 +56,16 @@ public final class CompactItemModel implements IBakedModel, CompactModel {
             final TRSRTransformation transform = storage.transforms.get(TransformType.GUI);
             guiModel = transform == null || transform.isIdentity() ? new CompactItemModel(storage, true) : null;
         }
+    }
+
+    /**
+     * The private ItemLayerModel bake transfers its completed local arrays and never uses them again.
+     */
+    public static CompactItemModel fromOwnedLayers(final ItemContour[] contours, final TextureAtlasSprite[] sprites,
+                                                   final TextureAtlasSprite particle,
+                                                   final ImmutableMap<TransformType, TRSRTransformation> transforms,
+                                                   final ItemOverrideList overrides, final VertexFormat format) {
+        return new CompactItemModel(new Storage(contours, sprites, particle, transforms, overrides, format), false);
     }
 
     @Override

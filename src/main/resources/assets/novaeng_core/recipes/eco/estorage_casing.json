@@ -1,0 +1,35 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "plateDenseSteel"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "platePalis"
+    },
+    "C": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    },
+    "D": {
+      "item": "prototype_eng:block_casing"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:estorage_casing",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "prototype_eng:block_casing"
+    }
+  ]
+}

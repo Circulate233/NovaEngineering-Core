@@ -14,13 +14,14 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(value = TileEntityPhantomface.class, remap = false)
 public abstract class MixinTileEntityPhantomface extends TileEntityInventoryBase {
 
-    @Shadow public BlockPos boundPosition;
+    @Shadow
+    public BlockPos boundPosition;
 
     public MixinTileEntityPhantomface(int slots, String name) {
         super(slots, name);
     }
 
-    @Inject(method = "updateEntity",at = @At(value = "INVOKE", target = "Lde/ellpeck/actuallyadditions/mod/tile/TileEntityPhantomface;upgradeRange(ILnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)I",shift = At.Shift.BEFORE,remap = false), cancellable = true)
+    @Inject(method = "updateEntity", at = @At(value = "INVOKE", target = "Lde/ellpeck/actuallyadditions/mod/tile/TileEntityPhantomface;upgradeRange(ILnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)I", shift = At.Shift.BEFORE, remap = false), cancellable = true)
     public void updateEntity(CallbackInfo ci) {
         if (boundPosition != null) {
             if (!world.isBlockLoaded(boundPosition)) {

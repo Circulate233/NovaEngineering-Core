@@ -3,7 +3,9 @@ package github.kasuminova.novaeng.common.performance;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 
-/** Owner-thread reusable frames; nested callbacks cannot read another operation's preparation. */
+/**
+ * Owner-thread reusable frames; nested callbacks cannot read another operation's preparation.
+ */
 public final class OperationCache<K, V> {
     private final ObjectArrayList<Reference2ObjectOpenHashMap<K, V>> frames = new ObjectArrayList<>();
     private int depth;
@@ -22,7 +24,9 @@ public final class OperationCache<K, V> {
         frames.get(--depth).clear();
     }
 
-    public boolean active() { return depth != 0; }
+    public boolean active() {
+        return depth != 0;
+    }
 
     public V get(final K key) {
         return depth == 0 ? null : frames.get(depth - 1).get(key);

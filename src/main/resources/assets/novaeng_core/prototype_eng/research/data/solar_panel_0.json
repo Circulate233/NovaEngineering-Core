@@ -1,0 +1,9 @@
+{
+  "title": "Energy Upgrade - Solar Thermal Utilization",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:solar_panel_0_controller"
+  }
+}

@@ -8,7 +8,9 @@ import java.util.Comparator;
 import java.util.Iterator;
 import java.util.NoSuchElementException;
 
-/** Immutable compact key for sorted conjunction and disjunction inputs. */
+/**
+ * Immutable compact key for sorted conjunction and disjunction inputs.
+ */
 final class PredicateKey implements Iterable<Predicate<IBlockState>> {
     private static final Comparator<Object> HASH_ORDER = Comparator.comparingInt(Object::hashCode);
     private static final ThreadLocal<PredicateKey> LOOKUP = ThreadLocal.withInitial(PredicateKey::new);

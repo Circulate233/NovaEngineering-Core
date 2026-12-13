@@ -2,7 +2,9 @@ package github.kasuminova.novaeng.common.performance;
 
 import net.minecraft.util.math.AxisAlignedBB;
 
-/** Immutable local-space boxes only. Never stores translated query results. */
+/**
+ * Immutable local-space boxes only. Never stores translated query results.
+ */
 public final class ConduitCollisionBounds {
     private static final AxisAlignedBB FULL_CUBE = new AxisAlignedBB(0, 0, 0, 1, 1, 1);
 
@@ -14,7 +16,7 @@ public final class ConduitCollisionBounds {
     }
 
     public static boolean matches(final AxisAlignedBB shape, final double minX, final double minY,
-                                   final double minZ, final double maxX, final double maxY, final double maxZ) {
+                                  final double minZ, final double maxX, final double maxY, final double maxZ) {
         return Double.doubleToRawLongBits(shape.minX) == Double.doubleToRawLongBits(minX)
             && Double.doubleToRawLongBits(shape.minY) == Double.doubleToRawLongBits(minY)
             && Double.doubleToRawLongBits(shape.minZ) == Double.doubleToRawLongBits(minZ)

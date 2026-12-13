@@ -1,29 +1,28 @@
 package github.kasuminova.novaeng.common.tile.ecotech.efabricator;
 
-import ae2.api.orientation.BlockOrientation;
-import com.circulation.prototype_eng.api.machine.MachineType;
-import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
-
 import ae2.api.config.Actionable;
 import ae2.api.config.PowerMultiplier;
+import ae2.api.orientation.BlockOrientation;
 import ae2.api.stacks.GenericStack;
 import ae2.api.stacks.KeyCounter;
 import ae2.api.storage.StorageHelper;
+import com.circulation.prototype_eng.api.machine.MachineType;
+import com.circulation.prototype_eng.api.machine.component.MachineHatches;
+import com.circulation.prototype_eng.api.scheduler.Sync;
+import com.circulation.prototype_eng.api.storage.ResourceStorage;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.BlockEFabricatorController;
 import github.kasuminova.novaeng.common.block.ecotech.efabricator.prop.Levels;
+import github.kasuminova.novaeng.common.integration.prototype.ECOCooling;
 import github.kasuminova.novaeng.common.network.PktEFabricatorGUIData;
+import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
 import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorWorker.CraftWork;
-import github.kasuminova.novaeng.common.util.MachineCoolants;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.block.Block;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
 import net.minecraftforge.common.util.Constants;
-import com.circulation.prototype_eng.api.machine.component.MachineHatches;
-import com.circulation.prototype_eng.api.storage.ResourceStorage;
-import github.kasuminova.novaeng.common.integration.prototype.ECOCooling;
 
 import javax.annotation.Nullable;
 import java.util.List;
@@ -57,11 +56,6 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         super(type, orientation);
     }
 
-    @Override
-    protected boolean acceptsPart(AbstractEPart<?> part) {
-        return part instanceof EFabricatorPart;
-    }
-
     private static int roundToInt(final double value) {
         if (Double.isNaN(value)) {
             throw new IllegalArgumentException("Cannot round NaN value.");
@@ -73,6 +67,11 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
             return Integer.MIN_VALUE;
         }
         return (int) Math.round(value);
+    }
+
+    @Override
+    protected boolean acceptsPart(AbstractEPart<?> part) {
+        return part instanceof EFabricatorPart;
     }
 
     public KeyCounter getOutputBuffer() {
@@ -218,7 +217,7 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         this.speedupApplied = false;
         this.clearOutputBuffer();
         this.supplyWorkerPower();
-        this.supplyCoolantCache();
+        if (coolantCache < MAX_COOLANT_CACHE && !coolantInputHandlers.isEmpty()) return true;
         runWorkers();
         return false;
     }
@@ -245,26 +244,20 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
         }
     }
 
-    public void supplyCoolantCache() {
-        for (var input : coolantInputHandlers) {
-            for (var coolant : MachineCoolants.INSTANCE.getCoolants()) {
-                if (coolantCache >= MAX_COOLANT_CACHE) return;
-                if (coolant.output() == null) {
-                    addCoolant(ECOCooling.consume(input, null, coolant, MAX_COOLANT_CACHE - coolantCache));
-                } else {
-                    for (var output : coolantOutputHandlers) {
-                        if (coolantCache >= MAX_COOLANT_CACHE) return;
-                        addCoolant(ECOCooling.consume(input, output, coolant, MAX_COOLANT_CACHE - coolantCache));
-                    }
-                }
-            }
+    public void finishFabrication() {
+        int remaining = MAX_COOLANT_CACHE - coolantCache;
+        int supplied = 0;
+        for (int i = 0; i < coolantInputHandlers.size() && supplied < remaining; i++) {
+            supplied += ECOCooling.consume(coolantInputHandlers.get(i), coolantOutputHandlers, remaining - supplied);
         }
-    }
-
-    private void addCoolant(int amount) {
-        if (amount <= 0) return;
-        coolantCache += amount;
-        markDirty();
+        int added = supplied;
+        Sync.runSync(() -> {
+            if (added > 0) {
+                coolantCache += added;
+                markDirty();
+            }
+            runWorkers();
+        });
     }
 
     double drawPower(double amount) {
@@ -494,11 +487,11 @@ public final class EFabricatorController extends EPartController<EFabricatorPart
     }
 
     public int getCoolantInputFluids() {
-        return ECOCooling.amount(coolantInputHandlers, true);
+        return ECOCooling.coolantAmount(coolantInputHandlers);
     }
 
     public int getCoolantOutputFluids() {
-        return ECOCooling.amount(coolantOutputHandlers, false);
+        return ECOCooling.fluidAmount(coolantOutputHandlers);
     }
 
     @Override

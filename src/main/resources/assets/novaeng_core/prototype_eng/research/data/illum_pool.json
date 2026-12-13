@@ -1,0 +1,10 @@
+{
+  "title": "The Shining Pool",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:pool",
+    "meta": 3
+  }
+}

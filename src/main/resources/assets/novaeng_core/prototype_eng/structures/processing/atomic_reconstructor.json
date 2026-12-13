@@ -1,0 +1,3970 @@
+{
+  "id": "novaeng_core:atomic_reconstructor/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 18
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 18
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 5,
+        "z": 18
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 18
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 17
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 17
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 17
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 16
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 16
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 15
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 5,
+        "z": 16
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 16
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 15
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 15
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 15
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "botania:bifrostperm",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -13,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 21
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 21
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 21
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 21
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 21
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 21
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 21
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 21
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 20
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 21
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 21
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 21
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 21
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 21
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 21
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -12,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 20
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 21
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 21
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 21
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 21
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 21
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 21
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 20
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 4,
+        "z": 20
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 4,
+        "z": 20
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 4,
+        "z": 20
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 20
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 20
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 20
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 19
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 20
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 20
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 20
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 19
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 20
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 19
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 20
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 20
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 19
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "nuclearcraft:tritium_lamp",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 2,
+        "z": 18
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 19
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 19
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 18
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "botania:storage",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 3,
+        "z": 18
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 19
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 18
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 18
+      },
+      "blockId": "botania:storage",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 19
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 18
+      },
+      "blockId": "botania:quartztypemana",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:quartz_pillar",
+      "meta": 0
+    }
+  ]
+}

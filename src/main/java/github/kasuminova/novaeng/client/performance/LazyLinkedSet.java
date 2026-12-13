@@ -12,7 +12,9 @@ import java.util.Set;
 import java.util.Spliterator;
 import java.util.Spliterators;
 
-/** Event-owned Set: no shared mutable empty state, and no backing map until the first add. */
+/**
+ * Event-owned Set: no shared mutable empty state, and no backing map until the first add.
+ */
 public final class LazyLinkedSet<E> extends AbstractSet<E> implements Serializable {
     @Serial
     private static final long serialVersionUID = 1L;
@@ -87,12 +89,21 @@ public final class LazyLinkedSet<E> extends AbstractSet<E> implements Serializab
         }
         final int expectedVersion = version;
         return new Iterator<>() {
-            @Override public boolean hasNext() { return false; }
-            @Override public E next() {
+            @Override
+            public boolean hasNext() {
+                return false;
+            }
+
+            @Override
+            public E next() {
                 if (expectedVersion != version) throw new ConcurrentModificationException();
                 throw new NoSuchElementException();
             }
-            @Override public void remove() { throw new IllegalStateException(); }
+
+            @Override
+            public void remove() {
+                throw new IllegalStateException();
+            }
         };
     }
 

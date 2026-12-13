@@ -18,7 +18,7 @@ public final class ModelTextureGetterContext {
     }
 
     public static <T> T with(final Function<ResourceLocation, TextureAtlasSprite> getter,
-                              final Supplier<T> action) {
+                             final Supplier<T> action) {
         final Function<ResourceLocation, TextureAtlasSprite> previous = CURRENT.get();
         CURRENT.set(getter);
         try {

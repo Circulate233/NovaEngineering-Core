@@ -26,7 +26,9 @@ public abstract class MixinLightOverlayRenderer {
     @Unique
     private LightOverlayBatch.Sink novaeng$lightSink;
 
-    /** @author NovaEngineering @reason Emit all light-overlay crosses in one batch without per-cross objects. */
+    /**
+     * @author NovaEngineering @reason Emit all light-overlay crosses in one batch without per-cross objects.
+     */
     @Overwrite
     public void renderOverlays(final ILightScanner scanner) {
         Minecraft.getMinecraft().renderEngine.bindTexture(BLANK_TEX);

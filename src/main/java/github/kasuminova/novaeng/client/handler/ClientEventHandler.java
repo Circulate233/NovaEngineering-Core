@@ -7,9 +7,6 @@ import github.kasuminova.novaeng.client.util.ClientLightingGuard;
 import github.kasuminova.novaeng.client.util.ClientWorldMemos;
 import github.kasuminova.novaeng.client.util.TitleUtils;
 import github.kasuminova.novaeng.common.network.bandwidth.BandwidthDictionary;
-import github.kasuminova.novaeng.common.network.bandwidth.BandwidthStats;
-import github.kasuminova.novaeng.common.profiler.CPacketProfiler;
-import github.kasuminova.novaeng.common.profiler.TEUpdatePacketProfiler;
 import github.kasuminova.novaeng.mixin.minecraft.AccessorEntityRenderer;
 import github.kasuminova.novaeng.mixin.minecraft.AccessorParticleManager;
 import github.kasuminova.novaeng.novaeng_core.Tags;
@@ -28,8 +25,6 @@ import java.util.List;
 public class ClientEventHandler {
     public static final ClientEventHandler INSTANCE = new ClientEventHandler();
 
-    public static int debugPacketProfilerMessageLimit = 5;
-    public static int debugTEPacketProfilerMessageLimit = 5;
     private final List<String> debugMessageCache = new ObjectArrayList<>();
     private long clientTick = 0;
     private boolean debugMessageUpdateRequired = true;
@@ -115,8 +110,6 @@ public class ClientEventHandler {
                 this.debugMessageCache.add(TextFormatting.GREEN + "Particles: " + TextFormatting.DARK_GREEN + getTotalParticles((AccessorParticleManager) effectRenderer));
             }
 
-            this.debugMessageCache.addAll(CPacketProfiler.getProfilerMessages(debugPacketProfilerMessageLimit));
-            this.debugMessageCache.addAll(TEUpdatePacketProfiler.getProfilerMessages(debugTEPacketProfilerMessageLimit));
         }
 
         List<String> right = event.getRight();
@@ -125,14 +118,7 @@ public class ClientEventHandler {
 
     @SubscribeEvent
     public void onServerConnected(FMLNetworkEvent.ClientConnectedToServerEvent event) {
-        BandwidthStats.setEnabled(NovaEngCoreConfig.NETWORK.enableBandwidthMonitoring);
         BandwidthDictionary.setEnabled(NovaEngCoreConfig.NETWORK.enableBandwidthDictionary);
-        BandwidthStats.reset();
-        CPacketProfiler.enabled = true;
-        CPacketProfiler.PACKET_TOTAL_SIZE.clear();
-        CPacketProfiler.TOTAL_RECEIVED_DATA_SIZE.set(0);
-        CPacketProfiler.profilerStartTime = System.currentTimeMillis();
-        TEUpdatePacketProfiler.TE_UPDATE_PACKET_TOTAL_SIZE.clear();
 
         TitleUtils.setTitleSync();
     }
@@ -140,9 +126,6 @@ public class ClientEventHandler {
     @SubscribeEvent
     public void onServerDisconnected(FMLNetworkEvent.ClientDisconnectionFromServerEvent event) {
         Minecraft.getMinecraft().addScheduledTask(ClientWorldMemos::clear);
-        BandwidthStats.logSummary("client disconnect");
-        CPacketProfiler.enabled = false;
-        CPacketProfiler.profilerStopTime = System.currentTimeMillis();
 
         TitleUtils.setTitleSync();
     }

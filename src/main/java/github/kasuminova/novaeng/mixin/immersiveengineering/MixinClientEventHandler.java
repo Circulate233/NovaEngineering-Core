@@ -27,6 +27,21 @@ public class MixinClientEventHandler {
     @Shadow
     private static ItemStack coreSample;
 
+    @Unique
+    private static void nova$ensureSampleStacks() {
+        if (sampleDrill.isEmpty()) {
+            sampleDrill = new ItemStack(IEContent.blockMetalDevice1, 1, BlockTypes_MetalDevice1.SAMPLE_DRILL.getMeta());
+        }
+        if (coreSample.isEmpty()) {
+            coreSample = new ItemStack(IEContent.itemCoresample);
+        }
+    }
+
+    @Unique
+    private static boolean nova$matchesSampleItems(final ItemStack held) {
+        return OreDictionary.itemMatches(sampleDrill, held, true) || OreDictionary.itemMatches(coreSample, held, true);
+    }
+
     @Inject(method = "onRenderWorldLastEvent", at = @At("HEAD"), cancellable = true)
     private void nova$skipWhenIdle(final RenderWorldLastEvent event, final CallbackInfo ci) {
         final EntityPlayer player = Minecraft.getMinecraft().player;
@@ -50,20 +65,5 @@ public class MixinClientEventHandler {
             return;
         }
         ci.cancel();
-    }
-
-    @Unique
-    private static void nova$ensureSampleStacks() {
-        if (sampleDrill.isEmpty()) {
-            sampleDrill = new ItemStack(IEContent.blockMetalDevice1, 1, BlockTypes_MetalDevice1.SAMPLE_DRILL.getMeta());
-        }
-        if (coreSample.isEmpty()) {
-            coreSample = new ItemStack(IEContent.itemCoresample);
-        }
-    }
-
-    @Unique
-    private static boolean nova$matchesSampleItems(final ItemStack held) {
-        return OreDictionary.itemMatches(sampleDrill, held, true) || OreDictionary.itemMatches(coreSample, held, true);
     }
 }

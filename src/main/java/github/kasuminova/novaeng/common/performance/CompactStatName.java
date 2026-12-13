@@ -11,7 +11,9 @@ import org.jspecify.annotations.NonNull;
 import java.util.Iterator;
 import java.util.List;
 
-/** An owned StatList display template. Copies expose ordinary, independently mutable vanilla components. */
+/**
+ * An owned StatList display template. Copies expose ordinary, independently mutable vanilla components.
+ */
 public final class CompactStatName implements ITextComponent {
     private final String key;
     private final String name;
@@ -65,19 +67,71 @@ public final class CompactStatName implements ITextComponent {
         return expanded;
     }
 
-    @Override public @NonNull ITextComponent createCopy() { return expanded == null ? restore() : expanded.createCopy(); }
-    @Override public @NonNull ITextComponent setStyle(final @NonNull Style style) { mutable().setStyle(style); return this; }
-    @Override public @NonNull Style getStyle() { return mutable().getStyle(); }
-    @Override public @NonNull ITextComponent appendText(final @NonNull String text) { mutable().appendText(text); return this; }
-    @Override public @NonNull ITextComponent appendSibling(final @NonNull ITextComponent component) { mutable().appendSibling(component); return this; }
-    @Override public @NonNull String getUnformattedComponentText() { return (expanded == null ? restore() : expanded).getUnformattedComponentText(); }
-    @Override public @NonNull String getUnformattedText() { return (expanded == null ? restore() : expanded).getUnformattedText(); }
-    @Override public @NonNull String getFormattedText() { return (expanded == null ? restore() : expanded).getFormattedText(); }
-    @Override public @NonNull List<ITextComponent> getSiblings() { return mutable().getSiblings(); }
-    @Override public @NonNull Iterator<ITextComponent> iterator() { return mutable().iterator(); }
-    @Override public String toString() { return (expanded == null ? restore() : expanded).toString(); }
-    @Override public int hashCode() { return (expanded == null ? restore() : expanded).hashCode(); }
-    @Override public boolean equals(final Object other) {
+    @Override
+    public @NonNull ITextComponent createCopy() {
+        return expanded == null ? restore() : expanded.createCopy();
+    }
+
+    @Override
+    public @NonNull ITextComponent setStyle(final @NonNull Style style) {
+        mutable().setStyle(style);
+        return this;
+    }
+
+    @Override
+    public @NonNull Style getStyle() {
+        return mutable().getStyle();
+    }
+
+    @Override
+    public @NonNull ITextComponent appendText(final @NonNull String text) {
+        mutable().appendText(text);
+        return this;
+    }
+
+    @Override
+    public @NonNull ITextComponent appendSibling(final @NonNull ITextComponent component) {
+        mutable().appendSibling(component);
+        return this;
+    }
+
+    @Override
+    public @NonNull String getUnformattedComponentText() {
+        return (expanded == null ? restore() : expanded).getUnformattedComponentText();
+    }
+
+    @Override
+    public @NonNull String getUnformattedText() {
+        return (expanded == null ? restore() : expanded).getUnformattedText();
+    }
+
+    @Override
+    public @NonNull String getFormattedText() {
+        return (expanded == null ? restore() : expanded).getFormattedText();
+    }
+
+    @Override
+    public @NonNull List<ITextComponent> getSiblings() {
+        return mutable().getSiblings();
+    }
+
+    @Override
+    public @NonNull Iterator<ITextComponent> iterator() {
+        return mutable().iterator();
+    }
+
+    @Override
+    public String toString() {
+        return (expanded == null ? restore() : expanded).toString();
+    }
+
+    @Override
+    public int hashCode() {
+        return (expanded == null ? restore() : expanded).hashCode();
+    }
+
+    @Override
+    public boolean equals(final Object other) {
         final Object value = other instanceof CompactStatName compact ? compact.createCopy() : other;
         return (expanded == null ? restore() : expanded).equals(value);
     }

@@ -1,0 +1,9 @@
+{
+  "title": "§fMineral Extraction Improvement 2",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:void_miner_controller"
+  }
+}

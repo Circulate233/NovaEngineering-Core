@@ -1,15 +1,14 @@
 package github.kasuminova.novaeng.common.tile.ecotech.ecalculator;
 
 import ae2.api.orientation.BlockOrientation;
-import com.circulation.prototype_eng.api.machine.MachineType;
-import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
-
 import ae2.me.cluster.implementations.CraftingCPUCluster;
+import com.circulation.prototype_eng.api.machine.MachineType;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.BlockECalculatorController;
 import github.kasuminova.novaeng.common.block.ecotech.ecalculator.prop.Levels;
 import github.kasuminova.novaeng.common.ecalculator.ECPUCluster;
 import github.kasuminova.novaeng.common.network.PktECalculatorGUIData;
+import github.kasuminova.novaeng.common.tile.ecotech.AbstractEPart;
 import github.kasuminova.novaeng.common.tile.ecotech.EPartController;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.block.Block;
@@ -17,8 +16,6 @@ import net.minecraft.block.Block;
 import java.util.List;
 
 public class ECalculatorController extends EPartController<ECalculatorPart> {
-
-
 
 
     protected ECalculatorMEChannel channel = null;

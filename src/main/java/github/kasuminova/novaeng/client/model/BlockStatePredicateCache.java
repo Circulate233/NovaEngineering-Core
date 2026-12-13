@@ -7,9 +7,16 @@ import net.minecraft.block.state.IBlockState;
 import java.util.Arrays;
 import java.util.function.Supplier;
 
-/** A small identity cache published as immutable snapshots, with an unlocked hit path. */
+/**
+ * A small identity cache published as immutable snapshots, with an unlocked hit path.
+ */
 public final class BlockStatePredicateCache {
     private volatile Object[] entries = new Object[0];
+
+    @SuppressWarnings("unchecked")
+    private static Predicate<IBlockState> predicate(final Object value) {
+        return (Predicate<IBlockState>) value;
+    }
 
     public Predicate<IBlockState> get(final BlockStateContainer blockState) {
         final Object[] snapshot = entries;
@@ -37,10 +44,5 @@ public final class BlockStatePredicateCache {
             }
         }
         return result;
-    }
-
-    @SuppressWarnings("unchecked")
-    private static Predicate<IBlockState> predicate(final Object value) {
-        return (Predicate<IBlockState>) value;
     }
 }

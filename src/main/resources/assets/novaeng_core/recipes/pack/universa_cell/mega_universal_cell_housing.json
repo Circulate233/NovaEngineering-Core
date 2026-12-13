@@ -1,0 +1,38 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "B B",
+    "CCC"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:quartz_vibrant_glass"
+    },
+    "B": {
+      "item": "ae2:sky_dust"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    }
+  },
+  "result": {
+    "item": "universa_cell:mega_universal_cell_housing"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:quartz_vibrant_glass"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:sky_dust"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "universa_cell:mega_universal_cell_housing"
+    }
+  ]
+}

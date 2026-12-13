@@ -1,0 +1,9 @@
+{
+  "title": "§bAE Upgrade - Certus Computing Array",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:extendable_calculator_subsystem_l4"
+  }
+}

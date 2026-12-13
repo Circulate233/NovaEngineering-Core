@@ -8,7 +8,9 @@ import org.junit.jupiter.api.Test;
 
 import javax.vecmath.Matrix4f;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotSame;
+import static org.junit.jupiter.api.Assertions.assertSame;
 
 class OwnedModelTransformsTest {
     private static Matrix4f matrix() {

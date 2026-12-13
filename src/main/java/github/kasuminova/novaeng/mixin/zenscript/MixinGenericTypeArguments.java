@@ -15,7 +15,7 @@ public abstract class MixinGenericTypeArguments {
     @Redirect(method = {"getMapType", "getMapEntryType"}, at = @At(value = "INVOKE",
         target = "Ljava/lang/reflect/ParameterizedType;getActualTypeArguments()[Ljava/lang/reflect/Type;"), require = 4)
     private Type[] nova$readArgumentsOnce(final ParameterizedType type,
-                                         @Share("nova$typeArguments") final LocalRef<Type[]> arguments) {
+                                          @Share("nova$typeArguments") final LocalRef<Type[]> arguments) {
         Type[] result = arguments.get();
         if (result == null) {
             result = type.getActualTypeArguments();

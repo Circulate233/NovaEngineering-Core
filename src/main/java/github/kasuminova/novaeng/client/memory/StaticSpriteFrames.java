@@ -1,11 +1,7 @@
 package github.kasuminova.novaeng.client.memory;
 
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
-import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
+import it.unimi.dsi.fastutil.objects.ReferenceLinkedOpenHashSet;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
-
-import java.util.List;
-import java.util.Set;
 
 /**
  * Releases static sprite frames only after the model manager finished baking.
@@ -18,30 +14,29 @@ import java.util.Set;
  * been baked.</p>
  */
 public final class StaticSpriteFrames {
-    private static final List<TextureAtlasSprite> PENDING = new ObjectArrayList<>();
+    private static ReferenceLinkedOpenHashSet<TextureAtlasSprite> pendingSprites = new ReferenceLinkedOpenHashSet<>();
 
     private StaticSpriteFrames() {
     }
 
-    /** Queues the sprites of one finished atlas load until the following model bake completes. */
+    /**
+     * Queues the sprites of one finished atlas load until the following model bake completes.
+     */
     public static synchronized void enqueue(final Iterable<TextureAtlasSprite> sprites) {
         for (final TextureAtlasSprite sprite : sprites) {
-            if (sprite != null) PENDING.add(sprite);
+            if (sprite != null) pendingSprites.add(sprite);
         }
     }
 
     public static void releaseAfterBake() {
-        final ObjectArrayList<TextureAtlasSprite> pending;
+        final ReferenceLinkedOpenHashSet<TextureAtlasSprite> pending;
         synchronized (StaticSpriteFrames.class) {
-            if (PENDING.isEmpty()) return;
-            pending = new ObjectArrayList<>(PENDING);
-            PENDING.clear();
+            if (pendingSprites.isEmpty()) return;
+            pending = pendingSprites;
+            pendingSprites = new ReferenceLinkedOpenHashSet<>();
         }
-        final Set<TextureAtlasSprite> released = new ReferenceOpenHashSet<>();
         PixelFrameCodec.Encoder encoder = null;
-        for (var i = 0; i < pending.size(); i++) {
-            TextureAtlasSprite sprite = pending.get(i);
-            if (!released.add(sprite)) continue;
+        for (var sprite : pending) {
             if (!sprite.hasAnimationMetadata()) {
                 sprite.clearFramesTextureData();
             } else if (sprite.framesTextureData instanceof OwnedAnimationFrames owned) {

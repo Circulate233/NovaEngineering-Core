@@ -1,6 +1,5 @@
 package github.kasuminova.novaeng.common.network;
 
-import java.util.Objects;
 import ae2.api.stacks.AEFluidKey;
 import ae2.api.stacks.AEItemKey;
 import ae2.api.stacks.GenericStack;
@@ -13,6 +12,7 @@ import net.minecraftforge.fluids.FluidRegistry;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
+import java.util.Objects;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;

@@ -1,0 +1,10 @@
+{
+  "title": "Advanced Magical Theory",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:manaresource",
+    "meta": 5
+  }
+}

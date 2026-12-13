@@ -1,14 +1,6 @@
 package github.kasuminova.novaeng.common.integration;
 
-import github.kasuminova.novaeng.NovaEngineeringCore;
-import github.kasuminova.novaeng.common.handler.HyperNetMachineEventHandler;
-import github.kasuminova.novaeng.common.hypernet.old.machine.AssemblyLine;
 import github.kasuminova.novaeng.common.integration.ae2.NonUniversalStorageCells;
-import github.kasuminova.novaeng.common.registry.RegistryHyperNet;
-import github.kasuminova.novaeng.common.registry.RegistryMachineSpecial;
-import hellfirepvp.modularmachinery.common.machine.DynamicMachine;
-import hellfirepvp.modularmachinery.common.machine.MachineRegistry;
-import net.minecraft.command.ICommandSender;
 import net.minecraftforge.fml.common.Optional;
 import net.minecraftforge.fml.common.eventhandler.EventPriority;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
@@ -20,47 +12,6 @@ public class IntegrationCRT {
 
     private IntegrationCRT() {
 
-    }
-
-    @SubscribeEvent
-    @Optional.Method(modid = "zenutils")
-    public void onScriptsReloading(ScriptReloadEvent.Pre event) {
-        ICommandSender requester = event.getRequester();
-        if (requester != null) {
-            RegistryHyperNet.clearRegistry(requester);
-        } else {
-            RegistryHyperNet.clearRegistry();
-        }
-
-        NovaEngineeringCore.log.info("[NovaEng-Core] Cleared HyperNet registry.");
-    }
-
-    @SubscribeEvent(priority = EventPriority.HIGH)
-    @Optional.Method(modid = "zenutils")
-    public void onScriptsReloadedPre(ScriptReloadEvent.Post event) {
-
-        AssemblyLine.registerNetNode();
-
-        // pre
-        RegistryMachineSpecial.getSpecialMachineRegistry().forEach((registryName, machineSpecial) -> {
-            DynamicMachine machine = MachineRegistry.getRegistry().getMachine(registryName);
-            if (machine != null) {
-                machineSpecial.preInit(machine);
-            }
-        });
-    }
-
-    @SubscribeEvent(priority = EventPriority.LOW)
-    @Optional.Method(modid = "zenutils")
-    public void onScriptsReloadedPost(ScriptReloadEvent.Post event) {
-        // post
-        HyperNetMachineEventHandler.registerHandler();
-        RegistryMachineSpecial.getSpecialMachineRegistry().forEach((registryName, machineSpecial) -> {
-            DynamicMachine machine = MachineRegistry.getRegistry().getMachine(registryName);
-            if (machine != null) {
-                machineSpecial.init(machine);
-            }
-        });
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)

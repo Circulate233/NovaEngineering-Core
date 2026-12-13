@@ -35,6 +35,9 @@ public class PktEFabricatorGUIData extends ClientboundPacket {
         );
     }
 
+    public PktEFabricatorGUIData() {
+    }
+
     private static List<EFabricatorData.WorkerStatus> workerStatuses(final List<EFabricatorWorker> workers) {
         final List<EFabricatorData.WorkerStatus> statuses = new ObjectArrayList<>(workers.size());
         for (int index = 0; index < workers.size(); index++) {
@@ -45,9 +48,6 @@ public class PktEFabricatorGUIData extends ClientboundPacket {
                 peek != null ? peek.getRemainingOutput() : null, queue.size()));
         }
         return statuses;
-    }
-
-    public PktEFabricatorGUIData() {
     }
 
     @Override

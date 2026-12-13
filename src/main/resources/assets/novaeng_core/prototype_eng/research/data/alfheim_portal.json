@@ -1,0 +1,9 @@
+{
+  "title": "Everything about Alfheim",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "botania:lexicon"
+  }
+}

@@ -1,15 +1,11 @@
 package github.kasuminova.novaeng.common.registry;
 
+import ae2.core.definitions.ItemDefinition;
 import github.kasuminova.novaeng.NovaEngineeringCore;
 import github.kasuminova.novaeng.client.renderer.EStorageEnergyCellItemRenderer;
-import github.kasuminova.novaeng.common.item.ItemBasic;
-import github.kasuminova.novaeng.common.item.ItemHorologiumCompass;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
-import github.kasuminova.novaeng.common.item.ecalculator.ECalculatorCell;
-import github.kasuminova.novaeng.common.item.estorage.EStorageCell;
 import github.kasuminova.novaeng.common.item.estorage.ItemBlockEStorageEnergyCell;
-import hellfirepvp.modularmachinery.common.base.Mods;
-import hellfirepvp.modularmachinery.common.item.ItemDynamicColor;
+import github.kasuminova.novaeng.novaeng_core.Tags;
 import it.unimi.dsi.fastutil.objects.Object2ObjectLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.client.renderer.block.model.ModelResourceLocation;
@@ -28,24 +24,22 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
-import static hellfirepvp.modularmachinery.common.registry.RegistryItems.pendingDynamicColorItems;
-
 @SuppressWarnings({"MethodMayBeStatic", "UnusedReturnValue"})
 public class RegistryItems {
     public static final List<Item> ITEMS_TO_REGISTER = new ObjectArrayList<>();
-    public static final List<Item> ITEMS_TO_REGISTER_CT = new ObjectArrayList<>();
-    public static final Map<String, Item> CUSTOM_MODEL_ITEMS_TO_REGISTER_CT = new Object2ObjectLinkedOpenHashMap<>();
-
     public static final List<Item> ITEM_MODELS_TO_REGISTER = new ObjectArrayList<>();
     public static final Map<String, Item> ITEM_CUSTOM_MODELS_TO_REGISTER = new Object2ObjectLinkedOpenHashMap<>();
+    private static final List<ItemDefinition<?>> DEFINITIONS = new ObjectArrayList<>();
+
+    public static <T extends Item> ItemDefinition<T> define(String path, T item) {
+        var definition = new ItemDefinition<>(new ResourceLocation(Tags.MOD_ID, path), item, null);
+        DEFINITIONS.add(definition);
+        return definition;
+    }
 
     public static void registerItems() {
         ITEMS_TO_REGISTER.forEach(RegistryItems::registerItem);
         ITEMS_TO_REGISTER.clear();
-        ITEMS_TO_REGISTER_CT.forEach(RegistryItems::registerItem);
-        ITEMS_TO_REGISTER_CT.clear();
-        CUSTOM_MODEL_ITEMS_TO_REGISTER_CT.forEach((path, item) -> registerItem(item, path));
-        CUSTOM_MODEL_ITEMS_TO_REGISTER_CT.clear();
     }
 
     public static void registerItemModels() {
@@ -71,18 +65,12 @@ public class RegistryItems {
     public static <T extends Item> T registerItem(T item) {
         ITEM_MODELS_TO_REGISTER.add(item);
         GenericRegistryPrimer.INSTANCE.register(item);
-        if (item instanceof ItemDynamicColor) {
-            pendingDynamicColorItems.add((ItemDynamicColor) item);
-        }
         return item;
     }
 
     public static <T extends Item> T registerItem(T item, String modelPath) {
         ITEM_CUSTOM_MODELS_TO_REGISTER.put(modelPath, item);
         GenericRegistryPrimer.INSTANCE.register(item);
-        if (item instanceof ItemDynamicColor) {
-            pendingDynamicColorItems.add((ItemDynamicColor) item);
-        }
         return item;
     }
 
@@ -123,19 +111,11 @@ public class RegistryItems {
     public void registerItems(RegistryEvent.Register<Item> event) {
         GenericRegistryPrimer.INSTANCE.wipe(event.getGenericType());
 
-        ITEMS_TO_REGISTER.add(EStorageCell.LEVEL_A);
-        ITEMS_TO_REGISTER.add(EStorageCell.LEVEL_B);
-        ITEMS_TO_REGISTER.add(EStorageCell.LEVEL_C);
-        ITEMS_TO_REGISTER.add(ECalculatorCell.L4);
-        ITEMS_TO_REGISTER.add(ECalculatorCell.L6);
-        ITEMS_TO_REGISTER.add(ECalculatorCell.L9);
-        if (Mods.ASTRAL_SORCERY.isPresent()) {
-            ITEMS_TO_REGISTER.add(ItemHorologiumCompass.INSTANCE);
-        }
-
-        ITEMS_TO_REGISTER.addAll(ItemBasic.getAllItem());
-
+        RegistryCoreItems.init();
+        RegistryNetworkItems.init();
+        RegistryPackItems.init();
         RegistryExtended.registerItems();
+        for (var definition : DEFINITIONS) registerItem(definition.item());
 
         registerItems();
 

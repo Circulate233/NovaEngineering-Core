@@ -14,10 +14,12 @@ import java.util.Objects;
 import java.util.RandomAccess;
 import java.util.function.BiFunction;
 
-/** Public reads publish stable arrays; only private vanilla animation reads borrow the decode window. */
+/**
+ * Public reads publish stable arrays; only private vanilla animation reads borrow the decode window.
+ */
 public final class OwnedAnimationFrames extends AbstractList<int[][]> implements RandomAccess {
-    private Ownership ownership;
     private final ObjectArrayList<Frame> frames = new ObjectArrayList<>(0);
+    private Ownership ownership;
     private List<int[][]> internal;
     private Window first;
     private Window second;
@@ -221,9 +223,9 @@ public final class OwnedAnimationFrames extends AbstractList<int[][]> implements
     }
 
     private static final class Ownership {
+        private final ObjectArrayList<WeakReference<OwnedAnimationFrames>> lists = new ObjectArrayList<>(2);
         private Reference2ObjectOpenHashMap<int[], Mip> pixels;
         private Reference2ObjectOpenHashMap<int[][], Frame> sourceFrames;
-        private final ObjectArrayList<WeakReference<OwnedAnimationFrames>> lists = new ObjectArrayList<>(2);
         private int activeEdits;
         private boolean packAfterEdit;
 
@@ -366,8 +368,8 @@ public final class OwnedAnimationFrames extends AbstractList<int[][]> implements
     }
 
     private static final class Frame {
-        private int[][] source;
         private final Mip[] mips;
+        private int[][] source;
         private boolean published;
 
         private Frame(final int[][] source, final Mip[] mips) {
@@ -416,9 +418,9 @@ public final class OwnedAnimationFrames extends AbstractList<int[][]> implements
     }
 
     private static final class Mip {
+        private final int length;
         private int[] raw;
         private Payload payload;
-        private final int length;
         private boolean published;
 
         private Mip(final int[] raw) {

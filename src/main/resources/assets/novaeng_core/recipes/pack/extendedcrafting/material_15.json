@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABB",
+    "CCA",
+    "CCA"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "ingotGold"
+    },
+    "B": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "extendedcrafting:material",
+      "data": 14
+    }
+  },
+  "result": {
+    "item": "extendedcrafting:material",
+    "data": 15,
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "extendedcrafting:material"
+    }
+  ]
+}

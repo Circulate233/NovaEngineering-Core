@@ -2,14 +2,16 @@ package github.kasuminova.novaeng.client.performance;
 
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 
 class BoundedParsedStringsTest {
     @Test
     void inputChangesAndHashCollisionsCannotReturnAnOldConfigValue() {
         final BoundedParsedStrings<Integer> cache = new BoundedParsedStrings<>(1);
         cache.put("red", 0xFF0000);
-        assertEquals(0xFF0000, cache.get(new String("red")).value());
+        assertEquals(0xFF0000, cache.get("red").value());
         assertNull(cache.get("blue"));
         cache.put("blue", 0x0000FF);
         assertNull(cache.get("red"));

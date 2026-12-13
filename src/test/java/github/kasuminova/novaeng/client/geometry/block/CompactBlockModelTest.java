@@ -2,6 +2,7 @@ package github.kasuminova.novaeng.client.geometry.block;
 
 import github.kasuminova.novaeng.client.geometry.CompactModel;
 import github.kasuminova.novaeng.client.geometry.GeometryGeneration;
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.block.model.BlockFaceUV;
 import net.minecraft.client.renderer.block.model.BlockPartFace;
@@ -17,7 +18,6 @@ import net.minecraft.client.renderer.vertex.DefaultVertexFormats;
 import net.minecraft.client.renderer.vertex.VertexFormat;
 import net.minecraft.util.EnumFacing;
 import net.minecraftforge.client.model.pipeline.UnpackedBakedQuad;
-import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import org.junit.jupiter.api.Test;
 import org.lwjgl.util.vector.Vector3f;
 
@@ -29,7 +29,6 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertNull;
@@ -172,8 +171,9 @@ class CompactBlockModelTest {
         assertTrue(Arrays.stream(original.vertexData).allMatch(word -> word == 0),
             "Regression must start with an uninitialized packed array");
         final EnumMap<EnumFacing, List<BakedQuad>> sides = new EnumMap<>(EnumFacing.class);
-        for (final EnumFacing face : EnumFacing.values()) sides.put(face,
-            face == EnumFacing.SOUTH ? List.of(original) : List.of());
+        for (final EnumFacing face : EnumFacing.values())
+            sides.put(face,
+                face == EnumFacing.SOUTH ? List.of(original) : List.of());
         final CompactBlockModel compact = compactProduct(new SimpleBakedModel(List.of(original), sides, true,
             false, sprite, ItemCameraTransforms.DEFAULT, ItemOverrideList.NONE));
         final int[] expected = original.getVertexData();

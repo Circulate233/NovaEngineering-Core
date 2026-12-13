@@ -1,20 +1,29 @@
 package github.kasuminova.novaeng.client;
 
+import com.circulation.prototype_eng.api.client.gui.MachineScreenRegistry;
 import github.kasuminova.novaeng.client.book.BookTransformerAppendModifiers;
 import github.kasuminova.novaeng.client.gui.GuiECalculatorController;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorController;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorPatternBus;
 import github.kasuminova.novaeng.client.gui.GuiEFabricatorPatternSearch;
 import github.kasuminova.novaeng.client.gui.GuiEStorageController;
-import github.kasuminova.novaeng.client.gui.GuiGeocentricDrill;
 import github.kasuminova.novaeng.client.handler.BlockAngelRendererHandler;
 import github.kasuminova.novaeng.client.handler.ClientEventHandler;
 import github.kasuminova.novaeng.client.model.raw_ore.RawOreModelLoader;
+import github.kasuminova.novaeng.client.renderer.SpaceGeneratorRenderer;
 import github.kasuminova.novaeng.client.util.ExJEI;
 import github.kasuminova.novaeng.client.util.TitleUtils;
 import github.kasuminova.novaeng.common.CommonProxy;
-import github.kasuminova.novaeng.common.command.CommandPacketProfiler;
-import github.kasuminova.novaeng.common.command.ExportResearchDataToJson;
+import github.kasuminova.novaeng.common.integration.prototype.processing.component.DemonWillHatch;
+import github.kasuminova.novaeng.common.integration.prototype.processing.controller.GeocentricDrillBlockEntity;
+import github.kasuminova.novaeng.common.integration.prototype.processing.controller.SpaceGeneratorControllerTile;
+import github.kasuminova.novaeng.common.integration.prototype.processing.gui.ContainerMachineMode;
+import github.kasuminova.novaeng.common.integration.prototype.processing.gui.ContainerSpaceGenerator;
+import github.kasuminova.novaeng.common.integration.prototype.processing.gui.GuiGeocentricDrill;
+import github.kasuminova.novaeng.common.integration.prototype.processing.gui.GuiMachineMode;
+import github.kasuminova.novaeng.common.integration.prototype.processing.gui.GuiSpaceGenerator;
+import github.kasuminova.novaeng.common.integration.prototype.processing.gui.will.GuiDemonWillHatch;
+import github.kasuminova.novaeng.common.integration.prototype.processing.machine.SpaceGeneratorMachine;
 import github.kasuminova.novaeng.common.item.ItemRawOre;
 import github.kasuminova.novaeng.common.registry.RegistryBlocks;
 import github.kasuminova.novaeng.common.registry.RegistryItems;
@@ -22,7 +31,6 @@ import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorCont
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorController;
 import github.kasuminova.novaeng.common.tile.ecotech.efabricator.EFabricatorPatternBus;
 import github.kasuminova.novaeng.common.tile.ecotech.estorage.EStorageController;
-import github.kasuminova.novaeng.common.tile.machine.GeocentricDrillController;
 import github.kasuminova.novaeng.common.util.MixinDecisions;
 import github.kasuminova.novaeng.common.util.NovaBlockColors;
 import github.kasuminova.novaeng.common.util.NovaItemColors;
@@ -52,12 +60,12 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
-import net.minecraftforge.client.ClientCommandHandler;
 import net.minecraftforge.client.event.ModelRegistryEvent;
 import net.minecraftforge.client.model.ModelLoaderRegistry;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.common.config.Config;
 import net.minecraftforge.common.config.ConfigManager;
+import net.minecraftforge.fml.client.registry.ClientRegistry;
 import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
@@ -75,10 +83,10 @@ import java.util.List;
 public class ClientProxy extends CommonProxy {
 
     private static final Object2IntMap<String> colorCache = new Object2IntOpenHashMap<>();
-    @Getter
-    private static List<String> itemDisplayTooltip;
     private static final Object COLOR_ITEMS_LOCK = new Object();
     private static final Object COLOR_BLOCKS_LOCK = new Object();
+    @Getter
+    private static List<String> itemDisplayTooltip;
     private static List<Item> colorsItems = new ReferenceArrayList<>();
     private static List<ItemRawOre.BlockRawOre> colorsBlocks = new ReferenceArrayList<>();
 
@@ -174,6 +182,10 @@ public class ClientProxy extends CommonProxy {
     @Override
     public void preInit() {
         super.preInit();
+        ClientRegistry.bindTileEntitySpecialRenderer(SpaceGeneratorControllerTile.class, new SpaceGeneratorRenderer());
+        MachineScreenRegistry.register(SpaceGeneratorMachine.ID, ContainerSpaceGenerator.class, GuiSpaceGenerator::new);
+        for (var setting : ContainerMachineMode.SETTINGS)
+            MachineScreenRegistry.register(setting.id(), ContainerMachineMode.class, GuiMachineMode::new);
         MinecraftForge.EVENT_BUS.register(ClientEventHandler.INSTANCE);
         MinecraftForge.EVENT_BUS.register(BlockAngelRendererHandler.INSTANCE);
 
@@ -185,7 +197,6 @@ public class ClientProxy extends CommonProxy {
     @Override
     public void init() {
         super.init();
-
         if (MixinDecisions.ic2Loaded && Loader.isModLoaded("randomtweaker")) {
             ExJEI.jeiCreate();
         }
@@ -234,8 +245,6 @@ public class ClientProxy extends CommonProxy {
             blockColors.n$put(block, new IColor(i));
         }
 
-        ClientCommandHandler.instance.registerCommand(ExportResearchDataToJson.INSTANCE);
-        ClientCommandHandler.instance.registerCommand(CommandPacketProfiler.INSTANCE);
 
         if (MixinDecisions.ic2Loaded && Loader.isModLoaded("randomtweaker")) {
             ExJEI.jeiRecipeRegister();
@@ -248,8 +257,6 @@ public class ClientProxy extends CommonProxy {
 
     @Override
     public void loadComplete() {
-        super.loadComplete();
-
         TitleUtils.setTitle();
     }
 
@@ -277,11 +284,12 @@ public class ClientProxy extends CommonProxy {
         }
 
         return switch (type) {
+            case DEMON_WILL_HATCH -> new GuiDemonWillHatch((DemonWillHatch) present, player.inventory);
             case ESTORAGE_CONTROLLER -> new GuiEStorageController((EStorageController) present, player);
             case EFABRICATOR_CONTROLLER -> new GuiEFabricatorController((EFabricatorController) present, player);
             case EFABRICATOR_PATTERN_SEARCH -> new GuiEFabricatorPatternSearch((EFabricatorController) present, player);
             case EFABRICATOR_PATTERN_BUS -> new GuiEFabricatorPatternBus((EFabricatorPatternBus) present, player);
-            case GEOCENTRIC_DRILL_CONTROLLER -> new GuiGeocentricDrill((GeocentricDrillController) present, player);
+            case GEOCENTRIC_DRILL_CONTROLLER -> new GuiGeocentricDrill((GeocentricDrillBlockEntity) present, player);
             case ECALCULATOR_CONTROLLER -> new GuiECalculatorController((ECalculatorController) present, player);
         };
     }

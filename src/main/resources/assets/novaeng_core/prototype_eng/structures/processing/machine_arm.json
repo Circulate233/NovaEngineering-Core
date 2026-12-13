@@ -1,0 +1,3919 @@
+{
+  "id": "novaeng_core:machine_arm/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:smooth_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 11
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 12
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 12
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 11,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "farmers_future_delight:smooth_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 12
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 11
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 10
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 8
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 7
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 12
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 12
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 11
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 11,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:smooth_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:smooth_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 11
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 10
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "farmers_future_delight:smooth_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 11
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 6
+      },
+      "blockId": "minecraft:stone",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 7
+      },
+      "blockId": "minecraft:stone",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "enderio:block_dark_iron_bars",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "immersiveengineering:storage",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "chisel:blocksilver",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "minecraft:concrete",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 8
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 11
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 12
+      },
+      "blockId": "chisel:blockinvar",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "farmers_future_delight:smooth_stone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "chisel:factory",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "botania:storage",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 11,
+        "z": 11
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "chisel:blocksteel",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 11,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 11,
+        "z": 10
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 11,
+        "z": 9
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "ae2:smooth_sky_stone_slab",
+      "meta": 0
+    }
+  ]
+}

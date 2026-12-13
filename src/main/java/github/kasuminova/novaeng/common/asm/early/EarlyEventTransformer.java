@@ -14,7 +14,9 @@ import org.objectweb.asm.tree.MethodInsnNode;
 import org.objectweb.asm.tree.VarInsnNode;
 import top.outlands.foundation.IExplicitTransformer;
 
-/** Patches the excluded Forge transformer classes before their first definition. */
+/**
+ * Patches the excluded Forge transformer classes before their first definition.
+ */
 public final class EarlyEventTransformer implements IExplicitTransformer {
     public static final String SUBSCRIBER = "net.minecraftforge.fml.common.asm.transformers.EventSubscriberTransformer";
     public static final String SUBSCRIPTION = "net.minecraftforge.fml.common.asm.transformers.EventSubscriptionTransformer";

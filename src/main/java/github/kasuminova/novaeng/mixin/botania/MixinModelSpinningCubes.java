@@ -25,7 +25,7 @@ public abstract class MixinModelSpinningCubes {
     public void renderSpinningCubes(final int cubes, final int repeat, final int origRepeat) {
         GlStateManager.disableTexture2D();
         final double ticks = (double) ((float) ClientTickHandler.ticksInGame + ClientTickHandler.partialTicks)
-                - 1.3D * (double) (origRepeat - repeat);
+            - 1.3D * (double) (origRepeat - repeat);
         final float offsetPerCube = (float) (360 / cubes);
         final float radiusX = (float) ((double) 0.35F + (double) 0.05F * Math.sin(ticks / (double) 6.0F));
         final float radiusZ = (float) ((double) 0.35F + (double) 0.05F * Math.cos(ticks / (double) 6.0F));

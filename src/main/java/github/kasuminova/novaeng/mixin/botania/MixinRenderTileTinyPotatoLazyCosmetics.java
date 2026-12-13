@@ -16,7 +16,9 @@ import vazkii.botania.common.item.equipment.bauble.ItemBaubleCosmetic;
 import java.util.function.IntFunction;
 import java.util.stream.Stream;
 
-/** Defers Tiny Potato's unused cosmetic stack construction until its first render. */
+/**
+ * Defers Tiny Potato's unused cosmetic stack construction until its first render.
+ */
 @Mixin(value = RenderTileTinyPotato.class, remap = false)
 public abstract class MixinRenderTileTinyPotatoLazyCosmetics {
 
@@ -41,7 +43,9 @@ public abstract class MixinRenderTileTinyPotatoLazyCosmetics {
         return new ItemStack[ItemBaubleCosmetic.Variants.values().length];
     }
 
-    /** Populate the same array immediately before the original render body can observe it. */
+    /**
+     * Populate the same array immediately before the original render body can observe it.
+     */
     @Inject(
         method = "render(Lvazkii/botania/common/block/tile/TileTinyPotato;DDDFIF)V",
         at = @At("HEAD"),

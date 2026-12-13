@@ -1,6 +1,8 @@
 package github.kasuminova.novaeng.common.gamerule;
 
-/** Allocation-free cached-result implementation of {@link GameRuleBooleanFastPath}. */
+/**
+ * Allocation-free cached-result implementation of {@link GameRuleBooleanFastPath}.
+ */
 public final class GameRuleBooleanFastPathImpl implements GameRuleBooleanFastPath {
 
     private static final Result TRUE = new Result(true, 1);
@@ -10,7 +12,9 @@ public final class GameRuleBooleanFastPathImpl implements GameRuleBooleanFastPat
     private GameRuleBooleanFastPathImpl() {
     }
 
-    /** Returns the shared stateless matcher. */
+    /**
+     * Returns the shared stateless matcher.
+     */
     public static GameRuleBooleanFastPath instance() {
         return INSTANCE;
     }

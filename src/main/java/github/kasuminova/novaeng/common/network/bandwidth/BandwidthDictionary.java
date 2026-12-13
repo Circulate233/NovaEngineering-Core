@@ -10,7 +10,9 @@ import java.util.concurrent.Executors;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/** Server-owned dictionary planner. Snapshots are immutable for the lifetime of a connection. */
+/**
+ * Server-owned dictionary planner. Snapshots are immutable for the lifetime of a connection.
+ */
 public final class BandwidthDictionary {
     public static final int MAX_DICTIONARY_BYTES = 32 * 1024;
     public static final int MAX_SAMPLE_BYTES = 16 * 1024;

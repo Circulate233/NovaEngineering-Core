@@ -47,8 +47,8 @@ public final class DeclaredMethodTable {
     /**
      * Looks up a method a class declares itself, with the exact parameter types asked for.
      *
-     * @param owner class to search
-     * @param name method name
+     * @param owner          class to search
+     * @param name           method name
      * @param parameterTypes exact parameter types
      * @return the matching declared method, or {@code null} when the class does not declare one
      */

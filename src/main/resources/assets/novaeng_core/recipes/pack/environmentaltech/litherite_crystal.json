@@ -1,0 +1,45 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "actuallyadditions:block_crystal",
+      "data": 4
+    },
+    "B": {
+      "item": "actuallyadditions:item_crystal_empowered",
+      "data": 4
+    },
+    "C": {
+      "item": "actuallyadditions:block_crystal_empowered",
+      "data": 4
+    }
+  },
+  "result": {
+    "item": "environmentaltech:litherite_crystal",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "actuallyadditions:block_crystal"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "actuallyadditions:block_crystal_empowered"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "actuallyadditions:item_crystal_empowered"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "environmentaltech:litherite_crystal"
+    }
+  ]
+}

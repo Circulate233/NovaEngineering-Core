@@ -1,0 +1,22 @@
+[
+  {
+    "id": "overworldian",
+    "displayColor": "green",
+    "xpValue": 10
+  },
+  {
+    "id": "hellish",
+    "displayColor": "red",
+    "xpValue": 14
+  },
+  {
+    "id": "extraterrestrial",
+    "displayColor": "light_purple",
+    "xpValue": 20
+  },
+  {
+    "id": "legend",
+    "displayColor": "gold",
+    "xpValue": 50
+  }
+]

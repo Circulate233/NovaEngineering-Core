@@ -1,0 +1,4939 @@
+{
+  "id": "novaeng_core:neutron_particle_crystal/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 11,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 11,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 4
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 3
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "super_solar_panels:neutronfluid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 9
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 14
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 13
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 10
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 12
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 11
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 11
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "super_solar_panels:neutronfluid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 10
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 6,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -5
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 7,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": -2
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -4
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": -1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 5,
+        "z": -1
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 5,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "super_solar_panels:neutronfluid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "super_solar_panels:neutronfluid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 5,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 7
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 7
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 7
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -2
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 6
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 6
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:reinforcedplasticblock",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 12
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 11,
+        "z": 6
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "minecraft:diamond_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 7,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "botania:quartzslabmanahalf",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 4,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "super_solar_panels:neutronfluid",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 10,
+        "z": 5
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "tconstruct:metal",
+      "meta": 0
+    }
+  ]
+}

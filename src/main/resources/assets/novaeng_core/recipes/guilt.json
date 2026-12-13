@@ -1,0 +1,45 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:ore_dict",
+      "ore": "eternalLifeEssence"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeManaB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeLustB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeGluttonyB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeGreedB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeSlothB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeWrathB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runeEnvyB"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "runePrideB"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:guilt",
+    "count": 8
+  }
+}

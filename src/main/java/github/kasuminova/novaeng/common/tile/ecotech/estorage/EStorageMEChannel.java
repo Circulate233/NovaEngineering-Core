@@ -55,6 +55,7 @@ public class EStorageMEChannel extends EStoragePart implements IGridConnectedTil
     public double extractAEPower(double amount, Actionable mode, PowerMultiplier multiplier) {
         return partController == null ? 0 : multiplier.divide(partController.extractPower(multiplier.multiply(amount), mode));
     }
+
     @Override
     public double getAEMaxPower() {
         if (this.partController == null) {

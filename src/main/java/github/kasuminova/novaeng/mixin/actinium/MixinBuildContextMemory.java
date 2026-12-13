@@ -7,7 +7,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-/** Runs cleanup for the Vintage fallback buffers around Actinium's shared build context. */
+/**
+ * Runs cleanup for the Vintage fallback buffers around Actinium's shared build context.
+ */
 @Mixin(value = ChunkBuildContext.class, remap = false)
 public abstract class MixinBuildContextMemory {
     @Redirect(method = "cleanup", at = @At(value = "INVOKE",

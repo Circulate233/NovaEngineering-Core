@@ -12,6 +12,8 @@ import net.minecraftforge.fml.common.eventhandler.Event;
  */
 public interface NovaFastEventListener {
 
-    /** Invokes the listener for an event that cannot be canceled, so no cancellation check can apply to it. */
+    /**
+     * Invokes the listener for an event that cannot be canceled, so no cancellation check can apply to it.
+     */
     void nova$invokeUncancellable(Event event);
 }

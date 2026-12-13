@@ -1,0 +1,41 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:4x_crafting_accelerator"
+    },
+    "B": {
+      "item": "novaeng_core:efabricator_casing"
+    },
+    "C": {
+      "item": "megacells:mega_crafting_accelerator"
+    },
+    "D": {
+      "item": "ae2:calculation_processor"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:efabricator_parallel_proc_l4",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:4x_crafting_accelerator"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:calculation_processor"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "megacells:mega_crafting_accelerator"
+    }
+  ]
+}

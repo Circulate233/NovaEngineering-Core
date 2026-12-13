@@ -20,7 +20,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
     private ByteBuf pending;
     private int pendingOriginalBytes;
     private int pendingDirectBytes;
-    private int pendingIndexedDelta;
     private ScheduledFuture<?> scheduled;
 
     public BandwidthOutboundHandler(BandwidthConnection connection) {
@@ -51,7 +50,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
                     throw new ClosedChannelException();
                 }
                 ctx.write(packet.retain(), promise);
-                BandwidthStats.outgoingPacket(packet.readableBytes());
                 return;
             }
             BandwidthWire.validatePacket(packet, connection.outgoingPayloadId, connection.settings.payloadLimit(), connection.settings.packetLimit());
@@ -76,8 +74,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
             try {
                 BandwidthWire.writeVarInt(pending, indexed.readableBytes());
                 pending.writeBytes(indexed, indexed.readerIndex(), indexed.readableBytes());
-                int indexedDelta = size - indexed.readableBytes();
-                pendingIndexedDelta += indexedDelta;
             } finally {
                 indexed.release();
             }
@@ -116,8 +112,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
         pendingOriginalBytes = 0;
         int directBytes = pendingDirectBytes;
         pendingDirectBytes = 0;
-        int indexedDelta = pendingIndexedDelta;
-        pendingIndexedDelta = 0;
         ObjectList<ByteBuf> batchPackets = pendingPackets;
         pendingPackets = new ObjectArrayList<>();
         ObjectList<ChannelPromise> batchPromises = promises;
@@ -138,7 +132,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
                 AtomicBoolean fallbackReported = new AtomicBoolean();
                 for (int i = 0; i < batchPackets.size(); i++) {
                     ByteBuf packet = batchPackets.get(i);
-                    int packetBytes = packet.readableBytes();
                     ChannelPromise originalPromise = batchPromises.get(i);
                     originalPromise.addListener(future -> {
                         if (!future.isSuccess()) {
@@ -150,7 +143,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
                     });
                     context.write(packet, originalPromise);
                     batchPackets.set(i, null);
-                    BandwidthStats.outgoingPacket(packetBytes);
                 }
                 context.flush();
                 transferred = true;
@@ -160,9 +152,7 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
                 }
                 return;
             }
-            connection.headerBytesSaved += indexedDelta;
-            BandwidthStats.indexedDelta(indexedDelta);
-            connection.recordOutgoingBatch(directBytes, encoded.readableBytes(), batchPromises.size());
+            connection.commitOutgoingBatch();
             ChannelPromise completion = context.newPromise();
             completion.addListener(future -> {
                 for (ChannelPromise original : batchPromises) {
@@ -216,9 +206,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
     private void sendControl(ByteBuf packet) {
         try {
             flushPending();
-            // Dictionary synchronization is ordinary CustomPayload traffic too. Count it
-            // so the disconnect summary covers the complete Nova transport interval.
-            BandwidthStats.outgoingPacket(packet.readableBytes());
             context.writeAndFlush(packet);
         } catch (Throwable failure) {
             packet.release();
@@ -243,7 +230,6 @@ public final class BandwidthOutboundHandler extends ChannelOutboundHandlerAdapte
         }
         pendingOriginalBytes = 0;
         pendingDirectBytes = 0;
-        pendingIndexedDelta = 0;
         pendingPackets.forEach(ByteBuf::release);
         pendingPackets.clear();
         ClosedChannelException failure = new ClosedChannelException();

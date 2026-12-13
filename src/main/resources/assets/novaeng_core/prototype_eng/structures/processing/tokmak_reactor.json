@@ -1,0 +1,5822 @@
+{
+  "id": "novaeng_core:tokmak_reactor/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 14
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_10|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 16
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 15
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 15
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 14
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 14
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 13
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 11
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_10|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "novaeng_core:fallenstarforcefieldcontrolblock"
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 11
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_10|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 13
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 14
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -2,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 12
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -11,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 13
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:me_interface|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_10|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 13
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 11,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 12
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 8
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_10|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 2,
+        "z": 11
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 11
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_1|prototype_eng:energy_input_hatch_2|prototype_eng:energy_input_hatch_3|prototype_eng:energy_input_hatch_4|prototype_eng:energy_input_hatch_5|prototype_eng:energy_input_hatch_6|prototype_eng:energy_input_hatch_7|prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_10|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "novaeng_core:fallenstarforcefieldcontrolblock"
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 11
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:me_interface|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_10|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 11
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -10,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "mekanismgenerators:reactorglass",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 10,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 9
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:me_interface|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_10|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -9,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 9,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 22
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 21
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 20
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 21
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 21
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 20
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 20
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 19
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 18
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 0,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 18
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 17
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "taiga:vibranium_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 0,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "mekanism:basicblock",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": 1,
+        "z": 17
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 16
+      },
+      "blockId": "ae2:fluix_slab",
+      "meta": 8
+    }
+  ]
+}

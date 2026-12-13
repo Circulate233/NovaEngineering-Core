@@ -7,7 +7,12 @@ import net.minecraft.util.text.TextFormatting;
 import net.minecraft.util.text.event.HoverEvent;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertInstanceOf;
+import static org.junit.jupiter.api.Assertions.assertNotSame;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class CompactStatNameTest {
     private static TextComponentTranslation template(final String name, final Boolean italic) {
@@ -15,7 +20,7 @@ class CompactStatNameTest {
         if (italic != null) label.getStyle().setItalic(italic);
         final ITextComponent bracket = new TextComponentString("[").appendSibling(label).appendText("]");
         bracket.getStyle().setColor(TextFormatting.AQUA)
-            .setHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_ITEM, new TextComponentString("{id:\"test:item\"}")));
+               .setHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_ITEM, new TextComponentString("{id:\"test:item\"}")));
         return new TextComponentTranslation("stat.craftItem", bracket);
     }
 

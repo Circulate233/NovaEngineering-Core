@@ -32,46 +32,6 @@ public abstract class MixinVanillaBlockSpriteProxy {
     @Unique
     private static boolean nova$reportedExtensionFailure;
 
-    @Inject(method = "getSprites(Ljourneymap/client/model/block/BlockMD;Ljourneymap/client/model/chunk/ChunkMD;Lnet/minecraft/util/math/BlockPos;)Ljava/util/Collection;",
-        at = @At("HEAD"), require = 1)
-    private void nova$beginExtension(final BlockMD block, final ChunkMD chunk, final BlockPos pos,
-                                     final CallbackInfoReturnable<Collection<ColoredSprite>> ci) {
-        JourneyMapStateMemo.begin();
-    }
-
-    @Inject(method = "getSprites(Ljourneymap/client/model/block/BlockMD;Ljourneymap/client/model/chunk/ChunkMD;Lnet/minecraft/util/math/BlockPos;)Ljava/util/Collection;",
-        at = @At("RETURN"), require = 1)
-    private void nova$endExtension(final BlockMD block, final ChunkMD chunk, final BlockPos pos,
-                                   final CallbackInfoReturnable<Collection<ColoredSprite>> ci) {
-        JourneyMapStateMemo.current().close();
-    }
-
-    @Redirect(
-        method = "getSprites(Ljourneymap/client/model/block/BlockMD;Lnet/minecraft/client/renderer/block/model/IBakedModel;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;Ljava/util/HashMap;Ljourneymap/client/model/chunk/ChunkMD;Lnet/minecraft/util/math/BlockPos;)Z",
-        at = @At(value = "INVOKE", target = "Ljourneymap/api/services/ClientPlatformService;getQuads(Lnet/minecraft/client/renderer/block/model/IBakedModel;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;Lnet/minecraft/util/math/BlockPos;)Ljava/util/List;"),
-        remap = false,
-        require = 1
-    )
-    private List<BakedQuad> nova$getQuads(final ClientPlatformService service, final IBakedModel model,
-                                        final IBlockState state, final EnumFacing side, final BlockPos pos,
-                                        @Local(argsOnly = true) final ChunkMD chunk) {
-        if (state instanceof IExtendedBlockState extended) {
-            final var error = extended.getUnlistedProperties().get(ModelErrorStateProperty.ERROR_STATE);
-            if (error != null) {
-                if (error.isEmpty()) {
-                    final IBlockState resolved = nova$resolveBakeryState(chunk, pos, extended);
-                    if (resolved == null) return List.of();
-                    return service.getQuads(model, resolved, side, pos);
-                }
-                if (extended.getValue(ModelErrorStateProperty.ERROR_STATE).hasErrored()) return List.of();
-            }
-        } else if (model instanceof CCBakeryModel) {
-            // JourneyMap retries with a null state. CCL requires an extended state to bake.
-            return List.of();
-        }
-        return service.getQuads(model, state, side, pos);
-    }
-
     @Unique
     private static IBlockState nova$resolveBakeryState(final ChunkMD chunk, final BlockPos pos, final IExtendedBlockState state) {
         if (chunk == null || pos == null) return null;
@@ -93,7 +53,8 @@ public abstract class MixinVanillaBlockSpriteProxy {
             final IBlockState resolved = state.getBlock().getExtendedState(state, world, pos);
             if (resolved instanceof IExtendedBlockState extended) {
                 final var error = extended.getUnlistedProperties().get(ModelErrorStateProperty.ERROR_STATE);
-                if (error != null && error.isPresent() && !extended.getValue(ModelErrorStateProperty.ERROR_STATE).hasErrored()) return resolved;
+                if (error != null && error.isPresent() && !extended.getValue(ModelErrorStateProperty.ERROR_STATE).hasErrored())
+                    return resolved;
             }
         } catch (final Exception failure) {
             if (!nova$reportedExtensionFailure) {
@@ -103,5 +64,45 @@ public abstract class MixinVanillaBlockSpriteProxy {
             }
         }
         return null;
+    }
+
+    @Inject(method = "getSprites(Ljourneymap/client/model/block/BlockMD;Ljourneymap/client/model/chunk/ChunkMD;Lnet/minecraft/util/math/BlockPos;)Ljava/util/Collection;",
+        at = @At("HEAD"), require = 1)
+    private void nova$beginExtension(final BlockMD block, final ChunkMD chunk, final BlockPos pos,
+                                     final CallbackInfoReturnable<Collection<ColoredSprite>> ci) {
+        JourneyMapStateMemo.begin();
+    }
+
+    @Inject(method = "getSprites(Ljourneymap/client/model/block/BlockMD;Ljourneymap/client/model/chunk/ChunkMD;Lnet/minecraft/util/math/BlockPos;)Ljava/util/Collection;",
+        at = @At("RETURN"), require = 1)
+    private void nova$endExtension(final BlockMD block, final ChunkMD chunk, final BlockPos pos,
+                                   final CallbackInfoReturnable<Collection<ColoredSprite>> ci) {
+        JourneyMapStateMemo.current().close();
+    }
+
+    @Redirect(
+        method = "getSprites(Ljourneymap/client/model/block/BlockMD;Lnet/minecraft/client/renderer/block/model/IBakedModel;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;Ljava/util/HashMap;Ljourneymap/client/model/chunk/ChunkMD;Lnet/minecraft/util/math/BlockPos;)Z",
+        at = @At(value = "INVOKE", target = "Ljourneymap/api/services/ClientPlatformService;getQuads(Lnet/minecraft/client/renderer/block/model/IBakedModel;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/util/EnumFacing;Lnet/minecraft/util/math/BlockPos;)Ljava/util/List;"),
+        remap = false,
+        require = 1
+    )
+    private List<BakedQuad> nova$getQuads(final ClientPlatformService service, final IBakedModel model,
+                                          final IBlockState state, final EnumFacing side, final BlockPos pos,
+                                          @Local(argsOnly = true) final ChunkMD chunk) {
+        if (state instanceof IExtendedBlockState extended) {
+            final var error = extended.getUnlistedProperties().get(ModelErrorStateProperty.ERROR_STATE);
+            if (error != null) {
+                if (error.isEmpty()) {
+                    final IBlockState resolved = nova$resolveBakeryState(chunk, pos, extended);
+                    if (resolved == null) return List.of();
+                    return service.getQuads(model, resolved, side, pos);
+                }
+                if (extended.getValue(ModelErrorStateProperty.ERROR_STATE).hasErrored()) return List.of();
+            }
+        } else if (model instanceof CCBakeryModel) {
+            // JourneyMap retries with a null state. CCL requires an extended state to bake.
+            return List.of();
+        }
+        return service.getQuads(model, state, side, pos);
     }
 }

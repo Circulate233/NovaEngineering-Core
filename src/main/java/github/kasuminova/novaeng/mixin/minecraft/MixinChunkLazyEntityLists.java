@@ -15,6 +15,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import xy177.farmersfuturedelight.core.FFDHeightHooks;
 
 import java.util.Collection;
 import java.util.Collections;
@@ -64,7 +65,8 @@ public abstract class MixinChunkLazyEntityLists {
     @Inject(method = "addEntity", at = @At("HEAD"))
     private void nova$ensureSection(final Entity entityIn, final CallbackInfo ci) {
         final int section = MathHelper.clamp(
-            MathHelper.floor(entityIn.posY / 16.0D), 0, this.entityLists.length - 1);
+            FFDHeightHooks.entitySectionIndexForChunk(MathHelper.floor(entityIn.posY / 16.0D), (Chunk) (Object) this),
+            0, this.entityLists.length - 1);
         if (this.entityLists[section] == null) {
             this.entityLists[section] = LazyEntityLists.create(Entity.class);
         }

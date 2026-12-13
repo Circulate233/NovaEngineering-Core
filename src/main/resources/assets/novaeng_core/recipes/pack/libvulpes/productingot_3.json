@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "itemSilicon"
+    }
+  },
+  "result": {
+    "item": "libvulpes:productingot",
+    "data": 3
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "libvulpes:productingot"
+    }
+  ]
+}

@@ -30,18 +30,14 @@ import java.util.concurrent.ConcurrentHashMap;
 @Mixin(value = TileAccelerationBlacklist.class, remap = false)
 public abstract class MixinTileAccelerationBlacklist {
 
-    @Shadow
-    private static List<String> blacklistedPrefixes;
-
-    @Shadow
-    private static List<Class<?>> blacklistedClasses;
-
-    @Shadow
-    private static List<Class<?>> erroredTiles;
-
     @Unique
     private static final Map<Class<?>, Boolean> nova$accelerableByClass = new ConcurrentHashMap<>();
-
+    @Shadow
+    private static List<String> blacklistedPrefixes;
+    @Shadow
+    private static List<Class<?>> blacklistedClasses;
+    @Shadow
+    private static List<Class<?>> erroredTiles;
     @Unique
     private static int nova$prefixCount = -1;
 
@@ -54,7 +50,7 @@ public abstract class MixinTileAccelerationBlacklist {
     /**
      * @author circulation
      * @reason Memoise the per-class answer; the computation is a pure function of the tile class and three lists that
-     *         only change through explicit calls, which invalidate the memo.
+     * only change through explicit calls, which invalidate the memo.
      */
     @Overwrite(remap = false)
     public static boolean canAccelerate(@Nullable final TileEntity te) {

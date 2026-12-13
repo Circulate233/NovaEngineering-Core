@@ -1,0 +1,9 @@
+{
+  "title": "§fEfficient Mineral Decomposition",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:additional_component_raw_ore"
+  }
+}

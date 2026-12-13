@@ -6,7 +6,9 @@ import net.minecraft.client.renderer.block.model.IBakedModel;
 import java.util.Map;
 import java.util.function.Supplier;
 
-/** A CTM wrapper visits its parent for texture callbacks and discards the returned geometry. */
+/**
+ * A CTM wrapper visits its parent for texture callbacks and discards the returned geometry.
+ */
 public final class CtmMaterialProbe {
     private static final ScopedValue<CtmMaterialProbe> ACTIVE = ScopedValue.newInstance();
     private static final ScopedValue<Object> UNPUBLISHED_MODEL = ScopedValue.newInstance();

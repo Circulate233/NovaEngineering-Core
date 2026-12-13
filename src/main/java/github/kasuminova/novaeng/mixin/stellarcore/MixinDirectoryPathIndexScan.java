@@ -12,8 +12,12 @@ import java.io.IOException;
 
 @Mixin(targets = "github.kasuminova.stellarcore.client.resource.DirectoryPathIndex$Index", remap = false)
 public abstract class MixinDirectoryPathIndexScan {
-    @Shadow @Final private File root;
-    @Shadow @Final private NonBlockingHashSet<String> paths;
+    @Shadow
+    @Final
+    private File root;
+    @Shadow
+    @Final
+    private NonBlockingHashSet<String> paths;
 
     @Shadow
     private boolean isCurrent() {

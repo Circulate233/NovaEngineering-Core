@@ -14,6 +14,20 @@ import java.util.Set;
 @Mixin(value = ItemRecipeNode.class, remap = false)
 public class MixinItemRecipeNode<REC> {
 
+    @Unique
+    private static Set<Object> nova$mirror(final NNList<?> list) {
+        if (!(list instanceof NovaMirrorHolder holder)) {
+            return null;
+        }
+        Set<Object> mirror = holder.nova$getMirror();
+        if (mirror == null || mirror.size() != list.size()) {
+            mirror = new ObjectOpenHashSet<>(list.size() * 2 + 1);
+            mirror.addAll(list);
+            holder.nova$setMirror(mirror);
+        }
+        return mirror;
+    }
+
     @Redirect(method = "makeNext", at = @At(value = "INVOKE",
         target = "Lcom/enderio/core/common/util/NNList;contains(Ljava/lang/Object;)Z", remap = false),
         remap = false, require = 1)
@@ -36,19 +50,5 @@ public class MixinItemRecipeNode<REC> {
             mirror.add(recipe);
         }
         return added;
-    }
-
-    @Unique
-    private static Set<Object> nova$mirror(final NNList<?> list) {
-        if (!(list instanceof NovaMirrorHolder holder)) {
-            return null;
-        }
-        Set<Object> mirror = holder.nova$getMirror();
-        if (mirror == null || mirror.size() != list.size()) {
-            mirror = new ObjectOpenHashSet<>(list.size() * 2 + 1);
-            mirror.addAll(list);
-            holder.nova$setMirror(mirror);
-        }
-        return mirror;
     }
 }

@@ -1,0 +1,9 @@
+{
+  "title": "§6CPU - Photonic Computing",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:hypernet_cpu_t4"
+  }
+}

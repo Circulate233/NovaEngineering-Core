@@ -1,0 +1,3031 @@
+{
+  "id": "novaeng_core:tidal_generator/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 0,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 6
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 10,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "enderio:block_solar_panel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 5
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "enderio:block_solar_panel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 1
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 4,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:sea_lantern",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 6
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_output_hatch_1|prototype_eng:energy_output_hatch_2|prototype_eng:energy_output_hatch_3|prototype_eng:energy_output_hatch_4|prototype_eng:energy_output_hatch_5|prototype_eng:energy_output_hatch_6|prototype_eng:energy_output_hatch_7|prototype_eng:energy_output_hatch_8|prototype_eng:energy_output_hatch_9|prototype_eng:energy_output_hatch_10|prototype_eng:energy_mixed_hatch_1|prototype_eng:energy_mixed_hatch_2|prototype_eng:energy_mixed_hatch_3|prototype_eng:energy_mixed_hatch_4|prototype_eng:energy_mixed_hatch_5|prototype_eng:energy_mixed_hatch_6|prototype_eng:energy_mixed_hatch_7|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 4
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 9,
+        "z": 2
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 1
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 8,
+        "z": 5
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 7,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 8
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "mekanism:plasticfence",
+      "meta": 15
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 7
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 8
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 9
+      },
+      "blockId": "chisel:technical1",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 7,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass_pane",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 9,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ic2:resource",
+      "meta": 13
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 8,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 8,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 2
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "enderio:block_alloy_endergy",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 3
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 4
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 9
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 12
+      },
+      "blockId": "prototype_eng:block_casing",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 9
+      },
+      "blockId": "chisel:technical",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 4
+      },
+      "blockId": "enderio:block_solar_panel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 2
+      },
+      "blockId": "enderio:block_solar_panel",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 10,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "chisel:technicalnew",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:stone_slab",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 6,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 1
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "chisel:factory1",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "minecraft:quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:prismarine",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 7,
+        "z": 5
+      },
+      "blockId": "minecraft:stained_glass",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "minecraft:water",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "ae2:chiseled_quartz_slab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "novaeng_core:extrememachineblock",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "botania:storage",
+      "meta": 3
+    }
+  ]
+}

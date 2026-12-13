@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public abstract class MixinAIWaspRandomFly {
 
     @Unique
-    private static final EnumFacing[] NOVA$SHUFFLE_TARGET = EnumFacing.values().clone();
+    private static final EnumFacing[] NOVA$SHUFFLE_TARGET = EnumFacing.values();
 
     @Redirect(
         method = "startExecuting",

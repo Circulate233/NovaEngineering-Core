@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "ACA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:estorage_energy_cell_l6"
+    },
+    "B": {
+      "item": "novaeng_core:field_generator_v2"
+    },
+    "C": {
+      "item": "novaeng_core:industrial_circuit_v3"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:estorage_energy_cell_l9"
+  }
+}

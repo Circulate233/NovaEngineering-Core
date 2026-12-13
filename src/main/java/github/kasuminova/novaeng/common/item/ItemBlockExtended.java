@@ -32,7 +32,7 @@ public class ItemBlockExtended extends ItemBlock {
     @Override
     @NotNull
     public Multimap<String, AttributeModifier> getAttributeModifiers(@NotNull final EntityEquipmentSlot slot,
-                                                                    @NotNull final ItemStack stack) {
+                                                                     @NotNull final ItemStack stack) {
         final Multimap<String, AttributeModifier> result =
             HashMultimap.create(super.getAttributeModifiers(slot, stack));
         if (slot == EntityEquipmentSlot.MAINHAND || slot == EntityEquipmentSlot.OFFHAND) {

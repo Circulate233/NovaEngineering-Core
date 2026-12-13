@@ -25,21 +25,22 @@ import org.spongepowered.asm.service.clean.ICleanMixinService;
 import org.spongepowered.asm.util.ReEntranceLock;
 
 import java.io.ByteArrayInputStream;
+import java.io.File;
 import java.io.InputStream;
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Proxy;
 import java.net.URL;
 import java.net.URLClassLoader;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Path;
 import java.util.List;
 import java.util.Map;
 
-/** Runs the real dependency injectors without changing the test JVM's global Mixin service. */
+/**
+ * Runs the real dependency injectors without changing the test JVM's global Mixin service.
+ */
 public final class IsolatedMixinTransformer {
     private IsolatedMixinTransformer() {
-    }
-
-    public static byte[][] transform(final String[] targets, final String... mixins) throws Exception {
-        return transformInPackage("github.kasuminova.novaeng.mixin.mmce", targets, mixins);
     }
 
     public static byte[][] transformInPackage(final String mixinPackage, final String[] targets,
@@ -60,23 +61,19 @@ public final class IsolatedMixinTransformer {
             if (loader instanceof URLClassLoader urlLoader) urls.addAll(List.of(urlLoader.getURLs()));
         }
         // Gradle uses a URLClassLoader; also support direct IDE/JUnit console execution.
-        for (final String path : System.getProperty("java.class.path").split(java.io.File.pathSeparator)) {
-            urls.add(java.nio.file.Path.of(path).toUri().toURL());
+        for (final String path : System.getProperty("java.class.path").split(File.pathSeparator)) {
+            urls.add(Path.of(path).toUri().toURL());
         }
         try (final URLClassLoader isolated = new URLClassLoader(urls.toArray(URL[]::new), ClassLoader.getPlatformClassLoader())) {
             final Class<?> runner = Class.forName(IsolatedMixinTransformer.class.getName(), true, isolated);
             try {
                 return (byte[][]) runner.getMethod("runConfigurations", Map.class, String[].class, Map.class)
                                         .invoke(null, packages, targets, bytecodeOverrides);
-            } catch (final java.lang.reflect.InvocationTargetException e) {
+            } catch (final InvocationTargetException e) {
                 if (e.getCause() instanceof Exception exception) throw exception;
                 throw (Error) e.getCause();
             }
         }
-    }
-
-    public static byte[][] run(final String[] targets, final String[] mixins) throws Exception {
-        return run("github.kasuminova.novaeng.mixin.mmce", targets, mixins);
     }
 
     public static byte[][] run(final String mixinPackage, final String[] targets, final String[] mixins) throws Exception {
@@ -84,7 +81,7 @@ public final class IsolatedMixinTransformer {
     }
 
     public static byte[][] run(final String mixinPackage, final String[] targets,
-                              final Map<String, byte[]> bytecodeOverrides, final String[] mixins) throws Exception {
+                               final Map<String, byte[]> bytecodeOverrides, final String[] mixins) throws Exception {
         return runConfigurations(Object2ObjectMaps.singleton(mixinPackage, ObjectArrayList.wrap(mixins)), targets, bytecodeOverrides);
     }
 
@@ -98,9 +95,14 @@ public final class IsolatedMixinTransformer {
         final Map<String, IPropertyKey> keys = new Object2ObjectOpenHashMap<>();
         final IGlobalPropertyService propertyService = (IGlobalPropertyService) Proxy.newProxyInstance(loader,
             new Class<?>[]{IGlobalPropertyService.class}, (proxy, method, args) -> switch (method.getName()) {
-                case "resolveKey" -> keys.computeIfAbsent((String) args[0], key -> new IPropertyKey() { });
-                case "setProperty" -> { properties.put((IPropertyKey) args[0], args[1]); yield null; }
-                case "getProperty", "getPropertyString" -> properties.getOrDefault(args[0], args.length == 2 ? args[1] : null);
+                case "resolveKey" -> keys.computeIfAbsent((String) args[0], key -> new IPropertyKey() {
+                });
+                case "setProperty" -> {
+                    properties.put((IPropertyKey) args[0], args[1]);
+                    yield null;
+                }
+                case "getProperty", "getPropertyString" ->
+                    properties.getOrDefault(args[0], args.length == 2 ? args[1] : null);
                 default -> throw new AssertionError(method);
             });
         final Map<String, String> configs = new Object2ObjectLinkedOpenHashMap<>();

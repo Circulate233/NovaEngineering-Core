@@ -1,0 +1,33 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "AAB",
+    "CCD",
+    "AAB"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:estorage_casing"
+    },
+    "B": {
+      "item": "ae2:drive"
+    },
+    "C": {
+      "item": "novaeng_core:industrial_circuit_v1"
+    },
+    "D": {
+      "item": "novaeng_core:sensor_v1"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:estorage_cell_drive",
+    "count": 3
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:drive"
+    }
+  ]
+}

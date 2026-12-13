@@ -1,0 +1,28 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A",
+    "B"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "artisansCuttingBoard"
+    },
+    "B": {
+      "item": "artisanworktables:worktable",
+      "data": 5
+    }
+  },
+  "result": {
+    "item": "artisanworktables:worktable",
+    "data": 11
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "artisanworktables:worktable"
+    }
+  ]
+}

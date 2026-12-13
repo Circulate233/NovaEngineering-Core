@@ -17,6 +17,55 @@ public abstract class MixinRecipeTransformation {
     @Shadow
     public List<LeanItemStack> outputs;
 
+    @Unique
+    private static List<LeanItemStack> nova$mergeEqualLists(final List<LeanItemStack> incoming,
+                                                            final List<LeanItemStack> existing,
+                                                            final LeanItemStack[] scratch) {
+        final int size = incoming.size();
+        if (size != existing.size()) {
+            return null;
+        }
+        if (size == 1) {
+            final LeanItemStack first = incoming.get(0);
+            final LeanItemStack second = existing.get(0);
+            if (!first.hasSameItem(second)) {
+                return null;
+            }
+            final List<LeanItemStack> result = new ObjectArrayList<>(1);
+            result.add(first.copyWithSize(first.getSize() + second.getSize()));
+            return result;
+        }
+        if (size == 0) {
+            return new ObjectArrayList<>(0);
+        }
+
+        // One merge owns the scratch array. Each candidate overwrites the active
+        // prefix before matching, and no result or field retains it afterwards.
+        final LeanItemStack[] matches = existing.toArray(scratch == null ? new LeanItemStack[size] : scratch);
+        int matched = 0;
+        for (final LeanItemStack stack : incoming) {
+            int index = matched;
+            while (index < size && !stack.hasSameItem(matches[index])) {
+                index++;
+            }
+            if (index == size) {
+                return null;
+            }
+            // Keep the first unmatched existing stack, as LinkedList.iterator().remove did.
+            // A stable move preserves the order of all remaining alternatives.
+            final LeanItemStack selected = matches[index];
+            System.arraycopy(matches, matched, matches, matched + 1, index - matched);
+            matches[matched++] = selected;
+        }
+
+        final List<LeanItemStack> result = new ObjectArrayList<>(size);
+        for (int i = 0; i < size; i++) {
+            final LeanItemStack stack = incoming.get(i);
+            result.add(stack.copyWithSize(stack.getSize() + matches[i].getSize()));
+        }
+        return result;
+    }
+
     /**
      * @author circulation
      * @reason Remove unused input comparisons and linked-list copies during UU graph construction.
@@ -73,54 +122,5 @@ public abstract class MixinRecipeTransformation {
     private List<LeanItemStack> mergeEqualLists(final List<LeanItemStack> incoming,
                                                 final List<LeanItemStack> existing) {
         return nova$mergeEqualLists(incoming, existing, null);
-    }
-
-    @Unique
-    private static List<LeanItemStack> nova$mergeEqualLists(final List<LeanItemStack> incoming,
-                                                           final List<LeanItemStack> existing,
-                                                           final LeanItemStack[] scratch) {
-        final int size = incoming.size();
-        if (size != existing.size()) {
-            return null;
-        }
-        if (size == 1) {
-            final LeanItemStack first = incoming.get(0);
-            final LeanItemStack second = existing.get(0);
-            if (!first.hasSameItem(second)) {
-                return null;
-            }
-            final List<LeanItemStack> result = new ObjectArrayList<>(1);
-            result.add(first.copyWithSize(first.getSize() + second.getSize()));
-            return result;
-        }
-        if (size == 0) {
-            return new ObjectArrayList<>(0);
-        }
-
-        // One merge owns the scratch array. Each candidate overwrites the active
-        // prefix before matching, and no result or field retains it afterwards.
-        final LeanItemStack[] matches = existing.toArray(scratch == null ? new LeanItemStack[size] : scratch);
-        int matched = 0;
-        for (final LeanItemStack stack : incoming) {
-            int index = matched;
-            while (index < size && !stack.hasSameItem(matches[index])) {
-                index++;
-            }
-            if (index == size) {
-                return null;
-            }
-            // Keep the first unmatched existing stack, as LinkedList.iterator().remove did.
-            // A stable move preserves the order of all remaining alternatives.
-            final LeanItemStack selected = matches[index];
-            System.arraycopy(matches, matched, matches, matched + 1, index - matched);
-            matches[matched++] = selected;
-        }
-
-        final List<LeanItemStack> result = new ObjectArrayList<>(size);
-        for (int i = 0; i < size; i++) {
-            final LeanItemStack stack = incoming.get(i);
-            result.add(stack.copyWithSize(stack.getSize() + matches[i].getSize()));
-        }
-        return result;
     }
 }

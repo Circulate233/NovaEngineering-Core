@@ -1,0 +1,17 @@
+{
+  "material": "titanium",
+  "ore": "block:mets:titanium_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 18,
+      "size": 4,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Titanium Ore",
+    "zh_cn": "深层钛矿石"
+  }
+}

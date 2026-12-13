@@ -3,7 +3,9 @@ package github.kasuminova.novaeng.common.logging.agent;
 import java.lang.instrument.Instrumentation;
 import java.util.Arrays;
 
-/** Installs before Foundation's parent-loaded loggers, without loading Forge or Log4j. */
+/**
+ * Installs before Foundation's parent-loaded loggers, without loading Forge or Log4j.
+ */
 public final class LoggingSilencerAgent {
     private LoggingSilencerAgent() {
     }

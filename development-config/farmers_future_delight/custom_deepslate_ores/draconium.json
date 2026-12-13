@@ -1,0 +1,17 @@
+{
+  "material": "draconium",
+  "ore": "block:draconicevolution:draconium_ore@0",
+  "generation": [
+    {
+      "template": "common",
+      "count": 2,
+      "size": 8,
+      "minY": -62,
+      "maxY": -57
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Draconium Ore",
+    "zh_cn": "深层龙矿"
+  }
+}

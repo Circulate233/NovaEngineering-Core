@@ -1,0 +1,49 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "CDC",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "B": {
+      "item": "mekanism:basicblock3"
+    },
+    "C": {
+      "item": "draconicevolution:chaos_shard",
+      "data": 1
+    },
+    "D": {
+      "item": "mekanism:modulebase"
+    }
+  },
+  "result": {
+    "item": "moremekasuitmodules:module_chaos_resistance_unit"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "draconicevolution:awakened_core"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "draconicevolution:chaos_shard"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:basicblock3"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:modulebase"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "moremekasuitmodules:module_chaos_resistance_unit"
+    }
+  ]
+}

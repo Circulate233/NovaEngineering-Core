@@ -8,7 +8,9 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-/** The network reader is stripped from BlockStateContainer on dedicated servers. */
+/**
+ * The network reader is stripped from BlockStateContainer on dedicated servers.
+ */
 @Mixin(value = BlockStateContainer.class, priority = 500)
 public abstract class MixinSectionStorageClient implements SectionStorageAccess {
     @Redirect(

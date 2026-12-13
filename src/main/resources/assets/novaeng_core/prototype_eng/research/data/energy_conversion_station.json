@@ -1,0 +1,9 @@
+{
+  "title": "More Powerful Energy Conversion",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "ic2:fluid_cell"
+  }
+}

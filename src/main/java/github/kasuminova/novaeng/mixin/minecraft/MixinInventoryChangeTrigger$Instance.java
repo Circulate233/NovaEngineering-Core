@@ -51,6 +51,24 @@ public class MixinInventoryChangeTrigger$Instance implements IndexedInventoryCri
     @Shadow
     @Final
     private MinMaxBounds occupied;
+    /**
+     * Predicate indices per named item, and the indices of the predicates that accept any item. Built on the first
+     * evaluation of this criterion; the predicate array of an instance never changes afterwards.
+     */
+    @Unique
+    private Reference2ObjectMap<Item, int[]> nova$byItem;
+    @Unique
+    private int[] nova$anyItem;
+    /**
+     * Scratch bitmap reused across evaluations.
+     *
+     * <p>Every evaluation needs the same "all predicates still unmatched" bitmap, sized by the predicate count. The
+     * criterion is evaluated on the server thread only - {@code Listeners.trigger} walks its listeners in a plain loop
+     * - so one buffer per instance is safe, and its length is keyed to the predicate array the instance was built
+     * with, which never changes.</p>
+     */
+    @Unique
+    private long[] nova$unmatchedScratch;
 
     @Override
     public boolean nova$needsFullSlotCount() {
@@ -70,27 +88,6 @@ public class MixinInventoryChangeTrigger$Instance implements IndexedInventoryCri
         }
         return true;
     }
-
-    /**
-     * Predicate indices per named item, and the indices of the predicates that accept any item. Built on the first
-     * evaluation of this criterion; the predicate array of an instance never changes afterwards.
-     */
-    @Unique
-    private Reference2ObjectMap<Item, int[]> nova$byItem;
-
-    @Unique
-    private int[] nova$anyItem;
-
-    /**
-     * Scratch bitmap reused across evaluations.
-     *
-     * <p>Every evaluation needs the same "all predicates still unmatched" bitmap, sized by the predicate count. The
-     * criterion is evaluated on the server thread only - {@code Listeners.trigger} walks its listeners in a plain loop
-     * - so one buffer per instance is safe, and its length is keyed to the predicate array the instance was built
-     * with, which never changes.</p>
-     */
-    @Unique
-    private long[] nova$unmatchedScratch;
 
     /**
      * @author circulation

@@ -1,0 +1,19 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "rftools:shape_card",
+      "data": 5
+    }
+  ],
+  "result": {
+    "item": "rftools:shape_card",
+    "data": 2
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "rftools:shape_card"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "extrabotany:binder"
+    }
+  ],
+  "result": {
+    "item": "novaeng_core:zbk"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "extrabotany:binder"
+    }
+  ]
+}

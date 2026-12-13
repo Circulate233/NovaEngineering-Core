@@ -1,0 +1,17 @@
+{
+  "material": "aluminium",
+  "ore": "block:tconstruct:common_ore@2",
+  "generation": [
+    {
+      "template": "common",
+      "count": 6,
+      "size": 5,
+      "minY": -64,
+      "maxY": -1
+    }
+  ],
+  "lang": {
+    "en_us": "Deepslate Aluminium Ore",
+    "zh_cn": "深层铝矿石"
+  }
+}

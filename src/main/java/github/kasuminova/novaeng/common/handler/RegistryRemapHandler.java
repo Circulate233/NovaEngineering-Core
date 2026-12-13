@@ -25,6 +25,17 @@ public class RegistryRemapHandler {
     private static final String LEGACY_SERVER_TIER_1 = "novaextended-server_tier_1";
     private static final String LEGACY_SUBSTRATE = "novaextended-willowalloy_substrate";
 
+    private static Block blockFor(final String path) {
+        return switch (path) {
+            case LEGACY_ORE -> RegistryExtended.WILLOWALLOY_ORE;
+            case LEGACY_INFINITY_ORE -> RegistryExtended.INFINITY_ORE;
+            case LEGACY_POTATO_SERVER -> RegistryExtended.POTATO_SERVER;
+            case LEGACY_SERVER_TIER_1 -> RegistryExtended.SERVER_TIER_1;
+            case LEGACY_SUBSTRATE -> RegistryExtended.WILLOWALLOY_SUBSTRATE;
+            default -> null;
+        };
+    }
+
     @SubscribeEvent
     public void onMissingBlocks(final RegistryEvent.MissingMappings<Block> event) {
         for (final RegistryEvent.MissingMappings.Mapping<Block> mapping : event.getAllMappings()) {
@@ -53,17 +64,6 @@ public class RegistryRemapHandler {
                 mapping.remap(item);
             }
         }
-    }
-
-    private static Block blockFor(final String path) {
-        return switch (path) {
-            case LEGACY_ORE -> RegistryExtended.WILLOWALLOY_ORE;
-            case LEGACY_INFINITY_ORE -> RegistryExtended.INFINITY_ORE;
-            case LEGACY_POTATO_SERVER -> RegistryExtended.POTATO_SERVER;
-            case LEGACY_SERVER_TIER_1 -> RegistryExtended.SERVER_TIER_1;
-            case LEGACY_SUBSTRATE -> RegistryExtended.WILLOWALLOY_SUBSTRATE;
-            default -> null;
-        };
     }
 
 }

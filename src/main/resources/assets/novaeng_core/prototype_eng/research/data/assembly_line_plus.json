@@ -1,0 +1,9 @@
+{
+  "title": "Specialized Construction",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:assembly_line_plus_controller"
+  }
+}

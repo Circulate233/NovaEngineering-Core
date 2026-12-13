@@ -1,0 +1,2341 @@
+{
+  "id": "novaeng_core:regeneration_machine/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_output_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 0
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 8
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 0
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 8
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 7
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 8
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 7
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -3,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 7
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 8
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 7
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 7
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 5
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 5
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 6
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "minecraft:end_rod",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "draconicevolution:draconic_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -4,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 6
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 1,
+        "z": 4
+      },
+      "blockId": "thermalfoundation:glass_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 11
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -3,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 5
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 2,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 11
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 5
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 3
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 3,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -1,
+        "z": 10
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 6,
+        "z": 5
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 4,
+        "z": 4
+      },
+      "blockId": "ic2:fence",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 10
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:energy_input_hatch_8|prototype_eng:energy_input_hatch_9|prototype_eng:energy_input_hatch_10|prototype_eng:energy_mixed_hatch_8|prototype_eng:energy_mixed_hatch_9|prototype_eng:energy_mixed_hatch_10)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 10
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 5,
+        "z": 4
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 3
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 7
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "thermalfoundation:storage_alloy",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 10
+      },
+      "blockId": "minecraft:beacon",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 4,
+        "z": 3
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "avaritia:block_resource",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "ae2:chiseled_quartz_stairs",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "extrabotany:blockorichalcos",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": 2,
+        "z": 1
+      },
+      "blockId": "minecraft:iron_block",
+      "meta": 0
+    }
+  ]
+}

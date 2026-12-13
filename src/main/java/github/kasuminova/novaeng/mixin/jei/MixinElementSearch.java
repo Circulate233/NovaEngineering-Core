@@ -15,9 +15,9 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public abstract class MixinElementSearch {
 
     @Redirect(method = "<init>",
-              at = @At(value = "NEW",
-                       target = "(Lmezz/jei/api/search/ISearchIndexBuilder;Lmezz/jei/search/PrefixInfo;)Lmezz/jei/search/PrefixedSearchable;"),
-              remap = false)
+        at = @At(value = "NEW",
+            target = "(Lmezz/jei/api/search/ISearchIndexBuilder;Lmezz/jei/search/PrefixInfo;)Lmezz/jei/search/PrefixedSearchable;"),
+        remap = false)
     private PrefixedSearchable nova$asyncSearchIndex(final ISearchIndexBuilder<IIngredientListElement<?>> searchIndexBuilder,
                                                      final PrefixInfo prefixInfo) {
         if (NovaEngCoreConfig.CLIENT.optimizeJeiAsyncSearchIndex) {

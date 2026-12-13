@@ -1,7 +1,7 @@
 package github.kasuminova.novaeng.common.performance;
 
-import net.minecraft.util.math.BlockPos;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import net.minecraft.util.math.BlockPos;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -24,7 +24,8 @@ class FusionInjectorPositionsTest {
                     final int x = axis == 0 ? radius : 1;
                     final int y = axis == 1 ? radius : 1;
                     final int z = axis == 2 ? radius : 1;
-                    for (final BlockPos pos : BlockPos.getAllInBox(center.add(-x, -y, -z), center.add(x, y, z))) expected.add(pos);
+                    for (final BlockPos pos : BlockPos.getAllInBox(center.add(-x, -y, -z), center.add(x, y, z)))
+                        expected.add(pos);
                 }
                 final List<BlockPos> actual = FusionInjectorPositions.scan(center, radius);
                 assertEquals(expected, actual);

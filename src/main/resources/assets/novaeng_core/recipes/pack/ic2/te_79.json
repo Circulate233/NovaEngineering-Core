@@ -1,0 +1,44 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "enderio:item_power_conduit",
+      "data": 2
+    },
+    "B": {
+      "item": "mekanism:energytablet"
+    },
+    "C": {
+      "item": "ic2:resource",
+      "data": 13
+    }
+  },
+  "result": {
+    "item": "ic2:te",
+    "data": 79
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "enderio:item_power_conduit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:resource"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ic2:te"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:energytablet"
+    }
+  ]
+}

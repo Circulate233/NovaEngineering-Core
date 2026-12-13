@@ -1,0 +1,20 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A A",
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "novaeng_core:nickel_wire"
+    },
+    "B": {
+      "item": "novaeng_core:dark_steel_wire_reel"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:nickel_coil"
+  }
+}

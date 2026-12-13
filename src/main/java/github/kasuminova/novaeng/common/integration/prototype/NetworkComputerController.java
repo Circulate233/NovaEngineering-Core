@@ -11,7 +11,9 @@ import it.unimi.dsi.fastutil.objects.Reference2DoubleMap;
 
 import java.util.List;
 
-/** All computer models require network level 1, independently of their hardware tier. */
+/**
+ * All computer models require network level 1, independently of their hardware tier.
+ */
 public final class NetworkComputerController extends ComputerController {
     public NetworkComputerController(MachineType type, Reference2DoubleMap<NetworkResourceType> limits, List<ComputerRecipe> recipes) {
         super(type, 0, limits, recipes);

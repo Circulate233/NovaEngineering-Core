@@ -1,0 +1,42 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABA",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:quartz_glass"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "C": {
+      "item": "ae2:cell_component_1k"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    }
+  },
+  "result": {
+    "item": "universa_cell:universal_cell_1k"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:cell_component_1k"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "ae2:quartz_glass"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "universa_cell:universal_cell_1k"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "ABC",
+    "DED",
+    "CBA"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:ingot",
+      "data": 1
+    },
+    "B": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "ingotSteel"
+    },
+    "D": {
+      "item": "minecraft:glass"
+    },
+    "E": {
+      "item": "mekanism:controlcircuit",
+      "data": 0
+    }
+  },
+  "result": {
+    "item": "mekanism:machineblock",
+    "data": 10,
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:controlcircuit"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:ingot"
+    },
+    {
+      "type": "minecraft:item_exists",
+      "item": "mekanism:machineblock"
+    }
+  ]
+}

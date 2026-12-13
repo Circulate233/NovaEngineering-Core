@@ -1,13 +1,16 @@
 package github.kasuminova.novaeng.common.performance;
 
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+
 import java.util.List;
 
 public final class IngredientGroups {
     private IngredientGroups() {
     }
 
-    /** A mutable, detached list is required by third-party ingredient helpers. */
+    /**
+     * A mutable, detached list is required by third-party ingredient helpers.
+     */
     public static <T> List<T> flatten(final List<? extends List<? extends T>> groups) {
         int size = 0;
         for (final List<? extends T> group : groups) {

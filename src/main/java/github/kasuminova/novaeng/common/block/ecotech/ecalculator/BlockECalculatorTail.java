@@ -1,10 +1,10 @@
 package github.kasuminova.novaeng.common.block.ecotech.ecalculator;
 
+import com.circulation.prototype_eng.block.MachineControllerBlock;
 import github.kasuminova.novaeng.common.block.prop.FacingProp;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorPart;
 import github.kasuminova.novaeng.common.tile.ecotech.ecalculator.ECalculatorTail;
 import github.kasuminova.novaeng.novaeng_core.Tags;
-import com.circulation.prototype_eng.block.MachineControllerBlock;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;

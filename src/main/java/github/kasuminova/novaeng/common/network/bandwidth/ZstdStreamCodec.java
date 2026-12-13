@@ -11,7 +11,9 @@ import io.netty.handler.codec.EncoderException;
 
 import java.nio.ByteBuffer;
 
-/** Connection-owned native contexts, used and closed only on the channel event loop. */
+/**
+ * Connection-owned native contexts, used and closed only on the channel event loop.
+ */
 public final class ZstdStreamCodec implements AutoCloseable {
     private final BandwidthSettings settings;
     private ZstdCompressCtx compressor;
@@ -21,6 +23,21 @@ public final class ZstdStreamCodec implements AutoCloseable {
 
     public ZstdStreamCodec(BandwidthSettings settings) {
         this.settings = settings;
+    }
+
+    private static void validateWindow(ByteBuf input) {
+        int start = input.readerIndex();
+        // Our streaming encoder disables content-size fields and therefore single-segment frames.
+        // Validate the window descriptor before zstd allocates its history (JNI 1.5.7-4 has no ctx setter).
+        if (input.readableBytes() < 6 || input.getIntLE(start) != 0xFD2FB528 || (input.getUnsignedByte(start + 4) & 0x20) != 0) {
+            throw new DecoderException("Invalid streaming Zstd frame header");
+        }
+        int descriptor = input.getUnsignedByte(start + 5);
+        long base = 1L << (10 + (descriptor >>> 3));
+        long window = base + (base >>> 3) * (descriptor & 7);
+        if (window > 32L * BandwidthSettings.MIB) {
+            throw new DecoderException("Zstd history window exceeds 32 MiB");
+        }
     }
 
     public ByteBuf compress(ByteBufAllocator allocator, ByteBuf input) {
@@ -100,21 +117,6 @@ public final class ZstdStreamCodec implements AutoCloseable {
             throw failure;
         } finally {
             direct.release();
-        }
-    }
-
-    private static void validateWindow(ByteBuf input) {
-        int start = input.readerIndex();
-        // Our streaming encoder disables content-size fields and therefore single-segment frames.
-        // Validate the window descriptor before zstd allocates its history (JNI 1.5.7-4 has no ctx setter).
-        if (input.readableBytes() < 6 || input.getIntLE(start) != 0xFD2FB528 || (input.getUnsignedByte(start + 4) & 0x20) != 0) {
-            throw new DecoderException("Invalid streaming Zstd frame header");
-        }
-        int descriptor = input.getUnsignedByte(start + 5);
-        long base = 1L << (10 + (descriptor >>> 3));
-        long window = base + (base >>> 3) * (descriptor & 7);
-        if (window > 32L * BandwidthSettings.MIB) {
-            throw new DecoderException("Zstd history window exceeds 32 MiB");
         }
     }
 

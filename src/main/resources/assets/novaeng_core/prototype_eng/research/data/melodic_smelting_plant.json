@@ -1,0 +1,9 @@
+{
+  "title": "Melodic Alloy Smelting Plant",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:melodic_smelting_plant_controller"
+  }
+}

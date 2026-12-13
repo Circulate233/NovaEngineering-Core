@@ -15,18 +15,6 @@ import java.util.Map;
 
 @Mixin(value = RecipeRegistry.class, remap = false)
 public abstract class MixinRecipeRegistryInsertion {
-    @Redirect(method = "addRecipeUnchecked", at = @At(value = "INVOKE",
-        target = "Lmezz/jei/ingredients/Ingredients;getInputIngredients()Ljava/util/Map;"), require = 1)
-    private Map<?, ?> nova$flattenInputs(final Ingredients ingredients) {
-        return nova$flattenGroups(((AccessorIngredients) ingredients).nova$getInputs());
-    }
-
-    @Redirect(method = "addRecipeUnchecked", at = @At(value = "INVOKE",
-        target = "Lmezz/jei/ingredients/Ingredients;getOutputIngredients()Ljava/util/Map;"), require = 1)
-    private Map<?, ?> nova$flattenOutputs(final Ingredients ingredients) {
-        return nova$flattenGroups(((AccessorIngredients) ingredients).nova$getOutputs());
-    }
-
     @Unique
     @SuppressWarnings({"rawtypes", "unchecked"})
     private static Map<IIngredientType<?>, List<?>> nova$flattenGroups(
@@ -39,5 +27,17 @@ public abstract class MixinRecipeRegistryInsertion {
             flattened.put(entry.getKey(), IngredientGroups.flatten(entry.getValue()));
         }
         return flattened;
+    }
+
+    @Redirect(method = "addRecipeUnchecked", at = @At(value = "INVOKE",
+        target = "Lmezz/jei/ingredients/Ingredients;getInputIngredients()Ljava/util/Map;"), require = 1)
+    private Map<?, ?> nova$flattenInputs(final Ingredients ingredients) {
+        return nova$flattenGroups(((AccessorIngredients) ingredients).nova$getInputs());
+    }
+
+    @Redirect(method = "addRecipeUnchecked", at = @At(value = "INVOKE",
+        target = "Lmezz/jei/ingredients/Ingredients;getOutputIngredients()Ljava/util/Map;"), require = 1)
+    private Map<?, ?> nova$flattenOutputs(final Ingredients ingredients) {
+        return nova$flattenGroups(((AccessorIngredients) ingredients).nova$getOutputs());
     }
 }

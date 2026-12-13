@@ -1,0 +1,9 @@
+{
+  "title": "The Void beneath Bedrock",
+  "summary": "",
+  "description": [],
+  "icon": {
+    "kind": "item",
+    "id": "novaeng_core:void_miner_controller"
+  }
+}

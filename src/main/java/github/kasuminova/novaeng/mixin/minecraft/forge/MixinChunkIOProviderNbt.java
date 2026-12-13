@@ -14,8 +14,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(targets = "net.minecraftforge.common.chunkio.ChunkIOProvider", remap = false)
 public abstract class MixinChunkIOProviderNbt {
-    @Shadow private NBTTagCompound nbt;
-    @Unique private ChunkNbtRetention nova$pendingNbt;
+    @Shadow
+    private NBTTagCompound nbt;
+    @Unique
+    private ChunkNbtRetention nova$pendingNbt;
 
     // This store is inside run()'s monitor, before ran=true publishes the result.
     @Redirect(method = "run", at = @At(value = "FIELD", opcode = Opcodes.PUTFIELD,

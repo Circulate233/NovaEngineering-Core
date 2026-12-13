@@ -1,0 +1,27 @@
+{
+  "type": "forge:ore_shaped",
+  "mirrored": false,
+  "pattern": [
+    "A A",
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "immersiveengineering:wirecoil",
+      "data": 4
+    },
+    "B": {
+      "item": "novaeng_core:dark_steel_wire_reel"
+    }
+  },
+  "result": {
+    "item": "novaeng_core:iron_coil"
+  },
+  "conditions": [
+    {
+      "type": "minecraft:item_exists",
+      "item": "immersiveengineering:wirecoil"
+    }
+  ]
+}

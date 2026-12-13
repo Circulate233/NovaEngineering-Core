@@ -1,0 +1,2323 @@
+{
+  "id": "novaeng_core:starlight_well/structure",
+  "type": "template",
+  "hideWorldBlocks": true,
+  "pattern": [
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 10
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -5,
+        "z": -2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:input_hatch_1|prototype_eng:input_hatch_2|prototype_eng:input_hatch_3|prototype_eng:input_hatch_4|prototype_eng:input_hatch_5|prototype_eng:input_hatch_6|prototype_eng:input_hatch_7|prototype_eng:input_hatch_8|prototype_eng:input_hatch_9|prototype_eng:input_hatch_10|prototype_eng:me_input_assembly|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 6,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blocklens",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": 9
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -1,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 3,
+        "z": -1
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 10
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -3,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -2,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockcelestialcollectorcrystal",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -1,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 3,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockprism",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -3,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 10
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -2
+      },
+      "predicates": [
+        {
+          "id": "prototype_eng:block_id_regex",
+          "params": {
+            "pattern": "^(?:prototype_eng:output_hatch_1|prototype_eng:output_hatch_2|prototype_eng:output_hatch_3|prototype_eng:output_hatch_4|prototype_eng:output_hatch_5|prototype_eng:output_hatch_6|prototype_eng:output_hatch_7|prototype_eng:output_hatch_8|prototype_eng:output_hatch_9|prototype_eng:output_hatch_10|prototype_eng:me_output_assembly|prototype_eng:mixed_hatch_1|prototype_eng:mixed_hatch_2|prototype_eng:mixed_hatch_3|prototype_eng:mixed_hatch_4|prototype_eng:mixed_hatch_5|prototype_eng:mixed_hatch_6|prototype_eng:mixed_hatch_7|prototype_eng:mixed_hatch_8|prototype_eng:mixed_hatch_9|prototype_eng:mixed_hatch_10|prototype_eng:me_interface|prototype_eng:me_pattern_assembly|prototype_eng:me_pattern_mirror)$"
+          }
+        }
+      ]
+    },
+    {
+      "pos": {
+        "x": 1,
+        "y": -1,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blocklens",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 2
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -3,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": 3,
+        "z": 6
+      },
+      "blockId": "minecraft:glowstone",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -5,
+        "y": -3,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": 2,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 6
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockprism",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": 1,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -6,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blocklens",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 0,
+        "y": -4,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blocklens",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 2,
+        "y": -2,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -1,
+        "y": 0,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockinfusedwood",
+      "meta": 5
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "astralsorcery:fluidblockliquidstarlight",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -3,
+        "y": -4,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": 1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 1
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 0
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": -1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -2,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 2
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -4,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarbleslab",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 1
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 5
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 8
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 9
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 4,
+        "y": -1,
+        "z": 2
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 3
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 0
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 6
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    },
+    {
+      "pos": {
+        "x": 5,
+        "y": -5,
+        "z": 4
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 4
+    },
+    {
+      "pos": {
+        "x": -2,
+        "y": -5,
+        "z": 7
+      },
+      "blockId": "astralsorcery:blockmarble",
+      "meta": 3
+    }
+  ]
+}

@@ -12,7 +12,9 @@ import it.unimi.dsi.fastutil.objects.ObjectSets;
 
 import java.util.function.BooleanSupplier;
 
-/** Protocol and native state for exactly one connection. No global queues or compression history. */
+/**
+ * Protocol and native state for exactly one connection. No global queues or compression history.
+ */
 public final class BandwidthConnection implements AutoCloseable {
     private static final byte[] EMPTY_DICTIONARY = new byte[0];
     final BandwidthSettings settings;
@@ -29,14 +31,10 @@ public final class BandwidthConnection implements AutoCloseable {
     final ChannelIndex outgoingChannels = new ChannelIndex();
     private final ChannelIndex incomingChannels = new ChannelIndex();
     boolean indexChannels = true;
-    long headerBytesSaved;
     boolean active;
     boolean closed;
     private int sendSequence;
     private int receiveSequence;
-    private long sentRawBytes;
-    private long sentEnvelopeBytes;
-    private long sentPackets;
     private int dictionaryVersion;
     private boolean dictionaryEnabled;
     private boolean optimizationEnabled;
@@ -95,7 +93,9 @@ public final class BandwidthConnection implements AutoCloseable {
         }
     }
 
-    /** Test-only direct mode; production connections always perform dictionary synchronization. */
+    /**
+     * Test-only direct mode; production connections always perform dictionary synchronization.
+     */
     void startAggregationForTest() {
         if (!closed) {
             optimizationEnabled = true;
@@ -165,7 +165,9 @@ public final class BandwidthConnection implements AutoCloseable {
         }
     }
 
-    /** Validate the whole batch before delivering any subpacket to Minecraft/Forge. */
+    /**
+     * Validate the whole batch before delivering any subpacket to Minecraft/Forge.
+     */
     ObjectList<ByteBuf> decode(ByteBufAllocator allocator, ByteBuf body) {
         if (closed || !playing.getAsBoolean()) {
             throw new DecoderException("Bandwidth envelope outside a live PLAY connection");
@@ -240,19 +242,10 @@ public final class BandwidthConnection implements AutoCloseable {
         }
     }
 
-    public String statistics() {
-        return "packets=" + sentPackets + ", indexed batch bytes=" + sentRawBytes + ", envelope bytes=" + sentEnvelopeBytes
-            + ", channel header bytes saved=" + headerBytesSaved + ", dictionary version=" + dictionaryVersion;
-    }
-
-    void recordOutgoingBatch(int rawBytes, int wireBytes, int packets) {
+    void commitOutgoingBatch() {
         sendSequence++;
-        sentRawBytes += rawBytes;
-        sentEnvelopeBytes += wireBytes;
-        sentPackets += packets;
         resetCompressionPending = false;
         resetOutgoingChannels = false;
-        BandwidthStats.outgoingBatch(rawBytes, wireBytes, packets);
     }
 
     void discardUnsentBatch() {

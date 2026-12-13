@@ -8,7 +8,9 @@ import org.lwjgl.opengl.GL11;
 
 import java.util.Arrays;
 
-/** Batches the ordered, same-state rectangles emitted by Revo UI's fading chat panel. */
+/**
+ * Batches the ordered, same-state rectangles emitted by Revo UI's fading chat panel.
+ */
 public final class ChatPanelRectangleBatch {
     private static final ThreadLocal<State> STATES = ThreadLocal.withInitial(State::new);
 
