@@ -3012,13 +3012,6 @@
       "after_bytes": 330,
       "optimizer": "oxipng-zopfli"
     },
-    "src/main/resources/assets/novaeng_core/textures/items/barrel_key.png": {
-      "input_sha256": "823d5975026e99fe45cea8919be3ea077377017259be98fcb7b2cfc6671a4f42",
-      "sha256": "5df45c450dedc97ddf0e3723b249004efccfe45ee21a08c373fd553d9976554a",
-      "before_bytes": 287,
-      "after_bytes": 279,
-      "optimizer": "oxipng-zopfli"
-    },
     "src/main/resources/assets/novaeng_core/textures/items/beta_matter.png": {
       "input_sha256": "c593dedb0dc24e1e353f328c34d0a6f506670e35446801bc27ce30072a2491e5",
       "sha256": "c84b741d1eae0402370a671d1f976af41e355f5fa3fe58b70594f6e7f110eecd",

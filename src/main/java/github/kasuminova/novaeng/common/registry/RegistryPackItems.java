@@ -119,7 +119,6 @@ public final class RegistryPackItems {
     public static final ItemDefinition<PackMaterialItem> DENSE_SINGULARITY = define("dense_singularity", new PackMaterialItem(64, EnumRarity.COMMON, false));
     public static final ItemDefinition<PackMaterialItem> SUPERMASSIVE_SINGULARITY = define("supermassive_singularity", new PackMaterialItem(64, EnumRarity.COMMON, false));
     public static final ItemDefinition<CoordinateCardItem> COORDINATE_CARD = define("zbk", new CoordinateCardItem());
-    public static final ItemDefinition<PackMaterialItem> BARREL_KEY = define("barrel_key", new PackMaterialItem(1, EnumRarity.COMMON, false));
     public static final ItemDefinition<PackMaterialItem> IRIDESCENCE = define("iridescence", new PackMaterialItem(64, EnumRarity.EPIC, false));
     public static final ItemDefinition<PackMaterialItem> UNIVERSE = define("universe", new PackMaterialItem(64, EnumRarity.EPIC, false));
     public static final ItemDefinition<PackMaterialItem> GUILT = define("guilt", new PackMaterialItem(64, EnumRarity.EPIC, false));
