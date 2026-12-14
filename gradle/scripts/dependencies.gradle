@@ -73,7 +73,7 @@ dependencies {
     modImplementation 'CraftTweaker2:ZenScript:4.1.20.718'
 
     modImplementation 'curse.maven:fugue-1005815:8878028'
-    modImplementation 'com.github.Circulate233:PrototypeEngineering:v0.2.3'
+    modImplementation 'com.github.Circulate233:PrototypeEngineering:v0.2.4'
     modCompileOnly("curse.maven:component-model-hider-940949:4885858")
     modCompileOnly("curse.maven:resource-loader-226447:2477566")
     modCompileOnly 'curse.maven:onlyoneitem-1321528:8876561'
