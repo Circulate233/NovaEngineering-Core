@@ -168,7 +168,7 @@ public final class SpiritForgeRecipes {
             .addInput(RESOURCES, item(RegistrarBloodMagicBlocks.SOUL_FORGE, 0, 1)).addInput(RESOURCES, item(Blocks.STONE, 0, 1))
             .addInput(RESOURCES, item(Items.DYE, 4, 1)), RESOURCES, "blockGlass", 1).build());
         recipes.add(ore(forge("emgg", 100, 400, item(RegistrarBloodMagicBlocks.DEMON_CRUCIBLE, 0, 1))
-            .addInput(RESOURCES, item(Blocks.CAULDRON, 0, 1)).addInput(RESOURCES, item(Blocks.STONE, 0, 1))
+            .addInput(RESOURCES, item(Items.CAULDRON, 0, 1)).addInput(RESOURCES, item(Blocks.STONE, 0, 1))
             .addInput(RESOURCES, item(Items.DYE, 4, 1)), RESOURCES, "gemDiamond", 1).build());
         var pylon = forge("emdn", 50, 400, item(RegistrarBloodMagicBlocks.DEMON_PYLON, 0, 1))
             .addInput(RESOURCES, item(Blocks.IRON_BLOCK, 0, 1)).addInput(RESOURCES, item(Blocks.STONE, 0, 1))

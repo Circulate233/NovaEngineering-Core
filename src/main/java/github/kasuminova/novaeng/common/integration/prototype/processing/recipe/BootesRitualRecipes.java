@@ -127,7 +127,7 @@ public final class BootesRitualRecipes {
             input(builder, name + "/input_3", fluid("astralsorcery.liquidstarlight", 350), 100);
             output(builder, name + "/output_0", item(Blocks.RED_MUSHROOM, 0, 16), 79, outputs);
             output(builder, name + "/output_1", item(Blocks.BROWN_MUSHROOM, 0, 16), 79, outputs);
-            output(builder, name + "/output_2", item(Blocks.NETHER_WART, 0, 24), 63, outputs);
+            output(builder, name + "/output_2", item(Items.NETHER_WART, 0, 24), 63, outputs);
             output(builder, name + "/output_3", item(TinkerCommons.edibles, 3, 16), 80, outputs);
             output(builder, name + "/output_4", item(FFDItems.WITHER_ROSE, 0, 8), 45, outputs);
             chamaeleon(builder, name, outputs);

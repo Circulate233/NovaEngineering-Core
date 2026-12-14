@@ -270,7 +270,24 @@ public final class AdditionalExtendedCraftingRecipes {
             'B', "ingotPlatinum",
             'C', stack(ModItems.itemMaterial, 15));
 
-        if (Loader.isModLoaded("tinymobfarm")) {
+        if (Loader.isModLoaded("tinymobfarm")) TinyMobFarmRecipes.register0();
+    }
+
+    private static void shaped(int tier, ItemStack result, Object... definition) {
+        var shape = CraftingHelper.parseShaped(definition);
+        shape.mirrored = false;
+        if (tier == 0) TableRecipeManager.getInstance().addShaped(result, shape);
+        else TableRecipeManager.getInstance().addShaped(tier, result, shape);
+    }
+
+    private static void shapeless(ItemStack result, Object... inputs) {
+        var ingredients = NonNullList.<Ingredient>create();
+        for (var input : inputs) ingredients.add(ingredient(input));
+        TableRecipeManager.getInstance().addShapeless(result, ingredients);
+    }
+
+    private static final class TinyMobFarmRecipes {
+        private static void register0() {
             shaped(0, stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.EMERALD.ordinal())),
                 "AAAAAAA",
                 "A  B  A",
@@ -306,18 +323,5 @@ public final class AdditionalExtendedCraftingRecipes {
                 'G', "blockCrystalMatrix",
                 'H', "blockWillowalloy");
         }
-    }
-
-    private static void shaped(int tier, ItemStack result, Object... definition) {
-        var shape = CraftingHelper.parseShaped(definition);
-        shape.mirrored = false;
-        if (tier == 0) TableRecipeManager.getInstance().addShaped(result, shape);
-        else TableRecipeManager.getInstance().addShaped(tier, result, shape);
-    }
-
-    private static void shapeless(ItemStack result, Object... inputs) {
-        var ingredients = NonNullList.<Ingredient>create();
-        for (var input : inputs) ingredients.add(ingredient(input));
-        TableRecipeManager.getInstance().addShapeless(result, ingredients);
     }
 }

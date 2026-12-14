@@ -52,7 +52,7 @@ import techguns.TGBlocks;
 import wanion.avaritiaddons.block.chest.BlockAvaritiaddonsChest;
 import wanion.avaritiaddons.block.infinitycompressor.BlockInfinityCompressor;
 import zettasword.zettaigrimoires.register.ItemsRegistry;
-import zmaster587.libVulpes.api.LibVulpesItems;
+import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.api.material.AllowedProducts;
 
 final class PackCraftingRemovalData {
@@ -69,10 +69,7 @@ final class PackCraftingRemovalData {
         edits.removeOutput(ItemsAS.wand, 0);
         edits.removeOutput(morph.avaritia.init.ModBlocks.extremeCraftingTable, 0);
         edits.removeOutput(ModItems.ultimate_stew, 0);
-        if (Loader.isModLoaded("avaritiaddons")) {
-            edits.removeOutput(BlockAvaritiaddonsChest.INSTANCE, 1);
-            edits.removeOutput(BlockInfinityCompressor.INSTANCE, 0);
-        }
+        if (Loader.isModLoaded("avaritiaddons")) Avaritiaddons.configure(edits);
         edits.removeOutput(AvaritiaIO.ModItems.GRINDINGBALLINFINITY, 0);
         edits.removeOutput(RegistrarBloodMagicBlocks.DECORATIVE_BRICK, 0);
         edits.removeOutput(RegistrarBloodMagicBlocks.TELEPOSER, 0);
@@ -81,18 +78,11 @@ final class PackCraftingRemovalData {
         edits.removeOutput(vazkii.botania.common.item.ModItems.lens, 7);
         edits.removeOutput(vazkii.botania.common.block.ModBlocks.redStringRelay, 0);
         edits.removeOutput(vazkii.botania.common.block.ModBlocks.spreader, 0, 1, 2, 3);
-        if (Loader.isModLoaded("cfm")) edits.removeOutput(FurnitureBlocks.COMPUTER, 0);
-        if (Loader.isModLoaded("cfm")) edits.removeOutput(FurnitureItems.ENVELOPE, 0);
-        if (Loader.isModLoaded("cfm")) edits.removeOutput(FurnitureItems.PACKAGE, 0);
-        if (Loader.isModLoaded("cfm")) edits.removeOutput(FurnitureBlocks.PRESENT, 0);
-        if (Loader.isModLoaded("conarm")) {
-            edits.removeOutput(ConstructsRegistry.travelBelt, 0);
-            edits.removeOutput(ConstructsRegistry.travelSack, 0);
-        }
-        if (Loader.isModLoaded("cookingforblockheads"))
-            edits.removeOutput(net.blay09.mods.cookingforblockheads.block.ModBlocks.fridge, 0);
-        if (Loader.isModLoaded("cookingforblockheads"))
-            edits.removeOutput(net.blay09.mods.cookingforblockheads.block.ModBlocks.fruitBasket, 0);
+        if (Loader.isModLoaded("cfm")) Furniture.configure(edits);
+
+        if (Loader.isModLoaded("conarm")) ConstructsArmory.configure(edits);
+        if (Loader.isModLoaded("cookingforblockheads")) CookingForBlockheads.configure(edits);
+
         edits.removeOutput(DMLRegistry.ITEM_DATA_MODEL_BLANK, 0);
         edits.removeOutput(DMLRegistry.getDataModel("blaze").getItem(), 0);
         edits.removeOutput(DMLRegistry.getDataModel("chaosguardian").getItem(), 0);
@@ -148,8 +138,7 @@ final class PackCraftingRemovalData {
         edits.removeOutput(ModBlocks.blockEnderCrafter, 0);
         edits.removeOutput(com.blakebr0.extendedcrafting.item.ModItems.itemMaterial, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 129);
         edits.removeOutput(com.meteor.extrabotany.common.item.ModItems.masterhandbag, 0);
-        if (Loader.isModLoaded("functionalstoragelegacy"))
-            edits.removeOutput(RegistrationHandler.MAX_STORAGE_UPGRADE, 0);
+        if (Loader.isModLoaded("functionalstoragelegacy")) FunctionalStorage.configure(edits);
         edits.removeOutput(GS_Items.VAJRA.getInstance(), 0);
         edits.removeOutput(BlockRegistry.marketItemBlock, 0);
         edits.removeOutput(ItemName.containment_box.getInstance(), 0);
@@ -159,7 +148,8 @@ final class PackCraftingRemovalData {
         edits.removeOutput(BlockName.te.getInstance(), 1, 2, 40, 52, 61, 62, 63, 67, 77, 78, 79, 80);
         edits.removeOutput(ItemName.tri_heat_storage.getInstance(), 0);
         edits.removeOutput(ItemName.upgrade.getInstance(), 0, 2);
-        edits.removeOutput(LibVulpesItems.itemOreProduct[AllowedProducts.getProductByName("NUGGET").ordinal()], 3);
+        var siliconNugget = MaterialRegistry.getItemStackFromMaterialAndType("Silicon", AllowedProducts.getProductByName("NUGGET"));
+        edits.removeOutput(siliconNugget.getItem(), siliconNugget.getMetadata());
         edits.removeOutput(MekanismBlocks.BasicBlock, 6);
         edits.removeOutput(MekanismItems.ControlCircuit, 2, 3);
         edits.removeOutput(MekanismBlocks.MachineBlock, 2, 3, 10);
@@ -170,12 +160,7 @@ final class PackCraftingRemovalData {
         edits.removeOutput(GeneratorsBlocks.Generator, 1, 6, 8);
         edits.removeOutput(GeneratorsBlocks.Reactor, 0);
         edits.removeOutput(GeneratorsItems.SolarPanel, 0);
-        if (Loader.isModLoaded("mekanismmultiblockmachine")) {
-            edits.removeOutput(MultiblockMachineItems.gas_adsorption_fractionation_module, 0);
-            edits.removeOutput(MultiblockMachineItems.high_frequency_fusion_molding_module, 0);
-            edits.removeOutput(MultiblockMachineBlocks.LargeWindGenerator, 0);
-            edits.removeOutput(MultiblockMachineItems.LaserLenses, 0);
-        }
+        if (Loader.isModLoaded("mekanismmultiblockmachine")) MekanismMultiblock.configure(edits);
         edits.removeOutput(ItemManager.advancedElectricSubmachineGun, 0);
         edits.removeOutput(ItemManager.advancedIridiumSword, 0);
         edits.removeOutput(ItemManager.advancedLithiumBattery, 0);
@@ -198,7 +183,7 @@ final class PackCraftingRemovalData {
         edits.removeOutput(ItemManager.tacticalLaserSubmachineGun, 0);
         edits.removeOutput(TeBlockRegistry.get(MetsBlockWithTileEntity.loc), 6, 7, 17, 18, 20, 21, 22, 23, 27, 28, 29, 30, 31, 33, 34, 41);
         edits.removeOutput(ItemCraftingManager.titanium_iron_rotor_blade, 0);
-        if (Loader.isModLoaded("modularrouters")) edits.removeOutput(RegistrarMR.MODULE, 5, 6, 7, 17);
+        if (Loader.isModLoaded("modularrouters")) ModularRouters.configure(edits);
         edits.removeOutput("moreplates:awakened_draconium_plate", 0);
         edits.removeOutput("moreplates:crystal_matrix_plate", 0);
         edits.removeOutput("moreplates:infinity_plate", 0);
@@ -210,18 +195,12 @@ final class PackCraftingRemovalData {
         edits.removeOutput(RPSItems.battlecaster, 0);
         edits.removeOutput("super_solar_panels:crafting", 3, 14, 25, 30, 31, 32, 33, 44, 48, 49, 50);
         edits.removeOutput("super_solar_panels:machines", 6, 7, 8, 9, 11, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 48, 50);
-        if (Loader.isModLoaded("techguns")) edits.removeOutput(TGBlocks.EXPLOSIVE_CHARGE, 0, 1);
-        if (Loader.isModLoaded("techguns")) edits.removeOutput(PackProcessorEdits.Techguns.SHARED_ITEM, 65, 66);
+        if (Loader.isModLoaded("techguns")) Techguns.configure(edits);
+
         edits.removeOutput(TDBlocks.blockDuct[0], 0, 1, 2, 3, 4, 5, 6, 7, 8, 9);
         edits.removeOutput(TEBlocks.blockCache, 0);
-        if (Loader.isModLoaded("tinymobfarm")) {
-            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.DIAMOND.ordinal()), 0);
-            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.EMERALD.ordinal()), 0);
-            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.GOLD.ordinal()), 0);
-            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.INFERNAL.ordinal()), 0);
-            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.ULTIMATE.ordinal()), 0);
-        }
-        if (Loader.isModLoaded("zettaigrimoires")) edits.removeOutput(ItemsRegistry.ZETTAI_GRIMOIRE, 0);
+        if (Loader.isModLoaded("tinymobfarm")) TinyMobFarmRules.configure(edits);
+        if (Loader.isModLoaded("zettaigrimoires")) ZettaiGrimoires.configure(edits);
         edits.removeShaped(BBlocks.BASALT_BLOCK, 0);
         edits.removeShaped(BuilderSetup.shapeCardItem, 2);
         edits.removeShapeless(ItemCraftingManager.niobium_titanium_dust, 0);
@@ -343,5 +322,80 @@ final class PackCraftingRemovalData {
         edits.removeId("tinymobfarm:inferno_farm");
         edits.removeId("tinymobfarm:ultimate_farm");
         edits.removeId("zettaigrimoires:zettai_grimoire");
+    }
+
+    // Separate classes keep absent optional mod types out of the base recipe verifier.
+    private static final class Avaritiaddons {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(BlockAvaritiaddonsChest.INSTANCE, 1);
+            edits.removeOutput(BlockInfinityCompressor.INSTANCE, 0);
+        }
+    }
+
+    private static final class Furniture {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(FurnitureBlocks.COMPUTER, 0);
+            edits.removeOutput(FurnitureItems.ENVELOPE, 0);
+            edits.removeOutput(FurnitureItems.PACKAGE, 0);
+            edits.removeOutput(FurnitureBlocks.PRESENT, 0);
+        }
+    }
+
+    private static final class ConstructsArmory {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(ConstructsRegistry.travelBelt, 0);
+            edits.removeOutput(ConstructsRegistry.travelSack, 0);
+        }
+    }
+
+    private static final class CookingForBlockheads {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(net.blay09.mods.cookingforblockheads.block.ModBlocks.fridge, 0);
+            edits.removeOutput(net.blay09.mods.cookingforblockheads.block.ModBlocks.fruitBasket, 0);
+        }
+    }
+
+    private static final class FunctionalStorage {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(RegistrationHandler.MAX_STORAGE_UPGRADE, 0);
+        }
+    }
+
+    private static final class MekanismMultiblock {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(MultiblockMachineItems.gas_adsorption_fractionation_module, 0);
+            edits.removeOutput(MultiblockMachineItems.high_frequency_fusion_molding_module, 0);
+            edits.removeOutput(MultiblockMachineBlocks.LargeWindGenerator, 0);
+            edits.removeOutput(MultiblockMachineItems.LaserLenses, 0);
+        }
+    }
+
+    private static final class ModularRouters {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(RegistrarMR.MODULE, 5, 6, 7, 17);
+        }
+    }
+
+    private static final class Techguns {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(TGBlocks.EXPLOSIVE_CHARGE, 0, 1);
+            edits.removeOutput(PackProcessorEdits.Techguns.SHARED_ITEM, 65, 66);
+        }
+    }
+
+    private static final class TinyMobFarmRules {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.DIAMOND.ordinal()), 0);
+            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.EMERALD.ordinal()), 0);
+            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.GOLD.ordinal()), 0);
+            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.INFERNAL.ordinal()), 0);
+            edits.removeOutput(TinyMobFarm.itemBlockMobFarms.get(EnumMobFarm.ULTIMATE.ordinal()), 0);
+        }
+    }
+
+    private static final class ZettaiGrimoires {
+        private static void configure(PackCraftingEdits edits) {
+            edits.removeOutput(ItemsRegistry.ZETTAI_GRIMOIRE, 0);
+        }
     }
 }

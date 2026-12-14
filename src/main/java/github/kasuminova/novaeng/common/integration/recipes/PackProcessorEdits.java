@@ -44,7 +44,7 @@ import xy177.farmersfuturedelight.common.registry.FFDItems;
 import zmaster587.advancedRocketry.api.AdvancedRocketryItems;
 import zmaster587.advancedRocketry.tile.multiblock.machine.TileCrystallizer;
 import zmaster587.advancedRocketry.tile.multiblock.machine.TileCuttingMachine;
-import zmaster587.libVulpes.api.LibVulpesItems;
+import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.api.material.AllowedProducts;
 import zmaster587.libVulpes.recipe.RecipesMachine;
 
@@ -88,7 +88,7 @@ public final class PackProcessorEdits {
             NCRecipes.ingot_former.addRecipe(debris, scrap, 1.0, 1.0);
             NCRecipes.melter.addRecipe(scrap, debris, 1.25, 1.5);
         }
-        var silicon = stack(LibVulpesItems.itemOreProduct[AllowedProducts.getProductByName("INGOT").ordinal()], 3);
+        var silicon = MaterialRegistry.getItemStackFromMaterialAndType("Silicon", AllowedProducts.getProductByName("INGOT"));
         var recipes = NCRecipes.manufactory.getRecipeList();
         for (int index = recipes.size() - 1; index >= 0; index--) {
             var recipe = recipes.get(index);
@@ -212,7 +212,7 @@ public final class PackProcessorEdits {
     }
 
     private static void rocketry() {
-        var boule = stack(LibVulpesItems.itemOreProduct[AllowedProducts.getProductByName("BOULE").ordinal()], 3);
+        var boule = MaterialRegistry.getItemStackFromMaterialAndType("Silicon", AllowedProducts.getProductByName("BOULE"));
         var wafer = stack(AdvancedRocketryItems.itemWafer);
         var machines = RecipesMachine.getInstance();
         machines.getRecipes(TileCrystallizer.class).removeIf(recipe ->

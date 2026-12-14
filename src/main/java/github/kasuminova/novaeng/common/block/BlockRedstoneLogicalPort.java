@@ -21,8 +21,8 @@ import org.jetbrains.annotations.NotNull;
 import javax.annotation.Nonnull;
 
 public final class BlockRedstoneLogicalPort extends Block {
-    public static final BlockRedstoneLogicalPort INSTANCE = new BlockRedstoneLogicalPort();
     static final PropertyInteger POWER = PropertyInteger.create("power", 0, 15);
+    public static final BlockRedstoneLogicalPort INSTANCE = new BlockRedstoneLogicalPort();
 
     private BlockRedstoneLogicalPort() {
         super(Material.IRON);

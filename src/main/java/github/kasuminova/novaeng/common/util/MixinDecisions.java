@@ -265,7 +265,7 @@ public final class MixinDecisions {
                  "actinium.MixinBuildOutputBudgetRelease", "actinium.MixinSortOutputBudgetRelease",
                  "actinium.MixinRenderSectionMemoryBudget" -> NovaEngCoreConfig.PERFORMANCE.chunkBuildMemoryBudget;
             case "minecraft.MixinClassInheritanceMultiMapLazy" -> NovaEngCoreConfig.PERFORMANCE.lazyEntityClassIndexes;
-            case "minecraft.MixinChunkEntityQuery", "minecraft.MixinClassInheritanceMultiMapIterator" ->
+            case "minecraft.MixinClassInheritanceMultiMapIterator" ->
                 NovaEngCoreConfig.CLIENT.optimizeEntityLookupIteration;
             case "minecraft.MixinAxisAlignedBBIntercept" ->
                 NovaEngCoreConfig.PERFORMANCE.optimizeAxisAlignedBBIntercept;

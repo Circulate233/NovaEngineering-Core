@@ -293,42 +293,7 @@ public final class AdditionalAvaritiaRecipes {
             'H', stack(RegistryPackItems.CHARGING_CRYSTAL_BLOCK),
             'I', stack(RegistryPackBlocks.UNIVERSALFORCEFIELDCONTROLBLOCK));
 
-        if (Loader.isModLoaded("tinymobfarm")) {
-            shaped("mobfarm_ultimate", stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.ULTIMATE.ordinal()), 0, 1),
-                "AAAAAAAAA",
-                "ABC   DEA",
-                "AFGHGHGIA",
-                "A HJKLH A",
-                "A GMNMG A",
-                "A HOKPH A",
-                "AQGHGHGRA",
-                "AST   UVA",
-                "WXWXWXWXW",
-                'A', stack(ModObject.blockHolyFusedQuartz.getBlock(), 0),
-                'B', DMLRegistry.getPristineMatter("spider"),
-                'C', DMLRegistry.getPristineMatter("slime"),
-                'D', DMLRegistry.getPristineMatter("thermal_elemental"),
-                'E', DMLRegistry.getPristineMatter("blaze"),
-                'F', DMLRegistry.getPristineMatter("creeper"),
-                'G', stack(RegistryExtended.CIRCUIT_ARK),
-                'H', stack(DMLRegistry.ITEM_GLITCH_INGOT),
-                'I', DMLRegistry.getPristineMatter("ghast"),
-                'J', DMLRegistry.getPristineMatter("shulker"),
-                'K', stack(RegistryPackItems.UNIVERSALALLOYT2),
-                'L', DMLRegistry.getPristineMatter("enderman"),
-                'M', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.INFERNAL.ordinal())),
-                'N', stack(RegistryPackItems.SOUL_CORE),
-                'O', DMLRegistry.getPristineMatter("dragon"),
-                'P', DMLRegistry.getPristineMatter("wither"),
-                'Q', DMLRegistry.getPristineMatter("skeleton"),
-                'R', DMLRegistry.getPristineMatter("wither_skeleton"),
-                'S', DMLRegistry.getPristineMatter("zombie"),
-                'T', DMLRegistry.getPristineMatter("guardian"),
-                'U', DMLRegistry.getPristineMatter("tinker_slime"),
-                'V', DMLRegistry.getPristineMatter("witch"),
-                'W', stack(BotaniaCompat.gaiaBlock),
-                'X', stack(ModBlocks.resource, 2));
-        }
+        if (Loader.isModLoaded("tinymobfarm")) TinyMobFarmRecipes.register0();
 
         if (Loader.isModLoaded("super_solar_panels")) {
             shaped("sspmachines9", stack("super_solar_panels:machines", 9, 2),
@@ -448,21 +413,7 @@ public final class AdditionalAvaritiaRecipes {
             'M', stack(ModItems.resource, 4),
             'N', stack(ItemsAS.useableDust, 1));
 
-        if (Loader.isModLoaded("functionalstoragelegacy")) {
-            shaped("functionalstoragemaxstorageupgrade", stack(RegistrationHandler.MAX_STORAGE_UPGRADE),
-                "         ",
-                "         ",
-                " AA   AA ",
-                "A  A A  A",
-                "A  BCB  A",
-                "A  A A  A",
-                " AA   AA ",
-                "         ",
-                "         ",
-                'A', stack(ModItems.resource, 3),
-                'B', stack(ModItems.resource, 1),
-                'C', stack(RegistrationHandler.NETHERITE_UPGRADE));
-        }
+        if (Loader.isModLoaded("functionalstoragelegacy")) FunctionalStorageRecipes.register0();
 
         shaped("infinitecapacitor", stack("avaritiaio:infinitecapacitor", 0, 1),
             " AABAAAA ",
@@ -494,5 +445,62 @@ public final class AdditionalAvaritiaRecipes {
         var recipe = new ExtremeShapelessRecipe(ingredients, result);
         var id = new ResourceLocation(Tags.MOD_ID, "extreme/" + name);
         AvaritiaRecipeManager.EXTREME_RECIPES.put(id, recipe.setRegistryName(id));
+    }
+
+    private static final class TinyMobFarmRecipes {
+        private static void register0() {
+            shaped("mobfarm_ultimate", stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.ULTIMATE.ordinal()), 0, 1),
+                "AAAAAAAAA",
+                "ABC   DEA",
+                "AFGHGHGIA",
+                "A HJKLH A",
+                "A GMNMG A",
+                "A HOKPH A",
+                "AQGHGHGRA",
+                "AST   UVA",
+                "WXWXWXWXW",
+                'A', stack(ModObject.blockHolyFusedQuartz.getBlock(), 0),
+                'B', DMLRegistry.getPristineMatter("spider"),
+                'C', DMLRegistry.getPristineMatter("slime"),
+                'D', DMLRegistry.getPristineMatter("thermal_elemental"),
+                'E', DMLRegistry.getPristineMatter("blaze"),
+                'F', DMLRegistry.getPristineMatter("creeper"),
+                'G', stack(RegistryExtended.CIRCUIT_ARK),
+                'H', stack(DMLRegistry.ITEM_GLITCH_INGOT),
+                'I', DMLRegistry.getPristineMatter("ghast"),
+                'J', DMLRegistry.getPristineMatter("shulker"),
+                'K', stack(RegistryPackItems.UNIVERSALALLOYT2),
+                'L', DMLRegistry.getPristineMatter("enderman"),
+                'M', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.INFERNAL.ordinal())),
+                'N', stack(RegistryPackItems.SOUL_CORE),
+                'O', DMLRegistry.getPristineMatter("dragon"),
+                'P', DMLRegistry.getPristineMatter("wither"),
+                'Q', DMLRegistry.getPristineMatter("skeleton"),
+                'R', DMLRegistry.getPristineMatter("wither_skeleton"),
+                'S', DMLRegistry.getPristineMatter("zombie"),
+                'T', DMLRegistry.getPristineMatter("guardian"),
+                'U', DMLRegistry.getPristineMatter("tinker_slime"),
+                'V', DMLRegistry.getPristineMatter("witch"),
+                'W', stack(BotaniaCompat.gaiaBlock),
+                'X', stack(ModBlocks.resource, 2));
+        }
+    }
+
+    private static final class FunctionalStorageRecipes {
+        private static void register0() {
+            shaped("functionalstoragemaxstorageupgrade", stack(RegistrationHandler.MAX_STORAGE_UPGRADE),
+                "         ",
+                "         ",
+                " AA   AA ",
+                "A  A A  A",
+                "A  BCB  A",
+                "A  A A  A",
+                " AA   AA ",
+                "         ",
+                "         ",
+                'A', stack(ModItems.resource, 3),
+                'B', stack(ModItems.resource, 1),
+                'C', stack(RegistrationHandler.NETHERITE_UPGRADE));
+        }
     }
 }

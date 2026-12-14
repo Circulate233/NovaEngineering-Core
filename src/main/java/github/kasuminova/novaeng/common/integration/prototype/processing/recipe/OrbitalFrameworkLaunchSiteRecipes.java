@@ -1,5 +1,7 @@
 package github.kasuminova.novaeng.common.integration.prototype.processing.recipe;
 
+import ae2.api.stacks.GenericStack;
+import ae2.api.stacks.AEItemKey;
 import com.circulation.prototype_eng.api.recipe.DefaultRecipePool;
 import com.circulation.prototype_eng.api.recipe.MachineRecipe;
 import com.circulation.prototype_eng.api.recipe.RecipeBuilder;
@@ -21,7 +23,7 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import zmaster587.advancedRocketry.api.AdvancedRocketryBlocks;
-import zmaster587.libVulpes.api.LibVulpesItems;
+import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.api.material.AllowedProducts;
 
 import static github.kasuminova.novaeng.common.integration.prototype.processing.ProcessingSupport.afterCommit;
@@ -80,7 +82,7 @@ public final class OrbitalFrameworkLaunchSiteRecipes {
     private static MachineRecipe channel() {
         return add(new RecipeBuilder(id("orbital_framework_launch_site/channel"), 8_000)
             .energy(ENERGY, 0, 100_000_000, 0, 0)
-            .addInput(RESOURCES, item(LibVulpesItems.itemOreProduct[AllowedProducts.getProductByName("GEM").ordinal()], 0, 64))
+            .addInput(RESOURCES, new GenericStack(AEItemKey.of(MaterialRegistry.getItemStackFromMaterialAndType("Dilithium", AllowedProducts.getProductByName("GEM"))), 64))
             .addInput(RESOURCES, item(AdvancedRocketryBlocks.blockWarpCore, 0, 1))
             .addInput(RESOURCES, RegistryPackItems.ENERGIZED_FUEL_V2.genericStack(64))
             .addOutput(RESOURCES, RegistryPackItems.ENERGIZED_FUEL_DEPLETED_V2.genericStack(64))

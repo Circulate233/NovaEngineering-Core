@@ -657,32 +657,7 @@ public final class AdditionalArtisanRecipes {
             'I', stack(ItemCraftingManager.living_circuit),
             'J', stack(ItemName.thick_neutron_reflector.getInstance()));
 
-        if (Loader.isModLoaded("tinymobfarm")) {
-            shaped("engineer", "artisan/123", stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.GOLD.ordinal())),
-                null, null, new Tool[]{new Tool("artisansSpanner", 50), new Tool("artisansDriver", 50)}, Extra.NONE,
-                "AAAAA",
-                "A B A",
-                "A C A",
-                "A B A",
-                "DDDDD",
-                'A', "holyFusedQuartz",
-                'B', "circuitElite",
-                'C', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.IRON.ordinal())),
-                'D', "blockGold");
-
-            shaped("engineer", "artisan/124", stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.DIAMOND.ordinal())),
-                null, null, new Tool[]{new Tool("artisansSpanner", 100), new Tool("artisansDriver", 100)}, Extra.NONE,
-                "AAAAA",
-                "A B A",
-                "A C A",
-                "A B A",
-                "DDEDD",
-                'A', "holyFusedQuartz",
-                'B', stack(MekanismItems.ControlCircuit, 3),
-                'C', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.GOLD.ordinal())),
-                'D', "blockDiamond",
-                'E', "blockWillowalloy");
-        }
+        if (Loader.isModLoaded("tinymobfarm")) TinyMobFarmRecipes.register0();
 
         shaped("engineer", "artisan/157", stack(DEFeatures.craftingInjector),
             null, null, new Tool[]{new Tool("artisansSpanner", 30), new Tool("artisansDriver", 60)}, Extra.NONE,
@@ -753,7 +728,50 @@ public final class AdditionalArtisanRecipes {
             'H', "circuitUltimate",
             'I', stack(DMLRegistry.BLOCK_MACHINE_CASING));
 
-        if (Loader.isModLoaded("tinymobfarm")) {
+        if (Loader.isModLoaded("tinymobfarm")) TinyMobFarmRecipes.register1();
+
+        shaped("engineer", "artisan/164", stack(ItemManager.nanoBow),
+            null, null, new Tool[]{new Tool("artisansSpanner", 48), new Tool("artisansSolderer", 22)}, Extra.NONE,
+            "  AAB",
+            " C  D",
+            "A  D ",
+            "A D  ",
+            "BD   ",
+            'A', stack(ItemCraftingManager.nano_living_metal),
+            'B', stack(ItemName.crafting.getInstance(), 6),
+            'C', stack(RegistryPackItems.ENGINEERING_BATTERY_V2),
+            'D', stack(ModItems.manaResource, 16));
+    }
+
+    private static final class TinyMobFarmRecipes {
+        private static void register0() {
+            shaped("engineer", "artisan/123", stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.GOLD.ordinal())),
+                null, null, new Tool[]{new Tool("artisansSpanner", 50), new Tool("artisansDriver", 50)}, Extra.NONE,
+                "AAAAA",
+                "A B A",
+                "A C A",
+                "A B A",
+                "DDDDD",
+                'A', "holyFusedQuartz",
+                'B', "circuitElite",
+                'C', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.IRON.ordinal())),
+                'D', "blockGold");
+
+            shaped("engineer", "artisan/124", stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.DIAMOND.ordinal())),
+                null, null, new Tool[]{new Tool("artisansSpanner", 100), new Tool("artisansDriver", 100)}, Extra.NONE,
+                "AAAAA",
+                "A B A",
+                "A C A",
+                "A B A",
+                "DDEDD",
+                'A', "holyFusedQuartz",
+                'B', stack(MekanismItems.ControlCircuit, 3),
+                'C', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.GOLD.ordinal())),
+                'D', "blockDiamond",
+                'E', "blockWillowalloy");
+        }
+
+        private static void register1() {
             shaped("engineer", "artisan/163", stack(DMLRegistry.BLOCK_SIMULATION_CHAMBER),
                 null, null, new Tool[]{new Tool("artisansSpanner", 100)}, Extra.NONE,
                 "AAAAB",
@@ -768,17 +786,5 @@ public final class AdditionalArtisanRecipes {
                 'E', stack(ItemCraftingManager.living_circuit),
                 'F', stack(TinyMobFarm.blockMobFarms.get(EnumMobFarm.DIAMOND.ordinal())));
         }
-
-        shaped("engineer", "artisan/164", stack(ItemManager.nanoBow),
-            null, null, new Tool[]{new Tool("artisansSpanner", 48), new Tool("artisansSolderer", 22)}, Extra.NONE,
-            "  AAB",
-            " C  D",
-            "A  D ",
-            "A D  ",
-            "BD   ",
-            'A', stack(ItemCraftingManager.nano_living_metal),
-            'B', stack(ItemName.crafting.getInstance(), 6),
-            'C', stack(RegistryPackItems.ENGINEERING_BATTERY_V2),
-            'D', stack(ModItems.manaResource, 16));
     }
 }

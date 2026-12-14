@@ -23,7 +23,8 @@ public final class ImmersiveMineralDefinitions {
     }
 
     public static void register() {
-        ArcFurnaceRecipe.removeRecipes(stack(RegistryExtended.INGOT_BLUE_ALLOY));
+        ArcFurnaceRecipe.recipeList.removeIf(recipe -> recipe.output != null
+            && recipe.output.getItem() == RegistryExtended.INGOT_BLUE_ALLOY.asItem());
         ExcavatorHandler.mineralList.keySet().removeIf(mix -> REPLACED.contains(mix.name.toLowerCase(Locale.ROOT)));
         register("osmium", 25, 0F, new int[]{0, 5, 43},
             new String[]{"oreOsmium"},

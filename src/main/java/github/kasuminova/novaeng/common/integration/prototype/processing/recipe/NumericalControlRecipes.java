@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.common.integration.prototype.processing.recipe;
 
+import ae2.api.stacks.AEItemKey;
 import ae2.api.stacks.GenericStack;
 import com.circulation.prototype_eng.api.recipe.CompositeRecipePool;
 import com.circulation.prototype_eng.api.recipe.DefaultRecipePool;
@@ -24,7 +25,7 @@ import net.minecraftforge.fml.common.Loader;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import zmaster587.advancedRocketry.api.AdvancedRocketryItems;
-import zmaster587.libVulpes.api.LibVulpesItems;
+import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.api.material.AllowedProducts;
 
 import java.util.List;
@@ -58,7 +59,7 @@ public final class NumericalControlRecipes {
         cooledPair(recipes, "coil_v5", 240, 16_384_000, 8_192_000,
             builder -> ore(builder, RESOURCES, "ingotArk", 1), RegistryPackItems.COIL_V5.genericStack(3));
         cooledPair(recipes, "wafer", 60, 128_000, 64_000,
-            builder -> builder.addInput(RESOURCES, item(LibVulpesItems.itemOreProduct[AllowedProducts.getProductByName("BOULE").ordinal()], 3, 1)), item(AdvancedRocketryItems.itemWafer, 0, 32));
+            builder -> builder.addInput(RESOURCES, new GenericStack(AEItemKey.of(MaterialRegistry.getItemStackFromMaterialAndType("Silicon", AllowedProducts.getProductByName("BOULE"))), 1)), item(AdvancedRocketryItems.itemWafer, 0, 32));
 
         MachineRecipe neutronShard = null;
         if (Loader.isModLoaded("super_solar_panels")) {
