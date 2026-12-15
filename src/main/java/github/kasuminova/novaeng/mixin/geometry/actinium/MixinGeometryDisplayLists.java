@@ -27,7 +27,7 @@ public abstract class MixinGeometryDisplayLists {
     // Only the display-list path reads our private geometry. Dropped-item instancing uses public quads.
     @Redirect(method = GET_OR_COMPILE, at = @At(value = "INVOKE",
         target = "Lcom/dhj/actinium/render/FastLitItemDisplayListCache;isStableModel(Lnet/minecraft/client/renderer/block/model/IBakedModel;)Z"), require = 1)
-    public static boolean isStableModel(final IBakedModel model) {
+    private static boolean novaeng$isStableModel(final IBakedModel model) {
         if (model instanceof CompactItemModel item)
             return item.novaeng$isItemFormat() && !item.novaeng$isGeometryExposed();
         if (model instanceof CompactModel compact && compact.novaeng$isGeometryExposed()) return false;
