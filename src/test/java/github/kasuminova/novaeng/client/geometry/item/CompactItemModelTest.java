@@ -2,7 +2,6 @@ package github.kasuminova.novaeng.client.geometry.item;
 
 import com.google.common.collect.ImmutableList;
 import com.google.common.collect.ImmutableMap;
-import github.kasuminova.novaeng.mixin.geometry.actinium.MixinGeometryDisplayLists;
 import github.kasuminova.novaeng.mixin.geometry.item.MixinItemLayerModel;
 import github.kasuminova.novaeng.testutil.ForgeReflectionEnvironment;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
@@ -253,7 +252,8 @@ class CompactItemModelTest {
         invokeMixin("github.kasuminova.novaeng.mixin.geometry.MixinGeometryLitItem", "novaeng$renderLayers", null, model,
             -1, null, callback);
         assertFalse(callback.isCancelled(), "Non-ITEM geometry must continue through the original renderer");
-        assertFalse(MixinGeometryDisplayLists.isStableModel(model));
+        assertFalse((boolean) invokeMixin("github.kasuminova.novaeng.mixin.geometry.actinium.MixinGeometryDisplayLists",
+            "novaeng$isStableModel", model));
         assertFalse(model.novaeng$isGeometryExposed());
         final List<BakedQuad> quads = model.novaeng$readQuads(null, null, 0);
         assertTrue(model.novaeng$isGeometryExposed());

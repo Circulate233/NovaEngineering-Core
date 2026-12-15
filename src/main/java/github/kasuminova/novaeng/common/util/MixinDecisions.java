@@ -310,7 +310,6 @@ public final class MixinDecisions {
             case "actinium.MixinBuildContextMemory", "actinium.MixinVintageScratchMemory" ->
                 NovaEngCoreConfig.PERFORMANCE.trimChunkBuildScratch || NovaEngCoreConfig.PERFORMANCE.chunkBuildMemoryBudget;
             case "actinium.MixinChunkJobMemoryBudget", "actinium.MixinChunkOutputBudget",
-                 "actinium.MixinBuildOutputBudgetRelease", "actinium.MixinSortOutputBudgetRelease",
                  "actinium.MixinRenderSectionMemoryBudget" ->
                 NovaEngCoreConfig.PERFORMANCE.chunkBuildMemoryBudget;
             case "mmce.InvokerItemOutputBus", "mmce.MixinItemOutputPreparation",
@@ -467,11 +466,6 @@ public final class MixinDecisions {
                  "actinium.MixinGLSMCurrentAttribsGenericAttributes",
                  "actinium.MixinRenderSystemGenericAttributes",
                  "actinium.MixinShaderManagerGenericAttributes" -> NovaEngCoreConfig.CLIENT.optimizeGenericAttributes;
-            case "actinium.MixinGLStateManagerVertexArray",
-                 "actinium.MixinGLSMVertexInputVertexArray",
-                 "actinium.MixinGLSMAttribStackVertexArray",
-                 "actinium.MixinImmediateCommandListVertexArray",
-                 "actinium.MixinPassThroughGLStateManagerVertexArray" -> NovaEngCoreConfig.CLIENT.optimizeVaoBindings;
             case "minecraft.MixinTileEntityRendererDistance",
                  "minecraft.MixinEntityRendererTileEntityCulling" ->
                 NovaEngCoreConfig.CLIENT.optimizeTesrRenderDistance || NovaEngCoreConfig.CLIENT.optimizeTesrFrustumCulling;

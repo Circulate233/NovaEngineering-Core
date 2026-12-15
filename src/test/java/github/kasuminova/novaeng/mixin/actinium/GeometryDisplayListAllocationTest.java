@@ -5,12 +5,12 @@ import github.kasuminova.novaeng.client.geometry.item.CompactItemModel;
 import github.kasuminova.novaeng.client.geometry.item.ItemContour;
 import github.kasuminova.novaeng.mixin.geometry.actinium.MixinGeometryDisplayLists;
 import github.kasuminova.novaeng.testutil.IsolatedMixinTransformer;
+import net.minecraft.client.renderer.block.model.IBakedModel;
 import net.minecraft.client.renderer.block.model.ItemCameraTransforms;
 import net.minecraft.client.renderer.block.model.ItemOverrideList;
 import net.minecraft.client.renderer.block.model.SimpleBakedModel;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.client.renderer.vertex.DefaultVertexFormats;
-import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.Opcodes;
@@ -24,29 +24,10 @@ import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class GeometryDisplayListAllocationTest {
     private static final String TARGET = "com/dhj/actinium/render/FastLitItemDisplayListCache";
-
-    @BeforeAll
-    static void bindConstantsForUnmergedPredicateTests() throws Exception {
-        // Direct unit calls use the unmerged mixin; bind its shadow to the actual dependency's
-        // constant without initializing Actinium or constructing its render caches.
-        try (final var input = GeometryDisplayListAllocationTest.class.getClassLoader()
-            .getResourceAsStream(TARGET + ".class")) {
-            assertNotNull(input);
-            final ClassNode target = new ClassNode();
-            new ClassReader(input).accept(target, ClassReader.SKIP_CODE);
-            final var constant = target.fields.stream()
-                .filter(field -> field.name.equals("VANILLA_MODEL_WRAPPER_BAKED")).findFirst().orElseThrow();
-            assertTrue(constant.value instanceof String);
-            final var shadow = MixinGeometryDisplayLists.class.getDeclaredField(constant.name);
-            shadow.setAccessible(true);
-            shadow.set(null, constant.value);
-        }
-    }
 
     private static long originalCalls(final MethodNode method, final String name) {
         long calls = 0;
@@ -57,30 +38,36 @@ class GeometryDisplayListAllocationTest {
         return calls;
     }
 
+    private static boolean isStableModel(final IBakedModel model) throws ReflectiveOperationException {
+        final var method = MixinGeometryDisplayLists.class.getDeclaredMethod("novaeng$isStableModel", IBakedModel.class);
+        method.setAccessible(true);
+        return (boolean) method.invoke(null, model);
+    }
+
     @Test
-    void onlyUnexposedItemFormatGeometryIsStable() {
+    void onlyUnexposedItemFormatGeometryIsStable() throws ReflectiveOperationException {
         final CompactItemModel item = new CompactItemModel(new ItemContour[0], new TextureAtlasSprite[0],
             null, ImmutableMap.of(), ItemOverrideList.NONE);
-        assertTrue(MixinGeometryDisplayLists.isStableModel(item));
+        assertTrue(isStableModel(item));
         item.getQuads(null, null, 0);
         assertTrue(item.novaeng$isGeometryExposed());
-        assertFalse(MixinGeometryDisplayLists.isStableModel(item));
+        assertFalse(isStableModel(item));
 
         final CompactItemModel blockFormat = new CompactItemModel(new ItemContour[0], new TextureAtlasSprite[0],
             null, ImmutableMap.of(), ItemOverrideList.NONE, DefaultVertexFormats.BLOCK);
         assertFalse(blockFormat.novaeng$isGeometryExposed());
-        assertFalse(MixinGeometryDisplayLists.isStableModel(blockFormat));
+        assertFalse(isStableModel(blockFormat));
     }
 
     @Test
-    void originalExactClassWhitelistRemainsExact() {
+    void originalExactClassWhitelistRemainsExact() throws ReflectiveOperationException {
         final SimpleBakedModel vanilla = new SimpleBakedModel(List.of(), Map.of(), true, false, null,
             ItemCameraTransforms.DEFAULT, ItemOverrideList.NONE);
-        assertTrue(MixinGeometryDisplayLists.isStableModel(vanilla));
+        assertTrue(isStableModel(vanilla));
         final SimpleBakedModel custom = new SimpleBakedModel(List.of(), Map.of(), true, false, null,
             ItemCameraTransforms.DEFAULT, ItemOverrideList.NONE) {
         };
-        assertFalse(MixinGeometryDisplayLists.isStableModel(custom));
+        assertFalse(isStableModel(custom));
     }
 
     @Test
@@ -91,7 +78,7 @@ class GeometryDisplayListAllocationTest {
         new ClassReader(bytes).accept(transformed, 0);
         int checked = 0;
         for (final MethodNode method : transformed.methods) {
-            if (!method.name.equals("isStableModel") && !method.name.equals("getOrCompile")
+            if (!method.name.contains("isStableModel") && !method.name.equals("getOrCompile")
                 && !method.name.contains("novaeng$format") && !method.name.contains("novaeng$colors")) continue;
             checked++;
             for (final var instruction : method.instructions) {
@@ -107,7 +94,14 @@ class GeometryDisplayListAllocationTest {
         }
         assertTrue(checked >= 4, "Check the predicate, caller, redirect handlers and any argument-capture bridges");
         assertEquals(1, transformed.methods.stream().filter(method -> method.name.equals("isStableModel")).count());
-        assertEquals(1, transformed.methods.stream().filter(method -> method.name.equals("getOrCompile")).count());
+        assertEquals(3, transformed.methods.stream().filter(method -> method.name.equals("getOrCompile")).count());
+        final MethodNode redirect = transformed.methods.stream()
+            .filter(method -> method.name.endsWith("$isStableModel")).findFirst().orElseThrow();
+        assertEquals(1, originalCalls(redirect, "isStableModel"));
+        final MethodNode caller = transformed.methods.stream()
+            .filter(method -> method.name.equals("getOrCompile") && originalCalls(method, redirect.name) == 1)
+            .findFirst().orElseThrow();
+        assertTrue(caller.desc.contains("Ljava/util/List;Lcom/gtnewhorizons/angelica/rendering/items/ItemModelGeometry;"));
         assertEquals(1, transformed.methods.stream().filter(method -> method.name.contains("novaeng$format"))
             .mapToLong(method -> originalCalls(method, "getCacheability")).sum());
         assertEquals(1, transformed.methods.stream().filter(method -> method.name.contains("novaeng$colors"))

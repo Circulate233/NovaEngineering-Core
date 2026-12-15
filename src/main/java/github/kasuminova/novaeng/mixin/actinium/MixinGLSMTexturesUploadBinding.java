@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 @Mixin(value = GLSMTextures.class, remap = false)
 public abstract class MixinGLSMTexturesUploadBinding {
 
-    @Redirect(method = "getBoundTextureForServerState()I",
+    @Redirect(method = "getBoundTextureForServerState(Lcom/gtnewhorizons/angelica/glsm/GLContextState;)I",
         at = @At(value = "INVOKE",
             target = "Lcom/gtnewhorizons/angelica/glsm/backend/RenderBackend;getInteger(I)I"),
         remap = false, require = 1)

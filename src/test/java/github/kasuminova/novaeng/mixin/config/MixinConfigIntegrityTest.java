@@ -285,12 +285,6 @@ public final class MixinConfigIntegrityTest {
                                 gate(actual, settings, "CLIENT", "optimizeGenericAttributes", enabled,
                                     "actinium." + name, enabled);
                             }
-                            for (final String name : List.of("MixinGLStateManagerVertexArray", "MixinGLSMVertexInputVertexArray",
-                                "MixinGLSMAttribStackVertexArray", "MixinImmediateCommandListVertexArray",
-                                "MixinPassThroughGLStateManagerVertexArray")) {
-                                gate(actual, settings, "CLIENT", "optimizeVaoBindings", enabled,
-                                    "actinium." + name, enabled);
-                            }
                             gate(actual, settings, "CLIENT", "optimizeAtlasUploadBinding", enabled,
                                 "actinium.MixinGLSMTexturesUploadBinding", enabled);
                             gate(actual, settings, "CLIENT", "optimizeAtlasUploadBinding", enabled,

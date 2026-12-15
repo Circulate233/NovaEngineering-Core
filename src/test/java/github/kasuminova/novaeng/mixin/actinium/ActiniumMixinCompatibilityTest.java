@@ -38,11 +38,8 @@ class ActiniumMixinCompatibilityTest {
         "com/dhj/actinium/render/FastLitItemDisplayListCache",
         "com/dhj/actinium/render/terrain/ActiniumWorldRenderer",
         "com/gtnewhorizons/angelica/glsm/GLSMCurrentAttribs",
-        "com/gtnewhorizons/angelica/glsm/GLSMVertexInput",
-        "com/gtnewhorizons/angelica/glsm/RenderSystem",
-        "com/gtnewhorizons/angelica/glsm/GLSMAttribStack",
-        "dhj/embeddedt/embeddium/impl/gl/device/GLRenderDevice$ImmediateCommandList",
-        "com/mitchej123/glsm/impl/PassThroughGLStateManager");
+        "com/gtnewhorizons/angelica/glsm/GLSMTextures",
+        "com/gtnewhorizons/angelica/glsm/RenderSystem");
 
     private static void assertRenderingHooksAvoidCallbackWrappers(final byte[] transformed) {
         final ClassNode node = new ClassNode();

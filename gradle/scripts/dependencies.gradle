@@ -178,7 +178,7 @@ dependencies {
             config = project.file('accesstransformers/ender-utilities.cfg')
         }
     }
-    modCompileOnly("curse.maven:actinium-1-12-2-optimization-1650442:9828866")
+    modCompileOnly("curse.maven:actinium-1-12-2-optimization-1650442:10278462")
     modCompileOnly("curse.maven:chisel-235279:2915375")
     modCompileOnly("curse.maven:taiga-replant-replant-971802:5086860")
     modCompileOnly('curse.maven:librarianlib-continuous-1058274:6617935') {

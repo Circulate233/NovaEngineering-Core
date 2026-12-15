@@ -83,39 +83,10 @@ public final class GenericAttributeStateImpl implements GenericAttributeState {
         context.drawFormats.clear();
     }
 
-    @Override
-    public boolean shouldBindVertexArray(final int normalizedVertexArray) {
-        final ContextState context = this.contexts.get();
-        return !context.vertexArrayKnown || context.vertexArray != normalizedVertexArray;
-    }
-
-    @Override
-    public void recordBoundVertexArray(final int normalizedVertexArray) {
-        final ContextState context = this.contexts.get();
-        context.vertexArray = normalizedVertexArray;
-        context.vertexArrayKnown = true;
-    }
-
-    @Override
-    public void invalidateVertexArray() {
-        this.contexts.get().vertexArrayKnown = false;
-    }
-
-    @Override
-    public void invalidateAll() {
-        final ContextState context = this.contexts.get();
-        context.color.invalidate();
-        context.secondaryUv.invalidate();
-        context.drawFormats.clear();
-        context.vertexArrayKnown = false;
-    }
-
     private static final class ContextState {
         private final AttributeValue color = new AttributeValue();
         private final AttributeValue secondaryUv = new AttributeValue();
         private final IntArrayList drawFormats = new IntArrayList();
-        private boolean vertexArrayKnown;
-        private int vertexArray;
 
         private int peekDrawFormat() {
             return this.drawFormats.isEmpty() ? NO_DRAW_FORMAT : this.drawFormats.getInt(this.drawFormats.size() - 1);
