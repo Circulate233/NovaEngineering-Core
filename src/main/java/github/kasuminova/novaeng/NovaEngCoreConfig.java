@@ -462,11 +462,6 @@ public class NovaEngCoreConfig {
         @Config.Comment("Suppress redundant COLOR and SECONDARY_UV generic attribute uploads.")
         public boolean optimizeGenericAttributes = true;
 
-        @Config.RequiresMcRestart
-        @Config.Name("OptimizeVaoBindings")
-        @Config.Comment("Suppress proven redundant VAO binds with raw-path invalidation.")
-        public boolean optimizeVaoBindings = true;
-
         @Config.Name("OptimizeTesrRenderDistance")
         @Config.Comment("Skip a tile entity renderer once its whole render volume sits further away than TesrRenderDistance. Render volumes larger than two chunks and infinite bounding boxes are never skipped.")
         public boolean optimizeTesrRenderDistance = true;
