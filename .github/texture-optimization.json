@@ -3278,104 +3278,6 @@
       "after_bytes": 204,
       "optimizer": "oxipng-zopfli"
     },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/1-1.png": {
-      "input_sha256": "4c4bc0214f9b6f2e052ad9d8737243d92a0a07b6f246fbdfc804c3ecf6f3328d",
-      "sha256": "0e485c9ad980795e5a2c0987928473700d268cd477ca154b1923d86cf780e71b",
-      "before_bytes": 357,
-      "after_bytes": 350,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/2-1.png": {
-      "input_sha256": "84883b354b7d9315fe8f49fb0665ccab68378c3393d05e72cf2fac08616d10f6",
-      "sha256": "5b8d52884c85f3234e0ac75faecd581e45bb0b08c7f918e12602c797a3344871",
-      "before_bytes": 362,
-      "after_bytes": 352,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/3-1.png": {
-      "input_sha256": "868ef75427d495b1308d03e6f937c0af2c5281a2e518eeffd53abcd34f14fb53",
-      "sha256": "e5498f2447b1ce7be10358b53f51519f5882b0cf3ac704b9437682c5e61a41d9",
-      "before_bytes": 370,
-      "after_bytes": 355,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/4-1.png": {
-      "input_sha256": "16171b9c1edc0ccd3727fad6b6d9921bbae3af3c9ab7afe83562f2b553114240",
-      "sha256": "45f31f9767fa7a70f4c269f1bdf0ea39ca5733f91134ce222968ffccdfb0005f",
-      "before_bytes": 367,
-      "after_bytes": 357,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/ext/1-1.png": {
-      "input_sha256": "f1c3bac6a41e5f9a76e885e4609a9ecbaac3f8c061283445c4baf143f4abeaf6",
-      "sha256": "2d334df6271db9530d4bd046a42ddea9d06115503debb9e7e6a1a9ff1df8df6f",
-      "before_bytes": 309,
-      "after_bytes": 298,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/ext/2-1.png": {
-      "input_sha256": "d234f8fded6e2069e644b4be276c495c67cf8fbe8cf0a0cd07d34b4ef5d0c446",
-      "sha256": "dc390840b1eb4a2a9f33e9bc6c389d30af29efcc6591f58b960137a1399ab1e9",
-      "before_bytes": 314,
-      "after_bytes": 305,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/ext/3-1.png": {
-      "input_sha256": "d0ed4b2f8898aede3b883d4487f84981cd32600200f16d3f3834d9f4f32bb19f",
-      "sha256": "dfbe92f4ef0fea650660beb14ebd2d26a73d913ab9a21caa577d38b698af4706",
-      "before_bytes": 304,
-      "after_bytes": 284,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/ext/4-1.png": {
-      "input_sha256": "d2bcce18f4e5597bf2fa831d2a5edc8a04e55342682a5f4137a24287022d4097",
-      "sha256": "adb68e2f014d64277105c1569d2a47f726e854c68cd7bb855d3fead9a7a74a37",
-      "before_bytes": 358,
-      "after_bytes": 338,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/ext/5-1.png": {
-      "input_sha256": "1d15b37eac9d85d6d078cc45a538b3b3e0070e5a80ee9a363af747532e782675",
-      "sha256": "cbdedc9189b279bd158afa41ccba19fc4add9e548f8f0d908c3e25caffe251fb",
-      "before_bytes": 351,
-      "after_bytes": 335,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu/ext/6-1.png": {
-      "input_sha256": "c41d020076bb8ce942ac3467795b4c5996f66e5bdc9e803ed48953198655fa1e",
-      "sha256": "388416c234787db233faba7148eec85a6ab05e7afb263f44ff4ca94d1a0b5960",
-      "before_bytes": 351,
-      "after_bytes": 336,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu_extension_board.png": {
-      "input_sha256": "4ff02c3d473f15d6f956b790c7ad94eb44304772affd596925c04c14a6300a14",
-      "sha256": "267de86772d231e85b5690c283338c437e09a758876018b9db5d132fddfdcca0",
-      "before_bytes": 257,
-      "after_bytes": 247,
-      "optimizer": "oxipng-libdeflate"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu_w_t2.png": {
-      "input_sha256": "84883b354b7d9315fe8f49fb0665ccab68378c3393d05e72cf2fac08616d10f6",
-      "sha256": "5b8d52884c85f3234e0ac75faecd581e45bb0b08c7f918e12602c797a3344871",
-      "before_bytes": 362,
-      "after_bytes": 352,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu_w_t3.png": {
-      "input_sha256": "868ef75427d495b1308d03e6f937c0af2c5281a2e518eeffd53abcd34f14fb53",
-      "sha256": "e5498f2447b1ce7be10358b53f51519f5882b0cf3ac704b9437682c5e61a41d9",
-      "before_bytes": 370,
-      "after_bytes": 355,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/cpu_w_t4.png": {
-      "input_sha256": "16171b9c1edc0ccd3727fad6b6d9921bbae3af3c9ab7afe83562f2b553114240",
-      "sha256": "45f31f9767fa7a70f4c269f1bdf0ea39ca5733f91134ce222968ffccdfb0005f",
-      "before_bytes": 367,
-      "after_bytes": 357,
-      "optimizer": "oxipng-zopfli"
-    },
     "src/main/resources/assets/novaeng_core/textures/items/crystal_life_essence-layer0.png": {
       "input_sha256": "985f316f63db7a9b88dcf28cd875d3d04c1f6dc87b0c140968d729449ad7b9af",
       "sha256": "93cacf3062d66205925095bc9ca9bd83adb50b3e7126c2082388acbb4ae1999a",
@@ -4461,27 +4363,6 @@
       "after_bytes": 431,
       "optimizer": "oxipng-zopfli"
     },
-    "src/main/resources/assets/novaeng_core/textures/items/gpu_t1.png": {
-      "input_sha256": "8595fbdb95297bdb1cf38df0074224c41599d43dc62649fbe949f45a6f9ec14c",
-      "sha256": "13dfa5389558a81fdd91f540087778f6ba7f44278ebe9aad23e99308a5ac22d0",
-      "before_bytes": 341,
-      "after_bytes": 312,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/gpu_t2.png": {
-      "input_sha256": "2b71b7809248bd6772602283b9364d546ce15718d06fe647bcecd1ec1b988915",
-      "sha256": "b9b8402460f0fb431c7ed3bf63f2e2771c4fdc0e777ef77994269809179f1b55",
-      "before_bytes": 333,
-      "after_bytes": 312,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/gpu_t3.png": {
-      "input_sha256": "e6a4a2656ea6271d97e872887a1d2172ea1e80f61b017ddcc0a1c9796d602be7",
-      "sha256": "775ff2b303978091b6ecd2c4b995f5f6d6d5bc3eb4c7091924b0b83fa5e351d8",
-      "before_bytes": 333,
-      "after_bytes": 311,
-      "optimizer": "oxipng-zopfli"
-    },
     "src/main/resources/assets/novaeng_core/textures/items/graphene.png": {
       "input_sha256": "4467b18a4b4647c35c812970f9bbcc2a9816c22d6e25eebf14083823d6b2df19",
       "sha256": "629beac492576d51183d0f8bcce88fbb6748fbb341c6916f9517bb169fc74692",
@@ -4679,60 +4560,60 @@
       "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_cpu_t1.png": {
-      "input_sha256": "5fd7a42121d3d1283d3dd1ba9f47c5adf29ac442561cca3704b3178cc4016d56",
-      "sha256": "3a37b1aa3634f8e2c8462b4686400cd145fb8b68b3a330293c35c609f589fea9",
-      "before_bytes": 290,
-      "after_bytes": 271,
+      "input_sha256": "126f17c4b14d61c02842efdf4dcfa637ae7505549a7a640513ee4affeedad78f",
+      "sha256": "63e31cb0dbfb06593a44ef13529c57ab7c322657c2b26d38b984fff3a6fbc102",
+      "before_bytes": 487,
+      "after_bytes": 285,
       "optimizer": "zopflipng"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_cpu_t2.png": {
-      "input_sha256": "d4473030c2da992c6b0271cfcf086864b214fc4d76a5ff4c1f1f868fe231158d",
-      "sha256": "a70016e32a082de9010f7d3cc2a6524efc82551d3dcbe57f85bc86e44f2ecbdc",
-      "before_bytes": 790,
-      "after_bytes": 776,
-      "optimizer": "zopflipng"
+      "input_sha256": "b3c56c5db151b510a0b11485becd75eb27f73f4c5e02078d7d2019744b2bdbdb",
+      "sha256": "60ad9c468f2ace38976398a5816a95a9fa2fa58e420f5790084dcd7c53770a0b",
+      "before_bytes": 498,
+      "after_bytes": 288,
+      "optimizer": "oxipng-libdeflate"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_cpu_t3.png": {
-      "input_sha256": "27b172aef05fcbcf9cc726fc80a32225a16ab7f2043c2619f48b21a336e9bf13",
-      "sha256": "74cebe7591630d57675b1e21f1a3fdf9b1bbe1cb1416c52fe408833ea3c22111",
-      "before_bytes": 799,
-      "after_bytes": 787,
+      "input_sha256": "7acd68676cc6bc6b745f382aec20b019afc827577bead6450b3f7eb6d110982b",
+      "sha256": "58f25363e3392397abda62709110dbbeacf8947782ed249612a1e104a49fef60",
+      "before_bytes": 484,
+      "after_bytes": 289,
       "optimizer": "zopflipng"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_cpu_t4.png": {
-      "input_sha256": "4803d8f47c3816a076cb3db88bf31ef856c79e39740aae11d5daae78019bea33",
-      "sha256": "9a51c51dd0072fabe4d0f3fa326cb904b7a4958bd9d4b14b3a50a7ca40f4ae75",
-      "before_bytes": 798,
-      "after_bytes": 787,
-      "optimizer": "zopflipng"
+      "input_sha256": "bbc9addf4b245b1afc56ed7a81d4e6882744b1e962e462e31e875da643d9c334",
+      "sha256": "2449c4b870e361419d769889bccd383d2a666d945a5fde80528d263d45f2e94f",
+      "before_bytes": 509,
+      "after_bytes": 292,
+      "optimizer": "oxipng-libdeflate"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_gpu_max.png": {
-      "input_sha256": "ff99f27f6e54c4b096cba25e9f80cb2a381a0cf09fd9517c306ae29ab36d02ae",
-      "sha256": "3d79d9fd965b7dc1bf8275bf051c35fa599e91b6a06e482ff6e2ddab56fc6f50",
-      "before_bytes": 333,
-      "after_bytes": 307,
-      "optimizer": "zopflipng"
+      "input_sha256": "360a5c6acbd74b90a74e14ec2c10459fb23fc0183e64b7ce1ec8d9c9cf9e0dc8",
+      "sha256": "61a204d224acc32f423574868ba6a6a84ed8a19b7b37b628f4db6a8b7f49fd6a",
+      "before_bytes": 857,
+      "after_bytes": 593,
+      "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_gpu_t1.png": {
-      "input_sha256": "e679d565d8f0395f1624e382f20e098871f4812110da42d9bbe024936d6d5c97",
-      "sha256": "2993820324c3b996a04a3cb23d291b0b16e7a3bb446268a957510a2bef0d18a1",
-      "before_bytes": 341,
-      "after_bytes": 311,
-      "optimizer": "zopflipng"
+      "input_sha256": "8a5a227b5986a76764236fb9891178fdf3f25cac9a216bb5b313fd8c5c6b22e7",
+      "sha256": "2e510d4ef5846259a9ab9273c986c69c26e507454ab970dcfe6c142d5e394329",
+      "before_bytes": 1551,
+      "after_bytes": 606,
+      "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_gpu_t2.png": {
-      "input_sha256": "53bdbb63192039c46c687f98ed53bd39b0e37505423c339c44fd829392ef0cde",
-      "sha256": "590d3785a19c4f32b16626e98a4c3de7caeb47587d8cbdc445f2153cceb7eb9f",
-      "before_bytes": 333,
-      "after_bytes": 307,
-      "optimizer": "zopflipng"
+      "input_sha256": "73564975ef0e3c76ea3d8b5cca68f79f85b44b01ed675458c7ec29e120560033",
+      "sha256": "f27bc3c1047f3de143e1cdf776ac8ab7aec6e1467f41b9f7e1e20e057e49dd3d",
+      "before_bytes": 857,
+      "after_bytes": 593,
+      "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_gpu_t3.png": {
-      "input_sha256": "ff99f27f6e54c4b096cba25e9f80cb2a381a0cf09fd9517c306ae29ab36d02ae",
-      "sha256": "3d79d9fd965b7dc1bf8275bf051c35fa599e91b6a06e482ff6e2ddab56fc6f50",
-      "before_bytes": 333,
-      "after_bytes": 307,
-      "optimizer": "zopflipng"
+      "input_sha256": "8ceb02703dd2a2792632d0674fa0f0a46b48275b1d903a765d6fe5f0f350110b",
+      "sha256": "b27ca23c4227eb7393ef62d48de39d5a3066854cd596c0d64cb3118f4970cc0b",
+      "before_bytes": 853,
+      "after_bytes": 593,
+      "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_ram_max.png": {
       "input_sha256": "3412f6807543d517fd078cd2233e06e15c91378d625a9936c4ffb4664082d113",
@@ -4742,39 +4623,39 @@
       "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_ram_t1.png": {
-      "input_sha256": "08acf3c1e29dc5eae99cb0f96ee0f2d789ced7451d5e8c49427b9b71b6d29d5f",
-      "sha256": "34cb101348c246e3d103207c5e612e1b6956cc9d600b9e2e26b966c5f38e7217",
-      "before_bytes": 270,
-      "after_bytes": 265,
-      "optimizer": "zopflipng"
+      "input_sha256": "cd37aed55e503b14677d4eff37501869c6996cd7d63f100e6576cd0bd146056e",
+      "sha256": "1b6477d756d881d1b771fcaa2c41828c076e964350301b10c3babcc72f18182c",
+      "before_bytes": 341,
+      "after_bytes": 248,
+      "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_ram_t2.png": {
-      "input_sha256": "033c5ad32c51ba59d16cd3fb4f1b4a03afeb5919f0d663e310f4eb752ad1215b",
-      "sha256": "e8da3c8db77eb97da21254ef7ed89d77fdd50510960c673944cd8dca3bad1f8e",
-      "before_bytes": 286,
-      "after_bytes": 284,
+      "input_sha256": "ec574bbb02bacea265737eda2b56397af4d0eafbeec9f051b9dfeda6518ca035",
+      "sha256": "4aa34cc8316e2f2f48e77147c49c3519a8cecce5cb8f5188d75801b980e202f2",
+      "before_bytes": 338,
+      "after_bytes": 246,
       "optimizer": "zopflipng"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_ram_t3.png": {
-      "input_sha256": "bf38bcda35393d683023397db0226305e68c14c0ad7f7e4e7d5c6b9a1afdcfaf",
-      "sha256": "84776bd579da7279b31c9ca4fdb4387667e3b75f453ed5807c68019a3d89d770",
-      "before_bytes": 253,
-      "after_bytes": 249,
+      "input_sha256": "5a93938d0d9ae5cd1d88db42a9bb297beb8875cbbd3b26bb65eb718f368d9018",
+      "sha256": "c1299391f25e18a2d0ab062fc1cda525ce11c5c39422c4ed0727965d17c32df0",
+      "before_bytes": 337,
+      "after_bytes": 248,
       "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_ram_t4.png": {
-      "input_sha256": "7eaf21e257b37a1f9b3853a2316c382297543fdc0ab3832a16550490b02cbcb7",
-      "sha256": "40d74e2808240882b94894aacf67806f81d08cf36dfd425ae940f56254fde21b",
-      "before_bytes": 288,
-      "after_bytes": 286,
-      "optimizer": "oxipng-libdeflate"
+      "input_sha256": "ec092dfc961caad9f142de8a8a6020dd55431d7e60c219c1ede6043cad6e0239",
+      "sha256": "16e6378f5735e6a1d4f84c304cd29504d1a72709b39906499e9699d089fa7c49",
+      "before_bytes": 337,
+      "after_bytes": 243,
+      "optimizer": "zopflipng"
     },
     "src/main/resources/assets/novaeng_core/textures/items/hypernet_ram_t5.png": {
-      "input_sha256": "3412f6807543d517fd078cd2233e06e15c91378d625a9936c4ffb4664082d113",
-      "sha256": "2690c8256079362c66ffabebc2a51b8cce2a3dd0113a1324ddba127c8ece44f0",
-      "before_bytes": 253,
-      "after_bytes": 249,
-      "optimizer": "oxipng-zopfli"
+      "input_sha256": "8b39f236096f77e5f68842a0e1a6bf910a553d37c735cb09a9b711b5b85cccbe",
+      "sha256": "05700d2cf053860a5d3a672cd9eb31cc178625b24ec61751a797a4eef2a688c5",
+      "before_bytes": 281,
+      "after_bytes": 268,
+      "optimizer": "zopflipng"
     },
     "src/main/resources/assets/novaeng_core/textures/items/industrial_circuit_v1.png": {
       "input_sha256": "0bc91e9fb0176c64fc2dd40a16934655b4708d5aa46b8f480014a00e53ee3872",
@@ -5251,237 +5132,6 @@
       "before_bytes": 488,
       "after_bytes": 452,
       "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/1-0.png": {
-      "input_sha256": "cf7b6270da61338829343239fa8ac2a23d7c406b709bdb32c3407f98bfb3fdf9",
-      "sha256": "f889f36be576ec1de2446d916629e8b2a12ab3a2f456287797fb36086f4d0dc5",
-      "before_bytes": 536,
-      "after_bytes": 516,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/1-1.png": {
-      "input_sha256": "1e90d0cafedc815c9c96ec904ce81220b337cc522e358491436984e2519fafd7",
-      "sha256": "c0b1099016d0f20ac37517183ead668d7aa1ed817f04019d3229795c7722c7c8",
-      "before_bytes": 294,
-      "after_bytes": 288,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/1-2.png": {
-      "input_sha256": "f5ab5246012c9768f542b88ddd3e81ae9592fe31fbf1c48a7f5eec66223fb764",
-      "sha256": "e97c6b309d9cef4ed2110727a9d9d8c13198a7d0bcbb8d69c56b6a651023f9b4",
-      "before_bytes": 269,
-      "after_bytes": 264,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/1-3.png": {
-      "input_sha256": "9bb923e0e46e90d204241185274ff67a5475d3aa0ecd42a9acc1538f80cf8f60",
-      "sha256": "cacae9ccc85f2253c5c2b567ca09aca43ed400d69405a5c556f8f2e16b4e3c97",
-      "before_bytes": 282,
-      "after_bytes": 277,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/2-0.png": {
-      "input_sha256": "2c0923e4bf5d187a15fd38534f0e73deb475f3a11017e7720f5117b408304b8d",
-      "sha256": "bf05a086743edc4938f5b0d0237d3d70c8c1649f2a03a6bc0557ab7a08ee25bd",
-      "before_bytes": 570,
-      "after_bytes": 542,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/2-1.png": {
-      "input_sha256": "289b84287ae45a15e031f219b4fec3fe77c14f10afdcbcc330fcfae64d7782c7",
-      "sha256": "8929922492be952c8179400ec5c9ca75df937c31fcbb266cd032b6da56d4d380",
-      "before_bytes": 259,
-      "after_bytes": 257,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/2-2.png": {
-      "input_sha256": "59d115fd324f32bc4f9e20c2d1bb4008e3b57ce3d88b619a960e0ce72864ccdc",
-      "sha256": "59d115fd324f32bc4f9e20c2d1bb4008e3b57ce3d88b619a960e0ce72864ccdc",
-      "before_bytes": 240,
-      "after_bytes": 240,
-      "optimizer": "original"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/2-3.png": {
-      "input_sha256": "01f16c763ef55097b79fc80e1758d6abb20db513a5345ce1794c8e84122fac39",
-      "sha256": "b12ea24d4332ef435fa2a9339c7d7301ee8c95626a7237fb11e04256d0d9df97",
-      "before_bytes": 271,
-      "after_bytes": 266,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/2-4.png": {
-      "input_sha256": "699e9f6e46ffc8cc0ae1e41b57e6d9d8bc2be0337602900825bd6ba935f35a9e",
-      "sha256": "b944511b7fbc274889792fb8c0d05359e7ba664be1becc5e2cd8e59c456f15b4",
-      "before_bytes": 929,
-      "after_bytes": 888,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/3-0.png": {
-      "input_sha256": "a086bb55600b4b379fbbcaff93bc5cc4411ab15399ebc5b8eff0c9357f330634",
-      "sha256": "55d4d6d6939b0b99649451ae520d92b16baebb30bdfae23037d3668ea24d759a",
-      "before_bytes": 573,
-      "after_bytes": 547,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/3-1.png": {
-      "input_sha256": "449aa8aa35ae4fd0243585e8ca641059d77e54de5f64b9083a38eba7a69581f7",
-      "sha256": "27ff95717db7d908c6a484cba429600d418ecf913b9eaf57ba82f51a28600de9",
-      "before_bytes": 266,
-      "after_bytes": 264,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/3-2.png": {
-      "input_sha256": "2bb0f2a32f01c4689ffb10d92d9eefd6ec9c81d360d1e1a17f80b55b4432de3b",
-      "sha256": "ea301fadbb81b9714b30f40ef06a18f90cdad0b06c5fe54f46372757eccd0268",
-      "before_bytes": 253,
-      "after_bytes": 249,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/3-3.png": {
-      "input_sha256": "6f82c8362ee6c74913ca96c750c6c3e743a9d5c8b3026a92c0e5cee516bb72a7",
-      "sha256": "2fbe4ea96e5999b23524ec3cae16e2d412e19bd9e524ef8246a8bf93f8de5143",
-      "before_bytes": 277,
-      "after_bytes": 262,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/3-4.png": {
-      "input_sha256": "a3c37dc43ec5c6e577b0bc8a2900f0ff4b6adba9f7d7e624494859cdc04e27ae",
-      "sha256": "7305f215ad920717f1e0bd4101f2090d99d8e1eff5b852e13de0dfbd75e5a4ea",
-      "before_bytes": 893,
-      "after_bytes": 856,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/4-0.png": {
-      "input_sha256": "b15eab8ba12c3d3de2ff208dbd02d82691c0e1f0b18476700b59ab7a2d727d22",
-      "sha256": "bb3b47308e3ac7f15e82c95066ab9be4ecf06f9f74a905c23e70a7a0d4dd7268",
-      "before_bytes": 297,
-      "after_bytes": 293,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/4-1.png": {
-      "input_sha256": "4c6d38b19e86dd9fb25578ca700100ab73112ca5d4d50a4514fc910dcf1f3689",
-      "sha256": "7353da0314304d68cf995976ebea8e7ac2cda7e843ab7b26c9468809b6650435",
-      "before_bytes": 336,
-      "after_bytes": 329,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/4-2.png": {
-      "input_sha256": "832fc520e407d36bc134c608e5da9c3719d45b7d0c04533806ce8698e8c1adc4",
-      "sha256": "e560679c3c0ada550b8ec52b81fef2922500806ad985fd99c56e28d9aae3b0ba",
-      "before_bytes": 357,
-      "after_bytes": 349,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/4-3.png": {
-      "input_sha256": "d857f57abedae0150aeb37ffef7073045901e02f284265aa7c5221d27a05f80c",
-      "sha256": "b1b72856c27f2a69dae460aea56c6e5b57b8b3245097ed620fe0f76fdb78e2f0",
-      "before_bytes": 361,
-      "after_bytes": 354,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/4-4.png": {
-      "input_sha256": "9b6fd268cf2c524153c351ed13628fcf37bb27018d314f46fb6aa2679cdb1c00",
-      "sha256": "f7c38567f1637613fccceeee961b112ec840ff98c85fe93736b7a9661bac514d",
-      "before_bytes": 373,
-      "after_bytes": 364,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/5-0.png": {
-      "input_sha256": "7a97c280eb25ba42e4e1bd8c839675fae146926994e9619ee2098bdc271398dd",
-      "sha256": "b53f6e12b1e8e4192daf3f829b744372a32ecb0feab244479c0d95dd720f262d",
-      "before_bytes": 343,
-      "after_bytes": 339,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/5-1.png": {
-      "input_sha256": "8e736f4d09c68c33411daf59b741919bd31b4121d5440d4b2011bbd7562f4f93",
-      "sha256": "7a1dc1a8e7c0919a4a7e4dddf2bdb2210bd446cc276a86afaeeac9f86457f1f8",
-      "before_bytes": 321,
-      "after_bytes": 313,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/5-2.png": {
-      "input_sha256": "b2c98232313cb5063bcffdc10bfcb768631829237fe7c0d6403ac5811607a3d9",
-      "sha256": "f14a54fd668d931d9532244ffb4b6cda029356dca33c706e8e3f79b13afda431",
-      "before_bytes": 340,
-      "after_bytes": 333,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/5-3.png": {
-      "input_sha256": "5a094b267072bb82b50a81ca06e1bd657601f2571213d4a9a00079929329fbd2",
-      "sha256": "66adbe9808c41d9111ad68c7bce98ae3963c5eb5a4267c391506704c8c752f4c",
-      "before_bytes": 354,
-      "after_bytes": 345,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/5-4.png": {
-      "input_sha256": "164fc792eec125d0a52daa26a22b69049ebefcb11fe42a61bb5d154e047e3ebc",
-      "sha256": "12977834e5b9cf0cb434dbfac621f5764b3756c809a1a4556fd3b91da2d114f8",
-      "before_bytes": 343,
-      "after_bytes": 336,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/6-0.png": {
-      "input_sha256": "da0524be63a2bc976dc75a2984196ba4e12ddfcc0384e68a5cc5855bd40ff01d",
-      "sha256": "8439bf4dc4c51b732a5289c48421f065a0d6bca2c7b568a233589821b0c34e2c",
-      "before_bytes": 343,
-      "after_bytes": 339,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/6-1.png": {
-      "input_sha256": "3ae1807b3035cac7af21234a8310fa38af416f30761afa18edf37ff555c06083",
-      "sha256": "eff52b3ba5de36b0147eeab594907c521d4ee21b62b007074815c3f1357e0b5c",
-      "before_bytes": 329,
-      "after_bytes": 321,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/6-2.png": {
-      "input_sha256": "03964048255056a3f1b7261b50e885d3e658015bb3cccc6490d5b058be7d55ee",
-      "sha256": "aa9224d7a0def2b72bafbbb39dfd1d28ee888344be9fce5f4e93ec1e998b7a89",
-      "before_bytes": 350,
-      "after_bytes": 342,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/6-3.png": {
-      "input_sha256": "1cbc06d3b51a6a81d18cb4549ecfcabb5c8ca4268df2fe2f8df7d8804f011987",
-      "sha256": "f440bf1fdc476c7ad32c8d8f1c83044a6206f30f186273b5e764ff3ef56bce24",
-      "before_bytes": 372,
-      "after_bytes": 364,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram/6-4.png": {
-      "input_sha256": "fadcd9d41f002b8cd3c4a4be9350c36a5e2c1ec5fe80fc150a380f561f47058b",
-      "sha256": "1b6ca8234aa05426641f44553d5f0198b912302b4a3fb5aeda36ea77e6785c77",
-      "before_bytes": 353,
-      "after_bytes": 344,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram_t2.png": {
-      "input_sha256": "1f0c6238af7b3a5a87d5feaeef1a1bcdc27cd167eaec219f3de3cd951b953c46",
-      "sha256": "a52496818f7796a67b914947c1bbfef1ccec7622416154fe87a769d4d4ab2888",
-      "before_bytes": 286,
-      "after_bytes": 284,
-      "optimizer": "zopflipng"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram_t3.png": {
-      "input_sha256": "f3853b4bde45fd4455d36d1ce0b8d1bf9180807fc104ae912c21b5a4ba52c6a3",
-      "sha256": "f9547ae54066f4b4e1d8d8ab1ad113daaefc96da5567f47e03a99a1fdfed2b2d",
-      "before_bytes": 253,
-      "after_bytes": 249,
-      "optimizer": "oxipng-zopfli"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram_t4.png": {
-      "input_sha256": "2a98a0ec261be88da453f8b60e7a63f53654430e41093325f77b78c586ca7e0f",
-      "sha256": "71a376fd9ffcbf6bf34d890082b128ccde6649e80e06293efb070cb6ee25837f",
-      "before_bytes": 288,
-      "after_bytes": 285,
-      "optimizer": "oxipng-libdeflate"
-    },
-    "src/main/resources/assets/novaeng_core/textures/items/ram_t5.png": {
-      "input_sha256": "46bc58ce49f068367dc31cc31d1fc9fd59bed16aa6e6201e84b65a2b08c916fe",
-      "sha256": "d8a28cc5c635cd88279317dc216f0565191f212e552d4995993cbe6e48c90cac",
-      "before_bytes": 253,
-      "after_bytes": 249,
-      "optimizer": "oxipng-zopfli"
     },
     "src/main/resources/assets/novaeng_core/textures/items/raw_ore/raw_ore.png": {
       "input_sha256": "3aa6a0449c7078649497012e6ef6477b23dcca9ede09d6e0fd790c7a62a1a9fd",
