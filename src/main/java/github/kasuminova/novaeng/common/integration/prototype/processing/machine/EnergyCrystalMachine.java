@@ -28,7 +28,6 @@ public final class EnergyCrystalMachine {
     public static final ResourceLocation ID = id("energy_crystal");
     public static final ResourceLocation STRUCTURE_ID = id("energy_crystal/structure");
     public static final ResourceLocation POOL_ID = id("energy_crystal/recipes");
-    public static final int VACUUM_INPUT_LEFT = 1;
     public static final int VACUUM_INPUT_RIGHT = 1 << 1;
     public static final int SUPER_INPUT_BUS = 1 << 2;
     public static final ComponentType<MachineInstance, StructureModifiers> MODIFIERS =
@@ -47,7 +46,6 @@ public final class EnergyCrystalMachine {
             return state;
         }
     };
-    private static final BlockPos LEFT_VACUUM_INPUT = new BlockPos(-4, 12, 4);
     private static final BlockPos RIGHT_VACUUM_INPUT = new BlockPos(4, 12, 4);
     private static final BlockPos SUPER_INPUT = new BlockPos(0, 0, 1);
     private static final MachineType TYPE = MachineType.builder(ID,
@@ -99,8 +97,6 @@ public final class EnergyCrystalMachine {
             if (configuration == null) return;
             var transform = StructureTransform.of(configuration.orientation());
             var anchor = host.identity().controllerPos();
-            if (hatch(host, transform.applyAt(anchor, LEFT_VACUUM_INPUT), 8))
-                state.hatches |= VACUUM_INPUT_LEFT;
             if (hatch(host, transform.applyAt(anchor, RIGHT_VACUUM_INPUT), 8))
                 state.hatches |= VACUUM_INPUT_RIGHT;
             if (hatch(host, transform.applyAt(anchor, SUPER_INPUT), 7))

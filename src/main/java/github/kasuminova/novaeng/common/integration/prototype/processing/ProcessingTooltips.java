@@ -75,7 +75,7 @@ public final class ProcessingTooltips {
                 add(event, "tooltip.novaeng_core.eco_y7.energy_hatch");
             }
             case "energy_crystal_controller" -> {
-                add(event, "tooltip.novaeng_core.energy_crystal.fluid_hatches");
+                add(event, "tooltip.novaeng_core.energy_crystal.power_hatch");
                 add(event, "tooltip.novaeng_core.energy_crystal.item_hatch");
             }
             case "energy_liquefier_controller" -> add(event, "tooltip.novaeng_core.energy_liquefier");

@@ -12,8 +12,6 @@ import net.minecraftforge.oredict.OreDictionary;
 import java.util.Collection;
 import java.util.Locale;
 
-import static github.kasuminova.novaeng.common.integration.recipes.PackRecipeItems.stack;
-
 public final class ImmersiveMineralDefinitions {
     private static final ObjectSet<String> REPLACED = ObjectSet.of(
         "iron", "silver", "quartzite", "cassiterite", "magnetite", "platinum", "uranium", "pyrite",

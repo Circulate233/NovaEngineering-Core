@@ -17,7 +17,6 @@ import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.api.material.AllowedProducts;
 
 import static github.kasuminova.novaeng.common.integration.prototype.processing.ProcessingSupport.id;
-import static github.kasuminova.novaeng.common.integration.prototype.processing.ProcessingSupport.item;
 import static github.kasuminova.novaeng.common.integration.prototype.processing.ProcessingSupport.ore;
 import static github.kasuminova.novaeng.common.integration.prototype.processing.ProcessingSupport.oreOutput;
 import static github.kasuminova.novaeng.common.integration.prototype.processing.ProcessingSupport.orePresence;

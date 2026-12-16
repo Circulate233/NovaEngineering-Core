@@ -1,7 +1,5 @@
 package github.kasuminova.novaeng.common.integration.prototype.processing.recipe;
 
-import ae2.api.stacks.AEFluidKey;
-import ae2.api.stacks.GenericStack;
 import ae2.core.definitions.ItemDefinition;
 import com.circulation.prototype_eng.api.machine.attribute.AttributeModifier;
 import com.circulation.prototype_eng.api.machine.attribute.NumericAttributeModifier;
@@ -12,7 +10,6 @@ import com.circulation.prototype_eng.api.recipe.RecipeRegistrationEvent;
 import com.circulation.prototype_eng.api.recipe.overlay.EnergyRequirementPatch;
 import com.circulation.prototype_eng.api.recipe.overlay.RecipeOverlayTypes;
 import com.circulation.prototype_eng.api.recipe.overlay.RecipeOverlays;
-import com.circulation.prototype_eng.api.recipe.overlay.ResourceRequirementPatch;
 import com.circulation.prototype_eng.api.recipe.probability.ResourceChance;
 import com.circulation.prototype_eng.api.recipe.requirement.EnergyRequirement;
 import com.circulation.prototype_eng.api.recipe.requirement.RecipeRequirement;
@@ -76,15 +73,14 @@ public final class EnergyCrystalRecipes {
                 resources.randomOutputs(), resources.fuzzyInputs(), resources.dynamicInputs(), resources.inputAllocation())));
 
         @SuppressWarnings("unchecked")
-        var resourceRequirement = (RecipeRequirement<ResourceRequirement>) builder.requirement(RESOURCES);
-        @SuppressWarnings("unchecked")
         var energy = (RecipeRequirement<EnergyRequirement>) builder.requirements().stream()
                                                                    .filter(requirement -> requirement.id().equals(ENERGY)).findFirst().orElseThrow();
         var modifiers = new ObjectArrayList<SelectiveModifierDescriptor>();
-        modifiers.add(new SelectiveModifierDescriptor(id("energy_crystal/" + name + "/vacuum_left"), CallbackThread.ASYNC, context ->
-            apply(context, name, EnergyCrystalMachine.VACUUM_INPUT_LEFT, 0.9, 1.0, resourceRequirement, energy)));
-        modifiers.add(new SelectiveModifierDescriptor(id("energy_crystal/" + name + "/vacuum_right"), CallbackThread.ASYNC, context ->
-            apply(context, name, EnergyCrystalMachine.VACUUM_INPUT_RIGHT, 1.35, 1.1, resourceRequirement, energy)));
+        modifiers.add(new SelectiveModifierDescriptor(id("energy_crystal/" + name + "/vacuum_right"), CallbackThread.ASYNC, context -> {
+            if (EnergyCrystalMachine.hasModifier(context.machine(), EnergyCrystalMachine.VACUUM_INPUT_RIGHT)) {
+                multiplyEnergyOutput(context, name, energy, 1.1);
+            }
+        }));
         modifiers.add(new SelectiveModifierDescriptor(id("energy_crystal/" + name + "/super_input_bus"), CallbackThread.ASYNC, context -> {
             if (!EnergyCrystalMachine.hasModifier(context.machine(), EnergyCrystalMachine.SUPER_INPUT_BUS)) return;
             context.putProcessAttributeModifier(CONSUMPTION_CHANCE,
@@ -96,22 +92,6 @@ public final class EnergyCrystalRecipes {
             new SelectiveRequirement(ObjectLists.singleton(MODIFIER_TRIGGER.requirement(
                 id("energy_crystal/" + name + "/modifier_trigger"), new Object())), modifiers)));
         return builder.build();
-    }
-
-    private static void apply(SelectiveContext context,
-                              String recipe, int hatch, double fluidFactor, double energyFactor,
-                              RecipeRequirement<ResourceRequirement> resources,
-                              RecipeRequirement<EnergyRequirement> energy) {
-        if (!EnergyCrystalMachine.hasModifier(context.machine(), hatch)) return;
-        var current = RecipeOverlays.getOrCreate(context.process()).resolve(resources).payload();
-        var scaled = new ObjectArrayList<GenericStack>(current.inputs().size());
-        for (var stack : current.inputs()) {
-            scaled.add(stack.what() instanceof AEFluidKey
-                ? new GenericStack(stack.what(), Math.round(stack.amount() * fluidFactor)) : stack);
-        }
-        context.putRequirementOverlay(resources, "energy_crystal/" + recipe + "/fluid_" + hatch,
-            RecipeOverlayTypes.RESOURCE_IO, new ResourceRequirementPatch(scaled, null, null, null, -1));
-        if (energyFactor != 1.0) multiplyEnergyOutput(context, recipe, energy, energyFactor);
     }
 
     private static void multiplyEnergyOutput(SelectiveContext context,
