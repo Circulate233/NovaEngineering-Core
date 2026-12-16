@@ -1440,7 +1440,6 @@
     "jeresources.MixinLootTableManagerLookup",
     "jeresources.MixinPreviewOreveinMapTrade",
     "jeresources.MixinPreviewTreasureMapTrade",
-    "jetif.MixinCompatFluxNetworks",
     "journeymap.MixinBlockMDScanPositions",
     "journeymap.MixinFileHandler",
     "journeymap.MixinJMChunkSnapshotWriter",

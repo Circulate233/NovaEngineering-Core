@@ -99,7 +99,6 @@ dependencies {
     modImplementation 'curse.maven:psi-241665:3085917'
     modImplementation 'curse.maven:psio-339394:3077697'
     modCompileOnly 'curse.maven:RandomTweaker-514170:5528753'
-    modCompileOnly 'curse.maven:jetif-303122:2919936'
     modImplementation('curse.maven:had-enough-items-557549:9167450') {
         accessTransformers.configure(it) {
             config = project.file('accesstransformers/had-enough-items.cfg')
