@@ -44,8 +44,8 @@ import xy177.farmersfuturedelight.common.registry.FFDItems;
 import zmaster587.advancedRocketry.api.AdvancedRocketryItems;
 import zmaster587.advancedRocketry.tile.multiblock.machine.TileCrystallizer;
 import zmaster587.advancedRocketry.tile.multiblock.machine.TileCuttingMachine;
-import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.api.material.AllowedProducts;
+import zmaster587.libVulpes.api.material.MaterialRegistry;
 import zmaster587.libVulpes.recipe.RecipesMachine;
 
 import static github.kasuminova.novaeng.common.integration.recipes.PackRecipeItems.ingredient;
@@ -169,7 +169,7 @@ public final class PackProcessorEdits {
 
     private static void industrialCraft() {
         var plate = stack("super_solar_panels:crafting", 41);
-        Recipes.compressor.addRecipe(Recipes.inputFactory.forOreDict("ingotIridium", 9), null, true, plate);
+        Recipes.compressor.addRecipe(Recipes.inputFactory.forOreDict("ingotIridium", 9), null, false, plate);
     }
 
     private static void botania() {

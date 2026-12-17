@@ -1,0 +1,45 @@
+configurations {
+    peStructureCompiler {
+        canBeConsumed = false
+        canBeResolved = true
+    }
+}
+
+dependencies {
+    peStructureCompiler("com.github.Circulate233:PrototypeEngineering:${propertyString('prototype_engineering_version')}") {
+        transitive = false
+    }
+    peStructureCompiler('com.google.code.gson:gson:2.8.9') {
+        transitive = false
+    }
+}
+
+def structurePath = "assets/${propertyString('mod_id')}/prototype_eng/structures"
+def structureSources = layout.projectDirectory.dir("src/main/resources/${structurePath}")
+def compiledStructures = layout.buildDirectory.dir('generated/pe-structures')
+
+def compilePeStructures = tasks.register('compilePeStructures', JavaExec) {
+    group = 'build'
+    description = 'Compile bundled structure JSON with the PE offline resource compiler'
+    classpath = configurations.peStructureCompiler
+    mainClass = 'com.circulation.prototype_eng.resource.ResourceCompilerMain'
+    javaLauncher = javaToolchains.launcherFor {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+    args '--structures', structureSources.asFile.absolutePath, compiledStructures.get().asFile.absolutePath
+    inputs.files(fileTree(structureSources) { include '**/*.json' })
+        .withPropertyName('structureJson')
+        .withPathSensitivity(PathSensitivity.RELATIVE)
+    outputs.dir(compiledStructures).withPropertyName('compiledStructures')
+    doFirst {
+        delete(compiledStructures)
+    }
+}
+
+tasks.named('processResources').configure {
+    dependsOn compilePeStructures
+    exclude "${structurePath}/**/*.json"
+    from(compiledStructures) {
+        into structurePath
+    }
+}

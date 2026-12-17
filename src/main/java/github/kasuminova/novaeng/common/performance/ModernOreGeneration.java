@@ -7,10 +7,27 @@ import xy177.farmersfuturedelight.common.worldgen.FFDModernStoneProvider;
 import xy177.farmersfuturedelight.common.worldgen.WorldGenModernOreVeins.VeinType;
 import xy177.farmersfuturedelight.common.worldgen.WorldGenModernOres;
 
+import java.lang.invoke.MethodHandle;
+import java.lang.invoke.MethodHandles;
+import java.lang.invoke.MethodType;
+
 /**
  * One target per terrain worker. FFD supplies the biome, host and chunk access rules.
  */
 public final class ModernOreGeneration implements OreVeinGenerator.Target {
+    private static final MethodHandle REPLACEMENT;
+
+    static {
+        try {
+            var lookup = MethodHandles.privateLookupIn(WorldGenModernOres.class, MethodHandles.lookup());
+            REPLACEMENT = lookup.findVirtual(WorldGenModernOres.class, "replacement",
+                MethodType.methodType(IBlockState.class, IBlockState.class, WorldGenModernOres.Vein.class,
+                    int.class, boolean.class));
+        } catch (ReflectiveOperationException e) {
+            throw new ExceptionInInitializerError(e);
+        }
+    }
+
     private static final ThreadLocal<ModernOreGeneration> TARGET = ThreadLocal.withInitial(ModernOreGeneration::new);
     private final OreVeinGenerator.Scratch scratch = new OreVeinGenerator.Scratch();
     private final OreGenerationRandom geometry = new OreGenerationRandom();
@@ -23,6 +40,7 @@ public final class ModernOreGeneration implements OreVeinGenerator.Target {
     private int minY;
     private int maxY;
     private float discard;
+    private boolean iceCave;
 
     private ModernOreGeneration() {
     }
@@ -43,7 +61,8 @@ public final class ModernOreGeneration implements OreVeinGenerator.Target {
 
     public static void generate(WorldGenModernOres generator, FFDModernStoneProvider stones,
                                 WorldGenModernOres.Access access, long seed, int x, int y, int z, int size,
-                                WorldGenModernOres.Vein vein, IBlockState ore, int minY, int maxY, float discard) {
+                                WorldGenModernOres.Vein vein, IBlockState ore, int minY, int maxY, float discard,
+                                boolean iceCave) {
         // Draw the per-attempt seed before clipping. Neighbouring target chunks must replay the same origins.
         int reach = (size * 3 + 15) / 16 + 2;
         if (x + reach < access.targetMinX() || x - reach > access.targetMaxX()
@@ -58,6 +77,7 @@ public final class ModernOreGeneration implements OreVeinGenerator.Target {
         target.minY = minY;
         target.maxY = maxY;
         target.discard = discard;
+        target.iceCave = iceCave;
         target.seed = seed;
         target.geometry.setSeed(seed);
         try {
@@ -92,11 +112,22 @@ public final class ModernOreGeneration implements OreVeinGenerator.Target {
     public boolean place(int x, int y, int z) {
         if (y < minY || y > maxY) return false;
         var host = access.getState(x, y, z);
-        var replacement = vein != null ? generator.replacement(host, vein) : stones.isDeepslateBase(host) ? ore : null;
+        var replacement = vein != null ? replacement(host, y) : stones.isDeepslateBase(host) ? ore : null;
         if (replacement == null) return false;
         if (discard > 0 && checkExposure(x, y, z) && WorldGenModernOres.isAdjacentToAir(access, x, y, z)) return false;
         access.setState(x, y, z, replacement);
         return true;
+    }
+
+    private IBlockState replacement(IBlockState host, int y) {
+        try {
+            // The biome belongs to the attempt, but the height belongs to the individual block.
+            return (IBlockState) REPLACEMENT.invokeExact(generator, host, vein, y, iceCave);
+        } catch (RuntimeException | Error e) {
+            throw e;
+        } catch (Throwable e) {
+            throw new IllegalStateException(e);
+        }
     }
 
     private boolean checkExposure(int x, int y, int z) {

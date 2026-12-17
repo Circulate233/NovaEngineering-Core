@@ -1,5 +1,6 @@
 package github.kasuminova.novaeng.common.performance;
 
+import github.kasuminova.novaeng.mixin.jei.MixinRecipeMapDeduplication;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
@@ -8,6 +9,7 @@ import mezz.jei.api.ingredients.IIngredientRegistry;
 import mezz.jei.api.recipe.IIngredientType;
 import mezz.jei.api.recipe.IRecipeCategory;
 import mezz.jei.api.recipe.IRecipeWrapper;
+import mezz.jei.collect.ListMultiMap;
 import mezz.jei.collect.Table;
 import mezz.jei.recipes.RecipeCategoryComparator;
 import mezz.jei.recipes.RecipeMap;
@@ -131,6 +133,23 @@ public class HeiGenericInsertionTest {
         copy.add("b");
         equal(List.of("a"), original);
         IngredientGroups.flatten(List.of()).add("mutable");
+    }
+
+    @Test
+    void reverseIndexStillReadsChangingCategoryIdsForRepeatedKeys() throws Exception {
+        final var mixin = new MixinRecipeMapDeduplication() {
+        };
+        final Field field = MixinRecipeMapDeduplication.class.getDeclaredField("categoryUidMap");
+        field.setAccessible(true);
+        for (final boolean share : new boolean[]{true, false}) {
+            final var categories = new ListMultiMap<String, String>();
+            field.set(mixin, categories);
+            final var ids = List.of("Aa", "Aa", "BB", "Aa", "BB", "new").iterator();
+            final var category = proxy(IRecipeCategory.class, (p, m, a) -> ids.next());
+            for (int i = 0; i < 6; i++) mixin.nova$addRecipeCategoryWithUid(category, "key", share);
+            equal(false, ids.hasNext());
+            equal(List.of("Aa", "BB", "new"), categories.get("key"));
+        }
     }
 
     @Test

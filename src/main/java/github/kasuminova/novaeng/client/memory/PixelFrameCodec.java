@@ -25,7 +25,7 @@ public final class PixelFrameCodec {
         words[offset >>> 2] = words[offset >>> 2] & ~(255 << shift) | value << shift;
     }
 
-    private static void length(final ByteArrayOutputStream out, int value) {
+    private static void length(final Block out, int value) {
         while (value >= 255) {
             out.write(255);
             value -= 255;
@@ -34,14 +34,14 @@ public final class PixelFrameCodec {
     }
 
     public static byte[] encode(final int[] pixels, final int[] dictionary) {
-        final ByteArrayOutputStream out = new ByteArrayOutputStream(Math.min(Math.multiplyExact(pixels.length, 4), 8192));
-        encode(pixels, dictionary, out, Integer.MAX_VALUE);
+        final Block out = new Block(Math.min(Math.multiplyExact(pixels.length, 4), 8192));
+        if (dictionary.length != 16384) throw new IllegalArgumentException("dictionary size");
+        Arrays.fill(dictionary, -1);
+        encode(pixels, dictionary, out, Integer.MAX_VALUE, 0);
         return out.toByteArray();
     }
 
-    private static boolean encode(final int[] pixels, final int[] dictionary, final ByteArrayOutputStream out, final int limit) {
-        if (dictionary.length != 16384) throw new IllegalArgumentException("dictionary size");
-        Arrays.fill(dictionary, -1);
+    private static boolean encode(final int[] pixels, final int[] dictionary, final Block out, final int limit, final int base) {
         final int size = Math.multiplyExact(pixels.length, 4);
         out.reset();
         int anchor = 0;
@@ -49,15 +49,16 @@ public final class PixelFrameCodec {
         while (cursor <= size - 12) {
             final int value = word(pixels, cursor);
             final int hash = value * -1640531535 >>> 18;
-            final int match = dictionary[hash];
-            dictionary[hash] = cursor;
+            final int match = dictionary[hash] - base;
+            dictionary[hash] = cursor + base;
             if (match < 0 || cursor - match > 65535 || word(pixels, match) != value) {
                 cursor++;
                 continue;
             }
             int end = cursor + 4;
             // Leave five final literals, as required by the LZ4 block format.
-            while (end < size - 5 && octet(pixels, end) == octet(pixels, match + end - cursor)) end++;
+            while (end <= size - 9 && word(pixels, end) == word(pixels, end - cursor + match)) end += 4;
+            while (end < size - 5 && octet(pixels, end) == octet(pixels, end - cursor + match)) end++;
             final int literals = cursor - anchor;
             final int matchLength = end - cursor - 4;
             final long sequenceBytes = 3L + literals + (literals >= 15 ? (literals - 15) / 255 + 1 : 0)
@@ -79,6 +80,19 @@ public final class PixelFrameCodec {
         if (literals >= 15) length(out, literals - 15);
         for (int i = anchor; i < size; i++) out.write(octet(pixels, i));
         return true;
+    }
+
+    // Confined to one encoder. Avoid a synchronized stream call for each byte.
+    private static final class Block extends ByteArrayOutputStream {
+        Block(final int capacity) {
+            super(capacity);
+        }
+
+        @Override
+        public void write(final int value) {
+            if (count < buf.length) buf[count++] = (byte) value;
+            else super.write(value);
+        }
     }
 
     public static void decode(final byte[] input, final int[] pixels) {
@@ -156,12 +170,21 @@ public final class PixelFrameCodec {
      */
     public static final class Encoder {
         private final int[] dictionary = new int[16384];
-        private final ByteArrayOutputStream output = new ByteArrayOutputStream(8192);
+        private final Block output = new Block(8192);
+        private int nextBase = 1;
 
         public byte[] encodeIfSmaller(final int[] pixels) {
             if (pixels.length <= 8) return null;
-            final int limit = Math.multiplyExact(pixels.length, 4) - 33;
-            return encode(pixels, dictionary, output, limit) ? output.toByteArray() : null;
+            final int size = Math.multiplyExact(pixels.length, 4);
+            // Disjoint offset ranges make old entries negative after subtraction.
+            // Reserve the whole range even if this block exceeds the budget early.
+            if (nextBase > Integer.MAX_VALUE - size) {
+                Arrays.fill(dictionary, 0);
+                nextBase = 1;
+            }
+            final int base = nextBase;
+            nextBase += size;
+            return encode(pixels, dictionary, output, size - 33, base) ? output.toByteArray() : null;
         }
     }
 }

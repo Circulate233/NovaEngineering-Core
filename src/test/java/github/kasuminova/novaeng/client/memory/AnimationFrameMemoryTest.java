@@ -18,6 +18,21 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class AnimationFrameMemoryTest {
+    @Test
+    void reusedDictionaryMatchesFreshBlocksAcrossRejectionAndOffsetRollover() throws Exception {
+        final var encoder = new PixelFrameCodec.Encoder();
+        final var next = PixelFrameCodec.Encoder.class.getDeclaredField("nextBase");
+        next.setAccessible(true);
+        final Random random = new Random(1896);
+        final int[] dictionary = new int[16384];
+        for (int i = 0; i < 300; i++) {
+            if (i == 150) next.setInt(encoder, Integer.MAX_VALUE - 64);
+            final int[] pixels = random.ints(9 + random.nextInt(2048), 0, i % 2 == 0 ? 4 : Integer.MAX_VALUE).toArray();
+            final byte[] reference = PixelFrameCodec.encode(pixels, dictionary);
+            assertArrayEquals(reference.length <= pixels.length * 4 - 33 ? reference : null, encoder.encodeIfSmaller(pixels));
+        }
+    }
+
     private static int[][] frame(final int number) {
         final int[][] frame = new int[][]{new int[16384], new int[4096], null};
         for (int level = 0; level < 2; level++) {

@@ -52,8 +52,9 @@ public abstract class MixinRecipeMapDeduplication implements HeiRecipeIndexCompa
                                               final boolean shareStrings) {
         final var categories = categoryUidMap.get(ingredientUid);
         final String rawCategoryUid = category.getUid();
-        final String categoryUid = shareStrings ? StringCanon.value(rawCategoryUid) : rawCategoryUid;
-        if (!categories.contains(categoryUid)) categories.add(categoryUid);
+        if (!categories.contains(rawCategoryUid)) {
+            categories.add(shareStrings ? StringCanon.value(rawCategoryUid) : rawCategoryUid);
+        }
     }
 
     /**

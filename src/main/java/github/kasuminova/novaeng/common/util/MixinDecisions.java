@@ -203,7 +203,10 @@ public final class MixinDecisions {
                 isPresent("jeresources");
             case "jeresources.MixinPreviewOreveinMapTrade" -> immersiveEngineeringLoaded && isPresent("jeresources");
             case "onlyoneitem.MixinRecipeCleanupOutput" -> isPresent("only_one_item");
+            case "supersolarpanels.MixinIridiumCompressorRecipe" -> isPresent("super_solar_panels");
             case "techguns.MixinFxListScanner" -> isPresent("techguns");
+            case "minecraft.MixinStitcher" -> true;
+            case "megacells.MixinCompressionService" -> isPresent("megacells");
             case "ctm.MixinResourceLocationConversion" -> ctmLoaded && NovaEngCoreConfig.CLIENT.optimizeModelBakeInputs;
             case "geckolib3.MixinRawGeometryTreeLookup" -> isPresent("geckolib3");
             // Primitive registration applies the same lazy field policy directly in its overwrite.

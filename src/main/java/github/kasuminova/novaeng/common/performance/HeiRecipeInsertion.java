@@ -47,20 +47,21 @@ public final class HeiRecipeInsertion {
                 continue;
             }
             final String rawId = helper.getUniqueId(ingredient);
-            final String id = shareStrings ? StringCanon.value(rawId) : rawId;
+            // Equality is by UID content. Only normalize keys that reach the indexes.
             if (!seenFirst) {
                 seenFirst = true;
-                firstId = id;
+                firstId = rawId;
             } else if (ids == null) {
-                if (Objects.equals(id, firstId)) {
+                if (Objects.equals(rawId, firstId)) {
                     continue;
                 }
                 ids = new ObjectOpenHashSet<>();
                 ids.add(firstId);
-                ids.add(id);
-            } else if (!ids.add(id)) {
+                ids.add(rawId);
+            } else if (!ids.add(rawId)) {
                 continue;
             }
+            final String id = shareStrings ? StringCanon.value(rawId) : rawId;
             final List<IRecipeWrapper> wrappers = row.get(id);
             if (wrappers == null) {
                 // RecipeMap exposes immutable query results; keep a singleton until another

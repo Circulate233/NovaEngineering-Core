@@ -24,12 +24,12 @@ import org.apache.logging.log4j.Logger;
 
 @Mod(modid = Tags.MOD_ID, name = Tags.MOD_NAME, version = Tags.VERSION,
     dependencies = "required-after:theoneprobe;" +
-        "required-after:prototype_eng@[0.2.2,);" +
+        "required-after:prototype_eng@[0.2.7,);" +
         "required-after:farmers_future_delight@[1.7.4,);" +
         "required-after:ae2@[1.1.3,);" +
         "required-after:universa_cell@[1.0.0,);required-after:megacells;" +
         "required-after-client:lumenized@[1.0.2,);" +
-        "after:astralsorcery;before:only_one_item"
+        "after:astralsorcery"
     ,
     acceptedMinecraftVersions = "[1.12, 1.13)"
 )

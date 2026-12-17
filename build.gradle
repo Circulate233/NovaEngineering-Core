@@ -196,6 +196,7 @@ dependencies {
 }
 
 apply from: 'gradle/scripts/dependencies.gradle'
+apply from: 'gradle/scripts/pe-structures.gradle'
 
 def generatedTagsSourceDir = layout.buildDirectory.dir('generated/sources/tags/java')
 def generateTagsSource = tasks.register('generateTagsSource') {

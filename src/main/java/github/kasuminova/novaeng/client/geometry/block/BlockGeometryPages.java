@@ -4,8 +4,10 @@ import github.kasuminova.novaeng.client.geometry.ActiniumQuadFlags;
 import github.kasuminova.novaeng.client.geometry.GeometryGeneration;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
+import it.unimi.dsi.fastutil.objects.Object2ObjectFunction;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import it.unimi.dsi.fastutil.objects.ObjectOpenHashSet;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.client.renderer.vertex.VertexFormat;
@@ -65,9 +67,9 @@ final class BlockGeometryPages {
     }
 
     void seal() {
-        // Keep the index local to the reload barrier: models retain pages, never this pool.
-        // A late producer holding this attachment uses the closed writer path below.
-        final CanonicalRecords canonical = new CanonicalRecords();
+        int pages = 0;
+        for (final Writer writer : writers) pages += writer.completedPages();
+        final CanonicalRecords canonical = new CanonicalRecords(pages);
         for (final Writer writer : writers) writer.seal(canonical);
     }
 
@@ -180,6 +182,10 @@ final class BlockGeometryPages {
             return result;
         }
 
+        synchronized int completedPages() {
+            return completed == null ? 0 : completed.size();
+        }
+
         void seal(final CanonicalRecords canonical) {
             synchronized (this) {
                 closed = true;
@@ -210,23 +216,33 @@ final class BlockGeometryPages {
     }
 
     private static final class CanonicalRecords {
-        private final Object2ObjectOpenHashMap<Shape, Shape> shapes = new Object2ObjectOpenHashMap<>();
-        private final Object2ObjectOpenHashMap<BlockGeometryRecord.Columns, BlockGeometryRecord.Columns> columns = new Object2ObjectOpenHashMap<>();
-        private final Object2ObjectOpenHashMap<Material, Material> materials = new Object2ObjectOpenHashMap<>();
+        private final ObjectOpenHashSet<Shape> shapes;
+        private final ObjectOpenHashSet<BlockGeometryRecord.Columns> columns;
+        private final Object2ObjectOpenHashMap<Material, Material> materials;
+        private final Object2ObjectFunction<Material, Material> canonicalize = key -> shareColumns((Material) key);
+
+        CanonicalRecords(final int pages) {
+            // Roughly one distinct record per four page entries on a full bake.
+            // Weak pages may already be gone. Bound speculative sizing on larger reloads.
+            final int estimate = Math.max(16, Math.min(pages, 256) * (PAGE_SIZE / 4));
+            shapes = new ObjectOpenHashSet<>(estimate);
+            columns = new ObjectOpenHashSet<>(estimate);
+            materials = new Object2ObjectOpenHashMap<>(estimate);
+        }
 
         Shape shape(final Shape shape) {
-            final Shape existing = shapes.putIfAbsent(shape, shape);
-            return existing == null ? shape : existing;
+            return shapes.addOrGet(shape);
         }
 
         Material material(final Material material) {
-            final Material existing = materials.get(material);
-            if (existing != null) return existing;
+            return materials.computeIfAbsent(material, canonicalize);
+        }
+
+        private Material shareColumns(final Material material) {
             final BlockGeometryRecord.Columns value = material.columns;
-            final BlockGeometryRecord.Columns shared = value == null ? null : columns.putIfAbsent(value, value);
-            final Material canonical = shared == null || shared == value ? material : new Material(shared, material);
-            materials.put(canonical, canonical);
-            return canonical;
+            if (value == null) return material;
+            final BlockGeometryRecord.Columns shared = columns.addOrGet(value);
+            return shared == value ? material : new Material(shared, material);
         }
     }
 
@@ -331,21 +347,19 @@ final class BlockGeometryPages {
         }
 
         int shapeId(final Shape shape) {
-            final int existing = shapeIndex.getInt(shape);
+            final int existing = shapeIndex.putIfAbsent(shape, shapeCount);
             if (existing != -1) return existing;
             if (shapeCount == shapes.length) shapes = Arrays.copyOf(shapes, Math.min(PAGE_SIZE, shapeCount * 2));
             shapes[shapeCount] = shape;
-            shapeIndex.put(shape, shapeCount);
             return shapeCount++;
         }
 
         int materialId(final Material material) {
-            final int existing = materialIndex.getInt(material);
+            final int existing = materialIndex.putIfAbsent(material, materialCount);
             if (existing != -1) return existing;
             if (materialCount == materials.length)
                 materials = Arrays.copyOf(materials, Math.min(PAGE_SIZE, materialCount * 2));
             materials[materialCount] = material;
-            materialIndex.put(material, materialCount);
             return materialCount++;
         }
 

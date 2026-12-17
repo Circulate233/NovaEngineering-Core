@@ -24,9 +24,13 @@ class KirinoScanTest {
     Path directory;
 
     private static CountingGraph graph(final Path path) {
+        return graph(path, "test.scan");
+    }
+
+    private static CountingGraph graph(final Path path, final String root) {
         final CountingGraph graph = new CountingGraph();
         graph.overrideClasspath(path.toString()).enableClassInfo().ignoreClassVisibility()
-             .enableAnnotationInfo().enableFieldInfo().ignoreFieldVisibility().acceptPackages("test.scan");
+             .enableAnnotationInfo().enableFieldInfo().ignoreFieldVisibility().acceptPackages(root);
         return graph;
     }
 
@@ -50,6 +54,55 @@ class KirinoScanTest {
         writer.visitAnnotation("L" + annotation.replace('.', '/') + ";", true).visitEnd();
         writer.visitEnd();
         return writer.toByteArray();
+    }
+
+    @Test
+    void kirinoPairMatchesSeparateScansIncludingNestedPackagesAndExcludesCrossAnnotations() throws Exception {
+        final String root = "com.cleanroommc.kirino.engine.render.platform.ecs.";
+        final String structs = root + "struct";
+        final String components = root + "component";
+        final Path file = directory.resolve("kirino.jar");
+        try (final JarOutputStream jar = new JarOutputStream(Files.newOutputStream(file))) {
+            entry(jar, structs.replace('.', '/') + "/S", STRUCT);
+            entry(jar, structs.replace('.', '/') + "/Other", COMPONENT);
+            entry(jar, components.replace('.', '/') + "/nested/C", COMPONENT);
+            entry(jar, components.replace('.', '/') + "/Other", STRUCT);
+            entry(jar, "test/scan/Extra", COMPONENT);
+        }
+        final CountingGraph first = graph(file, structs);
+        final CountingGraph second = graph(file, components);
+        assertEquals(Set.of(structs + ".S"), KirinoScanCache.scanConfigured(List.of(structs), STRUCT, first).keySet());
+        assertEquals(Set.of(components + ".nested.C"),
+            KirinoScanCache.scanConfigured(List.of(components), COMPONENT, second).keySet());
+        assertEquals(1, first.scans);
+        assertEquals(0, second.scans);
+        assertEquals(1, second.classpathScans);
+
+        KirinoScanCache.scanConfigured(List.of(structs), STRUCT, graph(file, structs));
+        final CountingGraph extra = graph(file, components);
+        extra.acceptPackages("test.scan");
+        assertEquals(Set.of(components + ".nested.C", "test.scan.Extra"),
+            KirinoScanCache.scanConfigured(List.of(components, "test.scan"), COMPONENT, extra).keySet());
+        assertEquals(1, extra.scans);
+    }
+
+    @Test
+    void aDifferentContextLoaderInvalidatesTheHandoff() throws Exception {
+        final Path jar = directory.resolve("loader.jar");
+        write(jar, false);
+        KirinoScanCache.scanConfigured(List.of("test.scan"), STRUCT, graph(jar));
+        final Thread thread = Thread.currentThread();
+        final ClassLoader original = thread.getContextClassLoader();
+        try {
+            thread.setContextClassLoader(new ClassLoader(original) {
+            });
+            final CountingGraph second = graph(jar);
+            assertEquals(Set.of("test.scan.Component"),
+                KirinoScanCache.scanConfigured(List.of("test.scan"), COMPONENT, second).keySet());
+            assertEquals(1, second.scans);
+        } finally {
+            thread.setContextClassLoader(original);
+        }
     }
 
     @Test

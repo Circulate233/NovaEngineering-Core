@@ -24,6 +24,9 @@ import java.util.concurrent.ConcurrentHashMap;
 public final class KirinoScanCache {
     private static final String COMPONENT = "com.cleanroommc.kirino.ecs.component.scan.CleanComponentSignature";
     private static final String STRUCT = "com.cleanroommc.kirino.ecs.component.scan.CleanStructSignature";
+    private static final String ECS = "com.cleanroommc.kirino.engine.render.platform.ecs.";
+    private static final String STRUCT_PACKAGE = ECS + "struct";
+    private static final String COMPONENT_PACKAGE = ECS + "component";
     private static Pending pending;
 
     private KirinoScanCache() {
@@ -51,6 +54,10 @@ public final class KirinoScanCache {
             }
         }
         pending = null;
+        // Only anticipate the known second request. Its registration event still
+        // runs normally and any extra package or changed archive forces a scan.
+        final boolean paired = STRUCT.equals(annotation) && packages.equals(List.of(STRUCT_PACKAGE));
+        if (paired) graph.acceptPackages(COMPONENT_PACKAGE);
         final Map<String, Archive> observed = new ConcurrentHashMap<>();
         // Observe raw entries before ClassGraph opens them. Never filter or replace ClassGraph's resolution order.
         graph.filterClasspathElements(path -> {
@@ -63,8 +70,8 @@ public final class KirinoScanCache {
             return true;
         });
         try (ScanResult result = graph.scan()) {
-            final Map<String, ClassInfo> classes = selected(result, annotation);
-            final Key key = key(packages, result.getClasspathFiles());
+            final Map<String, ClassInfo> classes = selected(result, annotation, paired ? STRUCT_PACKAGE : null);
+            final Key key = key(paired ? List.of(COMPONENT_PACKAGE) : packages, result.getClasspathFiles());
             if (key != null && (COMPONENT.equals(annotation) || STRUCT.equals(annotation))) {
                 boolean unchanged = true;
                 for (var archive : key.archives()) {
@@ -75,16 +82,17 @@ public final class KirinoScanCache {
                 }
                 if (unchanged) {
                     final String next = COMPONENT.equals(annotation) ? STRUCT : COMPONENT;
-                    pending = new Pending(key, next, selected(result, next));
+                    pending = new Pending(key, next, selected(result, next, paired ? COMPONENT_PACKAGE : null));
                 }
             }
             return classes;
         }
     }
 
-    private static Map<String, ClassInfo> selected(final ScanResult result, final String annotation) {
+    private static Map<String, ClassInfo> selected(final ScanResult result, final String annotation, final String root) {
         final Map<String, ClassInfo> classes = new Object2ObjectRBTreeMap<>();
         for (final ClassInfo info : result.getClassesWithAnnotation(annotation)) {
+            if (root != null && !info.getName().startsWith(root + ".")) continue;
             classes.put(info.getName(), info);
         }
         return classes;
